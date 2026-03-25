@@ -1,3 +1,4 @@
+accessInvite = "Invite"
 addToDoc = "Gehitu dokumentura"
 alphabet = "Alfabetoa"
 apply = "Aplikatu"
@@ -13,16 +14,17 @@ chooseFile = "Aukeratu fitxategia"
 close = "Itxi"
 color = "Color"
 comingSoon = "Laster"
+confirm = "Confirm"
 confirmClose = "Itxiera berretsi"
 confirmCloseCancel = "Utzi"
 confirmCloseConfirm = "Itxi fitxategia"
-confirmCloseMessage = "Ziur zaude fitxategi hau ixtea nahi duzula?"
 confirmCloseDiscard = "Baztertu aldaketak eta itxi"
+confirmCloseMessage = "Ziur zaude fitxategi hau ixtea nahi duzula?"
 confirmCloseSave = "Gorde eta itxi"
+confirmCloseSaveFailed = "Akats batzuekin gorde da. {{count}} fitxategi{{plural}} ezin izan dira gorde."
+confirmCloseSaveFailedTitle = "Gordetzeak huts egin du"
 confirmCloseUnsaved = "Fitxategi honek gorde gabeko aldaketak ditu."
 confirmCloseUnsavedList = "Gorde gabeko aldaketak dituzten {{count}} fitxategi{{plural}} dituzu.\n\n{{fileList}}"
-confirmCloseSaveFailedTitle = "Gordetzeak huts egin du"
-confirmCloseSaveFailed = "Akats batzuekin gorde da. {{count}} fitxategi{{plural}} ezin izan dira gorde."
 confirmPasswordErrorMessage = "Pasahitz berria eta Pasahitz berria berretsi bat etorri behar dira."
 custom = "Pertsonalizatu..."
 customPosition = "Posizio pertsonalizatua"
@@ -42,11 +44,12 @@ downloadComplete = "Deskarga osatu da"
 downloadPdf = "PDFa deskargatu"
 downloadUnavailable = "Ezin da deskargatu elementu honetarako"
 edit = "Editatu"
+editSecret = "Editatu balio hau"
 editYourNewFiles = "Editatu zure fitxategi berria(k)"
 exportAndContinue = "Esportatu eta jarraitu"
 false = "Faltsua"
-fileSavedToDisk = "Fitxategia diskoan gorde da"
 fileNotSavedToDisk = "Ez da diskoan gorde"
+fileSavedToDisk = "Fitxategia diskoan gorde da"
 fileSelected = "Hautatuta: {{filename}}"
 filesSelected = "Hautatutako fitxategiak"
 font = "Letra-tipoa"
@@ -60,12 +63,15 @@ help = "Laguntza"
 imgPrompt = "Hautatu Irudia(k)"
 incorrectPasswordMessage = "Uneko pasahitza ez da zuzena."
 info = "Info"
+insufficientCredits = "Kreditu nahikorik ez. Beharrezkoa: {{requiredCredits}}, Eskuragarri: {{currentBalance}}, Gabezia: {{shortfall}}"
 invalidPasswordMessage = "Pasahitzak ezin du hutsik egon eta ezin du tarterik izan hasieran edo amaieran."
 invalidUndoData = "Ezin da desegin: eragiketaren datuak baliogabeak dira"
 invalidUsernameMessage = "Erabiltzaile-izena baliogabea da; letrak, zenbakiak eta honako karaktere bereziak soilik izan ditzake: @._+- edo baliozko helbide elektronikoa izan behar du."
 joinDiscord = "Batu gure Discord zerbitzarira"
 keepWorking = "Lanean jarraitu"
 loading = "Kargatzen..."
+loadingCredits = "Kredituak egiaztatzen..."
+loadingProStatus = "Harpidetza-egoera egiaztatzen..."
 logOut = "Saioa itxi"
 marginTooltip = "Orri-zenbakiaren eta orrialdearen ertzen arteko distantzia."
 moreOptions = "Aukera gehiago"
@@ -79,6 +85,7 @@ noFilesToUndo = "Ezin da desegin: azken eragiketan ez da fitxategirik prozesatu"
 noOperationToUndo = "Ez dago desegiteko eragiketarik"
 notAuthenticatedMessage = "Erabiltzailea ez dago autentifikatuta."
 nothingToUndo = "Ez dago desegitekorik"
+noticeTopUpOrPlan = "Kreditu nahikorik ez, mesedez kargatu edo eguneratu plan batera"
 noValidFiles = "Ez dago prozesatzeko baliozko fitxategirik"
 oops = "Epa!"
 openInViewer = "Ireki ikuslean"
@@ -95,9 +102,9 @@ pendingRedactionsTitle = "Aplikatu gabeko zentsurak"
 pin = "Ainguratu fitxategia (aktibo mantendu tresna exekutatu ondoren)"
 poweredBy = "Honako honek bultzatzen du"
 pro = "Pro"
-processTimeWarning = "Oharra: prozesu honetarako minutu bat ere beharko da fitxategiaren tamaiaren arabera"
 processingComplete = "Zure fitxategia prest dago."
 processingCompleteMultiple = "{{count}} fitxategi prest daude."
+processTimeWarning = "Oharra: prozesu honetarako minutu bat ere beharko da fitxategiaren tamaiaren arabera"
 property = "Propietate"
 quickPosition = "Posizio azkarra"
 red = "Gorria"
@@ -107,7 +114,6 @@ save = "Gorde"
 saveToBrowser = "Gorde nabigatzailean"
 saveUnavailable = "Ezin da gorde elementu honetarako"
 seeDockerHub = "Ikusi Docker Hub"
-editSecret = "Editatu balio hau"
 selectFillter = "-- Aukeratu filtroa --"
 size = "Tamaina"
 sponsor = "Babestu"
@@ -142,10 +148,6 @@ welcome = "Ongi etorria"
 white = "Txuria"
 WorkInProgess = "Lanean ari gara; agian ez dabil edo akatsak ditu. Mesedez, jakinarazi edozein arazo!"
 yes = "Bai"
-insufficientCredits = "Kreditu nahikorik ez. Beharrezkoa: {{requiredCredits}}, Eskuragarri: {{currentBalance}}, Gabezia: {{shortfall}}"
-loadingCredits = "Kredituak egiaztatzen..."
-loadingProStatus = "Harpidetza-egoera egiaztatzen..."
-noticeTopUpOrPlan = "Kreditu nahikorik ez, mesedez kargatu edo eguneratu plan batera"
 
 [account]
 accountSettings = "Kontuaren ezarpenak"
@@ -849,6 +851,14 @@ title = "API endpointak"
 userDefaults = "Erabiltzaile-hobespenen balio lehenetsiak"
 userDefaultsDescription = "Ezarri erabiltzaile-hobespenentzako balio lehenetsiak. Erabiltzaileek balio hauek gainidatz ditzakete beren ezarpen pertsonaletan."
 
+[admin.settings.endpoints.defaultHideUnavailableConversions]
+description = "Kendu desgaitutako bihurketa aukerak, gris kolorean erakutsi ordez"
+label = "Ezkutatu erabilgarri ez dauden bihurketak lehenetsita"
+
+[admin.settings.endpoints.defaultHideUnavailableTools]
+description = "Kendu desgaitutako tresnak, gris kolorean erakutsi ordez"
+label = "Ezkutatu erabilgarri ez dauden tresnak lehenetsita"
+
 [admin.settings.endpoints.groupsToRemove]
 description = "Hautatu desgaitu beharreko endpoint-taldeak"
 label = "Ezgaitutako endpoint-taldeak"
@@ -856,14 +866,6 @@ label = "Ezgaitutako endpoint-taldeak"
 [admin.settings.endpoints.toRemove]
 description = "Hautatu desgaitu beharreko banakako endpointak"
 label = "Ezgaitutako endpointak"
-
-[admin.settings.endpoints.defaultHideUnavailableTools]
-description = "Kendu desgaitutako tresnak, gris kolorean erakutsi ordez"
-label = "Ezkutatu erabilgarri ez dauden tresnak lehenetsita"
-
-[admin.settings.endpoints.defaultHideUnavailableConversions]
-description = "Kendu desgaitutako bihurketa aukerak, gris kolorean erakutsi ordez"
-label = "Ezkutatu erabilgarri ez dauden bihurketak lehenetsita"
 
 [admin.settings.enterpriseRequired]
 message = "{{featureName}} atzitzeko Enterprise lizentzia behar da. Erreferentzia gisa demo datuak ikusten ari zara."
@@ -972,6 +974,10 @@ label = "Hizkuntza lehenetsia"
 description = "Fitxategiak igotzeko gehienezko tamaina (adib., 100MB, 1GB)"
 label = "Fitxategi-igoeraren muga"
 
+[admin.settings.general.frontendUrl]
+description = "Frontendarentzako oinarrizko URL (adib., https://pdf.example.com). Postaz bidalitako gonbidapen esteketarako eta mugikorreko QR kode bidezko igoeretarako erabiltzen da. Utzi hutsik backend URLa erabiltzeko."
+label = "Frontend URL"
+
 [admin.settings.general.hideDisabledTools]
 description = "Ezkutatu desgaitutako tresnak interfazean"
 label = "Ezkutatu desgaitutako tresnak"
@@ -983,10 +989,6 @@ label = "Ezkutatu Google Drive"
 [admin.settings.general.hideDisabledTools.mobileScanner]
 description = "Ezkutatu mugikorreko QR eskaneatzailearen botoia gaituta ez dagoenean"
 label = "Ezkutatu mugikorreko eskaneatzailea"
-
-[admin.settings.general.frontendUrl]
-description = "Frontendarentzako oinarrizko URL (adib., https://pdf.example.com). Postaz bidalitako gonbidapen esteketarako eta mugikorreko QR kode bidezko igoeretarako erabiltzen da. Utzi hutsik backend URLa erabiltzeko."
-label = "Frontend URL"
 
 [admin.settings.general.homeDescription]
 description = "Hasierako orrian erakusten den deskribapen-testua"
@@ -1167,9 +1169,25 @@ description = "Konfiguratu autentifikazioa, saio-hasieraren portaera eta segurta
 title = "Segurtasuna"
 
 [admin.settings.security.audit]
+hideDetails = "Ezkutatu ikuskaritza-mailaren xehetasunak"
 label = "Ikuskaritza-erregistroa"
 showDetails = "Erakutsi ikuskaritza-mailaren xehetasunak"
-hideDetails = "Ezkutatu ikuskaritza-mailaren xehetasunak"
+
+[admin.settings.security.audit.advancedOptions]
+description = "Ondoko aukerek prozesatzeko denbora eta memoria erabilera handitzen dute. Behar-beharrezkoa denean bakarrik gaitu."
+title = "Aukera aurreratuak"
+
+[admin.settings.security.audit.captureFileHash]
+description = "Igotako PDF fitxategien SHA-256 hash-a ateratzea osotasuna egiaztatzeko. Ikuskaritza-mailatik independentea."
+label = "Atzeman fitxategiaren hash-a (SHA-256)"
+
+[admin.settings.security.audit.captureOperationResults]
+description = "Itzulera-balioak atzematea. Ez da gomendagarria: nabarmen handitzen du erregistro bolumena eta disko erabilera."
+label = "Atzeman eragiketen emaitzak"
+
+[admin.settings.security.audit.capturePdfAuthor]
+description = "PDF dokumentuetako egile eremua ateratzea prozesatzean. PDF azterketa behar du; latentzia handitzen du. Ikuskaritza-mailatik independentea."
+label = "Atzeman PDF egilearen metadatuak"
 
 [admin.settings.security.audit.enabled]
 description = "Erabiltzaileen ekintzak eta sistemaren gertaerak jarraitu betebeharrak eta segurtasuna kontrolatzeko"
@@ -1180,30 +1198,14 @@ description = "0=OFF, 1=BASIC, 2=STANDARD, 3=VERBOSE"
 label = "Ikuskaritza maila"
 
 [admin.settings.security.audit.levelDetails]
-off = "Ez dago ikuskaritza-erregistrorik (segurtasun gertaera kritikoak izan ezik)"
 basic = "PDF fitxategi eragiketak (konprimitu, zatitu, batu, eta abar) eta ezarpenen aldaketak. Erregistratzen du: eragiketaren egoera (arrakasta/hutsegitea), metodoaren parametroak, denboraketa. Erregistro bolumen minimoa."
+off = "Ez dago ikuskaritza-erregistrorik (segurtasun gertaera kritikoak izan ezik)"
 standard = "BASIC gertaerak gehi: erabiltzailearen saio-hasiera/saio-amaiera, kontu-aldaketak, GET eskaera orokorrak. Ez ditu barne etengabeko inkesta-deiak (/auth/me, /app-config, /health, eta abar) erregistroen zarata murrizteko. Instalazio gehienentzat egokia."
 verbose = "STANDARD gertaerak gehi: etengabeko inkesta-deiak, GET eskaera guztiak, denboraketa xehea. Abisua: erregistro bolumen handia eta errendimenduari eragina."
 
 [admin.settings.security.audit.retentionDays]
 description = "Ikuskaritza-erregistroak gordetzeko egun kopurua"
 label = "Ikuskaritza atxikipena (egunak)"
-
-[admin.settings.security.audit.advancedOptions]
-title = "Aukera aurreratuak"
-description = "Ondoko aukerek prozesatzeko denbora eta memoria erabilera handitzen dute. Behar-beharrezkoa denean bakarrik gaitu."
-
-[admin.settings.security.audit.captureFileHash]
-description = "Igotako PDF fitxategien SHA-256 hash-a ateratzea osotasuna egiaztatzeko. Ikuskaritza-mailatik independentea."
-label = "Atzeman fitxategiaren hash-a (SHA-256)"
-
-[admin.settings.security.audit.capturePdfAuthor]
-description = "PDF dokumentuetako egile eremua ateratzea prozesatzean. PDF azterketa behar du; latentzia handitzen du. Ikuskaritza-mailatik independentea."
-label = "Atzeman PDF egilearen metadatuak"
-
-[admin.settings.security.audit.captureOperationResults]
-description = "Itzulera-balioak atzematea. Ez da gomendagarria: nabarmen handitzen du erregistro bolumena eta disko erabilera."
-label = "Atzeman eragiketen emaitzak"
 
 [admin.settings.security.csrfDisabled]
 description = "Desgaitu Cross-Site Request Forgery babesa (ez da gomendatzen)"
@@ -1272,6 +1274,14 @@ label = "Hasierako erabiltzaile-izena"
 [admin.settings.security.jwt]
 label = "JWT konfigurazioa"
 
+[admin.settings.security.jwt.allowedClockSkewSeconds]
+description = "Tokena balioztatzean bezero/zerbitzari denboraren desbideratzearen tolerantzia (lehenetsia: 60 segundo)"
+label = "Ordulari-desbideratzearen tolerantzia (segundoak)"
+
+[admin.settings.security.jwt.desktopTokenExpiryMinutes]
+description = "Sarbide-tokenaren bizi-iraupena minututan mahaigaineko bezeroentzat. Mahaigaineko aplikazioak automatikoki detektatzen dira User-Agent bidez eta saio luzeagoak jasotzen dituzte UX hobea lortzeko (lehenetsia: 43200 = 30 egun)"
+label = "Mahaigaineko tokenaren iraungitzea (minutuak)"
+
 [admin.settings.security.jwt.enableKeyCleanup]
 description = "Automatikoki kendu iraungitako JWT gakoak"
 label = "Gakoen garbiketa gaitu"
@@ -1280,29 +1290,21 @@ label = "Gakoen garbiketa gaitu"
 description = "Automatikoki biratu JWT sinadura-gakoak aldian-aldian"
 label = "Gakoen biraketa gaitu"
 
-[admin.settings.security.jwt.tokenExpiryMinutes]
-description = "Sarbide-tokenaren bizi-iraupena minututan web bezeroentzat (lehenetsia: 1440 = 24 ordu)"
-label = "Web tokenaren iraungitzea (minutuak)"
-
-[admin.settings.security.jwt.desktopTokenExpiryMinutes]
-description = "Sarbide-tokenaren bizi-iraupena minututan mahaigaineko bezeroentzat. Mahaigaineko aplikazioak automatikoki detektatzen dira User-Agent bidez eta saio luzeagoak jasotzen dituzte UX hobea lortzeko (lehenetsia: 43200 = 30 egun)"
-label = "Mahaigaineko tokenaren iraungitzea (minutuak)"
-
-[admin.settings.security.jwt.allowedClockSkewSeconds]
-description = "Tokena balioztatzean bezero/zerbitzari denboraren desbideratzearen tolerantzia (lehenetsia: 60 segundo)"
-label = "Ordulari-desbideratzearen tolerantzia (segundoak)"
+[admin.settings.security.jwt.persistence]
+description = "JWT gakoak modu iraunkorrean gorde zerbitzaria berrabiaraztea gainditzeko"
+label = "Gakoen iraunkortasuna gaitu"
 
 [admin.settings.security.jwt.refreshGraceMinutes]
 description = "Onartu tokena freskatzea iraungi ondorengo minutu kopuru honetan (lehenetsia: 15 minutu, gehienez 3 saiakera)"
 label = "Freskatze tolerantzia-epea (minutuak)"
 
-[admin.settings.security.jwt.persistence]
-description = "JWT gakoak modu iraunkorrean gorde zerbitzaria berrabiaraztea gainditzeko"
-label = "Gakoen iraunkortasuna gaitu"
-
 [admin.settings.security.jwt.secureCookie]
 description = "HTTPS beharrezkoa JWT cookieentzat (gomendatua ekoizpenerako)"
 label = "Cookie segurua"
+
+[admin.settings.security.jwt.tokenExpiryMinutes]
+description = "Sarbide-tokenaren bizi-iraupena minututan web bezeroentzat (lehenetsia: 1440 = 24 ordu)"
+label = "Web tokenaren iraungitzea (minutuak)"
 
 [admin.settings.security.loginAttemptCount]
 description = "Kontua blokeatu aurretik huts egindako saio-saiakeren gehienezko kopurua"
@@ -1330,6 +1332,34 @@ description = "Controls whether the application can be embedded in iframes"
 disabled = "Disabled (No X-Frame-Options header)"
 label = "X-Frame-Options"
 sameorigin = "Same Origin (Allow framing from same domain)"
+
+[admin.settings.storage]
+description = "Control server storage and sharing options."
+title = "File Storage & Sharing"
+
+[admin.settings.storage.enabled]
+description = "Allow users to store files on the server."
+label = "Enable Server File Storage"
+
+[admin.settings.storage.sharing.email]
+description = "Allow sharing with email addresses."
+label = "Enable Email Sharing"
+mailLink = "Configure Mail Settings"
+mailNote = "Requires mail configuration. "
+
+[admin.settings.storage.sharing.enabled]
+description = "Allow users to share stored files."
+label = "Enable Sharing"
+
+[admin.settings.storage.sharing.links]
+description = "Allow sharing via signed-in links."
+frontendUrlLink = "Configure in System Settings"
+frontendUrlNote = "Requires a Frontend URL. "
+label = "Enable Share Links"
+
+[admin.settings.storage.signing.enabled]
+description = "Allow users to create multi-participant document signing sessions. Requires server file storage to be enabled."
+label = "Enable Group Signing (Alpha)"
 
 [admin.settings.telegram]
 description = "Konfiguratu Telegram bot-aren konektibitatea, atzipen-kontrolak eta atzeraelikadura-portaera."
@@ -1491,6 +1521,7 @@ settings = "Analitikaren ezarpenak alda ditzakezu config/settings.yml fitxategia
 title = "Stirling PDF hobetzea nahi duzu?"
 
 [annotation]
+annotationStyle = "Anotazioaren estiloa"
 applyChanges = "Aplikatu aldaketak"
 backgroundColor = "Atzeko planoaren kolorea"
 borderOff = "Ertza: desaktibo"
@@ -1500,6 +1531,8 @@ chooseColor = "Aukeratu kolorea"
 circle = "Zirkulua"
 clearBackground = "Kendu atzeko planoa"
 color = "Kolorea"
+comment = "Iruzkina"
+comments = "Iruzkinak"
 contents = "Testua"
 delete = "Ezabatu"
 desc = "Erabili nabarmentzea, boligrafoa, testua eta oharrak. Aldaketak bere horretan geratzen dira—ez da lautu beharrik."
@@ -1517,7 +1550,6 @@ editStampHint = "Irudia aldatzeko, ezabatu zigilu hau eta gehitu beste berri bat
 editSwitchToSelect = "Aldatu 'Hautatu eta editatu' modura oharpen hau editatzeko."
 editText = "Editatu testu-koadroa"
 editTextMarkup = "Editatu testu-markaketa"
-annotationStyle = "Anotazioaren estiloa"
 ellipse = "Elipsea"
 exit = "Irten ohar-modutik"
 fillColor = "Betegarriaren kolorea"
@@ -1527,14 +1559,11 @@ freehandHighlighter = "Eskuzko nabarmentzailea"
 highlight = "Nabarmendu"
 imagePreview = "Aurrebista"
 inkHighlighter = "Eskuzko nabarmentzailea"
+insertText = "Testua txertatu"
 line = "Marra"
 lineArrow = "Gezia"
 noBackground = "Atzeko planorik ez"
 note = "Oharra"
-comment = "Iruzkina"
-comments = "Iruzkinak"
-insertText = "Testua txertatu"
-replaceText = "Testua ordezkatu"
 noteIcon = "Oharraren ikonoa"
 notesStamps = "Oharrak eta zigiluak"
 opacity = "Opakutasuna"
@@ -1544,6 +1573,7 @@ polyline = "Polilinea"
 properties = "Propietateak"
 rectangle = "Laukizuzena"
 redo = "Berregin"
+replaceText = "Testua ordezkatu"
 saveChanges = "Gorde aldaketak"
 saveFailed = "Ezin da kopia gorde"
 saveReady = "Deskarga prest"
@@ -1597,68 +1627,6 @@ goToSettings = "Joan ikuskaritza ezarpenetara"
 notAvailable = "Auditoretza-sistema ez dago eskuragarri"
 notAvailableMessage = "Auditoretza-sistema ez dago konfiguratuta edo ez dago eskuragarri."
 
-[audit.error]
-title = "Errorea auditoretza-sistema kargatzean"
-
-[audit.export]
-clearFilters = "Garbitu"
-description = "Esportatu auditoretza-gertaerak CSV edo JSON formatura. Erabili iragazkiak esportatutako datuak mugatzeko."
-endDate = "Amaiera-data"
-error = "Ezin izan dira datuak esportatu"
-exportButton = "Esportatu datuak"
-fieldAuthor = "Egilea (PDFtik)"
-fieldDate = "Data"
-fieldDocumentName = "Dokumentuaren izena"
-fieldFileHash = "Fitxategiaren hash-a (SHA-256)"
-fieldIpAddress = "IP helbidea"
-fieldOperationResults = "Eragiketen emaitzak"
-fieldOutcome = "Emaitza (Arrakasta/Hutsegitea)"
-fieldTool = "Tresna"
-fieldUsername = "Erabiltzaile-izena"
-filterByType = "Iragazi motaren arabera"
-filterByUser = "Iragazi erabiltzailearen arabera"
-filters = "Iragazkiak (aukerakoa)"
-format = "Esportazio-formatua"
-selectFields = "Hautatu sartu beharreko eremuak"
-startDate = "Hasiera-data"
-title = "Auditoretza-datuak esportatu"
-verboseRequired = "VERBOSE ikuskaritza-maila behar da"
-
-[audit.systemStatus]
-autoRefresh = "Auto-freskatzea"
-autoRefreshLabel = "Auto-freskatu 30 segundoro"
-captureBySettings = "Gaitu ezarpenetan"
-capturedFields = "Atzemandako eremuak"
-date = "Data"
-days = "egun"
-disabled = "Desgaituta"
-documentName = "Dokumentuaren izena"
-enabled = "Gaituta"
-fileHash = "Fitxategiaren hash-a"
-level = "Auditoretza-maila"
-pdfAuthor = "PDF egilea"
-retention = "Atxikipen epea"
-status = "Auditoretza-erregistroa"
-title = "Sistemaren egoera"
-tool = "Tresna"
-totalEvents = "Gertaerak guztira"
-username = "Erabiltzaile-izena"
-verboseOnly = "Soilik VERBOSE"
-
-[audit.stats]
-activeUsers = "Erabiltzaile aktiboak"
-attention = "Arreta behar da"
-avgLatency = "Batez besteko latentzia"
-error = "Errorea estatistikak kargatzean"
-errorLoadingStats = "Ezin izan dira estatistikak kargatu"
-excellent = "Bikain"
-good = "Ona"
-noData = "N/A"
-successRate = "Arrakasta tasa"
-title = "Laburpena"
-totalEvents = "Gertaera kopurua"
-vsLastPeriod = "aurreko aldiarekin alderatuta"
-
 [audit.charts]
 byTool = "Gehien erabilitako tresnak"
 byType = "Gertaerak motaren arabera"
@@ -1671,6 +1639,27 @@ noData = "Ez dago daturik epe honetarako"
 overTime = "Gertaerak denboran zehar"
 title = "Auditoretza aginte-panela"
 week = "Astea"
+
+[audit.clearData]
+cancel = "Utzi"
+codeDoesNotMatch = "Kodea ez dator bat"
+codePlaceholder = "Idatzi kodea hemen"
+confirmationCode = "Baieztapen-kodea"
+confirmationRequired = "Ezabatu ikuskaritza-datu guztiak"
+confirmMessage = "Honek betiko kenduko ditu ikuskaritza erregistro guztiak. Sartu behean baieztapen-kodea jarraitzeko."
+confirmTitle = "Mesedez baieztatu ezabatu nahi duzula"
+deleteButton = "Ezabatu"
+enterCode = "Baieztapen-kodea"
+enterCodeBelow = "Sartu kodea goian agertzen den bezala zehazki (maiuskulak/minuskulak bereizten dira)"
+initiateDelete = "Ezabatu datu guztiak"
+irreversible = "ITZULEZINA"
+success = "Arrakasta"
+successMessage = "Ikuskaritza-datu guztiak ongi garbitu dira"
+warning1 = "Ekintza hau ezin da desegin"
+warning2 = "Ikuskaritza-datuak ezabatzeak betiko kenduko ditu datu-baseko aurreko ikuskaritza erregistro guztiak, segurtasun gertaerak, erabiltzaile jarduerak eta fitxategi eragiketak barne."
+
+[audit.error]
+title = "Errorea auditoretza-sistema kargatzean"
 
 [audit.events]
 actions = "Ekintzak"
@@ -1698,40 +1687,81 @@ type = "Mota"
 user = "Erabiltzailea"
 viewDetails = "Ikusi xehetasunak"
 
+[audit.export]
+clearFilters = "Garbitu"
+description = "Esportatu auditoretza-gertaerak CSV edo JSON formatura. Erabili iragazkiak esportatutako datuak mugatzeko."
+endDate = "Amaiera-data"
+error = "Ezin izan dira datuak esportatu"
+exportButton = "Esportatu datuak"
+fieldAuthor = "Egilea (PDFtik)"
+fieldDate = "Data"
+fieldDocumentName = "Dokumentuaren izena"
+fieldFileHash = "Fitxategiaren hash-a (SHA-256)"
+fieldIpAddress = "IP helbidea"
+fieldOperationResults = "Eragiketen emaitzak"
+fieldOutcome = "Emaitza (Arrakasta/Hutsegitea)"
+fieldTool = "Tresna"
+fieldUsername = "Erabiltzaile-izena"
+filterByType = "Iragazi motaren arabera"
+filterByUser = "Iragazi erabiltzailearen arabera"
+filters = "Iragazkiak (aukerakoa)"
+format = "Esportazio-formatua"
+selectFields = "Hautatu sartu beharreko eremuak"
+startDate = "Hasiera-data"
+title = "Auditoretza-datuak esportatu"
+verboseRequired = "VERBOSE ikuskaritza-maila behar da"
+
 [audit.filters]
 allOutcomes = "Guztiak"
 failureOnly = "Hutsegiteak bakarrik"
-last7Days = "Azken 7 egunak"
 last30Days = "Azken 30 egunak"
+last7Days = "Azken 7 egunak"
 outcomeFilter = "Emaitza"
 quickPresets = "Iragazki azkarrak"
 successOnly = "Arrakasta bakarrik"
 thisMonth = "Hilabete hau"
 today = "Gaur"
 
+[audit.stats]
+activeUsers = "Erabiltzaile aktiboak"
+attention = "Arreta behar da"
+avgLatency = "Batez besteko latentzia"
+error = "Errorea estatistikak kargatzean"
+errorLoadingStats = "Ezin izan dira estatistikak kargatu"
+excellent = "Bikain"
+good = "Ona"
+noData = "N/A"
+successRate = "Arrakasta tasa"
+title = "Laburpena"
+totalEvents = "Gertaera kopurua"
+vsLastPeriod = "aurreko aldiarekin alderatuta"
+
+[audit.systemStatus]
+autoRefresh = "Auto-freskatzea"
+autoRefreshLabel = "Auto-freskatu 30 segundoro"
+captureBySettings = "Gaitu ezarpenetan"
+capturedFields = "Atzemandako eremuak"
+date = "Data"
+days = "egun"
+disabled = "Desgaituta"
+documentName = "Dokumentuaren izena"
+enabled = "Gaituta"
+fileHash = "Fitxategiaren hash-a"
+level = "Auditoretza-maila"
+pdfAuthor = "PDF egilea"
+retention = "Atxikipen epea"
+status = "Auditoretza-erregistroa"
+title = "Sistemaren egoera"
+tool = "Tresna"
+totalEvents = "Gertaerak guztira"
+username = "Erabiltzaile-izena"
+verboseOnly = "Soilik VERBOSE"
+
 [audit.tabs]
 clearData = "Garbitu datuak"
 dashboard = "Aginte-panela"
 events = "Auditoretza-gertaerak"
 export = "Esportatu"
-
-[audit.clearData]
-cancel = "Utzi"
-codeDoesNotMatch = "Kodea ez dator bat"
-codePlaceholder = "Idatzi kodea hemen"
-confirmationCode = "Baieztapen-kodea"
-confirmationRequired = "Ezabatu ikuskaritza-datu guztiak"
-confirmMessage = "Honek betiko kenduko ditu ikuskaritza erregistro guztiak. Sartu behean baieztapen-kodea jarraitzeko."
-confirmTitle = "Mesedez baieztatu ezabatu nahi duzula"
-deleteButton = "Ezabatu"
-enterCode = "Baieztapen-kodea"
-enterCodeBelow = "Sartu kodea goian agertzen den bezala zehazki (maiuskulak/minuskulak bereizten dira)"
-initiateDelete = "Ezabatu datu guztiak"
-irreversible = "ITZULEZINA"
-success = "Arrakasta"
-successMessage = "Ikuskaritza-datu guztiak ongi garbitu dira"
-warning1 = "Ekintza hau ezin da desegin"
-warning2 = "Ikuskaritza-datuak ezabatzeak betiko kenduko ditu datu-baseko aurreko ikuskaritza erregistro guztiak, segurtasun gertaerak, erabiltzaile jarduerak eta fitxategi eragiketak barne."
 
 [auth]
 accessDenied = "Sarbidea ukatuta"
@@ -2058,29 +2088,69 @@ keywords = "Gako‑hitzak: odd, even"
 numbers = "Zenbakiak/barrutiak: 5, 10-20"
 progressions = "Progresioak: 3n, 4n+1"
 
+[certificateChoice.tooltip]
+header = "Certificate Types"
+
+[certificateChoice.tooltip.organization]
+bullet1 = "Managed by system administrators"
+bullet2 = "Shared across authorized users"
+bullet3 = "Represents company identity, not individual"
+bullet4 = "Best for: Official documents, team signatures"
+description = "A shared certificate provided by your organization. Used for company-wide signing authority."
+title = "Organization Certificate"
+
+[certificateChoice.tooltip.personal]
+bullet1 = "Generated automatically on first use"
+bullet2 = "Tied to your user account"
+bullet3 = "Cannot be shared with other users"
+bullet4 = "Best for: Personal documents, individual accountability"
+description = "An auto-generated certificate unique to your user account. Suitable for individual signatures."
+title = "Personal Certificate"
+
+[certificateChoice.tooltip.upload]
+bullet1 = "Requires P12/PFX file and password"
+bullet2 = "Can be issued by external Certificate Authorities"
+bullet3 = "Higher trust level for legal documents"
+bullet4 = "Best for: Legally binding contracts, external validation"
+description = "Use your own PKCS#12 certificate file. Provides full control over certificate properties."
+title = "Upload Custom P12"
+
 [certSign]
+allSigned = "All participants have signed. Ready to finalize."
+awaitingSignatures = "Awaiting signatures"
 chooseCertificate = "Aukeratu ziurtagiri-fitxategia"
 chooseJksFile = "Aukeratu JKS fitxategia"
 chooseP12File = "Aukeratu PKCS12 fitxategia"
 choosePfxFile = "Aukeratu PFX fitxategia"
 choosePrivateKey = "Aukeratu gako pribatuko fitxategia"
+declined = "Declined"
+fetchFailed = "Failed to load signing data"
 filenamePrefix = "sinatuta"
+finalized = "Finalized"
 location = "Kokalekua"
 logoTitle = "Logoa"
 name = "Izena"
 noLogo = "Logorik ez"
+notified = "Pending"
 pageNumber = "Orri zenbakia"
+partialNote = "You can finalize early with current signatures. Unsigned participants will be excluded."
 password = "Sartu zure gakoen biltegia edo gako pribatuko pasahitza (hala badagokio):"
 passwordOptional = "Utzi hutsik pasahitzik ez badago"
+pending = "Pending"
+readyToFinalize = "Ready to finalize"
 reason = "Arrazoia"
 serverCertMessage = "Zerbitzariaren ziurtagiria erabiltzen - ez da fitxategirik edo pasahitzik behar"
 showLogo = "Erakutsi logoa"
+signatureProgress = "{{signedCount}}/{{totalCount}} signatures"
+signed = "Signed"
 tags = "authenticate,PEM,P12,official,encrypt"
 title = "Ziurtagiriaren sinadura"
+viewed = "Viewed"
 
 [certSign.appearance]
 invisible = "Ikusezina"
 stepTitle = "Sinaduraren itxura"
+visibility = "Visibility"
 visible = "Ikusgai"
 
 [certSign.appearance.options]
@@ -2129,8 +2199,214 @@ title = "Zein aukera erabili behar dut?"
 [certSign.certTypeStep]
 stepTitle = "Ziurtagiriaren formatua"
 
+[certSign.collab.addParticipants]
+add = "Add {{count}} Participant(s)"
+back = "Back"
+configureSignatures = "Configure Signature Settings"
+continue = "Continue to Signature Settings"
+reasonHelp = "Pre-set a signing reason for these participants (optional, they can override when signing)"
+reasonPlaceholder = "e.g. Approval, Review..."
+selectUsers = "Select Users"
+
+[certSign.collab.finalize]
+button = "Finalize and Load Signed PDF"
+early = "Finalize with Current Signatures"
+
+[certSign.collab.sessionCreation]
+includeSummaryPage = "Include Signature Summary Page"
+includeSummaryPageHelp = "A summary page will be added at the end with all signature metadata. The digital certificate signature boxes on individual pages will be suppressed (wet signatures are unaffected)."
+
+[certSign.collab.sessionDetail]
+addButton = "Add Participants"
+addParticipants = "Add Participants"
+addParticipantsError = "Failed to add participants"
+backToList = "Back to Sessions"
+deleteConfirm = "Are you sure? This cannot be undone."
+deleted = "Session deleted"
+deleteError = "Failed to delete session"
+deleteSession = "Delete Session"
+dueDate = "Due Date"
+finalizeError = "Failed to finalize session"
+loadPdfError = "Failed to load signed PDF"
+loadSignedPdf = "Load Signed PDF into Active Files"
+messageLabel = "Message"
+noAdditionalInfo = "No additional information"
+owner = "Owner"
+participantRemoved = "Participant removed"
+participants = "Participants"
+participantsAdded = "Participants added successfully"
+removeParticipant = "Remove"
+removeParticipantError = "Failed to remove participant"
+selectUsers = "Select users..."
+sessionInfo = "Session Info"
+workbenchTitle = "Session Management"
+
+[certSign.collab.sessionList]
+active = "Active"
+finalized = "Finalized"
+
+[certSign.collab.signatureSettings]
+description = "Configure how signatures will appear for all participants"
+title = "Signature Appearance"
+
+[certSign.collab.signRequest]
+addedToFiles = "Document added to active files"
+addSignature = "Add Your Signature"
+addToFiles = "Add to Active Files"
+advancedSettings = "Advanced Settings"
+backToList = "Back to Sign Requests"
+certificateChoice = "Select a certificate to sign with"
+changeSignature = "Change signature"
+clearSignature = "Clear Signature"
+completeAndSign = "Complete & Sign"
+createNewSignature = "Create New Signature"
+decline = "Decline Request"
+declineButton = "Decline"
+deleteSelected = "Delete selected signature"
+drawSignature = "Draw your signature below"
+dueDate = "Due Date"
+fileTooLarge = "File size must be less than 5MB"
+fontFamily = "Font Family"
+fontSize = "Font Size: {{size}}px"
+fontSizePlaceholder = "Size"
+from = "From"
+invalidCertFile = "Please select a P12 or PFX certificate file"
+invalidFileType = "Please select an image file"
+location = "Location (Optional)"
+locationPlaceholder = "Where are you signing from?"
+message = "Message"
+noCertificate = "Please select a certificate file"
+noSignatures = "Please place at least one signature on the PDF"
+p12File = "P12/PFX Certificate File"
+password = "Certificate Password"
+passwordPlaceholder = "Enter password..."
+penColor = "Pen Color"
+penSize = "Pen Size: {{size}}px"
+placementActive = "Click PDF to place"
+placeSignatureButton = "Place Signature on PDF"
+reason = "Reason (Optional)"
+reasonPlaceholder = "Why are you signing?"
+removeCertFile = "Remove File"
+removeImage = "Remove Image"
+savedSignatures = "Saved Signatures"
+selectFile = "Select Image File"
+selectSignatureTitle = "Select or Create Signature"
+signatureInfo = "These settings are configured by the document owner"
+signaturePlaced = "Signature placed on page"
+signatureSettings = "Signature Settings"
+signatureText = "Signature Text"
+signatureTextPlaceholder = "Enter your name..."
+signatureTypeLabel = "Signature Type"
+signButton = "Sign Document"
+signingTitle = "Signing"
+textColor = "Text Color"
+typeSignature = "Type your name to create a signature"
+uploadCert = "Custom Certificate"
+uploadCertDesc = "Use your own P12/PFX certificate"
+uploadSignature = "Upload your signature image"
+usePersonalCert = "Personal Certificate"
+usePersonalCertDesc = "Auto-generated for your account"
+useServerCert = "Organization Certificate"
+useServerCertDesc = "Shared organization certificate"
+workbenchTitle = "Sign Request"
+
+[certSign.collab.signRequest.canvas]
+colorPickerTitle = "Choose stroke colour"
+continue = "Continue"
+
+[certSign.collab.signRequest.certModal]
+description = "You have placed {{count}} signature(s). Choose your certificate to complete signing."
+sign = "Sign Document"
+title = "Configure Certificate"
+
+[certSign.collab.signRequest.image]
+hint = "Upload a PNG or JPG image of your signature"
+
+[certSign.collab.signRequest.mode]
+move = "Move Signature"
+place = "Place Signature"
+title = "Sign or move mode"
+
+[certSign.collab.signRequest.modeTabs]
+draw = "Draw"
+image = "Upload"
+text = "Type"
+
+[certSign.collab.signRequest.placeSignature]
+message = "Click on the PDF to place your signature"
+title = "Place Signature"
+
+[certSign.collab.signRequest.preview]
+imageAlt = "Selected signature"
+missing = "No preview"
+textFallback = "Signature"
+
+[certSign.collab.signRequest.saved]
+defaultCanvasLabel = "Drawing signature"
+defaultImageLabel = "Uploaded signature"
+defaultLabel = "Signature"
+defaultTextLabel = "Typed signature"
+delete = "Delete signature"
+none = "No saved signatures"
+
+[certSign.collab.signRequest.signatureType]
+draw = "Draw"
+type = "Type"
+upload = "Upload"
+
+[certSign.collab.signRequest.steps]
+back = "Back"
+cancelPlacement = "Cancel Placement"
+certificate = "Certificate"
+clickMultipleTimes = "Click on the PDF multiple times to place signatures. Drag any signature to move or resize it."
+clickToPlace = "Click on the PDF where you would like your signature to appear."
+continue = "Continue to Certificate Selection"
+continueToPlacement = "Continue to Placement"
+continueToReview = "Continue to Review"
+createSignature = "Create Signature"
+invisible = "Invisible"
+location = "Location:"
+multipleSignatures = "{{count}} signatures will be applied to the PDF"
+oneSignature = "1 signature will be applied to the PDF"
+placeOnPdf = "Place on PDF"
+reason = "Reason:"
+reviewTitle = "Review Before Signing"
+signaturePlaced = "Signature placed on page {{page}}. You can adjust the position by clicking again or continue to review."
+visibility = "Visibility:"
+visible = "Visible"
+yourSignatures = "Your Signatures ({{count}})"
+
+[certSign.collab.signRequest.text]
+colorLabel = "Color"
+fontLabel = "Font"
+fontSizeLabel = "Size"
+fontSizePlaceholder = "16"
+label = "Signature Text"
+modalHint = "Enter your name, then click Continue to place it on the PDF."
+placeholder = "Enter your name..."
+
+[certSign.collab.userSelector]
+inviteUsers = "Add Users"
+loadError = "Failed to load users"
+noTeam = "No Team"
+noUsers = "No other users found."
+placeholder = "Select users..."
+
 [certSign.error]
 failed = "Errore bat gertatu da sinadurak prozesatzean."
+
+[certSign.mobile]
+panelActions = "Actions"
+panelDocument = "Document"
+panelPeople = "People"
+
+[certSign.sessions]
+deleted = "Session deleted"
+fetchFailed = "Failed to load session details"
+finalized = "Session finalized"
+loaded = "Signed PDF loaded"
+pdfNotReady = "PDF Not Ready"
+pdfNotReadyDesc = "The signed PDF is being generated. Please try again in a moment."
 
 [certSign.sign]
 results = "Sinatutako PDFa"
@@ -2368,6 +2644,9 @@ title = "Aldatu baimenak"
 
 [changePermissions.tooltip.warning]
 text = "Baimen hauek aldaezinak bihurtzeko, erabili Gehitu Pasahitza tresna jabearen pasahitza ezartzeko."
+
+[cloudBadge]
+tooltip = "Eragiketa honek zure hodeiko kredituak erabiliko ditu"
 
 [colorPicker]
 title = "Aukeratu kolorea"
@@ -2709,9 +2988,11 @@ blackwhite = "Zuri-beltza"
 cbrDpi = "Irudien errendatzeko DPIa"
 cbrOptions = "CBR aukerak"
 cbrOutputOptions = "PDFtik CBRrako aukerak"
+cbrToPdf = "CBR → PDF"
 cbzDpi = "Irudien errendatzeko DPI"
 cbzOptions = "CBZtik PDFra aukerak"
 cbzOutputOptions = "PDFtik CBZra aukerak"
+cbzToPdf = "CBZ → PDF"
 color = "Color"
 colorType = "Kolore mota"
 combineImages = "Konbinatu irudiak"
@@ -2729,13 +3010,16 @@ desc = "Bihurtu fitxategiak formatu desberdinen artean"
 downloadConverted = "Deskargatu bihurtutako fitxategia"
 downloadHtml = "Deskargatu HTML bitarteko fitxategia PDFaren ordez"
 dpi = "DPI"
+ebookToPdf = "eBook → PDF"
 emailOptions = "E-postatik PDFra aukerak"
+emlToPdf = "E-posta → PDF"
 errorConversion = "Errore bat gertatu da fitxategia bihurtzean."
 errorNoFiles = "Hautatu gutxienez fitxategi bat bihurtzeko."
 errorNoFormat = "Hautatu iturburu eta helburu formatuak."
 errorNotSupported = "Ez da onartzen {{from}} formatutik {{to}} formatura bihurtzea."
 fileFormat = "Fitxategi formatua"
 files = "Fitxategiak"
+fileToPdf = "Office/Dokumentu → PDF"
 fillPage = "Bete orrialdea"
 fitDocumentToPage = "Doitu dokumentua orrialdera"
 fitOption = "Doitze aukera"
@@ -2763,6 +3047,9 @@ pdfaFormat = "PDF/A formatua"
 pdfaNote = "PDF/A-1b bateragarriagoa da; PDF/A-2b-k ezaugarri gehiago onartzen ditu."
 pdfaOptions = "PDF/A aukerak"
 pdfOptions = "PDF aukerak"
+pdfToCbr = "PDF → CBR"
+pdfToCbz = "PDF → CBZ"
+pdfToEpub = "PDF → EPUB"
 pdfxDescription = "PDF/X inprimaketa eta grafikoen truke fidagarrirako ISO estandarreko PDF azpimultzoa da."
 pdfxDigitalSignatureWarning = "PDFak sinadura digital bat dauka. Hurrengo urratsean kenduko da."
 pptExt = "PowerPoint (.pptx)"
@@ -2777,6 +3064,7 @@ sourceFormatPlaceholder = "Iturburu formatua"
 strictMode = "Strict Mode"
 strictModeDesc = "Error if conversion is not perfect (uses VeraPDF verification)"
 svgPdfOptions = "SVG to PDF Options"
+svgToPdf = "SVG → PDF"
 svgVectorNote = "SVG files are rendered as vector graphics for crisp output at any resolution. Dimensions from the SVG determine the PDF page size."
 targetFormatPlaceholder = "Helburu formatua"
 textRtf = "Testua/RTF"
@@ -2786,15 +3074,6 @@ webOptions = "Webetik PDFra aukerak"
 wordDoc = "Word dokumentua"
 wordDocExt = "Word dokumentua (.docx)"
 zoomLevel = "Zoom maila"
-cbrToPdf = "CBR → PDF"
-cbzToPdf = "CBZ → PDF"
-ebookToPdf = "eBook → PDF"
-emlToPdf = "E-posta → PDF"
-fileToPdf = "Office/Dokumentu → PDF"
-pdfToCbr = "PDF → CBR"
-pdfToCbz = "PDF → CBZ"
-pdfToEpub = "PDF → EPUB"
-svgToPdf = "SVG → PDF"
 
 [convert.ebookOptions]
 ebookOptions = "eBooketik PDFra aukerak"
@@ -2858,6 +3137,77 @@ description = "These cookies are essential for the website to function properly.
 [cookieBanner.services]
 posthog = "PostHog Analytics"
 scarf = "Scarf Pixel"
+
+[credits]
+enableOverageBilling = "Gaitu gain-erabileraren fakturazioa"
+maybeLater = "Agian geroago"
+upgrade = "Eguneratu"
+
+[credits.insufficient]
+brief = "Kreditu nahikorik ez. {{required}} kreditu behar dituzu baina {{current}}."
+freeTier = "Eguneratu Team-era 10x kreditu gehiago eta gain-erabileraren fakturazio mugagabea izateko."
+managedMember = "Mesedez, jar zaitez harremanetan zure talde-buruarekin laguntza lortzeko."
+message = "Ez duzu nahikoa kreditu {{tool}} exekutatzeko. Une honetan {{current}} kreditu dituzu."
+messageWithAmount = "{{tool}} exekutatzeko {{required}} kreditu behar dituzu, baina {{current}} besterik ez daukazu."
+teamMember = "Gaitu gain-erabilera fakturazioa inoiz kreditu gabe ez gelditzeko."
+title = "Kreditu nahikorik ez"
+
+[credits.modal]
+advancedMonitoring = "Monitorizazio aurreratua"
+allInOneWorkspace = "PDF lanerako ingurune osoa (ikusgailua, tresnak eta agentea)"
+apiSandbox = "API sandbox"
+contactSales = "Jarri harremanetan salmentekin"
+creditsRemaining = "{{current}}/{{total}} geratzen dira"
+creditsThisMonth = "Hileko kredituak"
+current = "Uneko plana"
+customPricing = "Pertsonalizatua"
+customSmartFolders = "Karpeta adimendun pertsonalizatuak"
+dedicatedSupportSlas = "Laguntza dedikatua eta SLAak"
+enterpriseSubscription = "Enpresa"
+everythingInCredits = "Kredituetan dagoen guztia, gehi:"
+everythingInFree = "Doakoan dagoen guztia, gehi:"
+fasterThroughput = "10x azkarragoa"
+forRegularWork = "PDF lan arrunterako:"
+freeTier = "Doako maila"
+fullyPrivateFiles = "Fitxategi erabat pribatuak"
+largeFileProcessing = "Fitxategi handien prozesamendua"
+managedMemberMessage = "Taldearen bidez kredituetarako sarbide mugagabea duzu. Laguntza behar baduzu, jar zaitez harremanetan zure talde-buruarekin."
+managedMemberTitle = "Kreditu mugagabeak"
+meteringBillingNote = "Gain-erabilerako kredituak hilero fakturatzen dira zure Team harpidetzarekin batera. Jarraitu zure erabilera edozein unetan zure kontuaren ezarpenetan."
+meteringExplanation = "Zure Team planak {{credits}} kreditu hilean ditu. Agortzen direnean, gain-erabileraren fakturazio automatikoak kreditu gehigarriak emango dizkizu inoiz gelditu behar ez dezazun."
+meteringIncluded = "{{credits}} kreditu/hil Team-ekin sartuta"
+meteringNeverRunOut = "Inoiz ez geratu krediturik gabe"
+meteringNoCommitment = "Konpromisorik ez, ezeztatu edonoiz"
+meteringPayAsYouGo = "Erabili ahala ordaindu"
+meteringPrice = "Kreditu gehigarriak {{price}}/kreditu"
+meteringTitle = "Erabileraren araberako gain-erabilera fakturazioa"
+monthlyCredits = "hileko kredituak"
+orgWideAccess = "Erakunde osoko sarbide-kontrolak"
+overage = "gain-erabilera"
+perMonth = "/hilean"
+popular = "Ezaguna"
+premiumAiModels = "Premium IA ereduak"
+prioritySupport = "Lehentasunezko laguntza"
+privateDocCloud = "Dokumentu-hodei pribatua"
+ragFineTuning = "RAG + fintzea"
+secureApiAccess = "API sarbide segurua"
+selfHostLink = "Ikusi dokumentazioa eta planak"
+selfHostPrompt = "Auto-ostatzea nahi duzu?"
+standardThroughput = "Errendimendu estandarra"
+subtitle = "Eguneratu Team-era 10x kreditu eta prozesamendu azkarragoa izateko."
+subtitlePro = "Gaitu gain-erabileraren fakturazio automatikoa inoiz kreditu gabe ez gelditzeko."
+teamLeaderOnly = "Talde-buruek bakarrik gaitu dezakete gain-erabilera fakturazioa"
+teamSubscription = "Taldea"
+titleExhausted = "Zure doako kredituak erabili dituzu"
+titleExhaustedPro = "Kredituak agortu zaizkizu"
+unlimitedApiAccess = "API sarbide mugagabea"
+unlimitedMonthlyCredits = "Site License"
+unlimitedSeats = "Eserleku mugagabeak"
+
+[credits.modal.features]
+everythingInCredits = "Kredituetan dagoen guztia, gehi:"
+everythingInFree = "Doakoan dagoen guztia, gehi:"
+forRegularWork = "PDF lan arrunterako:"
 
 [crop]
 autoCrop = "Moztu automatikoki zuriuneak"
@@ -3175,10 +3525,14 @@ addFiles = "Fitxategiak gehitu"
 [fileManager]
 active = "Aktibo"
 addToUpload = "Gehitu igoerara"
+changesNotUploaded = "Changes not uploaded"
 clearAll = "Denak garbitu"
 clearSelection = "Hautapena garbitu"
 clickToUpload = "Egin klik fitxategiak igotzeko"
 closeFile = "Itxi fitxategia"
+cloudFile = "Cloud file"
+copyCreated = "Copy saved to this device."
+copyFailed = "Could not create a copy."
 delete = "ezabatu"
 deleteAll = "Ezabatu denak"
 deleteSelected = "Ezabatu hautatutakoak"
@@ -3197,14 +3551,24 @@ fileSize = "Tamaina"
 filesSelected = "fitxategi hautatu"
 filesStored = "fitxategi gordeta"
 fileVersion = "Bertsioa"
+filterAll = "All"
+filterLocal = "Local"
+filterSharedByMe = "Shared by me"
+filterSharedWithMe = "Shared with me"
 googleDrive = "Google Drive"
 googleDriveNotAvailable = "Google Drive integrazioa ez dago erabilgarri"
 googleDriveShort = "Drive"
 hideHistory = "Historia ezkutatu"
 lastModified = "Azken aldaketa"
+lastSynced = "Last synced"
+leaveShare = "Remove from my list"
+leaveShareFailed = "Could not remove the shared file."
+leaveShareSuccess = "Removed from your shared list."
 loadingFiles = "Fitxategiak kargatzen..."
 loadingHistory = "Historia kargatzen..."
 localFiles = "Fitxategi lokalak"
+localOnly = "Local only"
+makeCopy = "Make a copy"
 mobileShort = "Mugikorra"
 mobileUpload = "Mugikorretik kargatzea"
 mobileUploadNotAvailable = "Mugikorreko kargaketa ez dago gaituta"
@@ -3217,14 +3581,35 @@ openFile = "Ireki fitxategia"
 openFiles = "Ireki fitxategiak"
 openInFileEditor = "Ireki fitxategi-editorean"
 openInPageEditor = "Ireki orri-editorean"
+owner = "Owner"
+ownerUnknown = "Unknown"
 recent = "Azkenak"
 reloadFiles = "Fitxategiak birkargatu"
+removeBoth = "Remove from both"
+removeFilePrompt = "This file is saved on this device and on your server. Where would you like to remove it from?"
+removeFileTitle = "Remove file"
+removeLocalOnly = "This device only"
+removeServerFailed = "Could not remove the file from the server."
+removeServerOnly = "Server only"
+removeServerOnlyPrompt = "This file is stored only on your server. Would you like to remove it from the server?"
+removeServerSuccess = "Removed from server."
+removeSharedPrompt = "This file is shared with you. You can remove it from this device or your shared list."
+removeSharedServerOnlyBlockedPrompt = "This file is shared with you and stored only on the server."
+removeSharedServerOnlyPrompt = "This file is shared with you and stored only on the server. Remove it from your list?"
 restore = "Berrezarri"
 saveSelected = "Hautatutakoa gorde"
 searchFiles = "Bilatu fitxategiak..."
 selectAll = "Hautatu dena"
 selectedCount = "{{count}} hautatuta"
 selectedFiles = "Hautatutako fitxategiak"
+share = "Share"
+sharedByYou = "Shared by you"
+sharedEditNoticeBody = "You do not have edit rights to the server version of this file. Any edits you make will be saved as a local copy."
+sharedEditNoticeConfirm = "Got it"
+sharedEditNoticeTitle = "Read-only server copy"
+sharedWithYou = "Shared with you"
+shareSelected = "Share Selected"
+sharing = "Sharing"
 showAll = "Erakutsi denak"
 showHistory = "Historia erakutsi"
 sortByDate = "Ordenatu dataren arabera"
@@ -3234,14 +3619,19 @@ storage = "Biltegia"
 storageCleared = "Arakatzaileak biltegia garbitu du. Fitxategiak kendu dira. Mesedez, igo berriro."
 storageError = "Biltegiratze-errorea gertatu da"
 storageLow = "Biltegia betetzen ari da. Kontuan hartu fitxategi zaharrak kentzea."
+storageState = "Storage"
 subtitle = "Gehitu fitxategiak zure biltegira tresna guztietan erraz atzitzeko"
 supportMessage = "Nabigatzailearen datu-baseko biltegiratzeak bultzatuta edukiera mugarik gabe"
+synced = "Synced"
 title = "PDF fitxategiak igo"
 toolChain = "Aplikatutako tresnak"
 totalSelected = "Guztira hautatuta"
 unsupported = "Ez da onartzen"
 unzip = "Deskonprimitu"
+updateOnServer = "Update on Server"
 uploadError = "Zenbait fitxategi igotzeak huts egin du."
+uploadSelected = "Upload Selected"
+uploadToServer = "Upload to Server"
 
 [files]
 addFiles = "Gehitu fitxategiak"
@@ -3473,6 +3863,77 @@ javaScript = "JavaScript"
 layers = "Geruzak"
 multimedia = "Multimedia"
 
+[groupSigning.steps]
+back = "Back"
+completed = "Completed"
+current = "Current"
+stepLabel = "Step {{number}}"
+
+[groupSigning.steps.configureDefaults]
+continue = "Continue to Review"
+invisible = "Signatures will be invisible (metadata only)"
+locationLabel = "Location:"
+preview = "Preview"
+reasonLabel = "Reason:"
+title = "Configure Signature Settings"
+visible = "Signatures will be visible on page {{page}}"
+
+[groupSigning.steps.review]
+document = "Document"
+dueDate = "Due Date (Optional)"
+dueDatePlaceholder = "Select due date..."
+invisible = "Invisible (metadata only)"
+location = "Location:"
+logo = "Logo:"
+logoHidden = "No logo"
+logoShown = "Stirling PDF logo shown"
+participantCount = "{{count}} participant(s) will sign in order"
+participants = "Participants"
+reason = "Reason:"
+send = "Send Signing Requests"
+signatureSettings = "Signature Settings"
+title = "Review Session Details"
+titleShort = "Review & Send"
+visibility = "Visibility:"
+visible = "Visible on page {{page}}"
+
+[groupSigning.steps.selectDocument]
+continue = "Continue to Participant Selection"
+noFile = "Please select a single PDF file from your active files to create a signing session."
+selectedFile = "Selected document"
+title = "Select Document"
+
+[groupSigning.steps.selectParticipants]
+continue = "Continue to Signature Settings"
+count = "{{count}} participant(s) selected"
+label = "Select participants"
+placeholder = "Choose participants to sign..."
+title = "Choose Participants"
+
+[groupSigning.tooltip]
+header = "About Group Signing"
+
+[groupSigning.tooltip.finalization]
+bullet1 = "All signatures are applied in the participant order you specified"
+bullet2 = "You can finalize with partial signatures if needed"
+bullet3 = "Once finalized, the session cannot be modified"
+description = "Once all participants have signed (or you choose to finalize early), you can generate the final signed PDF."
+title = "Finalization Process"
+
+[groupSigning.tooltip.roles]
+bullet1 = "Owner (you): Creates session, configures signature defaults, finalizes document"
+bullet2 = "Participants: Create their signature, choose certificate, place on PDF"
+bullet3 = "Participants cannot modify signature visibility, reason, or location settings"
+description = "You control the signature appearance settings for all participants."
+title = "Participant Roles"
+
+[groupSigning.tooltip.sequential]
+bullet1 = "First participant must sign before the second can access the document"
+bullet2 = "Ensures proper signing order for legal compliance"
+bullet3 = "You can reorder participants by dragging them in the list"
+description = "Participants sign documents in the order you specify. Each signer receives a notification when it is their turn."
+title = "Sequential Signing"
+
 [guestBanner]
 dismiss = "Baztertu pankarta"
 message = "Sortu doako kontu bat zure lana gordetzeko, ezaugarri gehiago eskuratzeko eta proiektua babesteko."
@@ -3535,10 +3996,6 @@ title = "Oharrak"
 desc = "Eraiki hainbat pausotako workflowak PDF ekintzak kateatuz. Egokia zeregin errepikakorretarako."
 tags = "workflow,sekuentzia,automatizazioa"
 title = "Automatizatu"
-
-[home.formFill]
-desc = "Bete PDF inprimakiaren eremuak modu interaktiboan editore bisual batekin"
-title = "Bete inprimakia"
 
 [home.autoRename]
 desc = "PDF fitxategi bat automatikoki berrizendatzen du detektatutako goiburuaren arabera"
@@ -3634,6 +4091,10 @@ title = "Atera orriak"
 desc = "PDF batetik elementu eta inprimaki interaktibo guztiak ezabatu"
 tags = "sinplifikatu,kendu,interaktiboa"
 title = "Lautu"
+
+[home.formFill]
+desc = "Bete PDF inprimakiaren eremuak modu interaktiboan editore bisual batekin"
+title = "Bete inprimakia"
 
 [home.getPdfInfo]
 desc = "Eskuratu PDF fitxategiko Informazio guztia"
@@ -3785,11 +4246,6 @@ desc = "Gehitu sinadura PDFari marrazki, testu edo irudi bidez"
 tags = "sinadura,autografoa"
 title = "Sinatu"
 
-[home.timestampPdf]
-desc = "Gehitu RFC 3161 dokumentu-denbora-zigilua zure PDFari"
-tags = "timestamp,RFC 3161,TSA,time stamp authority,document timestamp,proof of existence,timestamp token,trusted timestamp,sign timestamp,notarise"
-title = "Denbora-zigilatu PDFa"
-
 [home.split]
 desc = "Zatitu PDFak zenbait dokumentutan"
 tags = "banatu,bereizi,apurtu"
@@ -3809,6 +4265,11 @@ title = "Banatu PDF atalez"
 desc = "Ikusi API dokumentazioa eta probatu amaiera-puntuak"
 tags = "API,dokumentazioa,proba"
 title = "API dokumentazioa"
+
+[home.timestampPdf]
+desc = "Gehitu RFC 3161 dokumentu-denbora-zigilua zure PDFari"
+tags = "timestamp,RFC 3161,TSA,time stamp authority,document timestamp,proof of existence,timestamp token,trusted timestamp,sign timestamp,notarise"
+title = "Denbora-zigilatu PDFa"
 
 [home.unlockPDFForms]
 desc = "Kendu irakurtzeko soilik propietatea PDF dokumentuko inprimaki-eremuetan."
@@ -3922,6 +4383,18 @@ nav = "Licenses"
 title = "3rd Party Licenses"
 version = "Bertsioa"
 
+[localMode]
+toolUnavailable = "Tresna honek kontu bat behar du. Hasi saioa Stirling Cloud-en edo konektatu norberak ostatatutako zerbitzari batera erabiltzeko."
+
+[localMode.banner]
+message = "Hasi saioa tresna guztiak desblokeatzeko."
+signIn = "Hasi saioa"
+title = "Tokian exekutatzen"
+
+[localMode.toolPicker]
+message = "Hasi saioa tresna guztiak desblokeatzeko."
+signIn = "Hasi saioa"
+
 [login]
 accountCreatedSuccess = "Kontua ongi sortu da! Orain saioa hasi dezakezu."
 alreadyLoggedIn = "Dagoeneko saioa hasita daukazu "
@@ -3982,12 +4455,12 @@ sendResetLink = "Bidali berrezartzeko esteka"
 sessionExpired = "Zure saioa iraungi da. Hasi saioa berriro, mesedez."
 signin = "Saioa hasi"
 signInAnonymously = "Sartu gonbidatu gisa"
-subtitle = "Hasi saioa berriro Stirling PDF-n"
 signingIn = "Saioa hasten..."
 signinTitle = "Mesedez, hasi saioa"
 signInWith = "Hasi saioa honekin"
 signOut = "Irten"
 ssoSignIn = "Hasi saioa Saioa hasteko modu bakarraren bidez"
+subtitle = "Hasi saioa berriro Stirling PDF-n"
 title = "Saioa hasi"
 toManySessions = "Saio aktibo gehiegi dituzu"
 unexpectedError = "Ustekabeko errorea: {{message}}"
@@ -4301,15 +4774,6 @@ viewSwitcher = "Erabili kontrol hauek zure PDFak nola ikusi nahi dituzun hautatz
 workbench = "Hau da <strong>Lan-mahaia</strong> - zure PDFak ikusi eta editatzeko eremu nagusia."
 wrapUp = "Dena prest! Aplikazioaren eremu nagusiak eta nola erabili ikasi dituzu. Egin klik <strong>Laguntza</strong> botoian bira hau berriro ikusteko nahi duzunean."
 
-[onboarding.freeTrial]
-afterTrialWithoutPayment = "Proba amaitzean, gure maila doakoarekin jarraituko duzu. Gehitu ordainketa-metodo bat Pro sarbidea mantentzeko."
-afterTrialWithPayment = "Zure Pro harpidetza automatikoki hasiko da proba amaitzean."
-body = "Probaldian Stirling PDF Pro-ren funtzio guztietarako sarbidea duzu. Gozatu bihurketa mugagabeak, fitxategi handiagoak eta lehentasunezko prozesatzea."
-daysRemaining = "{{days}} egun falta"
-daysRemainingSingular = "{{days}} egun falta"
-title = "Zure 30 eguneko Pro proba"
-trialEnds = "Proba amaitzen da: {{date}}"
-
 [onboarding.buttons]
 back = "Atzera"
 download = "Deskargatu →"
@@ -4322,6 +4786,15 @@ skipTheTour = "Utzi bisita gidatua"
 body = "Stirling hobekien funtzionatzen du mahaigaineko aplikazio gisa. Offline erabil dezakezu, dokumentuak azkarrago atzitu, eta editatu tokian bertan zure ordenagailuan."
 title = "Deskargatu"
 titleWithOs = "Deskargatu {{osLabel}}-rako"
+
+[onboarding.freeTrial]
+afterTrialWithoutPayment = "Proba amaitzean, gure maila doakoarekin jarraituko duzu. Gehitu ordainketa-metodo bat Pro sarbidea mantentzeko."
+afterTrialWithPayment = "Zure Pro harpidetza automatikoki hasiko da proba amaitzean."
+body = "Probaldian Stirling PDF Pro-ren funtzio guztietarako sarbidea duzu. Gozatu bihurketa mugagabeak, fitxategi handiagoak eta lehentasunezko prozesatzea."
+daysRemaining = "{{days}} egun falta"
+daysRemainingSingular = "{{days}} egun falta"
+title = "Zure 30 eguneko Pro proba"
+trialEnds = "Proba amaitzen da: {{date}}"
 
 [onboarding.planOverview]
 adminBodyLoginDisabled = "Saio-hasiera modua gaitzen duzunean, erabiltzaileak kudeatu, ezarpenak konfiguratu eta zerbitzariaren osasuna monitorizatu ahal izango dituzu. Zure zerbitzariko lehen <strong>{{freeTierLimit}}</strong> pertsonek doan erabil dezakete Stirling."
@@ -4458,106 +4931,6 @@ title = "Orri-editorea"
 zoomIn = "Zoom handitu"
 zoomOut = "Zoom txikitu"
 
-[viewer]
-cannotPreviewFile = "Ezin da fitxategia aurreikusi"
-dualPageView = "Orri biko ikuspegia"
-firstPage = "Lehen orria"
-lastPage = "Azken orria"
-nextPage = "Hurrengo orria"
-onlyPdfSupported = "Ikustaileak PDF fitxategiak bakarrik onartzen ditu. Fitxategi honek beste formatu batekoa dirudi."
-previousPage = "Aurreko orria"
-singlePageView = "Orri bakarreko ikuspegia"
-unknownFile = "Fitxategi ezezaguna"
-zoomIn = "Zoom handitu"
-zoomOut = "Zoom txikitu"
-
-[viewer.attachments]
-title = "Eranskinak"
-searchPlaceholder = "Bilatu eranskinak"
-noSupport = "Eranskinetarako euskarria ez dago erabilgarri ikusgailu honetan."
-noDocument = "Ireki PDF bat bere eranskinak ikusteko."
-loading = "Eranskinak kargatzen..."
-empty = "Ez dago eranskinik dokumentu honetan"
-noMatch = "Ez dago zure bilaketarekin bat datorren eranskinik"
-
-[viewer.comments]
-title = "Iruzkinak"
-hint = "Jarri iruzkinak Iruzkina, Testua txertatu edo Testua ordezkatu tresnekin. Hemen agertuko dira, orrialdeka."
-placeholder = "Idatzi zure iruzkina..."
-pageLabel = "Orrialdea {{page}}"
-oneComment = "Iruzkin 1"
-nComments = "{{count}} iruzkin"
-addCommentPlaceholder = "Gehitu iruzkina..."
-addLink = "Gehitu esteka"
-goToLink = "Joan estekara"
-addComment = "Gehitu iruzkina"
-viewComment = "Ikusi iruzkina"
-addReplyPlaceholder = "Gehitu erantzuna..."
-saveReply = "Gorde erantzuna"
-send = "Bidali"
-moreActions = "Ekintza gehiago"
-typeComment = "Iruzkina"
-typeInsertText = "Testua txertatu"
-typeReplaceText = "Testua ordezkatu"
-locateAnnotation = "Kokatu dokumentuan"
-deleteTitle = "Kendu anotazioa iruzkinenetik?"
-deleteDescription = "Anotazio honek iruzkin bat du erantsita. Alboko barratik iruzkina bakarrik ken dezakezu anotazioa mantenduz, edo dena ezabatu."
-removeCommentOnly = "Kendu iruzkina bakarrik"
-deleteAnnotationAndComment = "Ezabatu anotazioa eta iruzkina"
-
-[viewer.formBar]
-title = "Inprimaki-eremuak"
-unsavedBadge = "Gorde gabe"
-unsavedDesc = "Gorde gabeko aldaketak dituzu"
-hasFieldsDesc = "PDF honek betetzeko eremuak ditu"
-dismiss = "Baztertu"
-apply = "Aplikatu aldaketak"
-download = "Deskargatu PDF"
-
-[rightRail]
-closeSelected = "Itxi hautatutako fitxategiak"
-selectAll = "Hautatu dena"
-deselectAll = "Deshautatu dena"
-selectByNumber = "Hautatu orri-zenbakien arabera"
-deleteSelected = "Ezabatu hautatutako orriak"
-closePdf = "Itxi PDFa"
-exportAll = "Esportatu PDFa"
-downloadSelected = "Deskargatu hautatutako fitxategiak"
-annotations = "Oharpenak"
-exportSelected = "Esportatu hautatutako orriak"
-formFill = "Bete inprimakia"
-saveChanges = "Aldaketak gorde"
-toggleAttachments = "Eranskinak erakutsi/ezkutatu"
-toggleTheme = "Gaia txandakatu"
-language = "Hizkuntza"
-toggleAnnotations = "Oharpenen ikusgarritasuna txandakatu"
-search = "Bilatu PDF"
-panMode = "Pan modua"
-applyRedactionsFirst = "Lehenik aplikatu zentsurak"
-rotateLeft = "Biratu ezkerrera"
-rotateRight = "Biratu eskuinera"
-toggleSidebar = "Alboko barra txandakatu"
-toggleBookmarks = "Laster-markak txandakatu"
-toggleComments = "Iruzkinak"
-print = "Inprimatu PDFa"
-ruler = "Erregela / Neurketa"
-readAloud = "Ozen irakurri"
-readAloudSpeed = "Abiadura"
-readAloudLanguage = "Hizkuntza"
-selectLanguage = "Hautatu hizkuntza"
-draw = "Marraztu"
-redact = "Zentsuratu"
-exitRedaction = "Irten zentsura modutik"
-save = "Gorde"
-downloadAll = "Deskargatu dena"
-saveAll = "Gorde dena"
-saveAs = "Gorde honela"
-
-[textAlign]
-left = "Ezkerrera"
-center = "Erdira"
-right = "Eskuinera"
-
 [pageExtracter]
 header = "Atera orriak"
 placeholder = "(adib. 1,2,8 edo 4,7,12-16 edo 2n-1)"
@@ -4580,10 +4953,24 @@ tags = "batu,konposatu,ikuspegi-bakarra,antolatu"
 title = "Hainbat orrialderen diseinua"
 top = "Goiko marjina"
 
-[pageLayout.mode]
-default = "Lehenetsia"
-custom = "Pertsonalizatua"
-label = "Modua:"
+[pageLayout.advanced.tooltip.arrangement]
+bullet1 = "Errenkadaz: Bete lehenik errenkada bakoitza."
+bullet2 = "Zutabez: Bete lehenik zutabe bakoitza."
+text = "Kontrolatu orrialdeek sareta errenkadaz edo zutabez betetzen duten."
+title = "Orrialdeen antolaketa"
+
+[pageLayout.advanced.tooltip.header]
+title = "Diseinu aurreratuaren aukerak"
+
+[pageLayout.advanced.tooltip.orientation]
+text = "Aukeratu azken orriaren norabidea. Bertikalak hobeto funtzionatzen du eduki altuarentzat; horizontalak, berriz, diseinu zabalagoak egokitzen ditu."
+title = "Orientazioa"
+
+[pageLayout.advanced.tooltip.readingDirection]
+bullet1 = "LTR: Ordena ezkerretik eskuinera."
+bullet2 = "RTL: Ordena eskuinetik ezkerrera."
+text = "Ezarri sareko ordena horizontala, baliagarria ezkerretik-eskuinera eta eskuinetik-ezkerrera ohituretarako."
+title = "Irakurketa-norabidea"
 
 [pageLayout.arrangement]
 byColumns = "Zutabez"
@@ -4598,100 +4985,86 @@ label = "Orrialdeen antolaketa:"
 
 [pageLayout.error]
 failed = "Errore bat gertatu da orri-anitzeko diseinua sortzean."
-outerVerticalMarginsTooLarge = "Goiko/Beheko marjinak handiegiak dira orri-tamaina honetarako."
-outerHorizontalMarginsTooLarge = "Ezkerreko/Eskuineko marjinak handiegiak dira orri-tamaina honetarako."
 innerMarginTooLarge = "Barne-marjina handiegia da hautatutako diseinurako."
+outerHorizontalMarginsTooLarge = "Ezkerreko/Eskuineko marjinak handiegiak dira orri-tamaina honetarako."
+outerVerticalMarginsTooLarge = "Goiko/Beheko marjinak handiegiak dira orri-tamaina honetarako."
 
-[pageLayout.orientation]
-landscape = "Horizontala"
-portrait = "Bertikala"
-label = "Orientazioa:"
-
-[pageLayout.readingDirection]
-ltr = "Ezkerretik eskuinera"
-rtl = "Eskuinetik ezkerrera"
-label = "Irakurketa-norabidea:"
-
-[pageLayout.tooltip.header]
-title = "Orrialde-diseinuaren gida"
-
-[pageLayout.tooltip.overview]
-title = "Zer da Orrialde-diseinua?"
-text = "Doitu orrialde anitz orri bakarrean banatzeko edo paperra aurrezteko."
-
-[pageLayout.tooltip.mode]
-title = "Modua"
-text = "Aukeratu sareta nola konfiguratzen den:"
-bullet1 = "Lehenetsia: Aurrezarpena aukeratu eta sareta automatikoki kalkulatzen da."
-bullet2 = "Pertsonalizatua: Ezarri errenkadak eta zutabeak eskuz."
-
-[pageLayout.tooltip.pagesPerSheet]
-title = "Orrialdeak orri bakoitzeko (Modu lehenetsia)"
-text = "Aukeratu zenbat orrialde orri bakoitzeko (adib. 4 → 2×2, 9 → 3×3)."
-
-[pageLayout.tooltip.rowsCols]
-title = "Errenkadak eta zutabeak (Modu pertsonalizatua)"
-text = "Ezarri sare-dimentsio zehatzak. Guztira orrialdeak orri bakoitzeko = errenkadak × zutabeak."
-
-[pageLayout.tooltip.orientation]
-title = "Orientazioa"
-text = "Ezarri irteera-orriaren orientazioa:"
-bullet1 = "Bertikala: Altuagoa zabal baino."
-bullet2 = "Horizontala: Zabalagoa altu baino."
-
-[pageLayout.tooltip.arrangement]
-title = "Orrialdeen antolaketa"
-text = "Kontrolatzen du orrialdeek nola betetzen duten sareta:"
-bullet1 = "Errenkadaz: Bete errenkada bakoitza (ezkerretik eskuinera edo eskuinetik ezkerrera)."
-bullet2 = "Zutabez: Bete goitik behera, zutabez zutabe."
-
-[pageLayout.tooltip.readingDirection]
-title = "Irakurketa-norabidea"
-text = "Kontrolatzen du orrialdeen ordena horizontala:"
-bullet1 = "LTR: Ezkerretik eskuinera."
-bullet2 = "RTL: Eskuinetik ezkerrera."
-
-[pageLayout.tooltip.addBorder]
+[pageLayout.marginsBorders.tooltip.borders]
+text = "Gaitu ertzak kokatutako orri bakoitzaren inguruan lerroak marrazteko. Honek lagun dezake bereizketa bisualean edo mozteko gidetan."
 title = "Gehitu ertzak"
-text = "Marraztu ertz-lerroak orri-zelula bakoitzaren inguruan mozketa-gida edo bereizketa bisualerako."
+
+[pageLayout.marginsBorders.tooltip.borderWidth]
+text = "Ertzaren lodiera ertzak gaituta daudenean baino ez da aplikatzen. Balio handiagoek marra lodiagoak sortzen dituzte."
+title = "Ertzaren lodiera"
 
 [pageLayout.marginsBorders.tooltip.header]
 title = "Marjinak eta ertzak"
 
-[pageLayout.marginsBorders.tooltip.margins]
-title = "Marjinak"
-text = "Erabili goiko, beheko, ezkerreko eta eskuineko marjinak irteerako orri osoaren inguruko tartea kontrolatzeko."
-
 [pageLayout.marginsBorders.tooltip.innerMargin]
-title = "Barne-marjina"
 text = "Barne-marjinak tartea gehitzen du orri-saretako gelaxken artean bereizketa eta irakurgarritasuna hobetzeko."
+title = "Barne-marjina"
 
-[pageLayout.marginsBorders.tooltip.borders]
+[pageLayout.marginsBorders.tooltip.margins]
+text = "Erabili goiko, beheko, ezkerreko eta eskuineko marjinak irteerako orri osoaren inguruko tartea kontrolatzeko."
+title = "Marjinak"
+
+[pageLayout.mode]
+custom = "Pertsonalizatua"
+default = "Lehenetsia"
+label = "Modua:"
+
+[pageLayout.orientation]
+label = "Orientazioa:"
+landscape = "Horizontala"
+portrait = "Bertikala"
+
+[pageLayout.readingDirection]
+label = "Irakurketa-norabidea:"
+ltr = "Ezkerretik eskuinera"
+rtl = "Eskuinetik ezkerrera"
+
+[pageLayout.tooltip.addBorder]
+text = "Marraztu ertz-lerroak orri-zelula bakoitzaren inguruan mozketa-gida edo bereizketa bisualerako."
 title = "Gehitu ertzak"
-text = "Gaitu ertzak kokatutako orri bakoitzaren inguruan lerroak marrazteko. Honek lagun dezake bereizketa bisualean edo mozteko gidetan."
 
-[pageLayout.marginsBorders.tooltip.borderWidth]
-title = "Ertzaren lodiera"
-text = "Ertzaren lodiera ertzak gaituta daudenean baino ez da aplikatzen. Balio handiagoek marra lodiagoak sortzen dituzte."
-
-[pageLayout.advanced.tooltip.header]
-title = "Diseinu aurreratuaren aukerak"
-
-[pageLayout.advanced.tooltip.orientation]
-title = "Orientazioa"
-text = "Aukeratu azken orriaren norabidea. Bertikalak hobeto funtzionatzen du eduki altuarentzat; horizontalak, berriz, diseinu zabalagoak egokitzen ditu."
-
-[pageLayout.advanced.tooltip.arrangement]
+[pageLayout.tooltip.arrangement]
+bullet1 = "Errenkadaz: Bete errenkada bakoitza (ezkerretik eskuinera edo eskuinetik ezkerrera)."
+bullet2 = "Zutabez: Bete goitik behera, zutabez zutabe."
+text = "Kontrolatzen du orrialdeek nola betetzen duten sareta:"
 title = "Orrialdeen antolaketa"
-text = "Kontrolatu orrialdeek sareta errenkadaz edo zutabez betetzen duten."
-bullet1 = "Errenkadaz: Bete lehenik errenkada bakoitza."
-bullet2 = "Zutabez: Bete lehenik zutabe bakoitza."
 
-[pageLayout.advanced.tooltip.readingDirection]
+[pageLayout.tooltip.header]
+title = "Orrialde-diseinuaren gida"
+
+[pageLayout.tooltip.mode]
+bullet1 = "Lehenetsia: Aurrezarpena aukeratu eta sareta automatikoki kalkulatzen da."
+bullet2 = "Pertsonalizatua: Ezarri errenkadak eta zutabeak eskuz."
+text = "Aukeratu sareta nola konfiguratzen den:"
+title = "Modua"
+
+[pageLayout.tooltip.orientation]
+bullet1 = "Bertikala: Altuagoa zabal baino."
+bullet2 = "Horizontala: Zabalagoa altu baino."
+text = "Ezarri irteera-orriaren orientazioa:"
+title = "Orientazioa"
+
+[pageLayout.tooltip.overview]
+text = "Doitu orrialde anitz orri bakarrean banatzeko edo paperra aurrezteko."
+title = "Zer da Orrialde-diseinua?"
+
+[pageLayout.tooltip.pagesPerSheet]
+text = "Aukeratu zenbat orrialde orri bakoitzeko (adib. 4 → 2×2, 9 → 3×3)."
+title = "Orrialdeak orri bakoitzeko (Modu lehenetsia)"
+
+[pageLayout.tooltip.readingDirection]
+bullet1 = "LTR: Ezkerretik eskuinera."
+bullet2 = "RTL: Eskuinetik ezkerrera."
+text = "Kontrolatzen du orrialdeen ordena horizontala:"
 title = "Irakurketa-norabidea"
-text = "Ezarri sareko ordena horizontala, baliagarria ezkerretik-eskuinera eta eskuinetik-ezkerrera ohituretarako."
-bullet1 = "LTR: Ordena ezkerretik eskuinera."
-bullet2 = "RTL: Ordena eskuinetik ezkerrera."
+
+[pageLayout.tooltip.rowsCols]
+text = "Ezarri sare-dimentsio zehatzak. Guztira orrialdeak orri bakoitzeko = errenkadak × zutabeak."
+title = "Errenkadak eta zutabeak (Modu pertsonalizatua)"
 
 [pageRemover]
 header = "PDF orrialdeen ezabatzailea"
@@ -4777,6 +5150,9 @@ title = "Aholkuak"
 autoClose = "Leiho hau automatikoki itxiko da..."
 billingPeriod = "Fakturazio epea"
 canCloseWindow = "Orain leiho hau itxi dezakezu."
+checkoutInstructions = "Amaitu zure erosketa orain ireki den arakatzaile-leihoan. Ordainketa amaitutakoan, itzuli hona eta egin klik beheko botoian zure fakturazio informazioa freskatzeko."
+checkoutOpened = "Ordainketa-leihoa arakatzailean ireki da"
+closeLater = "Geroago egingo dut"
 emailInvalid = "Sartu baliozko helbide elektroniko bat"
 enterpriseNote = "Eserlekuak checkout-ean doi daitezke (1-1000)."
 error = "Ordainketa-errorea"
@@ -4798,6 +5174,7 @@ perMonth = "/hilean"
 perYear = "/urte"
 preparing = "Zure ordainketa prestatzen..."
 redirecting = "Ordainketa segurura birbideratzen..."
+refreshBilling = "Ordainketa egin dut - Freskatu fakturazioa"
 stripeNotConfigured = "Stripe ez dago konfiguratuta"
 stripeNotConfiguredMessage = "Stripe ordainketa integrazioa ez dago konfiguratuta. Jarri harremanetan zure administratzailearekin."
 success = "Ordainketa arrakastatsua!"
@@ -4809,10 +5186,6 @@ upgradeCompleteMessage = "Zure harpidetza behar bezala eguneratu da. Zure oraing
 upgradeSuccess = "Ordainketa arrakastatsua! Zure harpidetza eguneratu da. Lizentzia zure zerbitzarian eguneratu da. Laster jasoko duzu berrespen email bat."
 upgradeTitle = "Bertsio-berritu {{planName}} planera"
 yearly = "Urtero"
-checkoutOpened = "Ordainketa-leihoa arakatzailean ireki da"
-checkoutInstructions = "Amaitu zure erosketa orain ireki den arakatzaile-leihoan. Ordainketa amaitutakoan, itzuli hona eta egin klik beheko botoian zure fakturazio informazioa freskatzeko."
-refreshBilling = "Ordainketa egin dut - Freskatu fakturazioa"
-closeLater = "Geroago egingo dut"
 
 [payment.emailStage]
 continue = "Jarraitu"
@@ -5036,13 +5409,6 @@ prompt = "Hautatu taula erauzteko orria"
 submit = "Extracto"
 title = "PDF a CSV"
 
-[PDFToXLSX]
-header = "PDFtik Excelera"
-prompt = "Aukeratu orriak taulak erauzteko"
-submit = "Bihurtu"
-title = "PDFtik Excelera (XLSX)"
-tags = "kalkulu-orria,excel,xlsx,taula,erauzi,bihurtu"
-
 [PDFToHTML]
 credit = "Zerbitzu honek pdftohtml erabiltzen du fitxategiak bihurtzeko"
 header = "PDFa HTML bihurtu"
@@ -5141,6 +5507,13 @@ title = "PDFa Word bihurtu"
 [PDFToWord.selectText]
 1 = "Irteerako fitxategiaren formatua"
 
+[PDFToXLSX]
+header = "PDFtik Excelera"
+prompt = "Aukeratu orriak taulak erauzteko"
+submit = "Bihurtu"
+tags = "kalkulu-orria,excel,xlsx,taula,erauzi,bihurtu"
+title = "PDFtik Excelera (XLSX)"
+
 [PDFToXML]
 credit = "Zerbitzu honek LibreOffice erabiltzen du fitxategiak bihurtzeko"
 header = "PDFa XML bihurtu"
@@ -5206,10 +5579,10 @@ manage = "Kudeatu"
 perMonth = "/hilean"
 perSeat = "/eserleku"
 popular = "Ezaguna"
-selectPlan = "Aukeratu plana"
-selectCredits = "Hautatu kreditu kopurua"
-showComparison = "Alderatu ezaugarri guztiak"
 purchase = "Erosi"
+selectCredits = "Hautatu kreditu kopurua"
+selectPlan = "Aukeratu plana"
+showComparison = "Alderatu ezaugarri guztiak"
 totalCost = "Kostu osoa"
 upgrade = "Bertsio-berritu"
 withServer = "+ Zerbitzari-plana"
@@ -5218,19 +5591,29 @@ withServer = "+ Zerbitzari-plana"
 subtitle = "Zure uneko harpidetzaren xehetasunak"
 title = "Plan aktiboa"
 
+[plan.api]
+large = "5.000 kreditu"
+medium = "1.000 kreditu"
+small = "500 kreditu"
+xsmall = "100 kreditu"
+
+[plan.apiPackages]
+subtitle = "Erosi API kredituak zure aplikazioetarako"
+title = "API kreditu paketeak"
+
 [plan.availablePlans]
-subtitle = "Aukeratu zure beharretara egokitzen den plana"
 loadError = "Ezin izan da planaren prezioa kargatu. Balio lehenetsiak erabiliko dira."
+subtitle = "Aukeratu zure beharretara egokitzen den plana"
 title = "Plan eskuragarriak"
 
 [plan.enterprise]
-siteLicense = "Site License"
 highlight1 = "Prezio pertsonalizatua"
 highlight2 = "Laguntza espezializatua"
 highlight3 = "Azken ezaugarriak"
 name = "Enpresa"
 requiresServer = "Zerbitzaria behar du"
 requiresServerMessage = "Mesedez, eguneratu lehenik Zerbitzari planera Enpresara eguneratu aurretik."
+siteLicense = "Site License"
 
 [plan.feature]
 api = "API sarbidea"
@@ -5302,16 +5685,6 @@ successMessage = "Zure lizentzia ongi aktibatu da. Orain leiho hau itxi dezakezu
 name = "Taldea"
 siteLicense = "Site License"
 
-[plan.api]
-large = "5.000 kreditu"
-medium = "1.000 kreditu"
-small = "500 kreditu"
-xsmall = "100 kreditu"
-
-[plan.apiPackages]
-subtitle = "Erosi API kredituak zure aplikazioetarako"
-title = "API kreditu paketeak"
-
 [plan.trial]
 badge = "Proba"
 continueWithFree = "Jarraitu doakoarekin"
@@ -5326,77 +5699,6 @@ subscribeToPro = "Harpidetu Pro-ra"
 subscriptionScheduled = "Harpidetza programatuta - {{date}}-n hasten da"
 title = "Doako proba aktibo"
 
-[credits]
-enableOverageBilling = "Gaitu gain-erabileraren fakturazioa"
-maybeLater = "Agian geroago"
-upgrade = "Eguneratu"
-
-[credits.modal]
-advancedMonitoring = "Monitorizazio aurreratua"
-allInOneWorkspace = "PDF lanerako ingurune osoa (ikusgailua, tresnak eta agentea)"
-apiSandbox = "API sandbox"
-contactSales = "Jarri harremanetan salmentekin"
-creditsRemaining = "{{current}}/{{total}} geratzen dira"
-creditsThisMonth = "Hileko kredituak"
-current = "Uneko plana"
-customPricing = "Pertsonalizatua"
-customSmartFolders = "Karpeta adimendun pertsonalizatuak"
-dedicatedSupportSlas = "Laguntza dedikatua eta SLAak"
-enterpriseSubscription = "Enpresa"
-everythingInCredits = "Kredituetan dagoen guztia, gehi:"
-everythingInFree = "Doakoan dagoen guztia, gehi:"
-fasterThroughput = "10x azkarragoa"
-forRegularWork = "PDF lan arrunterako:"
-freeTier = "Doako maila"
-fullyPrivateFiles = "Fitxategi erabat pribatuak"
-largeFileProcessing = "Fitxategi handien prozesamendua"
-managedMemberMessage = "Taldearen bidez kredituetarako sarbide mugagabea duzu. Laguntza behar baduzu, jar zaitez harremanetan zure talde-buruarekin."
-managedMemberTitle = "Kreditu mugagabeak"
-meteringBillingNote = "Gain-erabilerako kredituak hilero fakturatzen dira zure Team harpidetzarekin batera. Jarraitu zure erabilera edozein unetan zure kontuaren ezarpenetan."
-meteringExplanation = "Zure Team planak {{credits}} kreditu hilean ditu. Agortzen direnean, gain-erabileraren fakturazio automatikoak kreditu gehigarriak emango dizkizu inoiz gelditu behar ez dezazun."
-meteringIncluded = "{{credits}} kreditu/hil Team-ekin sartuta"
-meteringNoCommitment = "Konpromisorik ez, ezeztatu edonoiz"
-meteringNeverRunOut = "Inoiz ez geratu krediturik gabe"
-meteringPayAsYouGo = "Erabili ahala ordaindu"
-meteringPrice = "Kreditu gehigarriak {{price}}/kreditu"
-meteringTitle = "Erabileraren araberako gain-erabilera fakturazioa"
-monthlyCredits = "hileko kredituak"
-orgWideAccess = "Erakunde osoko sarbide-kontrolak"
-overage = "gain-erabilera"
-perMonth = "/hilean"
-popular = "Ezaguna"
-premiumAiModels = "Premium IA ereduak"
-prioritySupport = "Lehentasunezko laguntza"
-privateDocCloud = "Dokumentu-hodei pribatua"
-ragFineTuning = "RAG + fintzea"
-secureApiAccess = "API sarbide segurua"
-selfHostLink = "Ikusi dokumentazioa eta planak"
-selfHostPrompt = "Auto-ostatzea nahi duzu?"
-standardThroughput = "Errendimendu estandarra"
-subtitle = "Eguneratu Team-era 10x kreditu eta prozesamendu azkarragoa izateko."
-subtitlePro = "Gaitu gain-erabileraren fakturazio automatikoa inoiz kreditu gabe ez gelditzeko."
-teamLeaderOnly = "Talde-buruek bakarrik gaitu dezakete gain-erabilera fakturazioa"
-teamSubscription = "Taldea"
-titleExhausted = "Zure doako kredituak erabili dituzu"
-titleExhaustedPro = "Kredituak agortu zaizkizu"
-unlimitedApiAccess = "API sarbide mugagabea"
-unlimitedMonthlyCredits = "Site License"
-unlimitedSeats = "Eserleku mugagabeak"
-
-[credits.modal.features]
-everythingInCredits = "Kredituetan dagoen guztia, gehi:"
-everythingInFree = "Doakoan dagoen guztia, gehi:"
-forRegularWork = "PDF lan arrunterako:"
-
-[credits.insufficient]
-brief = "Kreditu nahikorik ez. {{required}} kreditu behar dituzu baina {{current}}."
-freeTier = "Eguneratu Team-era 10x kreditu gehiago eta gain-erabileraren fakturazio mugagabea izateko."
-managedMember = "Mesedez, jar zaitez harremanetan zure talde-buruarekin laguntza lortzeko."
-message = "Ez duzu nahikoa kreditu {{tool}} exekutatzeko. Une honetan {{current}} kreditu dituzu."
-messageWithAmount = "{{tool}} exekutatzeko {{required}} kreditu behar dituzu, baina {{current}} besterik ez daukazu."
-teamMember = "Gaitu gain-erabilera fakturazioa inoiz kreditu gabe ez gelditzeko."
-title = "Kreditu nahikorik ez"
-
 [printFile]
 header = "Inprimatu fitxategia inprimagailuan"
 submit = "Inprimatu"
@@ -5406,21 +5708,274 @@ title = "Inprimatu fitxategia"
 1 = "Hautatu inprimatzeko fitxategia"
 2 = "Idatzi inprimagailuaren izena"
 
+[provider.googledrive]
+name = "Google Drive"
+scope = "Fitxategi inportazioa"
+
+[provider.googledrive.apiKey]
+description = "Google Picker API-rako Google API gakoa Google Cloud Console-tik"
+label = "API gakoa"
+
+[provider.googledrive.appId]
+description = "Google Cloud-eko Google Drive Aplikazioaren IDa"
+label = "Aplikazioaren IDa"
+
+[provider.googledrive.clientId]
+description = "Google Cloud Console-ko Google OAuth 2.0 Bezero IDa"
+label = "Bezeroaren IDa"
+
+[provider.googledrive.enabled]
+description = "Baimendu erabiltzaileei fitxategiak zuzenean Google Drivetik inportatzea"
+label = "Gaitu Google Drive fitxategi hautatzailea"
+
+[provider.oauth2.generic]
+name = "OAuth2 generikoa"
+scope = "SSO"
+
+[provider.oauth2.generic.autoCreateUser]
+description = "Automatikoki sortu erabiltzaile-kontuak lehen OAuth2 saio-hasieran"
+label = "Erabiltzaileak automatikoki sortu"
+
+[provider.oauth2.generic.blockRegistration]
+description = "Eragotzi erabiltzaile berrien erregistroa OAuth2 bidez"
+label = "Erregistroa blokeatu"
+
+[provider.oauth2.generic.clientId]
+description = "Zure hornitzailearen OAuth2 bezeroaren IDa"
+label = "Bezeroaren IDa"
+
+[provider.oauth2.generic.clientSecret]
+description = "Zure hornitzailearen OAuth2 bezeroaren sekretua"
+label = "Bezeroaren sekretua"
+
+[provider.oauth2.generic.enabled]
+description = "Gaitu autentifikazioa pertsonalizatutako OAuth2 hornitzaile batekin"
+label = "Gaitu OAuth2 generikoa"
+
+[provider.oauth2.generic.issuer]
+description = "OpenID Connect Discovery (/.well-known/openid-configuration) onartzen duen hornitzailea"
+label = "Jaulkitzailearen URLa"
+
+[provider.oauth2.generic.provider]
+description = "Zure OAuth2 hornitzailearen izena (adib., Azure AD, Okta)"
+label = "Hornitzailearen izena"
+
+[provider.oauth2.generic.scopes]
+description = "Komez bereizitako OAuth2 esparruak"
+label = "Esparruak"
+
+[provider.oauth2.generic.useAsUsername]
+description = "Erabiltzaile-izen gisa erabiliko den eremua"
+label = "Erabili erabiltzaile-izen gisa"
+
+[provider.oauth2.github]
+scope = "Saioa hasteko autentifikazioa"
+
+[provider.oauth2.github.clientId]
+description = "GitHub Developer Settings-etik ateratako OAuth2 bezeroaren IDa"
+label = "Bezeroaren IDa"
+
+[provider.oauth2.github.clientSecret]
+description = "GitHub Developer Settings-etik ateratako OAuth2 bezeroaren sekretua"
+label = "Bezeroaren sekretua"
+
+[provider.oauth2.github.scopes]
+description = "Komez bereizitako OAuth2 esparruak"
+label = "Esparruak"
+
+[provider.oauth2.github.useAsUsername]
+description = "Erabiltzaile-izen gisa erabiliko den eremua (email, login, name)"
+label = "Erabili erabiltzaile-izen gisa"
+
+[provider.oauth2.google]
+scope = "Saioa hasteko autentifikazioa"
+
+[provider.oauth2.google.clientId]
+description = "Google Cloud Console-ko OAuth2 bezeroaren IDa"
+label = "Bezeroaren IDa"
+
+[provider.oauth2.google.clientSecret]
+description = "Google Cloud Console-ko OAuth2 bezeroaren sekretua"
+label = "Bezeroaren sekretua"
+
+[provider.oauth2.google.scopes]
+description = "Komez bereizitako OAuth2 esparruak"
+label = "Esparruak"
+
+[provider.oauth2.google.useAsUsername]
+description = "Erabiltzaile-izen gisa erabiliko den eremua (email, name, given_name, family_name)"
+label = "Erabili erabiltzaile-izen gisa"
+
+[provider.oauth2.keycloak]
+scope = "SSO"
+
+[provider.oauth2.keycloak.clientId]
+description = "Keycloak-eko OAuth2 bezeroaren IDa"
+label = "Bezeroaren IDa"
+
+[provider.oauth2.keycloak.clientSecret]
+description = "Keycloak-eko OAuth2 bezeroaren sekretua"
+label = "Bezeroaren sekretua"
+
+[provider.oauth2.keycloak.issuer]
+description = "Keycloak erreinuaren OpenID Connect Discovery endpoint-aren URLa"
+label = "Jaulkitzailearen URLa"
+
+[provider.oauth2.keycloak.scopes]
+description = "Komez bereizitako OAuth2 esparruak"
+label = "Esparruak"
+
+[provider.oauth2.keycloak.useAsUsername]
+description = "Erabiltzaile-izen gisa erabiliko den eremua (email, name, given_name, family_name, preferred_username)"
+label = "Erabili erabiltzaile-izen gisa"
+
+[provider.saml2]
+name = "SAML2"
+scope = "SSO (SAML)"
+
+[provider.saml2.autoCreateUser]
+description = "Automatikoki sortu erabiltzaile-kontuak lehen SAML2 saio-hasieran"
+label = "Erabiltzaileak automatikoki sortu"
+
+[provider.saml2.blockRegistration]
+description = "Eragotzi erabiltzaile berrien erregistroa SAML2 bidez"
+label = "Erregistroa blokeatu"
+
+[provider.saml2.enabled]
+description = "Gaitu SAML2 autentifikazioa (Enterprise soilik)"
+label = "Gaitu SAML2"
+
+[provider.saml2.idpCert]
+description = "Ziurtagiriaren bidea (adib., classpath:okta.cert)"
+label = "IDP ziurtagiria"
+
+[provider.saml2.idpIssuer]
+description = "Zure hornitzailearen IDa"
+label = "IDP jaulkitzailea"
+
+[provider.saml2.idpMetadataUri]
+description = "Zure hornitzailearen metadatarako URIa"
+label = "IDP Metadata URIa"
+
+[provider.saml2.idpSingleLoginUrl]
+description = "SSO abiarazteko URLa"
+label = "IDP Single Login URLa"
+
+[provider.saml2.idpSingleLogoutUrl]
+description = "SLO abiarazteko URLa"
+label = "IDP Single Logout URLa"
+
+[provider.saml2.privateKey]
+description = "Zure gako pribatuaren bidea"
+label = "Gako pribatua"
+
+[provider.saml2.provider]
+description = "Zure SAML2 hornitzailearen izena"
+label = "Hornitzailearen izena"
+
+[provider.saml2.registrationId]
+description = "Zure Service Provider (SP) aplikazioaren izena"
+label = "Erregistro IDa"
+
+[provider.saml2.spCert]
+description = "Zure sinadura-ziurtagiriaren bidea"
+label = "SP ziurtagiria"
+
+[provider.smtp]
+name = "SMTP posta"
+scope = "Posta jakinarazpenak"
+
+[provider.smtp.enabled]
+description = "Gaitu posta jakinarazpenak eta SMTP funtzionaltasuna"
+label = "Gaitu posta"
+
+[provider.smtp.from]
+description = "Bidaltzaile gisa erabiliko den helbide elektronikoa"
+label = "Bidaltzailearen helbidea"
+
+[provider.smtp.host]
+description = "Zure SMTP zerbitzariaren ostalari-izena edo IP helbidea"
+label = "SMTP ostalaria"
+
+[provider.smtp.password]
+description = "Pasahitza SMTP autentifikaziorako"
+label = "SMTP pasahitza"
+
+[provider.smtp.port]
+description = "SMTP konexiorako ataka zenbakia (normalean 25, 465 edo 587)"
+label = "SMTP ataka"
+
+[provider.smtp.username]
+description = "Erabiltzaile-izena SMTP autentifikaziorako"
+label = "SMTP erabiltzaile-izena"
+
 [quickAccess]
+access = "Access"
+accessAddPerson = "Add another person"
+accessBack = "Back"
+accessCopyLink = "Copy link"
+accessEmail = "Email Address"
+accessEmailPlaceholder = "name@company.com"
+accessFileLabel = "File"
+accessGeneral = "General Access"
+accessInviteTitle = "Invite People"
+accessOwner = "Owner"
+accessPanel = "Document access"
+accessPeople = "People with access"
+accessRemove = "Remove"
+accessRestricted = "Restricted"
+accessRestrictedHint = "Only people with access can open"
+accessRole = "Role"
+accessRoleCommenter = "Commenter"
+accessRoleEditor = "Editor"
+accessRoleViewer = "Viewer"
+accessSelectedFile = "Selected file"
+accessSendInvite = "Send Invite"
+accessTitle = "Document Access"
+accessYou = "You"
 account = "Kontua"
+activeSessions = "Active Sessions"
+activeTab = "Active"
 activity = "Jarduera"
 adminSettings = "Admin aukerak"
+allSessions = "All Sessions"
 allTools = "All Tools"
 automate = "Autom."
+back = "Back"
+certSign = "Certificate Sign"
+completedSessions = "Completed Sessions"
+completedTab = "Completed"
 config = "Konfig."
+createNew = "Create New Request"
+createSession = "Create Signing Request"
+dueDate = "Due date (optional)"
 files = "Fitx."
+filterDeclined = "Declined"
+filterMine = "Mine"
+filterOverdue = "Overdue"
+filterSigned = "Signed"
 help = "Laguntza"
+newRequest = "New Request"
+noActiveSessions = "No pending sign requests or active sessions"
+noCompletedSessions = "No completed sessions"
+noFile = "No file selected"
 read = "Irakurri"
 reader = "Irakurri"
+refresh = "Refresh"
+requestSignatures = "Request Signatures"
+searchDocuments = "Search documents…"
+selectedFile = "Selected file"
+selectSingleFileToRequest = "Select a single PDF file to request signatures"
+selectUsers = "Select users to sign"
+selectUsersPlaceholder = "Choose participants..."
+sendingRequest = "Sending..."
 settings = "Aukerak"
 showMeAround = "Erakutsi ingurunea"
 sign = "Sinatu"
+signatureRequests = "Signature Requests"
+signYourself = "Sign Yourself"
 tours = "Ibilbideak"
+wetSign = "Add Signature"
 
 [quickAccess.helpMenu]
 adminTour = "Administrazio ibilaldia"
@@ -5461,15 +6016,15 @@ title = "Zentsuratzeko hitzak"
 failed = "Errore bat gertatu da PDFa zentsuratzean."
 
 [redact.manual]
+activate = "Aktibatu zentsuratze tresna"
+active = "Zentsuratze modua aktibatuta"
 apply = "Aplikatu"
 applyChanges = "Aplikatu aldaketak"
 applyRedactions = "Apply Redactions"
 applyWarning = "⚠️ Aplikazio iraunkorra; ezin da desegin eta azpiko datuak ezabatu egingo dira"
 boxRedaction = "Koadro marrazketa bidezko zentsura"
-colourPicker = "Kolore-hautatzailea"
 colorLabel = "Zentsuratze kolorea"
-active = "Zentsuratze modua aktibatuta"
-activate = "Aktibatu zentsuratze tresna"
+colourPicker = "Kolore-hautatzailea"
 controlsTitle = "Eskuzko zentsura-kontrolak"
 convertPDFToImageLabel = "Bihurtu PDFa PDF-Irudira (koadroaren atzeko testua kentzeko erabiltzen da)"
 export = "Esportatu"
@@ -5865,6 +6420,45 @@ title = "Kontraste handia"
 text = "PDFko kolore guztiak erabat alderantzikatu, negatibo moduko efektua sortuz. Erabilgarria da dokumentuen gaueko bertsioak sortzeko edo argi gutxiko inguruneetan nekea murrizteko."
 title = "Kolore guztiak alderantzikatu"
 
+[rightRail]
+annotations = "Oharpenak"
+applyRedactionsFirst = "Lehenik aplikatu zentsurak"
+closePdf = "Itxi PDFa"
+closeSelected = "Itxi hautatutako fitxategiak"
+deleteSelected = "Ezabatu hautatutako orriak"
+deselectAll = "Deshautatu dena"
+downloadAll = "Deskargatu dena"
+downloadSelected = "Deskargatu hautatutako fitxategiak"
+draw = "Marraztu"
+exitRedaction = "Irten zentsura modutik"
+exportAll = "Esportatu PDFa"
+exportSelected = "Esportatu hautatutako orriak"
+formFill = "Bete inprimakia"
+language = "Hizkuntza"
+panMode = "Pan modua"
+print = "Inprimatu PDFa"
+readAloud = "Ozen irakurri"
+readAloudLanguage = "Hizkuntza"
+readAloudSpeed = "Abiadura"
+redact = "Zentsuratu"
+rotateLeft = "Biratu ezkerrera"
+rotateRight = "Biratu eskuinera"
+ruler = "Erregela / Neurketa"
+save = "Gorde"
+saveAll = "Gorde dena"
+saveAs = "Gorde honela"
+saveChanges = "Aldaketak gorde"
+search = "Bilatu PDF"
+selectAll = "Hautatu dena"
+selectByNumber = "Hautatu orri-zenbakien arabera"
+selectLanguage = "Hautatu hizkuntza"
+toggleAnnotations = "Oharpenen ikusgarritasuna txandakatu"
+toggleAttachments = "Eranskinak erakutsi/ezkutatu"
+toggleBookmarks = "Laster-markak txandakatu"
+toggleComments = "Iruzkinak"
+toggleSidebar = "Alboko barra txandakatu"
+toggleTheme = "Gaia txandakatu"
+
 [rotate]
 rotateLeft = "Biratu erlojuaren aurkako noranzkoan"
 rotateRight = "Biratu erlojuaren noranzkoan"
@@ -5887,32 +6481,6 @@ text = "Biratu zure PDF orrialdeak erlojuaren noranzkoan edo kontrakoan 90 gradu
 
 [rotate.tooltip.header]
 title = "Biraketa ezarpenen ikuspegi orokorra"
-
-[timestampPdf]
-completed = "PDFa denbora-zigilatuta ongi"
-desc = "Gehitu RFC 3161 dokumentuaren denbora-zigilua zure PDFari Denbora-zigiluen Agintaritza (TSA) fidagarri bat erabiliz."
-filenamePrefix = "denbora-zigilatua"
-results = "Denbora-zigiluaren emaitzak"
-submit = "Aplikatu denbora-zigilua"
-title = "Denbora-zigilatu PDFa"
-
-[timestampPdf.error]
-failed = "Errore bat gertatu da PDFa denbora-zigilatzean."
-generic = "Denbora-zigilatzeak huts egin du"
-
-[timestampPdf.files]
-placeholder = "Hasteko, hautatu PDF fitxategi bat ikuspegi nagusian"
-
-[timestampPdf.options]
-note = "Zure dokumentuaren SHA-256 hash-a bakarrik bidaltzen da TSA zerbitzarira; PDF fitxategia bera ez da inoiz TSA zerbitzarira bidaltzen."
-title = "Denbora-zigiluen zerbitzaria (TSA)"
-
-[timestampPdf.options.tsaUrl]
-desc = "Aukeratu Denbora-zigiluen Agintaritza fidagarria"
-label = "Hautatu TSA zerbitzari bat"
-
-[timestampPdf.steps]
-settings = "Ezarpenak"
 
 [sanitize]
 completed = "Saneatzea ongi burutu da"
@@ -6050,11 +6618,44 @@ toolNotAvailableLocally = "Zure Stirling-PDF zerbitzaria lineaz kanpo dago eta \
 expired = "Zure saioa iraungi da. Freskatu orria eta saiatu berriro."
 refreshPage = "Freskatu orria"
 
+[sessionManagement.tooltip]
+header = "Managing Signing Sessions"
+
+[sessionManagement.tooltip.addParticipants]
+bullet1 = "New participants added to the end of signing order"
+bullet2 = "Cannot add participants after session is finalized"
+bullet3 = "Each participant receives a notification when it's their turn"
+description = "You can add more participants to an active session at any time before finalization."
+title = "Adding Participants"
+
+[sessionManagement.tooltip.finalization]
+bullet1 = "<b>Full finalization</b>: All participants have signed"
+bullet2 = "<b>Partial finalization</b>: Some participants haven't signed yet"
+bullet3 = "Unsigned participants will be excluded from the final document"
+bullet4 = "Once finalized, you can load the signed PDF into active files"
+description = "Finalization combines all signatures into a single signed PDF. This action cannot be undone."
+title = "Session Finalization"
+
+[sessionManagement.tooltip.participantRemoval]
+bullet1 = "Cannot remove participants who have already signed"
+bullet2 = "Removed participants no longer receive notifications"
+bullet3 = "Signing order adjusts automatically"
+description = "Participants can be removed from sessions before they sign."
+title = "Removing Participants"
+
+[sessionManagement.tooltip.signatureOrder]
+bullet1 = "Each signature is applied sequentially to the PDF"
+bullet2 = "Later signers can see earlier signatures"
+bullet3 = "Critical for approval workflows and legal chains of custody"
+description = "The order you specify when creating the session determines who signs first."
+title = "Signature Order"
+
 [settings.configuration]
 advanced = "Aurreratua"
 database = "Datu-basea"
 endpoints = "Endpoints"
 features = "Eginbideak"
+storageSharing = "File Storage & Sharing"
 systemSettings = "Sistemaren ezarpenak"
 title = "Konfigurazioa"
 
@@ -6070,70 +6671,6 @@ user = "Saioa hasita:"
 local = "Tokikoa bakarrik"
 saas = "Stirling Cloud"
 selfhosted = "Auto-ostatua"
-
-[settings.planBilling]
-currentPlan = "Uneko plana"
-loading = "Fakturazio-informazioa kargatzen..."
-notAvailable = "Planak eta Fakturazioa erabilgarri daude soilik Stirling Cloud-era konektatuta dagoenean (SaaS modua)."
-title = "Plana eta Fakturazioa"
-
-[settings.planBilling.billing]
-manageBilling = "Kudeatu fakturazioa"
-nextBillingDate = "Hurrengo fakturazio-data"
-overageCost = "Uneko gain-erabileraren kostua: {{amount}} ({{credits}} kreditu)"
-
-[settings.planBilling.credits]
-estimatedCost = "Kostu estimatua: {{amount}}"
-freeTierInfo = "Doako planak {{freeCredits}} kreditu hilean barne hartzen ditu. Eguneratu Team-era {{teamCredits}} kreditu/hil izateko eta erabili ahala gain-erabilera fakturatzea."
-included = "{{count}} kreditu/hil (sartuta)"
-noOverage = "Hil honetan ez dago gain-erabilerako kargurik. Zure {{count}} kreditu sartuekin ari zara erabiltzen."
-overage = "+ {{count}} gain-erabilera"
-overageInfo = "Gain-erabilerako kredituak {{price}} kreditu bakoitzeko fakturatzen dira. Hileko muga gainditzen duzun erabileragatik soilik ordainduko duzu."
-title = "Kredituen erabilera"
-
-[settings.planBilling.errors]
-fetchFailed = "Ezin izan da fakturazio-daturik eskuratu"
-retry = "Saiatu berriro"
-
-[settings.planBilling.status]
-active = "Aktibo"
-canceled = "Ezeztatuta"
-pastDue = "Atzeratua"
-trial = "Proba"
-
-[settings.planBilling.tier]
-enterprise = "Enpresa"
-enterpriseDescription = "Enpresa-mailako ezaugarri eta laguntza pertsonalizatuak"
-free = "Doakoa"
-freeDescription = "50 kreditu hilean"
-team = "Taldea"
-teamBadge = "Taldea"
-teamDescription = "500 kreditu/hil sartuta, gain-erabilera fakturazio automatikoa zerbitzua etenik gabe izateko"
-teamTooltipCredits = "Team planak {{credits}} kreditu/hil barne hartzen ditu."
-teamTooltipFineprint = "Sartutako kredituak gainditzen dituzun erabileragatik bakarrik ordaindu."
-teamTooltipOverage = "Gain-erabilera automatikoa {{price}}/kreditu prezioan, zerbitzua etenik gabe bermatzeko."
-
-[settings.planBilling.team]
-managedByTeam = "Taldeak kudeatua"
-memberCount = "{{count}} taldeko kide"
-
-[settings.planBilling.trial]
-daysRemaining = "{{days}} egun falta dira"
-daysRemainingFull = "Zure probaldia {{days}} egunetan amaituko da"
-endDate = "Iraungitzen da: {{date}}"
-endsOn = "Probaldia amaitzen da"
-title = "Doako probaldia aktibo"
-
-[settings.planBilling.upgrade]
-cta = "Eguneratu Team-era"
-featureApi = "Automatizaziorako API sarbidea"
-featureCredits = "{{teamCredits}} kreditu hilean (Free-n {{freeCredits}} baino)"
-featureMembers = "Taldekide mugagabeak"
-featureSupport = "Lehentasunezko laguntza"
-featureThroughput = "Prozesamendu azkarragoa"
-opensInBrowser = "Arakatzailean irekiko da eguneratzea osatzeko"
-subtitle = "Eguneratu Team-era, honakoetarako:"
-title = "Eguneratu zure plana"
 
 [settings.developer]
 apiKeys = "API gakoak"
@@ -6217,6 +6754,70 @@ plan = "Plana"
 title = "Lizentziak eta Analitika"
 usageAnalytics = "Erabilera-analitika"
 
+[settings.planBilling]
+currentPlan = "Uneko plana"
+loading = "Fakturazio-informazioa kargatzen..."
+notAvailable = "Planak eta Fakturazioa erabilgarri daude soilik Stirling Cloud-era konektatuta dagoenean (SaaS modua)."
+title = "Plana eta Fakturazioa"
+
+[settings.planBilling.billing]
+manageBilling = "Kudeatu fakturazioa"
+nextBillingDate = "Hurrengo fakturazio-data"
+overageCost = "Uneko gain-erabileraren kostua: {{amount}} ({{credits}} kreditu)"
+
+[settings.planBilling.credits]
+estimatedCost = "Kostu estimatua: {{amount}}"
+freeTierInfo = "Doako planak {{freeCredits}} kreditu hilean barne hartzen ditu. Eguneratu Team-era {{teamCredits}} kreditu/hil izateko eta erabili ahala gain-erabilera fakturatzea."
+included = "{{count}} kreditu/hil (sartuta)"
+noOverage = "Hil honetan ez dago gain-erabilerako kargurik. Zure {{count}} kreditu sartuekin ari zara erabiltzen."
+overage = "+ {{count}} gain-erabilera"
+overageInfo = "Gain-erabilerako kredituak {{price}} kreditu bakoitzeko fakturatzen dira. Hileko muga gainditzen duzun erabileragatik soilik ordainduko duzu."
+title = "Kredituen erabilera"
+
+[settings.planBilling.errors]
+fetchFailed = "Ezin izan da fakturazio-daturik eskuratu"
+retry = "Saiatu berriro"
+
+[settings.planBilling.status]
+active = "Aktibo"
+canceled = "Ezeztatuta"
+pastDue = "Atzeratua"
+trial = "Proba"
+
+[settings.planBilling.team]
+managedByTeam = "Taldeak kudeatua"
+memberCount = "{{count}} taldeko kide"
+
+[settings.planBilling.tier]
+enterprise = "Enpresa"
+enterpriseDescription = "Enpresa-mailako ezaugarri eta laguntza pertsonalizatuak"
+free = "Doakoa"
+freeDescription = "50 kreditu hilean"
+team = "Taldea"
+teamBadge = "Taldea"
+teamDescription = "500 kreditu/hil sartuta, gain-erabilera fakturazio automatikoa zerbitzua etenik gabe izateko"
+teamTooltipCredits = "Team planak {{credits}} kreditu/hil barne hartzen ditu."
+teamTooltipFineprint = "Sartutako kredituak gainditzen dituzun erabileragatik bakarrik ordaindu."
+teamTooltipOverage = "Gain-erabilera automatikoa {{price}}/kreditu prezioan, zerbitzua etenik gabe bermatzeko."
+
+[settings.planBilling.trial]
+daysRemaining = "{{days}} egun falta dira"
+daysRemainingFull = "Zure probaldia {{days}} egunetan amaituko da"
+endDate = "Iraungitzen da: {{date}}"
+endsOn = "Probaldia amaitzen da"
+title = "Doako probaldia aktibo"
+
+[settings.planBilling.upgrade]
+cta = "Eguneratu Team-era"
+featureApi = "Automatizaziorako API sarbidea"
+featureCredits = "{{teamCredits}} kreditu hilean (Free-n {{freeCredits}} baino)"
+featureMembers = "Taldekide mugagabeak"
+featureSupport = "Lehentasunezko laguntza"
+featureThroughput = "Prozesamendu azkarragoa"
+opensInBrowser = "Arakatzailean irekiko da eguneratzea osatzeko"
+subtitle = "Eguneratu Team-era, honakoetarako:"
+title = "Eguneratu zure plana"
+
 [settings.policiesPrivacy]
 legal = "Legal"
 privacy = "Pribatutasuna"
@@ -6253,6 +6854,9 @@ security = "Segurtasuna"
 telegram = "Telegram"
 title = "Segurtasuna eta Autentifikazioa"
 
+[settings.team]
+title = "Taldea"
+
 [settings.tooltips]
 enableLoginFirst = "Lehenik login modua gaitu"
 requiresEnterprise = "Enterprise lizentzia behar da"
@@ -6262,21 +6866,6 @@ people = "Pertsonak"
 teams = "Taldeak"
 title = "Lan-espazioa"
 
-[settings.team]
-title = "Taldea"
-
-[localMode]
-toolUnavailable = "Tresna honek kontu bat behar du. Hasi saioa Stirling Cloud-en edo konektatu norberak ostatatutako zerbitzari batera erabiltzeko."
-
-[localMode.banner]
-message = "Hasi saioa tresna guztiak desblokeatzeko."
-signIn = "Hasi saioa"
-title = "Tokian exekutatzen"
-
-[localMode.toolPicker]
-message = "Hasi saioa tresna guztiak desblokeatzeko."
-signIn = "Hasi saioa"
-
 [setup]
 description = "Hasi Stirling PDF nola erabili nahi duzun aukeratuz"
 welcome = "Ongi etorri Stirling PDF-era"
@@ -6284,7 +6873,6 @@ welcome = "Ongi etorri Stirling PDF-era"
 [setup.login]
 connectingTo = "Hona konektatzen:"
 hideInstructions = "Ezkutatu argibideak"
-skipSignIn = "Jarraitu saioa hasi gabe"
 instructions = "Saioa hastea gaitzeko zure Stirling PDF zerbitzarian:"
 instructionsEnvVar = "Ezarri ingurune-aldagaia:"
 instructionsOrYml = "Edo settings.yml fitxategian:"
@@ -6294,6 +6882,7 @@ orContinueWith = "Edo jarraitu emailarekin"
 serverRequirement = "Oharra: zerbitzariak saioa hastea gaituta eduki behar du."
 showInstructions = "Nola gaitu?"
 signInWith = "Hasi saioa honekin"
+skipSignIn = "Jarraitu saioa hasi gabe"
 sso = "Single Sign-On"
 submit = "Hasi saioa"
 subtitle = "Sartu zure kredentzialak jarraitzeko"
@@ -6529,6 +7118,46 @@ saved = "Gordeta"
 text = "Testua"
 title = "Sinadura mota"
 
+[signatureSettings.tooltip]
+header = "Signature Appearance Settings"
+
+[signatureSettings.tooltip.location]
+bullet1 = "Examples: \"New York, USA\", \"London Office\", \"Remote\""
+bullet2 = "Not the same as page position"
+bullet3 = "May be required for certain legal jurisdictions"
+description = "Optional geographic location where the signature was applied. Stored in certificate metadata."
+title = "Signature Location"
+
+[signatureSettings.tooltip.logo]
+bullet1 = "Displayed alongside signature and text"
+bullet2 = "Supports PNG, JPG formats"
+bullet3 = "Enhances professional appearance"
+description = "Add a company logo to visible signatures for branding and authenticity."
+title = "Company Logo"
+
+[signatureSettings.tooltip.reason]
+bullet1 = "Examples: \"Approval\", \"Contract Agreement\", \"Review Complete\""
+bullet2 = "Visible in PDF signature properties"
+bullet3 = "Useful for audit trails and compliance"
+description = "Optional text explaining why the document is being signed. Stored in certificate metadata."
+title = "Signature Reason"
+
+[signatureSettings.tooltip.visibility]
+bullet1 = "<b>Visible</b>: Signature appears on PDF with custom appearance"
+bullet2 = "<b>Invisible</b>: Certificate embedded without visual mark"
+bullet3 = "Invisible signatures still provide cryptographic validation"
+description = "Controls whether the signature is visible on the document or embedded invisibly."
+title = "Signature Visibility"
+
+[signRequest]
+declined = "Sign request declined"
+fetchFailed = "Failed to load sign request"
+signed = "Document signed successfully"
+
+[signSession]
+created = "Signing request sent"
+createFailed = "Failed to create signing request"
+
 [signup]
 accountCreatedSuccessfully = "Kontua ongi sortu da! Orain saioa hasi dezakezu."
 alreadyHaveAccount = "Kontua baduzu? Hasi saioa"
@@ -6608,15 +7237,15 @@ desc = "Banaketa automatikoa banatzaile-orriak erabiliz"
 name = "Orri-banatzailea"
 tooltip = "Erabili QR kode banatzaile orriak dokumentuen artean eskaneatzean"
 
-[split.methods.byPoster]
-name = "Inprimagarri zatitan"
-desc = "Zatitu orri handiak inprimagarri tamainetan"
-tooltip = "Tamaina handiko orriak zatitu paper estandarrean (A4, Letter, eta abar) inprimatzeko egokiak diren zatitan"
-
 [split.methods.byPages]
 desc = "Atera orrialde zehatzak (1,3,5-10)"
 name = "Orri-zenbakiak"
 tooltip = "Sartu orri-zenbakiak komaz bereizita edo tarteak marratxoekin"
+
+[split.methods.byPoster]
+desc = "Zatitu orri handiak inprimagarri tamainetan"
+name = "Inprimagarri zatitan"
+tooltip = "Tamaina handiko orriak zatitu paper estandarrean (A4, Letter, eta abar) inprimatzeko egokiak diren zatitan"
 
 [split.methods.bySections]
 desc = "Zatitu orriak sare-sekzioetan"
@@ -6644,27 +7273,27 @@ title = "Aukeratu zure zatiketa metodoa"
 text = "Aukeratu nola zatitu nahi duzun zure PDF dokumentua. Metodo bakoitza erabilera-kasu eta dokumentu mota desberdinetarako optimizatuta dago."
 title = "Zatiketa metodoaren hautaketa"
 
+[split.poster]
+rightToLeft = "Zatitu eskuinetik ezkerrera"
+
+[split.poster.pageSize]
+description = "Inprimatzeko irteerako orrien tamaina"
+label = "Helburu orri tamaina"
+
+[split.poster.xFactor]
+description = "Orri bakoitza zatitzeko zutabe kopurua"
+label = "Zatiketa horizontalak"
+
+[split.poster.yFactor]
+description = "Orri bakoitza zatitzeko errenkada kopurua"
+label = "Zatiketa bertikalak"
+
 [split.settings]
 selectMethodFirst = "Mesedez, hautatu banaketa-metodo bat lehenik"
 
 [split.steps]
 chooseMethod = "Aukeratu metodoa"
 settings = "Ezarpenak"
-
-[split.poster]
-rightToLeft = "Zatitu eskuinetik ezkerrera"
-
-[split.poster.pageSize]
-label = "Helburu orri tamaina"
-description = "Inprimatzeko irteerako orrien tamaina"
-
-[split.poster.xFactor]
-label = "Zatiketa horizontalak"
-description = "Orri bakoitza zatitzeko zutabe kopurua"
-
-[split.poster.yFactor]
-label = "Zatiketa bertikalak"
-description = "Orri bakoitza zatitzeko errenkada kopurua"
 
 [split.tooltip.byChapters]
 bullet1 = "Laster-marka maila: Zein mailatan zatitu (1=goi maila)"
@@ -6703,6 +7332,13 @@ bullet5 = "Gaitu Duplex modua banaketa-orriaren bi aldeak eskaneatzen badituzu"
 text = "Automatikoki zatitu eskaneatutako dokumentuak QR kodeak dituzten banaketa-orri fisikoak erabiliz. Aproposa batera eskaneatutako dokumentu anitzak prozesatzeko."
 title = "Zatitu orrialde-banatzaileren bidez"
 
+[split.tooltip.byPages]
+bullet1 = "Banaketa-puntu bakarrak: 3,7 (3. eta 7. orrien ondoren zatitzen du)"
+bullet2 = "Tarteko banaketa-puntuak: 3-8 (3. orriaren aurretik eta 8. orriaren ondoren zatitzen du)"
+bullet3 = "Nahasia: 2,5-10,15 (2. orriaren ondoren, 5.aren aurretik, 10.aren ondoren eta 15.aren ondoren zatitzen du)"
+text = "Zatitu zure PDFa orri-zenbaki zehatzetan. 'n' erabiliz zatitzen du n. orriaren ondoren. 'n-m' erabiliz zatitzen du n. orriaren aurretik eta m. orriaren ondoren."
+title = "Zatitu orri-zenbakietan"
+
 [split.tooltip.byPoster]
 bullet1 = "Helburu orri tamaina: Aukeratu irteerako paper tamaina (A4, Letter, eta abar)"
 bullet2 = "Zatiketa horizontal/bertikalak: banatzeko sarearen tamaina"
@@ -6710,13 +7346,6 @@ bullet3 = "Eskuinetik ezkerrera: alderantzikatu zutabeen ordena RTL diseinuetara
 bullet4 = "Inprimatu eta elkartu piezak zure posterra sortzeko"
 text = "Zatitu PDFko orri handiak paper estandar tamainetarako egokiak diren zati inprimagarrietan. Ezin hobea tamaina handiegiko orrietatik poster inprimatzeko."
 title = "Zatitu poster inprimaketarako"
-
-[split.tooltip.byPages]
-bullet1 = "Banaketa-puntu bakarrak: 3,7 (3. eta 7. orrien ondoren zatitzen du)"
-bullet2 = "Tarteko banaketa-puntuak: 3-8 (3. orriaren aurretik eta 8. orriaren ondoren zatitzen du)"
-bullet3 = "Nahasia: 2,5-10,15 (2. orriaren ondoren, 5.aren aurretik, 10.aren ondoren eta 15.aren ondoren zatitzen du)"
-text = "Zatitu zure PDFa orri-zenbaki zehatzetan. 'n' erabiliz zatitzen du n. orriaren ondoren. 'n-m' erabiliz zatitzen du n. orriaren aurretik eta m. orriaren ondoren."
-title = "Zatitu orri-zenbakietan"
 
 [split.tooltip.bySections]
 bullet1 = "Horizontala: sortu beharreko errenkada kopurua"
@@ -6816,6 +7445,106 @@ storageQuotaExceeded = "Biltegiratze-kuota gaindituta. Kendu fitxategi batzuk ge
 storageUsed = "Aldi baterako biltegiratze erabilia"
 temporaryNotice = "Fitxategiak aldi baterako gordetzen dira zure nabigatzailean eta automatikoki garbi daitezke"
 
+[storageShare]
+accessDenied = "You do not have access to this shared file. Ask the owner to share it with you."
+accessDeniedBody = "You do not have access to this file. Ask the owner to share it with you."
+accessDeniedTitle = "No access"
+accessed = "Accessed"
+accessFailed = "Unable to load activity."
+accessLimitedCommenter = "Comment access is coming soon. Ask the owner for editor access if you need to download."
+accessLimitedTitle = "Limited access"
+accessLimitedViewer = "This link is view-only. Ask the owner for editor access if you need to download."
+addUser = "Add"
+bulkDescription = "Create one link to share all selected files with signed-in users."
+bulkTitle = "Share selected files"
+commenterHint = "Commenting is coming soon."
+copied = "Link copied to clipboard"
+copy = "Copy"
+copyFailed = "Copy failed"
+copyLink = "Copy share link"
+createdAt = "Created"
+description = "Create a share link for this file. Signed-in users with the link can access it."
+download = "Download"
+downloaded = "Downloaded"
+downloadFailed = "Unable to download this file."
+downloadsCount = "Downloads: {{count}}"
+emailWarningBody = "This looks like an email address. If this person is not already a Stirling PDF user, they will not be able to access the file."
+emailWarningConfirm = "Share anyway"
+emailWarningTitle = "Email address"
+errorTitle = "Share failed"
+expiredBody = "This share link is invalid or has expired."
+expiredTitle = "Link expired"
+failure = "Unable to generate a share link. Please try again."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+generate = "Generate Link"
+generated = "Share link generated"
+goToLogin = "Go to login"
+hideActivity = "Hide activity"
+invalidUsername = "Enter a valid username or email address."
+lastAccessed = "Last accessed"
+linkAccessTitle = "Share link access"
+linkLabel = "Share link"
+linksDisabled = "Share links are disabled."
+linksDisabledBody = "Share links are disabled by your server settings."
+loadFailed = "Unable to open shared file."
+loading = "Loading share link..."
+loginPrompt = "Sign in to access this shared file."
+loginRequired = "Login required"
+manage = "Manage sharing"
+manageDescription = "Create and manage links to share this file."
+manageLoadFailed = "Unable to load share links."
+manageTitle = "Manage Sharing"
+noActivity = "No activity yet."
+noLinks = "No active share links yet."
+noSharedUsers = "No users have access yet."
+openInApp = "Open in Stirling PDF"
+ownerLabel = "Owner"
+ownerOnly = "Only the owner can manage sharing."
+ownerUnknown = "Unknown"
+removeLink = "Remove link"
+removeUser = "Remove"
+requiresLogin = "This shared file requires login."
+revoked = "Share link removed"
+revokeFailed = "Unable to remove the share link."
+roleCommenter = "Commenter"
+roleEditor = "Editor"
+roleLabel = "Role"
+roleViewer = "Viewer"
+selectSingleFile = "Select a single file to manage sharing."
+sharedUsersTitle = "Shared users"
+shareHeading = "Shared file"
+sharingDisabled = "Sharing is disabled."
+sharingDisabledBody = "Sharing has been disabled by your server settings."
+title = "Share File"
+titleDefault = "Shared file"
+tryAgain = "Please try again later."
+unknownUser = "Unknown user"
+userAdded = "User added to shared list."
+userAddFailed = "Unable to share with that user."
+usernameLabel = "Username or email"
+usernamePlaceholder = "Enter a username or email"
+userRemoved = "User removed from shared list."
+userRemoveFailed = "Unable to remove that user."
+viewActivity = "View activity"
+viewed = "Viewed"
+viewsCount = "Views: {{count}}"
+
+[storageUpload]
+bulkDescription = "This uploads the selected files to your server storage."
+bulkTitle = "Upload selected files"
+description = "This uploads the current file to server storage for your own access."
+errorTitle = "Upload failed"
+failure = "Upload failed. Please check your login and storage settings."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+hint = "Public links and access modes are controlled by your server settings."
+more = " +{{count}} more"
+success = "Uploaded to server"
+title = "Upload to Server"
+updateButton = "Update on Server"
+uploadButton = "Upload to Server"
+
 [subscription]
 cancelsOn = "{{date}} egunean ezeztatuko da"
 renewsOn = "{{date}} egunean berritzen da"
@@ -6859,8 +7588,116 @@ title = "API Dokumentazioa"
 [tableExtraxt]
 tags = "CSV,Taula erauzketa,erauzi,bihurtu"
 
+[team]
+cancelInviteError = "Ezin izan da gonbidapena ezeztatu"
+confirmCancelInvite = "Ziur zaude gonbidapen hau ezeztatu nahi duzula?"
+confirmLeave = "Ziur zaude talde hau utzi nahi duzula?"
+confirmLeaveLeader = "Talde-burua zaren heinean, alde eginez gero taldetik kenduko zara. Ziur zaude?"
+confirmRemove = "Ziur zaude kide hau kendu nahi duzula?"
+editName = "Editatu taldearen izena"
+inviteCancelled = "Gonbidapena ezeztatua"
+inviteError = "Ezin izan da gonbidapena bidali"
+inviteSent = "Gonbidapena ongi bidali da"
+leader = "Burua"
+leaveButton = "Utzi taldea"
+leaveError = "Ezin izan da taldea utzi"
+leaveSuccess = "Taldea ongi utzi da"
+loading = "Talde-informazioa kargatzen..."
+memberCount = "{{count}} kide"
+memberRemoved = "Kidea ongi kendu da"
+namePlaceholder = "Sartu taldearen izena"
+personal = "Pertsonala"
+removeError = "Ezin izan da kidea kendu"
+renameError = "Ezin izan da taldea berrizendatu"
+renameSuccess = "Taldea ongi berrizendatu da"
+
+[team.features]
+badge = "Taldearen ezaugarriak"
+subtitle = "Elkarlanean aritu zure taldearekin"
+title = "Taldeko lankidetza"
+viewPlans = "Ikusi planak"
+
+[team.features.billing]
+description = "Kudeatu fakturazioa eta harpidetzak"
+title = "Fakturazio kudeaketa"
+
+[team.features.credits]
+description = "Kreditu partekatuen multzoa kide guztientzat"
+title = "Kreditu partekatuak"
+
+[team.features.dashboard]
+description = "Ikusi taldearen jarduera eta erabilera"
+title = "Taldearen panela"
+
+[team.features.invite]
+description = "Gehitu kideak zure taldera"
+title = "Gonbidatu kideak"
+
+[team.invitationBanner]
+acceptButton = "Onartu"
+message = "bat egitera gonbidatu zaitu"
+rejectButton = "Ukatu"
+
+[team.invite]
+cancelLabel = "Utzi"
+invalidEmail = "Helbide elektroniko baliogabea"
+placeholder = "Sartu helbide elektronikoa"
+sendButton = "Bidali gonbidapena"
+title = "Gonbidatu taldeko kidea"
+
+[team.members]
+emailColumn = "Posta elektronikoa"
+empty = "Oraindik ez dago taldekiderik"
+nameColumn = "Izena"
+pending = "Zain"
+remove = "Kendu"
+roleColumn = "Rola"
+title = "Taldekideak"
+
+[team.upgrade]
+button = "Eguneratu Team-era"
+description = "Desblokeatu talde-lankidetzako ezaugarriak"
+title = "Eguneratu Team planera"
+
+[textAlign]
+center = "Erdira"
+left = "Ezkerrera"
+right = "Eskuinera"
+
 [theme]
 toggle = "Gaia txandakatu"
+
+[timestampPdf]
+completed = "PDFa denbora-zigilatuta ongi"
+desc = "Gehitu RFC 3161 dokumentuaren denbora-zigilua zure PDFari Denbora-zigiluen Agintaritza (TSA) fidagarri bat erabiliz."
+filenamePrefix = "denbora-zigilatua"
+results = "Denbora-zigiluaren emaitzak"
+submit = "Aplikatu denbora-zigilua"
+title = "Denbora-zigilatu PDFa"
+
+[timestampPdf.error]
+failed = "Errore bat gertatu da PDFa denbora-zigilatzean."
+generic = "Denbora-zigilatzeak huts egin du"
+
+[timestampPdf.files]
+placeholder = "Hasteko, hautatu PDF fitxategi bat ikuspegi nagusian"
+
+[timestampPdf.options]
+note = "Zure dokumentuaren SHA-256 hash-a bakarrik bidaltzen da TSA zerbitzarira; PDF fitxategia bera ez da inoiz TSA zerbitzarira bidaltzen."
+title = "Denbora-zigiluen zerbitzaria (TSA)"
+
+[timestampPdf.options.tsaUrl]
+desc = "Aukeratu Denbora-zigiluen Agintaritza fidagarria"
+label = "Hautatu TSA zerbitzari bat"
+
+[timestampPdf.steps]
+settings = "Ezarpenak"
+
+[tool]
+endpointUnavailable = "Tresna hau ez dago erabilgarri zure zerbitzarian."
+endpointUnavailableClickable = "Modu honetan ez dago eskuragarri. Egin klik saioa hasteko."
+invalidParams = "Bete beharrezko ezarpenak."
+noFiles = "Gehitu fitxategi bat hasteko."
 
 [toolPanel]
 alpha = "Alpha"
@@ -6920,12 +7757,6 @@ pageFormatting = "Orri-formatua"
 removal = "Kentzea"
 signing = "Sinatzea"
 verification = "Egiaztapena"
-
-[tool]
-endpointUnavailable = "Tresna hau ez dago erabilgarri zure zerbitzarian."
-endpointUnavailableClickable = "Modu honetan ez dago eskuragarri. Egin klik saioa hasteko."
-invalidParams = "Bete beharrezko ezarpenak."
-noFiles = "Gehitu fitxategi bat hasteko."
 
 [tools]
 noSearchResults = "Ez da tresnarik aurkitu"
@@ -7145,6 +7976,66 @@ fileManager = "Fitxategi-kudeatzailea"
 pageEditor = "Orri-editorea"
 viewer = "Ikuslea"
 
+[viewer]
+cannotPreviewFile = "Ezin da fitxategia aurreikusi"
+disableColorFilter = "Disable Colour Filter"
+dualPageView = "Orri biko ikuspegia"
+enableDarkFilter = "Enable Dark Filter"
+enableSepiaFilter = "Enable Sepia Filter"
+firstPage = "Lehen orria"
+lastPage = "Azken orria"
+nextPage = "Hurrengo orria"
+onlyPdfSupported = "Ikustaileak PDF fitxategiak bakarrik onartzen ditu. Fitxategi honek beste formatu batekoa dirudi."
+previousPage = "Aurreko orria"
+resetZoom = "Reset zoom"
+singlePageView = "Orri bakarreko ikuspegia"
+unknownFile = "Fitxategi ezezaguna"
+zoomIn = "Zoom handitu"
+zoomOut = "Zoom txikitu"
+
+[viewer.attachments]
+empty = "Ez dago eranskinik dokumentu honetan"
+loading = "Eranskinak kargatzen..."
+noDocument = "Ireki PDF bat bere eranskinak ikusteko."
+noMatch = "Ez dago zure bilaketarekin bat datorren eranskinik"
+noSupport = "Eranskinetarako euskarria ez dago erabilgarri ikusgailu honetan."
+searchPlaceholder = "Bilatu eranskinak"
+title = "Eranskinak"
+
+[viewer.comments]
+addComment = "Gehitu iruzkina"
+addCommentPlaceholder = "Gehitu iruzkina..."
+addLink = "Gehitu esteka"
+addReplyPlaceholder = "Gehitu erantzuna..."
+deleteAnnotationAndComment = "Ezabatu anotazioa eta iruzkina"
+deleteDescription = "Anotazio honek iruzkin bat du erantsita. Alboko barratik iruzkina bakarrik ken dezakezu anotazioa mantenduz, edo dena ezabatu."
+deleteTitle = "Kendu anotazioa iruzkinenetik?"
+goToLink = "Joan estekara"
+hint = "Jarri iruzkinak Iruzkina, Testua txertatu edo Testua ordezkatu tresnekin. Hemen agertuko dira, orrialdeka."
+locateAnnotation = "Kokatu dokumentuan"
+moreActions = "Ekintza gehiago"
+nComments = "{{count}} iruzkin"
+oneComment = "Iruzkin 1"
+pageLabel = "Orrialdea {{page}}"
+placeholder = "Idatzi zure iruzkina..."
+removeCommentOnly = "Kendu iruzkina bakarrik"
+saveReply = "Gorde erantzuna"
+send = "Bidali"
+title = "Iruzkinak"
+typeComment = "Iruzkina"
+typeInsertText = "Testua txertatu"
+typeReplaceText = "Testua ordezkatu"
+viewComment = "Ikusi iruzkina"
+
+[viewer.formBar]
+apply = "Aplikatu aldaketak"
+dismiss = "Baztertu"
+download = "Deskargatu PDF"
+hasFieldsDesc = "PDF honek betetzeko eremuak ditu"
+title = "Inprimaki-eremuak"
+unsavedBadge = "Gorde gabe"
+unsavedDesc = "Gorde gabeko aldaketak dituzu"
+
 [viewPdf]
 header = "Ikusi PDF"
 tags = "view,read,annotate,text,image"
@@ -7323,6 +8214,30 @@ title = "Ur‑markaren testua"
 [watermark.watermarkType]
 image = "Irudia"
 text = "Testua"
+
+[wetSignature.tooltip]
+header = "Signature Creation Methods"
+
+[wetSignature.tooltip.draw]
+bullet1 = "Customize pen color and thickness"
+bullet2 = "Clear and redraw until satisfied"
+bullet3 = "Works on touch devices (tablets, phones)"
+description = "Create a handwritten signature using your mouse or touchscreen. Best for personal, authentic signatures."
+title = "Draw Signature"
+
+[wetSignature.tooltip.type]
+bullet1 = "Choose from multiple fonts"
+bullet2 = "Customize text size and color"
+bullet3 = "Perfect for standardized signatures"
+description = "Generate a signature from typed text. Fast and consistent, suitable for business documents."
+title = "Type Signature"
+
+[wetSignature.tooltip.upload]
+bullet1 = "Supports PNG, JPG, and other image formats"
+bullet2 = "Transparent backgrounds recommended for best results"
+bullet3 = "Image will be resized to fit signature area"
+description = "Upload a pre-created signature image. Ideal if you have a scanned signature or company logo."
+title = "Upload Signature Image"
 
 [workspace]
 title = "Lan-espazioa"
@@ -7584,278 +8499,3 @@ cancel = "Utzi"
 confirm = "Erauzi"
 message = "ZIP honek {{count}} fitxategi ditu. Erauzi hala ere?"
 title = "ZIP fitxategi handia"
-
-[cloudBadge]
-tooltip = "Eragiketa honek zure hodeiko kredituak erabiliko ditu"
-
-[team]
-cancelInviteError = "Ezin izan da gonbidapena ezeztatu"
-confirmCancelInvite = "Ziur zaude gonbidapen hau ezeztatu nahi duzula?"
-confirmLeave = "Ziur zaude talde hau utzi nahi duzula?"
-confirmLeaveLeader = "Talde-burua zaren heinean, alde eginez gero taldetik kenduko zara. Ziur zaude?"
-confirmRemove = "Ziur zaude kide hau kendu nahi duzula?"
-editName = "Editatu taldearen izena"
-inviteCancelled = "Gonbidapena ezeztatua"
-inviteError = "Ezin izan da gonbidapena bidali"
-inviteSent = "Gonbidapena ongi bidali da"
-leader = "Burua"
-leaveButton = "Utzi taldea"
-leaveError = "Ezin izan da taldea utzi"
-leaveSuccess = "Taldea ongi utzi da"
-loading = "Talde-informazioa kargatzen..."
-memberCount = "{{count}} kide"
-memberRemoved = "Kidea ongi kendu da"
-namePlaceholder = "Sartu taldearen izena"
-personal = "Pertsonala"
-removeError = "Ezin izan da kidea kendu"
-renameError = "Ezin izan da taldea berrizendatu"
-renameSuccess = "Taldea ongi berrizendatu da"
-
-[team.invitationBanner]
-message = "bat egitera gonbidatu zaitu"
-acceptButton = "Onartu"
-rejectButton = "Ukatu"
-
-[team.features]
-badge = "Taldearen ezaugarriak"
-subtitle = "Elkarlanean aritu zure taldearekin"
-title = "Taldeko lankidetza"
-viewPlans = "Ikusi planak"
-
-[team.features.billing]
-description = "Kudeatu fakturazioa eta harpidetzak"
-title = "Fakturazio kudeaketa"
-
-[team.features.credits]
-description = "Kreditu partekatuen multzoa kide guztientzat"
-title = "Kreditu partekatuak"
-
-[team.features.dashboard]
-description = "Ikusi taldearen jarduera eta erabilera"
-title = "Taldearen panela"
-
-[team.features.invite]
-description = "Gehitu kideak zure taldera"
-title = "Gonbidatu kideak"
-
-[team.invite]
-cancelLabel = "Utzi"
-invalidEmail = "Helbide elektroniko baliogabea"
-placeholder = "Sartu helbide elektronikoa"
-sendButton = "Bidali gonbidapena"
-title = "Gonbidatu taldeko kidea"
-
-[team.members]
-emailColumn = "Posta elektronikoa"
-empty = "Oraindik ez dago taldekiderik"
-nameColumn = "Izena"
-pending = "Zain"
-remove = "Kendu"
-roleColumn = "Rola"
-title = "Taldekideak"
-
-[team.upgrade]
-button = "Eguneratu Team-era"
-description = "Desblokeatu talde-lankidetzako ezaugarriak"
-title = "Eguneratu Team planera"
-
-[provider.oauth2.google]
-scope = "Saioa hasteko autentifikazioa"
-
-[provider.oauth2.google.clientId]
-label = "Bezeroaren IDa"
-description = "Google Cloud Console-ko OAuth2 bezeroaren IDa"
-
-[provider.oauth2.google.clientSecret]
-label = "Bezeroaren sekretua"
-description = "Google Cloud Console-ko OAuth2 bezeroaren sekretua"
-
-[provider.oauth2.google.scopes]
-label = "Esparruak"
-description = "Komez bereizitako OAuth2 esparruak"
-
-[provider.oauth2.google.useAsUsername]
-label = "Erabili erabiltzaile-izen gisa"
-description = "Erabiltzaile-izen gisa erabiliko den eremua (email, name, given_name, family_name)"
-
-[provider.oauth2.github]
-scope = "Saioa hasteko autentifikazioa"
-
-[provider.oauth2.github.clientId]
-label = "Bezeroaren IDa"
-description = "GitHub Developer Settings-etik ateratako OAuth2 bezeroaren IDa"
-
-[provider.oauth2.github.clientSecret]
-label = "Bezeroaren sekretua"
-description = "GitHub Developer Settings-etik ateratako OAuth2 bezeroaren sekretua"
-
-[provider.oauth2.github.scopes]
-label = "Esparruak"
-description = "Komez bereizitako OAuth2 esparruak"
-
-[provider.oauth2.github.useAsUsername]
-label = "Erabili erabiltzaile-izen gisa"
-description = "Erabiltzaile-izen gisa erabiliko den eremua (email, login, name)"
-
-[provider.oauth2.keycloak]
-scope = "SSO"
-
-[provider.oauth2.keycloak.issuer]
-label = "Jaulkitzailearen URLa"
-description = "Keycloak erreinuaren OpenID Connect Discovery endpoint-aren URLa"
-
-[provider.oauth2.keycloak.clientId]
-label = "Bezeroaren IDa"
-description = "Keycloak-eko OAuth2 bezeroaren IDa"
-
-[provider.oauth2.keycloak.clientSecret]
-label = "Bezeroaren sekretua"
-description = "Keycloak-eko OAuth2 bezeroaren sekretua"
-
-[provider.oauth2.keycloak.scopes]
-label = "Esparruak"
-description = "Komez bereizitako OAuth2 esparruak"
-
-[provider.oauth2.keycloak.useAsUsername]
-label = "Erabili erabiltzaile-izen gisa"
-description = "Erabiltzaile-izen gisa erabiliko den eremua (email, name, given_name, family_name, preferred_username)"
-
-[provider.oauth2.generic]
-name = "OAuth2 generikoa"
-scope = "SSO"
-
-[provider.oauth2.generic.enabled]
-label = "Gaitu OAuth2 generikoa"
-description = "Gaitu autentifikazioa pertsonalizatutako OAuth2 hornitzaile batekin"
-
-[provider.oauth2.generic.provider]
-label = "Hornitzailearen izena"
-description = "Zure OAuth2 hornitzailearen izena (adib., Azure AD, Okta)"
-
-[provider.oauth2.generic.issuer]
-label = "Jaulkitzailearen URLa"
-description = "OpenID Connect Discovery (/.well-known/openid-configuration) onartzen duen hornitzailea"
-
-[provider.oauth2.generic.clientId]
-label = "Bezeroaren IDa"
-description = "Zure hornitzailearen OAuth2 bezeroaren IDa"
-
-[provider.oauth2.generic.clientSecret]
-label = "Bezeroaren sekretua"
-description = "Zure hornitzailearen OAuth2 bezeroaren sekretua"
-
-[provider.oauth2.generic.scopes]
-label = "Esparruak"
-description = "Komez bereizitako OAuth2 esparruak"
-
-[provider.oauth2.generic.useAsUsername]
-label = "Erabili erabiltzaile-izen gisa"
-description = "Erabiltzaile-izen gisa erabiliko den eremua"
-
-[provider.oauth2.generic.autoCreateUser]
-label = "Erabiltzaileak automatikoki sortu"
-description = "Automatikoki sortu erabiltzaile-kontuak lehen OAuth2 saio-hasieran"
-
-[provider.oauth2.generic.blockRegistration]
-label = "Erregistroa blokeatu"
-description = "Eragotzi erabiltzaile berrien erregistroa OAuth2 bidez"
-
-[provider.smtp]
-name = "SMTP posta"
-scope = "Posta jakinarazpenak"
-
-[provider.smtp.enabled]
-label = "Gaitu posta"
-description = "Gaitu posta jakinarazpenak eta SMTP funtzionaltasuna"
-
-[provider.smtp.host]
-label = "SMTP ostalaria"
-description = "Zure SMTP zerbitzariaren ostalari-izena edo IP helbidea"
-
-[provider.smtp.port]
-label = "SMTP ataka"
-description = "SMTP konexiorako ataka zenbakia (normalean 25, 465 edo 587)"
-
-[provider.smtp.username]
-label = "SMTP erabiltzaile-izena"
-description = "Erabiltzaile-izena SMTP autentifikaziorako"
-
-[provider.smtp.password]
-label = "SMTP pasahitza"
-description = "Pasahitza SMTP autentifikaziorako"
-
-[provider.smtp.from]
-label = "Bidaltzailearen helbidea"
-description = "Bidaltzaile gisa erabiliko den helbide elektronikoa"
-
-[provider.saml2]
-name = "SAML2"
-scope = "SSO (SAML)"
-
-[provider.saml2.enabled]
-label = "Gaitu SAML2"
-description = "Gaitu SAML2 autentifikazioa (Enterprise soilik)"
-
-[provider.saml2.provider]
-label = "Hornitzailearen izena"
-description = "Zure SAML2 hornitzailearen izena"
-
-[provider.saml2.registrationId]
-label = "Erregistro IDa"
-description = "Zure Service Provider (SP) aplikazioaren izena"
-
-[provider.saml2.idpMetadataUri]
-label = "IDP Metadata URIa"
-description = "Zure hornitzailearen metadatarako URIa"
-
-[provider.saml2.idpSingleLoginUrl]
-label = "IDP Single Login URLa"
-description = "SSO abiarazteko URLa"
-
-[provider.saml2.idpSingleLogoutUrl]
-label = "IDP Single Logout URLa"
-description = "SLO abiarazteko URLa"
-
-[provider.saml2.idpIssuer]
-label = "IDP jaulkitzailea"
-description = "Zure hornitzailearen IDa"
-
-[provider.saml2.idpCert]
-label = "IDP ziurtagiria"
-description = "Ziurtagiriaren bidea (adib., classpath:okta.cert)"
-
-[provider.saml2.privateKey]
-label = "Gako pribatua"
-description = "Zure gako pribatuaren bidea"
-
-[provider.saml2.spCert]
-label = "SP ziurtagiria"
-description = "Zure sinadura-ziurtagiriaren bidea"
-
-[provider.saml2.autoCreateUser]
-label = "Erabiltzaileak automatikoki sortu"
-description = "Automatikoki sortu erabiltzaile-kontuak lehen SAML2 saio-hasieran"
-
-[provider.saml2.blockRegistration]
-label = "Erregistroa blokeatu"
-description = "Eragotzi erabiltzaile berrien erregistroa SAML2 bidez"
-
-[provider.googledrive]
-name = "Google Drive"
-scope = "Fitxategi inportazioa"
-
-[provider.googledrive.enabled]
-label = "Gaitu Google Drive fitxategi hautatzailea"
-description = "Baimendu erabiltzaileei fitxategiak zuzenean Google Drivetik inportatzea"
-
-[provider.googledrive.clientId]
-label = "Bezeroaren IDa"
-description = "Google Cloud Console-ko Google OAuth 2.0 Bezero IDa"
-
-[provider.googledrive.apiKey]
-label = "API gakoa"
-description = "Google Picker API-rako Google API gakoa Google Cloud Console-tik"
-
-[provider.googledrive.appId]
-label = "Aplikazioaren IDa"
-description = "Google Cloud-eko Google Drive Aplikazioaren IDa"

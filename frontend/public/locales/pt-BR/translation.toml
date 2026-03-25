@@ -1,3 +1,4 @@
+accessInvite = "Invite"
 addToDoc = "Adicionar ao Documento"
 alphabet = "Alfabeto"
 apply = "Aplicar"
@@ -13,16 +14,17 @@ chooseFile = "Escolher arquivo"
 close = "Fechar"
 color = "Cor"
 comingSoon = "Em breve"
+confirm = "Confirm"
 confirmClose = "Confirmar fechamento"
 confirmCloseCancel = "Cancelar"
 confirmCloseConfirm = "Fechar arquivo"
-confirmCloseMessage = "Tem certeza de que deseja fechar este arquivo?"
 confirmCloseDiscard = "Descartar alterações e fechar"
+confirmCloseMessage = "Tem certeza de que deseja fechar este arquivo?"
 confirmCloseSave = "Salvar e fechar"
+confirmCloseSaveFailed = "Salvo com erros. Não foi possível salvar {{count}} arquivo{{plural}}."
+confirmCloseSaveFailedTitle = "Falha ao salvar"
 confirmCloseUnsaved = "Este arquivo tem alterações não salvas."
 confirmCloseUnsavedList = "Você tem {{count}} arquivo{{plural}} com alterações não salvas.\n\n{{fileList}}"
-confirmCloseSaveFailedTitle = "Falha ao salvar"
-confirmCloseSaveFailed = "Salvo com erros. Não foi possível salvar {{count}} arquivo{{plural}}."
 confirmPasswordErrorMessage = "Nova Senha e Confirmar Nova Senha devem ser iguais."
 custom = "Personalizado..."
 customPosition = "Posição personalizada"
@@ -42,11 +44,12 @@ downloadComplete = "Download Completo"
 downloadPdf = "Baixar PDF"
 downloadUnavailable = "Download indisponível para este item"
 edit = "Editar"
+editSecret = "Editar este valor"
 editYourNewFiles = "Edite seu(s) novo(s) arquivo(s)"
 exportAndContinue = "Exportar e continuar"
 false = "Falso"
-fileSavedToDisk = "Arquivo salvo no disco"
 fileNotSavedToDisk = "Não salvo no disco"
+fileSavedToDisk = "Arquivo salvo no disco"
 fileSelected = "Selecionado: {{filename}}"
 filesSelected = "Arquivos Selecionados"
 font = "Fonte"
@@ -60,12 +63,15 @@ help = "Ajuda"
 imgPrompt = "Selecione a(s) Imagem(ns)"
 incorrectPasswordMessage = "A senha atual está incorreta."
 info = "Informações"
+insufficientCredits = "Créditos insuficientes. Necessário: {{requiredCredits}}, Disponível: {{currentBalance}}, Falta: {{shortfall}}"
 invalidPasswordMessage = "A senha não deve estar vazia e não deve conter espaços no início ou no final."
 invalidUndoData = "Não é possível desfazer: dados de operação inválidos"
 invalidUsernameMessage = "Usuário inválido, nome de usuário só pode conter letras, números e os seguintes caracteres especiais @._+- ou deve ser um e-mail válido."
 joinDiscord = "Junte-se ao nosso servidor Discord"
 keepWorking = "Continuar trabalhando"
 loading = "Carregando..."
+loadingCredits = "Verificando créditos..."
+loadingProStatus = "Verificando status da assinatura..."
 logOut = "Sair"
 marginTooltip = "Distância entre o número da página e a borda da página."
 moreOptions = "Mais opções"
@@ -79,6 +85,7 @@ noFilesToUndo = "Não é possível desfazer: nenhum arquivo foi processado na ú
 noOperationToUndo = "Nenhuma operação para desfazer"
 notAuthenticatedMessage = "Usuário não autenticado."
 nothingToUndo = "Nada para desfazer"
+noticeTopUpOrPlan = "Créditos insuficientes; recarregue ou atualize para um plano"
 noValidFiles = "Nenhum arquivo válido para processar"
 oops = "Ops!"
 openInViewer = "Abrir no visualizador"
@@ -95,9 +102,9 @@ pendingRedactionsTitle = "Redações não aplicadas"
 pin = "Fixar arquivo (manter ativo após execução da ferramenta)"
 poweredBy = "Distribuído por"
 pro = "Profissional"
-processTimeWarning = "Aviso: Este processo pode levar até um minuto, dependendo do tamanho do arquivo"
 processingComplete = "Seu arquivo está pronto."
 processingCompleteMultiple = "{{count}} arquivos estão prontos."
+processTimeWarning = "Aviso: Este processo pode levar até um minuto, dependendo do tamanho do arquivo"
 property = "Propriedade"
 quickPosition = "Posição rápida"
 red = "Vermelho"
@@ -107,7 +114,6 @@ save = "Salvar"
 saveToBrowser = "Salvar no Navegador"
 saveUnavailable = "Salvar indisponível para este item"
 seeDockerHub = "Visite nosso Docker Hub"
-editSecret = "Editar este valor"
 selectFillter = "-- Selecione --"
 size = "Tamanho"
 sponsor = "Patrocinador"
@@ -142,10 +148,6 @@ welcome = "Bem-vindo"
 white = "Branco"
 WorkInProgess = "Trabalho em progresso, talvez não funcione ou apresente erros, Por favor, reporte qualquer problema!"
 yes = "Sim"
-insufficientCredits = "Créditos insuficientes. Necessário: {{requiredCredits}}, Disponível: {{currentBalance}}, Falta: {{shortfall}}"
-loadingCredits = "Verificando créditos..."
-loadingProStatus = "Verificando status da assinatura..."
-noticeTopUpOrPlan = "Créditos insuficientes; recarregue ou atualize para um plano"
 
 [account]
 accountSettings = "Configurações da Conta"
@@ -849,6 +851,14 @@ title = "Endpoints da API"
 userDefaults = "Padrões de preferências do usuário"
 userDefaultsDescription = "Defina valores padrão para as preferências do usuário. Os usuários podem substituí-los nas configurações pessoais."
 
+[admin.settings.endpoints.defaultHideUnavailableConversions]
+description = "Remover opções de conversão desativadas em vez de exibi-las acinzentadas"
+label = "Ocultar conversões indisponíveis por padrão"
+
+[admin.settings.endpoints.defaultHideUnavailableTools]
+description = "Remover ferramentas desativadas em vez de exibi-las acinzentadas"
+label = "Ocultar ferramentas indisponíveis por padrão"
+
 [admin.settings.endpoints.groupsToRemove]
 description = "Selecionar grupos de endpoints para desabilitar"
 label = "Grupos de endpoints desabilitados"
@@ -856,14 +866,6 @@ label = "Grupos de endpoints desabilitados"
 [admin.settings.endpoints.toRemove]
 description = "Selecionar endpoints individuais para desabilitar"
 label = "Endpoints desabilitados"
-
-[admin.settings.endpoints.defaultHideUnavailableTools]
-description = "Remover ferramentas desativadas em vez de exibi-las acinzentadas"
-label = "Ocultar ferramentas indisponíveis por padrão"
-
-[admin.settings.endpoints.defaultHideUnavailableConversions]
-description = "Remover opções de conversão desativadas em vez de exibi-las acinzentadas"
-label = "Ocultar conversões indisponíveis por padrão"
 
 [admin.settings.enterpriseRequired]
 message = "É necessária uma licença Enterprise para acessar {{featureName}}. Você está vendo dados de demonstração para referência."
@@ -972,6 +974,10 @@ label = "Localidade padrão"
 description = "Tamanho máximo de upload de arquivo (ex.: 100MB, 1GB)"
 label = "Limite de upload de arquivo"
 
+[admin.settings.general.frontendUrl]
+description = "URL base do frontend (ex.: https://pdf.example.com). Usada para links de convite por e-mail e uploads por QR code no celular. Deixe vazio para usar a URL do backend."
+label = "URL do frontend"
+
 [admin.settings.general.hideDisabledTools]
 description = "Ocultar ferramentas desativadas da interface"
 label = "Ocultar ferramentas desativadas"
@@ -983,10 +989,6 @@ label = "Ocultar Google Drive"
 [admin.settings.general.hideDisabledTools.mobileScanner]
 description = "Ocultar botão de scanner QR no celular quando não estiver ativado"
 label = "Ocultar scanner móvel"
-
-[admin.settings.general.frontendUrl]
-description = "URL base do frontend (ex.: https://pdf.example.com). Usada para links de convite por e-mail e uploads por QR code no celular. Deixe vazio para usar a URL do backend."
-label = "URL do frontend"
 
 [admin.settings.general.homeDescription]
 description = "O texto de descrição mostrado na página inicial"
@@ -1167,9 +1169,25 @@ description = "Configurar autenticação, comportamento de login e políticas de
 title = "Segurança"
 
 [admin.settings.security.audit]
+hideDetails = "Ocultar detalhes do nível de auditoria"
 label = "Registro de auditoria"
 showDetails = "Mostrar detalhes do nível de auditoria"
-hideDetails = "Ocultar detalhes do nível de auditoria"
+
+[admin.settings.security.audit.advancedOptions]
+description = "As opções a seguir aumentam o tempo de processamento e o uso de memória. Ative somente se realmente necessário."
+title = "Opções avançadas"
+
+[admin.settings.security.audit.captureFileHash]
+description = "Extrair hash SHA-256 de arquivos PDF enviados para verificação de integridade. Independente do nível de auditoria."
+label = "Capturar hash do arquivo (SHA-256)"
+
+[admin.settings.security.audit.captureOperationResults]
+description = "Capturar valores de retorno dos métodos. Não recomendado: aumenta significativamente o volume de logs e o uso de disco."
+label = "Capturar resultados das operações"
+
+[admin.settings.security.audit.capturePdfAuthor]
+description = "Extrair o campo autor de documentos PDF durante o processamento. Requer análise do PDF, aumenta a latência. Independente do nível de auditoria."
+label = "Capturar metadados de autor do PDF"
 
 [admin.settings.security.audit.enabled]
 description = "Rastrear ações do usuário e eventos do sistema para conformidade e monitoramento de segurança"
@@ -1180,30 +1198,14 @@ description = "0=OFF, 1=BASIC, 2=STANDARD, 3=VERBOSE"
 label = "Nível de auditoria"
 
 [admin.settings.security.audit.levelDetails]
-off = "Sem logs de auditoria (exceto eventos críticos de segurança)"
 basic = "Operações de arquivo PDF (compress, split, merge etc.) e alterações de configurações. Captura: status da operação (sucesso/falha), parâmetros do método, tempos. Volume mínimo de logs."
+off = "Sem logs de auditoria (exceto eventos críticos de segurança)"
 standard = "Eventos BASIC, além de: login/logout de usuário, alterações de conta, requisições GET gerais. Exclui chamadas de polling contínuo (/auth/me, /app-config, /health etc.) para reduzir ruído nos logs. Ideal para a maioria das implantações."
 verbose = "Eventos STANDARD, além de: chamadas de polling contínuo, todas as requisições GET, tempos detalhados. Aviso: alto volume de logs e impacto no desempenho."
 
 [admin.settings.security.audit.retentionDays]
 description = "Número de dias para reter os logs de auditoria"
 label = "Retenção de auditoria (dias)"
-
-[admin.settings.security.audit.advancedOptions]
-title = "Opções avançadas"
-description = "As opções a seguir aumentam o tempo de processamento e o uso de memória. Ative somente se realmente necessário."
-
-[admin.settings.security.audit.captureFileHash]
-description = "Extrair hash SHA-256 de arquivos PDF enviados para verificação de integridade. Independente do nível de auditoria."
-label = "Capturar hash do arquivo (SHA-256)"
-
-[admin.settings.security.audit.capturePdfAuthor]
-description = "Extrair o campo autor de documentos PDF durante o processamento. Requer análise do PDF, aumenta a latência. Independente do nível de auditoria."
-label = "Capturar metadados de autor do PDF"
-
-[admin.settings.security.audit.captureOperationResults]
-description = "Capturar valores de retorno dos métodos. Não recomendado: aumenta significativamente o volume de logs e o uso de disco."
-label = "Capturar resultados das operações"
 
 [admin.settings.security.csrfDisabled]
 description = "Desativar a proteção contra Cross-Site Request Forgery (não recomendado)"
@@ -1272,6 +1274,14 @@ label = "Nome de usuário inicial"
 [admin.settings.security.jwt]
 label = "Configuração de JWT"
 
+[admin.settings.security.jwt.allowedClockSkewSeconds]
+description = "Tolerância para desvio de tempo cliente/servidor durante a validação do token (padrão: 60 segundos)"
+label = "Tolerância de defasagem de relógio (segundos)"
+
+[admin.settings.security.jwt.desktopTokenExpiryMinutes]
+description = "Tempo de vida do token de acesso em minutos para clientes de desktop. Aplicativos de desktop são detectados automaticamente via User-Agent e recebem sessões mais longas para melhor UX (padrão: 43200 = 30 dias)"
+label = "Expiração do token do desktop (minutos)"
+
 [admin.settings.security.jwt.enableKeyCleanup]
 description = "Remover automaticamente chaves JWT expiradas"
 label = "Habilitar limpeza de chaves"
@@ -1280,29 +1290,21 @@ label = "Habilitar limpeza de chaves"
 description = "Rotacionar automaticamente as chaves de assinatura JWT periodicamente"
 label = "Habilitar rotação de chaves"
 
-[admin.settings.security.jwt.tokenExpiryMinutes]
-description = "Tempo de vida do token de acesso em minutos para clientes web (padrão: 1440 = 24 horas)"
-label = "Expiração do token web (minutos)"
-
-[admin.settings.security.jwt.desktopTokenExpiryMinutes]
-description = "Tempo de vida do token de acesso em minutos para clientes de desktop. Aplicativos de desktop são detectados automaticamente via User-Agent e recebem sessões mais longas para melhor UX (padrão: 43200 = 30 dias)"
-label = "Expiração do token do desktop (minutos)"
-
-[admin.settings.security.jwt.allowedClockSkewSeconds]
-description = "Tolerância para desvio de tempo cliente/servidor durante a validação do token (padrão: 60 segundos)"
-label = "Tolerância de defasagem de relógio (segundos)"
+[admin.settings.security.jwt.persistence]
+description = "Armazenar chaves JWT de forma persistente para sobreviver a reinicializações do servidor"
+label = "Habilitar persistência de chaves"
 
 [admin.settings.security.jwt.refreshGraceMinutes]
 description = "Permitir a atualização do token dentro deste número de minutos após a expiração (padrão: 15 minutos, máximo de 3 tentativas)"
 label = "Período de carência de atualização (minutos)"
 
-[admin.settings.security.jwt.persistence]
-description = "Armazenar chaves JWT de forma persistente para sobreviver a reinicializações do servidor"
-label = "Habilitar persistência de chaves"
-
 [admin.settings.security.jwt.secureCookie]
 description = "Exigir HTTPS para cookies JWT (recomendado para produção)"
 label = "Cookie seguro"
+
+[admin.settings.security.jwt.tokenExpiryMinutes]
+description = "Tempo de vida do token de acesso em minutos para clientes web (padrão: 1440 = 24 horas)"
+label = "Expiração do token web (minutos)"
 
 [admin.settings.security.loginAttemptCount]
 description = "Número máximo de tentativas de login com falha antes do bloqueio da conta"
@@ -1330,6 +1332,34 @@ description = "Controls whether the application can be embedded in iframes"
 disabled = "Disabled (No X-Frame-Options header)"
 label = "X-Frame-Options"
 sameorigin = "Same Origin (Allow framing from same domain)"
+
+[admin.settings.storage]
+description = "Control server storage and sharing options."
+title = "File Storage & Sharing"
+
+[admin.settings.storage.enabled]
+description = "Allow users to store files on the server."
+label = "Enable Server File Storage"
+
+[admin.settings.storage.sharing.email]
+description = "Allow sharing with email addresses."
+label = "Enable Email Sharing"
+mailLink = "Configure Mail Settings"
+mailNote = "Requires mail configuration. "
+
+[admin.settings.storage.sharing.enabled]
+description = "Allow users to share stored files."
+label = "Enable Sharing"
+
+[admin.settings.storage.sharing.links]
+description = "Allow sharing via signed-in links."
+frontendUrlLink = "Configure in System Settings"
+frontendUrlNote = "Requires a Frontend URL. "
+label = "Enable Share Links"
+
+[admin.settings.storage.signing.enabled]
+description = "Allow users to create multi-participant document signing sessions. Requires server file storage to be enabled."
+label = "Enable Group Signing (Alpha)"
 
 [admin.settings.telegram]
 description = "Configure a conectividade do bot do Telegram, controles de acesso e comportamento de feedback."
@@ -1491,6 +1521,7 @@ settings = "Você pode alterar as configurações de coleta de dados no arquivo 
 title = "Você quer melhorar o Stirling PDF?"
 
 [annotation]
+annotationStyle = "Estilo de anotação"
 applyChanges = "Aplicar alterações"
 backgroundColor = "Cor de fundo"
 borderOff = "Borda: desativada"
@@ -1500,6 +1531,8 @@ chooseColor = "Escolher cor"
 circle = "Círculo"
 clearBackground = "Remover fundo"
 color = "Cor"
+comment = "Comentário"
+comments = "Comentários"
 contents = "Texto"
 delete = "Excluir"
 desc = "Use realce, caneta, texto e notas. As alterações permanecem ativas — sem necessidade de achatar."
@@ -1517,7 +1550,6 @@ editStampHint = "Para alterar a imagem, exclua este carimbo e adicione um novo."
 editSwitchToSelect = "Mude para Selecionar e Editar para editar esta anotação."
 editText = "Editar caixa de texto"
 editTextMarkup = "Editar marcação de texto"
-annotationStyle = "Estilo de anotação"
 ellipse = "Elipse"
 exit = "Sair do modo de anotação"
 fillColor = "Cor de preenchimento"
@@ -1527,14 +1559,11 @@ freehandHighlighter = "Marca-texto à mão livre"
 highlight = "Realçar"
 imagePreview = "Prévia"
 inkHighlighter = "Marca-texto à mão livre"
+insertText = "Inserir texto"
 line = "Linha"
 lineArrow = "Seta"
 noBackground = "Sem fundo"
 note = "Nota"
-comment = "Comentário"
-comments = "Comentários"
-insertText = "Inserir texto"
-replaceText = "Substituir texto"
 noteIcon = "Ícone da nota"
 notesStamps = "Notas e carimbos"
 opacity = "Opacidade"
@@ -1544,6 +1573,7 @@ polyline = "Polilinha"
 properties = "Propriedades"
 rectangle = "Retângulo"
 redo = "Refazer"
+replaceText = "Substituir texto"
 saveChanges = "Salvar alterações"
 saveFailed = "Não foi possível salvar a cópia"
 saveReady = "Download pronto"
@@ -1597,68 +1627,6 @@ goToSettings = "Ir para as configurações de auditoria"
 notAvailable = "Sistema de auditoria não disponível"
 notAvailableMessage = "O sistema de auditoria não está configurado ou não está disponível."
 
-[audit.error]
-title = "Erro ao carregar o sistema de auditoria"
-
-[audit.export]
-clearFilters = "Limpar"
-description = "Exporte eventos de auditoria nos formatos CSV ou JSON. Use filtros para limitar os dados exportados."
-endDate = "Data de término"
-error = "Falha ao exportar dados"
-exportButton = "Exportar dados"
-fieldAuthor = "Autor (do PDF)"
-fieldDate = "Data"
-fieldDocumentName = "Nome do documento"
-fieldFileHash = "Hash do arquivo (SHA-256)"
-fieldIpAddress = "Endereço IP"
-fieldOperationResults = "Resultados da operação"
-fieldOutcome = "Resultado (Sucesso/Falha)"
-fieldTool = "Ferramenta"
-fieldUsername = "Nome de usuário"
-filterByType = "Filtrar por tipo"
-filterByUser = "Filtrar por usuário"
-filters = "Filtros (opcional)"
-format = "Formato de exportação"
-selectFields = "Selecionar campos a incluir"
-startDate = "Data de início"
-title = "Exportar dados de auditoria"
-verboseRequired = "Requer nível de auditoria VERBOSE"
-
-[audit.systemStatus]
-autoRefresh = "Atualização automática"
-autoRefreshLabel = "Atualizar automaticamente a cada 30 s"
-captureBySettings = "Ativar nas configurações"
-capturedFields = "Campos capturados"
-date = "Data"
-days = "dias"
-disabled = "Desativado"
-documentName = "Nome do documento"
-enabled = "Habilitado"
-fileHash = "Hash do arquivo"
-level = "Nível de auditoria"
-pdfAuthor = "Autor do PDF"
-retention = "Período de retenção"
-status = "Registro de auditoria"
-title = "Status do sistema"
-tool = "Ferramenta"
-totalEvents = "Total de eventos"
-username = "Nome de usuário"
-verboseOnly = "Somente VERBOSE"
-
-[audit.stats]
-activeUsers = "Usuários ativos"
-attention = "Atenção necessária"
-avgLatency = "Latência média"
-error = "Erro ao carregar estatísticas"
-errorLoadingStats = "Falha ao carregar estatísticas"
-excellent = "Excelente"
-good = "Bom"
-noData = "N/A"
-successRate = "Taxa de sucesso"
-title = "Resumo"
-totalEvents = "Eventos totais"
-vsLastPeriod = "vs último período"
-
 [audit.charts]
 byTool = "Ferramentas mais usadas"
 byType = "Eventos por tipo"
@@ -1671,6 +1639,27 @@ noData = "Sem dados para este período"
 overTime = "Eventos ao longo do tempo"
 title = "Painel de auditoria"
 week = "Semana"
+
+[audit.clearData]
+cancel = "Cancelar"
+codeDoesNotMatch = "O código não corresponde"
+codePlaceholder = "Digite o código aqui"
+confirmationCode = "Código de confirmação"
+confirmationRequired = "Excluir todos os dados de auditoria"
+confirmMessage = "Isto removerá permanentemente todos os logs de auditoria. Insira o código de confirmação abaixo para prosseguir."
+confirmTitle = "Confirme que deseja excluir"
+deleteButton = "Excluir"
+enterCode = "Código de confirmação"
+enterCodeBelow = "Digite o código exatamente como mostrado acima (diferencia maiúsculas de minúsculas)"
+initiateDelete = "Excluir todos os dados"
+irreversible = "IRREVERSÍVEL"
+success = "Sucesso"
+successMessage = "Todos os dados de auditoria foram limpos com sucesso"
+warning1 = "Esta ação não pode ser desfeita"
+warning2 = "A exclusão dos dados de auditoria removerá permanentemente todos os logs históricos de auditoria, incluindo eventos de segurança, atividades de usuários e operações de arquivos do banco de dados."
+
+[audit.error]
+title = "Erro ao carregar o sistema de auditoria"
 
 [audit.events]
 actions = "Ações"
@@ -1698,40 +1687,81 @@ type = "Tipo"
 user = "Usuário"
 viewDetails = "Ver detalhes"
 
+[audit.export]
+clearFilters = "Limpar"
+description = "Exporte eventos de auditoria nos formatos CSV ou JSON. Use filtros para limitar os dados exportados."
+endDate = "Data de término"
+error = "Falha ao exportar dados"
+exportButton = "Exportar dados"
+fieldAuthor = "Autor (do PDF)"
+fieldDate = "Data"
+fieldDocumentName = "Nome do documento"
+fieldFileHash = "Hash do arquivo (SHA-256)"
+fieldIpAddress = "Endereço IP"
+fieldOperationResults = "Resultados da operação"
+fieldOutcome = "Resultado (Sucesso/Falha)"
+fieldTool = "Ferramenta"
+fieldUsername = "Nome de usuário"
+filterByType = "Filtrar por tipo"
+filterByUser = "Filtrar por usuário"
+filters = "Filtros (opcional)"
+format = "Formato de exportação"
+selectFields = "Selecionar campos a incluir"
+startDate = "Data de início"
+title = "Exportar dados de auditoria"
+verboseRequired = "Requer nível de auditoria VERBOSE"
+
 [audit.filters]
 allOutcomes = "Todos"
 failureOnly = "Apenas falhas"
-last7Days = "Últimos 7 dias"
 last30Days = "Últimos 30 dias"
+last7Days = "Últimos 7 dias"
 outcomeFilter = "Resultado"
 quickPresets = "Filtros rápidos"
 successOnly = "Apenas sucesso"
 thisMonth = "Este mês"
 today = "Hoje"
 
+[audit.stats]
+activeUsers = "Usuários ativos"
+attention = "Atenção necessária"
+avgLatency = "Latência média"
+error = "Erro ao carregar estatísticas"
+errorLoadingStats = "Falha ao carregar estatísticas"
+excellent = "Excelente"
+good = "Bom"
+noData = "N/A"
+successRate = "Taxa de sucesso"
+title = "Resumo"
+totalEvents = "Eventos totais"
+vsLastPeriod = "vs último período"
+
+[audit.systemStatus]
+autoRefresh = "Atualização automática"
+autoRefreshLabel = "Atualizar automaticamente a cada 30 s"
+captureBySettings = "Ativar nas configurações"
+capturedFields = "Campos capturados"
+date = "Data"
+days = "dias"
+disabled = "Desativado"
+documentName = "Nome do documento"
+enabled = "Habilitado"
+fileHash = "Hash do arquivo"
+level = "Nível de auditoria"
+pdfAuthor = "Autor do PDF"
+retention = "Período de retenção"
+status = "Registro de auditoria"
+title = "Status do sistema"
+tool = "Ferramenta"
+totalEvents = "Total de eventos"
+username = "Nome de usuário"
+verboseOnly = "Somente VERBOSE"
+
 [audit.tabs]
 clearData = "Limpar dados"
 dashboard = "Painel"
 events = "Eventos de auditoria"
 export = "Exportar"
-
-[audit.clearData]
-cancel = "Cancelar"
-codeDoesNotMatch = "O código não corresponde"
-codePlaceholder = "Digite o código aqui"
-confirmationCode = "Código de confirmação"
-confirmationRequired = "Excluir todos os dados de auditoria"
-confirmMessage = "Isto removerá permanentemente todos os logs de auditoria. Insira o código de confirmação abaixo para prosseguir."
-confirmTitle = "Confirme que deseja excluir"
-deleteButton = "Excluir"
-enterCode = "Código de confirmação"
-enterCodeBelow = "Digite o código exatamente como mostrado acima (diferencia maiúsculas de minúsculas)"
-initiateDelete = "Excluir todos os dados"
-irreversible = "IRREVERSÍVEL"
-success = "Sucesso"
-successMessage = "Todos os dados de auditoria foram limpos com sucesso"
-warning1 = "Esta ação não pode ser desfeita"
-warning2 = "A exclusão dos dados de auditoria removerá permanentemente todos os logs históricos de auditoria, incluindo eventos de segurança, atividades de usuários e operações de arquivos do banco de dados."
 
 [auth]
 accessDenied = "Acesso negado"
@@ -2058,29 +2088,69 @@ keywords = "Palavras-chave: ímpar, par"
 numbers = "Números/intervalos: 5, 10-20"
 progressions = "Progressões: 3n, 4n+1"
 
+[certificateChoice.tooltip]
+header = "Certificate Types"
+
+[certificateChoice.tooltip.organization]
+bullet1 = "Managed by system administrators"
+bullet2 = "Shared across authorized users"
+bullet3 = "Represents company identity, not individual"
+bullet4 = "Best for: Official documents, team signatures"
+description = "A shared certificate provided by your organization. Used for company-wide signing authority."
+title = "Organization Certificate"
+
+[certificateChoice.tooltip.personal]
+bullet1 = "Generated automatically on first use"
+bullet2 = "Tied to your user account"
+bullet3 = "Cannot be shared with other users"
+bullet4 = "Best for: Personal documents, individual accountability"
+description = "An auto-generated certificate unique to your user account. Suitable for individual signatures."
+title = "Personal Certificate"
+
+[certificateChoice.tooltip.upload]
+bullet1 = "Requires P12/PFX file and password"
+bullet2 = "Can be issued by external Certificate Authorities"
+bullet3 = "Higher trust level for legal documents"
+bullet4 = "Best for: Legally binding contracts, external validation"
+description = "Use your own PKCS#12 certificate file. Provides full control over certificate properties."
+title = "Upload Custom P12"
+
 [certSign]
+allSigned = "All participants have signed. Ready to finalize."
+awaitingSignatures = "Awaiting signatures"
 chooseCertificate = "Escolher arquivo de certificado"
 chooseJksFile = "Escolher arquivo JKS"
 chooseP12File = "Escolher arquivo PKCS12"
 choosePfxFile = "Escolher arquivo PFX"
 choosePrivateKey = "Escolher arquivo de chave privada"
+declined = "Declined"
+fetchFailed = "Failed to load signing data"
 filenamePrefix = "assinado"
+finalized = "Finalized"
 location = "Local"
 logoTitle = "Logo"
 name = "Nome"
 noLogo = "Sem logo"
+notified = "Pending"
 pageNumber = "Número da página"
+partialNote = "You can finalize early with current signatures. Unsigned participants will be excluded."
 password = "Senha do certificado"
 passwordOptional = "Deixe em branco se não houver senha"
+pending = "Pending"
+readyToFinalize = "Ready to finalize"
 reason = "Motivo"
 serverCertMessage = "Usando certificado do servidor - sem arquivos ou senha necessários"
 showLogo = "Mostrar logo"
+signatureProgress = "{{signedCount}}/{{totalCount}} signatures"
+signed = "Signed"
 tags = "autenticar,PEM,P12,oficial,criptografar"
 title = "Assinatura com Certificado"
+viewed = "Viewed"
 
 [certSign.appearance]
 invisible = "Invisível"
 stepTitle = "Aparência da assinatura"
+visibility = "Visibility"
 visible = "Visível"
 
 [certSign.appearance.options]
@@ -2129,8 +2199,214 @@ title = "Qual opção devo usar?"
 [certSign.certTypeStep]
 stepTitle = "Formato do certificado"
 
+[certSign.collab.addParticipants]
+add = "Add {{count}} Participant(s)"
+back = "Back"
+configureSignatures = "Configure Signature Settings"
+continue = "Continue to Signature Settings"
+reasonHelp = "Pre-set a signing reason for these participants (optional, they can override when signing)"
+reasonPlaceholder = "e.g. Approval, Review..."
+selectUsers = "Select Users"
+
+[certSign.collab.finalize]
+button = "Finalize and Load Signed PDF"
+early = "Finalize with Current Signatures"
+
+[certSign.collab.sessionCreation]
+includeSummaryPage = "Include Signature Summary Page"
+includeSummaryPageHelp = "A summary page will be added at the end with all signature metadata. The digital certificate signature boxes on individual pages will be suppressed (wet signatures are unaffected)."
+
+[certSign.collab.sessionDetail]
+addButton = "Add Participants"
+addParticipants = "Add Participants"
+addParticipantsError = "Failed to add participants"
+backToList = "Back to Sessions"
+deleteConfirm = "Are you sure? This cannot be undone."
+deleted = "Session deleted"
+deleteError = "Failed to delete session"
+deleteSession = "Delete Session"
+dueDate = "Due Date"
+finalizeError = "Failed to finalize session"
+loadPdfError = "Failed to load signed PDF"
+loadSignedPdf = "Load Signed PDF into Active Files"
+messageLabel = "Message"
+noAdditionalInfo = "No additional information"
+owner = "Owner"
+participantRemoved = "Participant removed"
+participants = "Participants"
+participantsAdded = "Participants added successfully"
+removeParticipant = "Remove"
+removeParticipantError = "Failed to remove participant"
+selectUsers = "Select users..."
+sessionInfo = "Session Info"
+workbenchTitle = "Session Management"
+
+[certSign.collab.sessionList]
+active = "Active"
+finalized = "Finalized"
+
+[certSign.collab.signatureSettings]
+description = "Configure how signatures will appear for all participants"
+title = "Signature Appearance"
+
+[certSign.collab.signRequest]
+addedToFiles = "Document added to active files"
+addSignature = "Add Your Signature"
+addToFiles = "Add to Active Files"
+advancedSettings = "Advanced Settings"
+backToList = "Back to Sign Requests"
+certificateChoice = "Select a certificate to sign with"
+changeSignature = "Change signature"
+clearSignature = "Clear Signature"
+completeAndSign = "Complete & Sign"
+createNewSignature = "Create New Signature"
+decline = "Decline Request"
+declineButton = "Decline"
+deleteSelected = "Delete selected signature"
+drawSignature = "Draw your signature below"
+dueDate = "Due Date"
+fileTooLarge = "File size must be less than 5MB"
+fontFamily = "Font Family"
+fontSize = "Font Size: {{size}}px"
+fontSizePlaceholder = "Size"
+from = "From"
+invalidCertFile = "Please select a P12 or PFX certificate file"
+invalidFileType = "Please select an image file"
+location = "Location (Optional)"
+locationPlaceholder = "Where are you signing from?"
+message = "Message"
+noCertificate = "Please select a certificate file"
+noSignatures = "Please place at least one signature on the PDF"
+p12File = "P12/PFX Certificate File"
+password = "Certificate Password"
+passwordPlaceholder = "Enter password..."
+penColor = "Pen Color"
+penSize = "Pen Size: {{size}}px"
+placementActive = "Click PDF to place"
+placeSignatureButton = "Place Signature on PDF"
+reason = "Reason (Optional)"
+reasonPlaceholder = "Why are you signing?"
+removeCertFile = "Remove File"
+removeImage = "Remove Image"
+savedSignatures = "Saved Signatures"
+selectFile = "Select Image File"
+selectSignatureTitle = "Select or Create Signature"
+signatureInfo = "These settings are configured by the document owner"
+signaturePlaced = "Signature placed on page"
+signatureSettings = "Signature Settings"
+signatureText = "Signature Text"
+signatureTextPlaceholder = "Enter your name..."
+signatureTypeLabel = "Signature Type"
+signButton = "Sign Document"
+signingTitle = "Signing"
+textColor = "Text Color"
+typeSignature = "Type your name to create a signature"
+uploadCert = "Custom Certificate"
+uploadCertDesc = "Use your own P12/PFX certificate"
+uploadSignature = "Upload your signature image"
+usePersonalCert = "Personal Certificate"
+usePersonalCertDesc = "Auto-generated for your account"
+useServerCert = "Organization Certificate"
+useServerCertDesc = "Shared organization certificate"
+workbenchTitle = "Sign Request"
+
+[certSign.collab.signRequest.canvas]
+colorPickerTitle = "Choose stroke colour"
+continue = "Continue"
+
+[certSign.collab.signRequest.certModal]
+description = "You have placed {{count}} signature(s). Choose your certificate to complete signing."
+sign = "Sign Document"
+title = "Configure Certificate"
+
+[certSign.collab.signRequest.image]
+hint = "Upload a PNG or JPG image of your signature"
+
+[certSign.collab.signRequest.mode]
+move = "Move Signature"
+place = "Place Signature"
+title = "Sign or move mode"
+
+[certSign.collab.signRequest.modeTabs]
+draw = "Draw"
+image = "Upload"
+text = "Type"
+
+[certSign.collab.signRequest.placeSignature]
+message = "Click on the PDF to place your signature"
+title = "Place Signature"
+
+[certSign.collab.signRequest.preview]
+imageAlt = "Selected signature"
+missing = "No preview"
+textFallback = "Signature"
+
+[certSign.collab.signRequest.saved]
+defaultCanvasLabel = "Drawing signature"
+defaultImageLabel = "Uploaded signature"
+defaultLabel = "Signature"
+defaultTextLabel = "Typed signature"
+delete = "Delete signature"
+none = "No saved signatures"
+
+[certSign.collab.signRequest.signatureType]
+draw = "Draw"
+type = "Type"
+upload = "Upload"
+
+[certSign.collab.signRequest.steps]
+back = "Back"
+cancelPlacement = "Cancel Placement"
+certificate = "Certificate"
+clickMultipleTimes = "Click on the PDF multiple times to place signatures. Drag any signature to move or resize it."
+clickToPlace = "Click on the PDF where you would like your signature to appear."
+continue = "Continue to Certificate Selection"
+continueToPlacement = "Continue to Placement"
+continueToReview = "Continue to Review"
+createSignature = "Create Signature"
+invisible = "Invisible"
+location = "Location:"
+multipleSignatures = "{{count}} signatures will be applied to the PDF"
+oneSignature = "1 signature will be applied to the PDF"
+placeOnPdf = "Place on PDF"
+reason = "Reason:"
+reviewTitle = "Review Before Signing"
+signaturePlaced = "Signature placed on page {{page}}. You can adjust the position by clicking again or continue to review."
+visibility = "Visibility:"
+visible = "Visible"
+yourSignatures = "Your Signatures ({{count}})"
+
+[certSign.collab.signRequest.text]
+colorLabel = "Color"
+fontLabel = "Font"
+fontSizeLabel = "Size"
+fontSizePlaceholder = "16"
+label = "Signature Text"
+modalHint = "Enter your name, then click Continue to place it on the PDF."
+placeholder = "Enter your name..."
+
+[certSign.collab.userSelector]
+inviteUsers = "Add Users"
+loadError = "Failed to load users"
+noTeam = "No Team"
+noUsers = "No other users found."
+placeholder = "Select users..."
+
 [certSign.error]
 failed = "Ocorreu um erro ao processar as assinaturas."
+
+[certSign.mobile]
+panelActions = "Actions"
+panelDocument = "Document"
+panelPeople = "People"
+
+[certSign.sessions]
+deleted = "Session deleted"
+fetchFailed = "Failed to load session details"
+finalized = "Session finalized"
+loaded = "Signed PDF loaded"
+pdfNotReady = "PDF Not Ready"
+pdfNotReadyDesc = "The signed PDF is being generated. Please try again in a moment."
 
 [certSign.sign]
 results = "PDF assinado"
@@ -2368,6 +2644,9 @@ title = "Alterar Permissões"
 
 [changePermissions.tooltip.warning]
 text = "Para tornar essas permissões imutáveis, use a ferramenta Adicionar senha para definir uma senha de proprietário."
+
+[cloudBadge]
+tooltip = "Esta operação usará seus créditos de nuvem"
 
 [colorPicker]
 title = "Escolha a cor"
@@ -2709,9 +2988,11 @@ blackwhite = "Preto e branco"
 cbrDpi = "DPI para renderização de imagem"
 cbrOptions = "Opções de CBR"
 cbrOutputOptions = "Opções de PDF para CBR"
+cbrToPdf = "CBR → PDF"
 cbzDpi = "DPI para renderização de imagem"
 cbzOptions = "Opções de CBZ para PDF"
 cbzOutputOptions = "Opções de PDF para CBZ"
+cbzToPdf = "CBZ → PDF"
 color = "Cor"
 colorType = "Tipo de cor"
 combineImages = "Combinar imagens"
@@ -2729,13 +3010,16 @@ desc = "Converter arquivos entre diferentes formatos"
 downloadConverted = "Baixar arquivo convertido"
 downloadHtml = "Baixar arquivo HTML intermediário em vez de PDF"
 dpi = "DPI"
+ebookToPdf = "eBook → PDF"
 emailOptions = "Opções de E-mail para PDF"
+emlToPdf = "E-mail → PDF"
 errorConversion = "Ocorreu um erro ao converter o arquivo."
 errorNoFiles = "Selecione ao menos um arquivo para converter."
 errorNoFormat = "Selecione os formatos de origem e de destino."
 errorNotSupported = "Conversão de {{from}} para {{to}} não é suportada."
 fileFormat = "Formato de arquivo"
 files = "Arquivos"
+fileToPdf = "Office/Documento → PDF"
 fillPage = "Preencher a página"
 fitDocumentToPage = "Ajustar documento à página"
 fitOption = "Opção de ajuste"
@@ -2763,6 +3047,9 @@ pdfaFormat = "Formato PDF/A"
 pdfaNote = "PDF/A-1b é mais compatível; PDF/A-2b oferece mais recursos."
 pdfaOptions = "Opções de PDF/A"
 pdfOptions = "Opções de PDF"
+pdfToCbr = "PDF → CBR"
+pdfToCbz = "PDF → CBZ"
+pdfToEpub = "PDF → EPUB"
 pdfxDescription = "PDF/X é um subconjunto de PDF padrão ISO para impressão confiável e troca de gráficos."
 pdfxDigitalSignatureWarning = "O PDF contém uma assinatura digital. Ela será removida na próxima etapa."
 pptExt = "PowerPoint (.pptx)"
@@ -2777,6 +3064,7 @@ sourceFormatPlaceholder = "Formato de origem"
 strictMode = "Strict Mode"
 strictModeDesc = "Error if conversion is not perfect (uses VeraPDF verification)"
 svgPdfOptions = "SVG to PDF Options"
+svgToPdf = "SVG → PDF"
 svgVectorNote = "SVG files are rendered as vector graphics for crisp output at any resolution. Dimensions from the SVG determine the PDF page size."
 targetFormatPlaceholder = "Formato de destino"
 textRtf = "Texto/RTF"
@@ -2786,15 +3074,6 @@ webOptions = "Opções de Web para PDF"
 wordDoc = "Documento do Word"
 wordDocExt = "Documento do Word (.docx)"
 zoomLevel = "Nível de zoom"
-cbrToPdf = "CBR → PDF"
-cbzToPdf = "CBZ → PDF"
-ebookToPdf = "eBook → PDF"
-emlToPdf = "E-mail → PDF"
-fileToPdf = "Office/Documento → PDF"
-pdfToCbr = "PDF → CBR"
-pdfToCbz = "PDF → CBZ"
-pdfToEpub = "PDF → EPUB"
-svgToPdf = "SVG → PDF"
 
 [convert.ebookOptions]
 ebookOptions = "Opções de eBook para PDF"
@@ -2858,6 +3137,77 @@ description = "Estes cookies são essenciais para o bom funcionamento do site. E
 [cookieBanner.services]
 posthog = "PostHog Analytics"
 scarf = "Scarf Pixel"
+
+[credits]
+enableOverageBilling = "Ativar cobrança por excedente"
+maybeLater = "Talvez mais tarde"
+upgrade = "Atualizar"
+
+[credits.insufficient]
+brief = "Créditos insuficientes. Você precisa de {{required}} créditos, mas tem {{current}}."
+freeTier = "Atualize para Equipe para ter 10x mais créditos e cobrança por excedente ilimitada."
+managedMember = "Entre em contato com o líder de sua equipe para obter ajuda."
+message = "Você não tem créditos suficientes para executar {{tool}}. Atualmente você tem {{current}} créditos."
+messageWithAmount = "Você precisa de {{required}} créditos para executar {{tool}}, mas tem apenas {{current}}."
+teamMember = "Ative a cobrança por excedente para nunca ficar sem créditos."
+title = "Créditos insuficientes"
+
+[credits.modal]
+advancedMonitoring = "Monitoramento avançado"
+allInOneWorkspace = "Espaço de trabalho PDF tudo-em-um (visualizador, ferramentas e agente)"
+apiSandbox = "API sandbox"
+contactSales = "Falar com vendas"
+creditsRemaining = "{{current}} de {{total}} restantes"
+creditsThisMonth = "Créditos mensais"
+current = "Plano atual"
+customPricing = "Personalizado"
+customSmartFolders = "Pastas inteligentes personalizadas"
+dedicatedSupportSlas = "Suporte dedicado e SLAs"
+enterpriseSubscription = "Enterprise"
+everythingInCredits = "Tudo no Créditos, além de:"
+everythingInFree = "Tudo no Gratuito, além de:"
+fasterThroughput = "Taxa 10x mais rápida"
+forRegularWork = "Para trabalho rotineiro com PDF:"
+freeTier = "Camada gratuita"
+fullyPrivateFiles = "Arquivos totalmente privados"
+largeFileProcessing = "Processamento de arquivos grandes"
+managedMemberMessage = "Você tem acesso ilimitado a créditos por meio da sua equipe. Se precisar de ajuda, entre em contato com o líder da sua equipe."
+managedMemberTitle = "Créditos ilimitados"
+meteringBillingNote = "Créditos excedentes são faturados mensalmente junto com sua assinatura Equipe. Acompanhe seu uso a qualquer momento nas configurações da sua conta."
+meteringExplanation = "Seu plano Equipe inclui {{credits}} créditos por mês. Quando acabarem, a cobrança por excedente fornece automaticamente créditos adicionais para você nunca precisar parar de trabalhar."
+meteringIncluded = "{{credits}} créditos/mês incluídos com Equipe"
+meteringNeverRunOut = "Nunca fique sem créditos"
+meteringNoCommitment = "Sem compromisso, cancele a qualquer momento"
+meteringPayAsYouGo = "Pague apenas pelo que usar"
+meteringPrice = "Créditos adicionais a {{price}}/crédito"
+meteringTitle = "Cobrança por excedente pague pelo que usar"
+monthlyCredits = "créditos mensais"
+orgWideAccess = "Controles de acesso para toda a organização"
+overage = "excedente"
+perMonth = "/mês"
+popular = "Popular"
+premiumAiModels = "Modelos de IA premium"
+prioritySupport = "Suporte prioritário"
+privateDocCloud = "Nuvem de documentos privada"
+ragFineTuning = "RAG + fine-tuning"
+secureApiAccess = "Acesso seguro à API"
+selfHostLink = "Consulte a documentação e os planos"
+selfHostPrompt = "Quer hospedar por conta própria?"
+standardThroughput = "Taxa de processamento padrão"
+subtitle = "Atualize para Equipe para ter 10x mais créditos e processamento mais rápido."
+subtitlePro = "Ative a cobrança automática por excedente para nunca ficar sem créditos."
+teamLeaderOnly = "Apenas líderes de equipe podem ativar a cobrança por excedente"
+teamSubscription = "Equipe"
+titleExhausted = "Você usou seus créditos gratuitos"
+titleExhaustedPro = "Você ficou sem créditos"
+unlimitedApiAccess = "Acesso ilimitado à API"
+unlimitedMonthlyCredits = "Licença de site"
+unlimitedSeats = "Usuários ilimitados"
+
+[credits.modal.features]
+everythingInCredits = "Tudo no Créditos, além de:"
+everythingInFree = "Tudo no Gratuito, além de:"
+forRegularWork = "Para trabalho rotineiro com PDF:"
 
 [crop]
 autoCrop = "Cortar automaticamente espaços em branco"
@@ -3175,10 +3525,14 @@ addFiles = "Adicionar arquivos"
 [fileManager]
 active = "Ativo"
 addToUpload = "Adicionar ao upload"
+changesNotUploaded = "Changes not uploaded"
 clearAll = "Limpar tudo"
 clearSelection = "Limpar seleção"
 clickToUpload = "Clique para fazer upload de arquivos"
 closeFile = "Fechar arquivo"
+cloudFile = "Cloud file"
+copyCreated = "Copy saved to this device."
+copyFailed = "Could not create a copy."
 delete = "Apagar"
 deleteAll = "Excluir tudo"
 deleteSelected = "Apagar Selecionados"
@@ -3197,14 +3551,24 @@ fileSize = "Tamanho"
 filesSelected = "arquivos selecionados"
 filesStored = "arquivos armazenados"
 fileVersion = "Versão"
+filterAll = "All"
+filterLocal = "Local"
+filterSharedByMe = "Shared by me"
+filterSharedWithMe = "Shared with me"
 googleDrive = "Google Drive"
 googleDriveNotAvailable = "Integração com Google Drive indisponível"
 googleDriveShort = "Drive"
 hideHistory = "Ocultar histórico"
 lastModified = "Última modificação"
+lastSynced = "Last synced"
+leaveShare = "Remove from my list"
+leaveShareFailed = "Could not remove the shared file."
+leaveShareSuccess = "Removed from your shared list."
 loadingFiles = "Carregando arquivos..."
 loadingHistory = "Carregando histórico..."
 localFiles = "Arquivos locais"
+localOnly = "Local only"
+makeCopy = "Make a copy"
 mobileShort = "Celular"
 mobileUpload = "Envio pelo celular"
 mobileUploadNotAvailable = "Envio pelo celular não habilitado"
@@ -3217,14 +3581,35 @@ openFile = "Abrir arquivo"
 openFiles = "Abrir arquivos"
 openInFileEditor = "Abrir no editor de arquivos"
 openInPageEditor = "Abrir no Editor de Páginas"
+owner = "Owner"
+ownerUnknown = "Unknown"
 recent = "Recentes"
 reloadFiles = "Recarregar arquivos"
+removeBoth = "Remove from both"
+removeFilePrompt = "This file is saved on this device and on your server. Where would you like to remove it from?"
+removeFileTitle = "Remove file"
+removeLocalOnly = "This device only"
+removeServerFailed = "Could not remove the file from the server."
+removeServerOnly = "Server only"
+removeServerOnlyPrompt = "This file is stored only on your server. Would you like to remove it from the server?"
+removeServerSuccess = "Removed from server."
+removeSharedPrompt = "This file is shared with you. You can remove it from this device or your shared list."
+removeSharedServerOnlyBlockedPrompt = "This file is shared with you and stored only on the server."
+removeSharedServerOnlyPrompt = "This file is shared with you and stored only on the server. Remove it from your list?"
 restore = "Restaurar"
 saveSelected = "Salvar selecionados"
 searchFiles = "Pesquisar arquivos..."
 selectAll = "Selecionar Tudo"
 selectedCount = "{{count}} selecionado(s)"
 selectedFiles = "Arquivos selecionados"
+share = "Share"
+sharedByYou = "Shared by you"
+sharedEditNoticeBody = "You do not have edit rights to the server version of this file. Any edits you make will be saved as a local copy."
+sharedEditNoticeConfirm = "Got it"
+sharedEditNoticeTitle = "Read-only server copy"
+sharedWithYou = "Shared with you"
+shareSelected = "Share Selected"
+sharing = "Sharing"
 showAll = "Mostrar tudo"
 showHistory = "Mostrar histórico"
 sortByDate = "Ordenar por data"
@@ -3234,14 +3619,19 @@ storage = "Armazenamento"
 storageCleared = "O navegador limpou o armazenamento. Os arquivos foram removidos. Reenvie-os."
 storageError = "Ocorreu um erro de armazenamento"
 storageLow = "O armazenamento está acabando. Considere remover arquivos antigos."
+storageState = "Storage"
 subtitle = "Adicione arquivos ao seu armazenamento para fácil acesso entre as ferramentas"
 supportMessage = "Baseado em armazenamento de banco de dados do navegador para capacidade ilimitada"
+synced = "Synced"
 title = "Fazer upload de arquivos PDF"
 toolChain = "Ferramentas aplicadas"
 totalSelected = "Total selecionado"
 unsupported = "Não suportado"
 unzip = "Descompactar"
+updateOnServer = "Update on Server"
 uploadError = "Falha ao fazer upload de alguns arquivos."
+uploadSelected = "Upload Selected"
+uploadToServer = "Upload to Server"
 
 [files]
 addFiles = "Adicionar arquivos"
@@ -3473,6 +3863,77 @@ javaScript = "JavaScript"
 layers = "Camadas"
 multimedia = "Multimídia"
 
+[groupSigning.steps]
+back = "Back"
+completed = "Completed"
+current = "Current"
+stepLabel = "Step {{number}}"
+
+[groupSigning.steps.configureDefaults]
+continue = "Continue to Review"
+invisible = "Signatures will be invisible (metadata only)"
+locationLabel = "Location:"
+preview = "Preview"
+reasonLabel = "Reason:"
+title = "Configure Signature Settings"
+visible = "Signatures will be visible on page {{page}}"
+
+[groupSigning.steps.review]
+document = "Document"
+dueDate = "Due Date (Optional)"
+dueDatePlaceholder = "Select due date..."
+invisible = "Invisible (metadata only)"
+location = "Location:"
+logo = "Logo:"
+logoHidden = "No logo"
+logoShown = "Stirling PDF logo shown"
+participantCount = "{{count}} participant(s) will sign in order"
+participants = "Participants"
+reason = "Reason:"
+send = "Send Signing Requests"
+signatureSettings = "Signature Settings"
+title = "Review Session Details"
+titleShort = "Review & Send"
+visibility = "Visibility:"
+visible = "Visible on page {{page}}"
+
+[groupSigning.steps.selectDocument]
+continue = "Continue to Participant Selection"
+noFile = "Please select a single PDF file from your active files to create a signing session."
+selectedFile = "Selected document"
+title = "Select Document"
+
+[groupSigning.steps.selectParticipants]
+continue = "Continue to Signature Settings"
+count = "{{count}} participant(s) selected"
+label = "Select participants"
+placeholder = "Choose participants to sign..."
+title = "Choose Participants"
+
+[groupSigning.tooltip]
+header = "About Group Signing"
+
+[groupSigning.tooltip.finalization]
+bullet1 = "All signatures are applied in the participant order you specified"
+bullet2 = "You can finalize with partial signatures if needed"
+bullet3 = "Once finalized, the session cannot be modified"
+description = "Once all participants have signed (or you choose to finalize early), you can generate the final signed PDF."
+title = "Finalization Process"
+
+[groupSigning.tooltip.roles]
+bullet1 = "Owner (you): Creates session, configures signature defaults, finalizes document"
+bullet2 = "Participants: Create their signature, choose certificate, place on PDF"
+bullet3 = "Participants cannot modify signature visibility, reason, or location settings"
+description = "You control the signature appearance settings for all participants."
+title = "Participant Roles"
+
+[groupSigning.tooltip.sequential]
+bullet1 = "First participant must sign before the second can access the document"
+bullet2 = "Ensures proper signing order for legal compliance"
+bullet3 = "You can reorder participants by dragging them in the list"
+description = "Participants sign documents in the order you specify. Each signer receives a notification when it is their turn."
+title = "Sequential Signing"
+
 [guestBanner]
 dismiss = "Dispensar banner"
 message = "Crie uma conta gratuita para salvar seu trabalho, acessar mais recursos e apoiar o projeto."
@@ -3535,10 +3996,6 @@ title = "Anotar"
 desc = "Crie fluxos de trabalho de várias etapas encadeando ações de PDF. Ideal para tarefas recorrentes."
 tags = "fluxo de trabalho,sequência,automação"
 title = "Automatizar"
-
-[home.formFill]
-desc = "Preencha campos de formulário PDF de forma interativa com um editor visual"
-title = "Preencher formulário"
 
 [home.autoRename]
 desc = "Renomeia automaticamente um arquivo PDF com base no cabeçalho detectado"
@@ -3634,6 +4091,10 @@ title = "Extrair Página(s)"
 desc = "Combinar todos os elementos e formulários interativos de um PDF em uma única camada fixa, não editável."
 tags = "simplificar,remover,interativo"
 title = "Achatar"
+
+[home.formFill]
+desc = "Preencha campos de formulário PDF de forma interativa com um editor visual"
+title = "Preencher formulário"
 
 [home.getPdfInfo]
 desc = "Obtém informações (metadata) de um PDF."
@@ -3785,11 +4246,6 @@ desc = "Adicionar assinatura ao PDF por desenho, texto ou imagem."
 tags = "assinatura,autógrafo"
 title = "Assinar"
 
-[home.timestampPdf]
-desc = "Adicione um carimbo de data e hora RFC 3161 ao documento para comprovar quando seu PDF existiu"
-tags = "carimbo de data e hora,RFC 3161,TSA,autoridade de carimbo do tempo,carimbo de data e hora do documento,prova de existência,token de carimbo de data e hora,carimbo de data e hora confiável,assinar carimbo de data e hora,notarizar"
-title = "Carimbo de data e hora no PDF"
-
 [home.split]
 desc = "Dividir PDFs em vários documentos/arquivos."
 tags = "dividir,separar,quebrar"
@@ -3809,6 +4265,11 @@ title = "Dividir PDF por seções"
 desc = "Ver documentação da API e testar endpoints"
 tags = "API,documentação,teste"
 title = "Documentação da API"
+
+[home.timestampPdf]
+desc = "Adicione um carimbo de data e hora RFC 3161 ao documento para comprovar quando seu PDF existiu"
+tags = "carimbo de data e hora,RFC 3161,TSA,autoridade de carimbo do tempo,carimbo de data e hora do documento,prova de existência,token de carimbo de data e hora,carimbo de data e hora confiável,assinar carimbo de data e hora,notarizar"
+title = "Carimbo de data e hora no PDF"
 
 [home.unlockPDFForms]
 desc = "Remove a propriedade de apenas leitura de formulários em um documento PDF."
@@ -3922,6 +4383,18 @@ nav = "Licenças"
 title = "Licenças de Terceiros"
 version = "Versão"
 
+[localMode]
+toolUnavailable = "Esta ferramenta requer uma conta. Entre no Stirling Cloud ou conecte-se a um servidor auto-hospedado para usá-la."
+
+[localMode.banner]
+message = "Entre para desbloquear todas as ferramentas."
+signIn = "Entrar"
+title = "Executando localmente"
+
+[localMode.toolPicker]
+message = "Entre para desbloquear todas as ferramentas."
+signIn = "Entrar"
+
 [login]
 accountCreatedSuccess = "Conta criada com sucesso! Você já pode entrar."
 alreadyLoggedIn = "Você já está conectado em"
@@ -3982,12 +4455,12 @@ sendResetLink = "Enviar link de redefinição"
 sessionExpired = "Sua sessão expirou. Faça login novamente."
 signin = "Iniciar sessão"
 signInAnonymously = "Cadastrar-se como convidado"
-subtitle = "Entre novamente no Stirling PDF"
 signingIn = "Fazendo login..."
 signinTitle = "Por favor, inicie a sessão"
 signInWith = "Entrar com"
 signOut = "Sair"
 ssoSignIn = "Iniciar sessão através de login único (SSO)"
+subtitle = "Entre novamente no Stirling PDF"
 title = "Iniciar sessão"
 toManySessions = "Você tem muitas sessões ativas"
 unexpectedError = "Erro inesperado: {{message}}"
@@ -4301,15 +4774,6 @@ viewSwitcher = "Use estes controles para selecionar como você quer visualizar s
 workbench = "Este é o <strong>Workbench</strong> — a área principal onde você visualiza e edita seus PDFs."
 wrapUp = "Tudo pronto! Você aprendeu sobre as áreas principais do app e como usá-las. Clique no botão <strong>Ajuda</strong> quando quiser para ver este tour novamente."
 
-[onboarding.freeTrial]
-afterTrialWithoutPayment = "Após o fim do teste, você continuará no nosso plano gratuito. Adicione um método de pagamento para manter o acesso Pro."
-afterTrialWithPayment = "Sua assinatura Pro começará automaticamente quando o teste terminar."
-body = "Durante o período de teste, você tem acesso completo aos recursos do Stirling PDF Pro. Aproveite conversões ilimitadas, tamanhos de arquivo maiores e processamento prioritário."
-daysRemaining = "Faltam {{days}} dias"
-daysRemainingSingular = "Falta {{days}} dia"
-title = "Seu teste Pro de 30 dias"
-trialEnds = "O teste termina em {{date}}"
-
 [onboarding.buttons]
 back = "Voltar"
 download = "Baixar →"
@@ -4322,6 +4786,15 @@ skipTheTour = "Pular o tour"
 body = "O Stirling funciona melhor como app desktop. Você pode usá-lo offline, acessar documentos mais rápido e fazer edições localmente no computador."
 title = "Download"
 titleWithOs = "Download para {{osLabel}}"
+
+[onboarding.freeTrial]
+afterTrialWithoutPayment = "Após o fim do teste, você continuará no nosso plano gratuito. Adicione um método de pagamento para manter o acesso Pro."
+afterTrialWithPayment = "Sua assinatura Pro começará automaticamente quando o teste terminar."
+body = "Durante o período de teste, você tem acesso completo aos recursos do Stirling PDF Pro. Aproveite conversões ilimitadas, tamanhos de arquivo maiores e processamento prioritário."
+daysRemaining = "Faltam {{days}} dias"
+daysRemainingSingular = "Falta {{days}} dia"
+title = "Seu teste Pro de 30 dias"
+trialEnds = "O teste termina em {{date}}"
 
 [onboarding.planOverview]
 adminBodyLoginDisabled = "Depois de ativar o modo de login, você poderá gerenciar usuários, configurar as configurações e monitorar a integridade do servidor. As primeiras <strong>{{freeTierLimit}}</strong> pessoas no seu servidor usam o Stirling gratuitamente."
@@ -4458,106 +4931,6 @@ title = "Editor de páginas"
 zoomIn = "Ampliar"
 zoomOut = "Reduzir"
 
-[viewer]
-cannotPreviewFile = "Não é possível visualizar o arquivo"
-dualPageView = "Visualização de duas páginas"
-firstPage = "Primeira página"
-lastPage = "Última página"
-nextPage = "Próxima página"
-onlyPdfSupported = "O visualizador oferece suporte apenas a arquivos PDF. Este arquivo parece estar em um formato diferente."
-previousPage = "Página anterior"
-singlePageView = "Visualização de página única"
-unknownFile = "Arquivo desconhecido"
-zoomIn = "Ampliar"
-zoomOut = "Reduzir"
-
-[viewer.attachments]
-title = "Anexos"
-searchPlaceholder = "Pesquisar anexos"
-noSupport = "O suporte a anexos não está disponível neste visualizador."
-noDocument = "Abra um PDF para ver seus anexos."
-loading = "Carregando anexos..."
-empty = "Não há anexos neste documento"
-noMatch = "Nenhum anexo corresponde à sua pesquisa"
-
-[viewer.comments]
-title = "Comentários"
-hint = "Adicione comentários com as ferramentas Comentário, Inserir texto ou Substituir texto. Eles aparecerão aqui por página."
-placeholder = "Digite seu comentário..."
-pageLabel = "Página {{page}}"
-oneComment = "1 comentário"
-nComments = "{{count}} comentários"
-addCommentPlaceholder = "Adicionar comentário..."
-addLink = "Adicionar link"
-goToLink = "Ir para o link"
-addComment = "Adicionar comentário"
-viewComment = "Ver comentário"
-addReplyPlaceholder = "Adicionar resposta..."
-saveReply = "Salvar resposta"
-send = "Enviar"
-moreActions = "Mais ações"
-typeComment = "Comentário"
-typeInsertText = "Inserir texto"
-typeReplaceText = "Substituir texto"
-locateAnnotation = "Localizar no documento"
-deleteTitle = "Remover anotação dos comentários?"
-deleteDescription = "Esta anotação tem um comentário associado. Você pode remover apenas o comentário da barra lateral, mantendo a anotação, ou excluir tudo."
-removeCommentOnly = "Remover apenas o comentário"
-deleteAnnotationAndComment = "Excluir anotação e comentário"
-
-[viewer.formBar]
-title = "Campos de formulário"
-unsavedBadge = "Não salvo"
-unsavedDesc = "Você tem alterações não salvas"
-hasFieldsDesc = "Este PDF contém campos preenchíveis"
-dismiss = "Ocultar"
-apply = "Aplicar alterações"
-download = "Baixar PDF"
-
-[rightRail]
-closeSelected = "Fechar arquivos selecionados"
-selectAll = "Selecionar Tudo"
-deselectAll = "Desselecionar Tudo"
-selectByNumber = "Selecionar por números de página"
-deleteSelected = "Excluir páginas selecionadas"
-closePdf = "Fechar PDF"
-exportAll = "Exportar PDF"
-downloadSelected = "Baixar arquivos selecionados"
-annotations = "Anotações"
-exportSelected = "Exportar páginas selecionadas"
-formFill = "Preencher formulário"
-saveChanges = "Salvar alterações"
-toggleAttachments = "Alternar anexos"
-toggleTheme = "Alternar tema"
-language = "Idioma"
-toggleAnnotations = "Alternar visibilidade das anotações"
-search = "Pesquisar PDF"
-panMode = "Modo de panorâmica"
-applyRedactionsFirst = "Aplicar redações primeiro"
-rotateLeft = "Girar à esquerda"
-rotateRight = "Girar à direita"
-toggleSidebar = "Alternar barra lateral"
-toggleBookmarks = "Alternar marcadores"
-toggleComments = "Comentários"
-print = "Imprimir PDF"
-ruler = "Régua / Medir"
-readAloud = "Ler em voz alta"
-readAloudSpeed = "Velocidade"
-readAloudLanguage = "Idioma"
-selectLanguage = "Selecionar idioma"
-draw = "Desenhar"
-redact = "Redigir"
-exitRedaction = "Sair do modo de redação"
-save = "Salvar"
-downloadAll = "Baixar tudo"
-saveAll = "Salvar tudo"
-saveAs = "Salvar como"
-
-[textAlign]
-left = "Esquerda"
-center = "Centro"
-right = "Direita"
-
 [pageExtracter]
 header = "Extrair Páginas(s)"
 placeholder = "(por exemplo 1,2,8 or 4,7,12-16 ou 2n-1)"
@@ -4580,10 +4953,24 @@ tags = "mesclar,composto,vista-única,organizar"
 title = "Layout de Múltiplas Páginas"
 top = "Margem superior"
 
-[pageLayout.mode]
-default = "Padrão"
-custom = "Personalizado"
-label = "Modo:"
+[pageLayout.advanced.tooltip.arrangement]
+bullet1 = "Por linhas: preenche cada linha primeiro."
+bullet2 = "Por colunas: preenche cada coluna primeiro."
+text = "Controla se as páginas preenchem a grade linha por linha ou coluna por coluna."
+title = "Disposição das páginas"
+
+[pageLayout.advanced.tooltip.header]
+title = "Opções avançadas de layout"
+
+[pageLayout.advanced.tooltip.orientation]
+text = "Escolha a orientação final da folha. Retrato funciona melhor para conteúdo alto, enquanto paisagem se ajusta a layouts mais largos."
+title = "Orientação"
+
+[pageLayout.advanced.tooltip.readingDirection]
+bullet1 = "LTR: ordem da esquerda para a direita."
+bullet2 = "RTL: ordem da direita para a esquerda."
+text = "Define a ordenação horizontal na grade, útil para convenções de documentos da esquerda para a direita e da direita para a esquerda."
+title = "Direção de leitura"
 
 [pageLayout.arrangement]
 byColumns = "Por colunas"
@@ -4598,100 +4985,86 @@ label = "Disposição das páginas:"
 
 [pageLayout.error]
 failed = "Ocorreu um erro ao criar o layout de várias páginas."
-outerVerticalMarginsTooLarge = "As margens superior/inferior são muito grandes para este tamanho de página."
-outerHorizontalMarginsTooLarge = "As margens esquerda/direita são muito grandes para este tamanho de página."
 innerMarginTooLarge = "A margem interna é muito grande para o layout selecionado."
+outerHorizontalMarginsTooLarge = "As margens esquerda/direita são muito grandes para este tamanho de página."
+outerVerticalMarginsTooLarge = "As margens superior/inferior são muito grandes para este tamanho de página."
 
-[pageLayout.orientation]
-landscape = "Paisagem"
-portrait = "Retrato"
-label = "Orientação:"
-
-[pageLayout.readingDirection]
-ltr = "Da esquerda para a direita"
-rtl = "Da direita para a esquerda"
-label = "Direção de leitura:"
-
-[pageLayout.tooltip.header]
-title = "Guia de layout de página"
-
-[pageLayout.tooltip.overview]
-title = "O que é layout de página?"
-text = "Ajuste várias páginas em uma única folha para folhetos ou para economizar papel."
-
-[pageLayout.tooltip.mode]
-title = "Modo"
-text = "Escolha como a grade é configurada:"
-bullet1 = "Padrão: escolha um predefinido e a grade será calculada automaticamente."
-bullet2 = "Personalizado: defina linhas e colunas manualmente."
-
-[pageLayout.tooltip.pagesPerSheet]
-title = "Páginas por folha (modo padrão)"
-text = "Escolha quantas páginas por folha (ex.: 4 → 2×2, 9 → 3×3)."
-
-[pageLayout.tooltip.rowsCols]
-title = "Linhas e colunas (modo personalizado)"
-text = "Defina as dimensões exatas da grade. Total de páginas por folha = linhas × colunas."
-
-[pageLayout.tooltip.orientation]
-title = "Orientação"
-text = "Define a orientação da folha de saída:"
-bullet1 = "Retrato: mais alto do que largo."
-bullet2 = "Paisagem: mais largo do que alto."
-
-[pageLayout.tooltip.arrangement]
-title = "Disposição das páginas"
-text = "Controla a ordem em que as páginas preenchem a grade:"
-bullet1 = "Por linhas: preenche linha por linha (da esquerda para a direita ou da direita para a esquerda)."
-bullet2 = "Por colunas: preenche de cima para baixo, coluna por coluna."
-
-[pageLayout.tooltip.readingDirection]
-title = "Direção de leitura"
-text = "Controla a ordem horizontal das páginas:"
-bullet1 = "LTR: da esquerda para a direita."
-bullet2 = "RTL: da direita para a esquerda."
-
-[pageLayout.tooltip.addBorder]
+[pageLayout.marginsBorders.tooltip.borders]
+text = "Ative as bordas para desenhar linhas ao redor de cada página posicionada. Isso pode ajudar na separação visual ou no acabamento."
 title = "Adicionar bordas"
-text = "Desenha linhas de borda ao redor de cada célula da página para guias de corte ou separação visual."
+
+[pageLayout.marginsBorders.tooltip.borderWidth]
+text = "A espessura da borda só é aplicada quando as bordas estão ativadas. Valores maiores produzem linhas mais grossas."
+title = "Espessura da borda"
 
 [pageLayout.marginsBorders.tooltip.header]
 title = "Margens e bordas"
 
-[pageLayout.marginsBorders.tooltip.margins]
-title = "Margens"
-text = "Use as margens superior, inferior, esquerda e direita para controlar o espaçamento ao redor de toda a folha de saída."
-
 [pageLayout.marginsBorders.tooltip.innerMargin]
-title = "Margem interna"
 text = "A margem interna adiciona espaçamento entre as células na grade da página para melhorar a separação e a legibilidade."
+title = "Margem interna"
 
-[pageLayout.marginsBorders.tooltip.borders]
+[pageLayout.marginsBorders.tooltip.margins]
+text = "Use as margens superior, inferior, esquerda e direita para controlar o espaçamento ao redor de toda a folha de saída."
+title = "Margens"
+
+[pageLayout.mode]
+custom = "Personalizado"
+default = "Padrão"
+label = "Modo:"
+
+[pageLayout.orientation]
+label = "Orientação:"
+landscape = "Paisagem"
+portrait = "Retrato"
+
+[pageLayout.readingDirection]
+label = "Direção de leitura:"
+ltr = "Da esquerda para a direita"
+rtl = "Da direita para a esquerda"
+
+[pageLayout.tooltip.addBorder]
+text = "Desenha linhas de borda ao redor de cada célula da página para guias de corte ou separação visual."
 title = "Adicionar bordas"
-text = "Ative as bordas para desenhar linhas ao redor de cada página posicionada. Isso pode ajudar na separação visual ou no acabamento."
 
-[pageLayout.marginsBorders.tooltip.borderWidth]
-title = "Espessura da borda"
-text = "A espessura da borda só é aplicada quando as bordas estão ativadas. Valores maiores produzem linhas mais grossas."
-
-[pageLayout.advanced.tooltip.header]
-title = "Opções avançadas de layout"
-
-[pageLayout.advanced.tooltip.orientation]
-title = "Orientação"
-text = "Escolha a orientação final da folha. Retrato funciona melhor para conteúdo alto, enquanto paisagem se ajusta a layouts mais largos."
-
-[pageLayout.advanced.tooltip.arrangement]
+[pageLayout.tooltip.arrangement]
+bullet1 = "Por linhas: preenche linha por linha (da esquerda para a direita ou da direita para a esquerda)."
+bullet2 = "Por colunas: preenche de cima para baixo, coluna por coluna."
+text = "Controla a ordem em que as páginas preenchem a grade:"
 title = "Disposição das páginas"
-text = "Controla se as páginas preenchem a grade linha por linha ou coluna por coluna."
-bullet1 = "Por linhas: preenche cada linha primeiro."
-bullet2 = "Por colunas: preenche cada coluna primeiro."
 
-[pageLayout.advanced.tooltip.readingDirection]
+[pageLayout.tooltip.header]
+title = "Guia de layout de página"
+
+[pageLayout.tooltip.mode]
+bullet1 = "Padrão: escolha um predefinido e a grade será calculada automaticamente."
+bullet2 = "Personalizado: defina linhas e colunas manualmente."
+text = "Escolha como a grade é configurada:"
+title = "Modo"
+
+[pageLayout.tooltip.orientation]
+bullet1 = "Retrato: mais alto do que largo."
+bullet2 = "Paisagem: mais largo do que alto."
+text = "Define a orientação da folha de saída:"
+title = "Orientação"
+
+[pageLayout.tooltip.overview]
+text = "Ajuste várias páginas em uma única folha para folhetos ou para economizar papel."
+title = "O que é layout de página?"
+
+[pageLayout.tooltip.pagesPerSheet]
+text = "Escolha quantas páginas por folha (ex.: 4 → 2×2, 9 → 3×3)."
+title = "Páginas por folha (modo padrão)"
+
+[pageLayout.tooltip.readingDirection]
+bullet1 = "LTR: da esquerda para a direita."
+bullet2 = "RTL: da direita para a esquerda."
+text = "Controla a ordem horizontal das páginas:"
 title = "Direção de leitura"
-text = "Define a ordenação horizontal na grade, útil para convenções de documentos da esquerda para a direita e da direita para a esquerda."
-bullet1 = "LTR: ordem da esquerda para a direita."
-bullet2 = "RTL: ordem da direita para a esquerda."
+
+[pageLayout.tooltip.rowsCols]
+text = "Defina as dimensões exatas da grade. Total de páginas por folha = linhas × colunas."
+title = "Linhas e colunas (modo personalizado)"
 
 [pageRemover]
 header = "Remover Páginas"
@@ -4777,6 +5150,9 @@ title = "Dicas"
 autoClose = "Esta janela será fechada automaticamente..."
 billingPeriod = "Período de cobrança"
 canCloseWindow = "Você já pode fechar esta janela."
+checkoutInstructions = "Conclua sua compra na janela do navegador que acabou de abrir. Após concluir o pagamento, volte aqui e clique no botão abaixo para atualizar suas informações de cobrança."
+checkoutOpened = "Checkout aberto no navegador"
+closeLater = "Farei isso depois"
 emailInvalid = "Digite um endereço de e-mail válido"
 enterpriseNote = "Assentos podem ser ajustados no checkout (1-1000)."
 error = "Erro de pagamento"
@@ -4798,6 +5174,7 @@ perMonth = "/mês"
 perYear = "/ano"
 preparing = "Preparando seu checkout..."
 redirecting = "Redirecionando para o checkout seguro..."
+refreshBilling = "Concluí o pagamento - Atualizar cobrança"
 stripeNotConfigured = "Stripe não configurado"
 stripeNotConfiguredMessage = "A integração de pagamento via Stripe não está configurada. Contate o administrador."
 success = "Pagamento bem-sucedido!"
@@ -4809,10 +5186,6 @@ upgradeCompleteMessage = "Sua assinatura foi atualizada com sucesso. Sua chave d
 upgradeSuccess = "Pagamento bem-sucedido! Sua assinatura foi atualizada. A licença foi atualizada no seu servidor. Você receberá um e-mail de confirmação em breve."
 upgradeTitle = "Fazer upgrade para {{planName}}"
 yearly = "Anual"
-checkoutOpened = "Checkout aberto no navegador"
-checkoutInstructions = "Conclua sua compra na janela do navegador que acabou de abrir. Após concluir o pagamento, volte aqui e clique no botão abaixo para atualizar suas informações de cobrança."
-refreshBilling = "Concluí o pagamento - Atualizar cobrança"
-closeLater = "Farei isso depois"
 
 [payment.emailStage]
 continue = "Continuar"
@@ -5036,13 +5409,6 @@ prompt = "Escolha a página para extração da tabela:"
 submit = "Extrair"
 title = "PDF para CSV"
 
-[PDFToXLSX]
-header = "PDF para Excel"
-prompt = "Escolha as páginas para extrair tabelas"
-submit = "Converter"
-title = "PDF para Excel (XLSX)"
-tags = "planilha,excel,xlsx,tabela,extrair,converter"
-
 [PDFToHTML]
 credit = "Este serviço usa o pdftohtml para conversão de arquivos."
 header = "PDF para HTML"
@@ -5141,6 +5507,13 @@ title = "PDF para Word"
 [PDFToWord.selectText]
 1 = "Formato do arquivo de saída:"
 
+[PDFToXLSX]
+header = "PDF para Excel"
+prompt = "Escolha as páginas para extrair tabelas"
+submit = "Converter"
+tags = "planilha,excel,xlsx,tabela,extrair,converter"
+title = "PDF para Excel (XLSX)"
+
 [PDFToXML]
 credit = "Este serviço usa o LibreOffice para conversão de arquivos."
 header = "PDF para XML"
@@ -5206,10 +5579,10 @@ manage = "Gerenciar"
 perMonth = "/mês"
 perSeat = "/assento"
 popular = "Popular"
-selectPlan = "Selecionar plano"
-selectCredits = "Selecione a quantidade de créditos"
-showComparison = "Comparar todos os recursos"
 purchase = "Comprar"
+selectCredits = "Selecione a quantidade de créditos"
+selectPlan = "Selecionar plano"
+showComparison = "Comparar todos os recursos"
 totalCost = "Custo total"
 upgrade = "Fazer upgrade"
 withServer = "+ Plano Server"
@@ -5218,19 +5591,29 @@ withServer = "+ Plano Server"
 subtitle = "Detalhes da sua assinatura atual"
 title = "Plano ativo"
 
+[plan.api]
+large = "5.000 créditos"
+medium = "1.000 créditos"
+small = "500 créditos"
+xsmall = "100 créditos"
+
+[plan.apiPackages]
+subtitle = "Compre créditos de API para seus aplicativos"
+title = "Pacotes de créditos de API"
+
 [plan.availablePlans]
-subtitle = "Escolha o plano que atende às suas necessidades"
 loadError = "Não foi possível carregar os preços dos planos. Usando valores padrão."
+subtitle = "Escolha o plano que atende às suas necessidades"
 title = "Planos disponíveis"
 
 [plan.enterprise]
-siteLicense = "Licença de site"
 highlight1 = "Preços personalizados"
 highlight2 = "Suporte dedicado"
 highlight3 = "Recursos mais recentes"
 name = "Empresarial"
 requiresServer = "Requer Server"
 requiresServerMessage = "Faça upgrade para o plano Server antes de atualizar para Enterprise."
+siteLicense = "Licença de site"
 
 [plan.feature]
 api = "Acesso à API"
@@ -5302,16 +5685,6 @@ successMessage = "Sua licença foi ativada com sucesso. Agora você pode fechar 
 name = "Equipe"
 siteLicense = "Licença de site"
 
-[plan.api]
-large = "5.000 créditos"
-medium = "1.000 créditos"
-small = "500 créditos"
-xsmall = "100 créditos"
-
-[plan.apiPackages]
-subtitle = "Compre créditos de API para seus aplicativos"
-title = "Pacotes de créditos de API"
-
 [plan.trial]
 badge = "Teste"
 continueWithFree = "Continuar com o plano gratuito"
@@ -5326,77 +5699,6 @@ subscribeToPro = "Assinar o Pro"
 subscriptionScheduled = "Assinatura agendada - começa em {{date}}"
 title = "Teste gratuito ativo"
 
-[credits]
-enableOverageBilling = "Ativar cobrança por excedente"
-maybeLater = "Talvez mais tarde"
-upgrade = "Atualizar"
-
-[credits.modal]
-advancedMonitoring = "Monitoramento avançado"
-allInOneWorkspace = "Espaço de trabalho PDF tudo-em-um (visualizador, ferramentas e agente)"
-apiSandbox = "API sandbox"
-contactSales = "Falar com vendas"
-creditsRemaining = "{{current}} de {{total}} restantes"
-creditsThisMonth = "Créditos mensais"
-current = "Plano atual"
-customPricing = "Personalizado"
-customSmartFolders = "Pastas inteligentes personalizadas"
-dedicatedSupportSlas = "Suporte dedicado e SLAs"
-enterpriseSubscription = "Enterprise"
-everythingInCredits = "Tudo no Créditos, além de:"
-everythingInFree = "Tudo no Gratuito, além de:"
-fasterThroughput = "Taxa 10x mais rápida"
-forRegularWork = "Para trabalho rotineiro com PDF:"
-freeTier = "Camada gratuita"
-fullyPrivateFiles = "Arquivos totalmente privados"
-largeFileProcessing = "Processamento de arquivos grandes"
-managedMemberMessage = "Você tem acesso ilimitado a créditos por meio da sua equipe. Se precisar de ajuda, entre em contato com o líder da sua equipe."
-managedMemberTitle = "Créditos ilimitados"
-meteringBillingNote = "Créditos excedentes são faturados mensalmente junto com sua assinatura Equipe. Acompanhe seu uso a qualquer momento nas configurações da sua conta."
-meteringExplanation = "Seu plano Equipe inclui {{credits}} créditos por mês. Quando acabarem, a cobrança por excedente fornece automaticamente créditos adicionais para você nunca precisar parar de trabalhar."
-meteringIncluded = "{{credits}} créditos/mês incluídos com Equipe"
-meteringNoCommitment = "Sem compromisso, cancele a qualquer momento"
-meteringNeverRunOut = "Nunca fique sem créditos"
-meteringPayAsYouGo = "Pague apenas pelo que usar"
-meteringPrice = "Créditos adicionais a {{price}}/crédito"
-meteringTitle = "Cobrança por excedente pague pelo que usar"
-monthlyCredits = "créditos mensais"
-orgWideAccess = "Controles de acesso para toda a organização"
-overage = "excedente"
-perMonth = "/mês"
-popular = "Popular"
-premiumAiModels = "Modelos de IA premium"
-prioritySupport = "Suporte prioritário"
-privateDocCloud = "Nuvem de documentos privada"
-ragFineTuning = "RAG + fine-tuning"
-secureApiAccess = "Acesso seguro à API"
-selfHostLink = "Consulte a documentação e os planos"
-selfHostPrompt = "Quer hospedar por conta própria?"
-standardThroughput = "Taxa de processamento padrão"
-subtitle = "Atualize para Equipe para ter 10x mais créditos e processamento mais rápido."
-subtitlePro = "Ative a cobrança automática por excedente para nunca ficar sem créditos."
-teamLeaderOnly = "Apenas líderes de equipe podem ativar a cobrança por excedente"
-teamSubscription = "Equipe"
-titleExhausted = "Você usou seus créditos gratuitos"
-titleExhaustedPro = "Você ficou sem créditos"
-unlimitedApiAccess = "Acesso ilimitado à API"
-unlimitedMonthlyCredits = "Licença de site"
-unlimitedSeats = "Usuários ilimitados"
-
-[credits.modal.features]
-everythingInCredits = "Tudo no Créditos, além de:"
-everythingInFree = "Tudo no Gratuito, além de:"
-forRegularWork = "Para trabalho rotineiro com PDF:"
-
-[credits.insufficient]
-brief = "Créditos insuficientes. Você precisa de {{required}} créditos, mas tem {{current}}."
-freeTier = "Atualize para Equipe para ter 10x mais créditos e cobrança por excedente ilimitada."
-managedMember = "Entre em contato com o líder de sua equipe para obter ajuda."
-message = "Você não tem créditos suficientes para executar {{tool}}. Atualmente você tem {{current}} créditos."
-messageWithAmount = "Você precisa de {{required}} créditos para executar {{tool}}, mas tem apenas {{current}}."
-teamMember = "Ative a cobrança por excedente para nunca ficar sem créditos."
-title = "Créditos insuficientes"
-
 [printFile]
 header = "Imprimir arquivo na impressora"
 submit = "Imprimir"
@@ -5406,21 +5708,274 @@ title = "Imprimir arquivo"
 1 = "Selecione o arquivo para imprimir"
 2 = "Digite o nome da impressora"
 
+[provider.googledrive]
+name = "Google Drive"
+scope = "Importação de arquivos"
+
+[provider.googledrive.apiKey]
+description = "Chave da API do Google para a Google Picker API no Google Cloud Console"
+label = "Chave da API"
+
+[provider.googledrive.appId]
+description = "ID do app do Google Drive no Google Cloud Console"
+label = "ID do app"
+
+[provider.googledrive.clientId]
+description = "ID do cliente Google OAuth 2.0 no Google Cloud Console"
+label = "ID do cliente"
+
+[provider.googledrive.enabled]
+description = "Permitir que os usuários importem arquivos diretamente do Google Drive"
+label = "Ativar seletor de arquivos do Google Drive"
+
+[provider.oauth2.generic]
+name = "OAuth2 genérico"
+scope = "SSO"
+
+[provider.oauth2.generic.autoCreateUser]
+description = "Criar automaticamente contas de usuário no primeiro login via OAuth2"
+label = "Criar usuários automaticamente"
+
+[provider.oauth2.generic.blockRegistration]
+description = "Impedir novo registro de usuário via OAuth2"
+label = "Bloquear registro"
+
+[provider.oauth2.generic.clientId]
+description = "O ID do cliente OAuth2 do seu provedor"
+label = "ID do cliente"
+
+[provider.oauth2.generic.clientSecret]
+description = "O segredo do cliente OAuth2 do seu provedor"
+label = "Segredo do cliente"
+
+[provider.oauth2.generic.enabled]
+description = "Ativar autenticação usando um provedor OAuth2 personalizado"
+label = "Ativar OAuth2 genérico"
+
+[provider.oauth2.generic.issuer]
+description = "Provedor que suporta OpenID Connect Discovery (/.well-known/openid-configuration)"
+label = "URL do emissor"
+
+[provider.oauth2.generic.provider]
+description = "O nome do seu provedor OAuth2 (ex.: Azure AD, Okta)"
+label = "Nome do provedor"
+
+[provider.oauth2.generic.scopes]
+description = "Escopos OAuth2 separados por vírgula"
+label = "Escopos"
+
+[provider.oauth2.generic.useAsUsername]
+description = "Campo a ser usado como nome de usuário"
+label = "Usar como nome de usuário"
+
+[provider.oauth2.github]
+scope = "Autenticação de login"
+
+[provider.oauth2.github.clientId]
+description = "O ID do cliente OAuth2 nas Configurações de Desenvolvedor do GitHub"
+label = "ID do cliente"
+
+[provider.oauth2.github.clientSecret]
+description = "O segredo do cliente OAuth2 nas Configurações de Desenvolvedor do GitHub"
+label = "Segredo do cliente"
+
+[provider.oauth2.github.scopes]
+description = "Escopos OAuth2 separados por vírgula"
+label = "Escopos"
+
+[provider.oauth2.github.useAsUsername]
+description = "Campo a ser usado como nome de usuário (email, login, name)"
+label = "Usar como nome de usuário"
+
+[provider.oauth2.google]
+scope = "Autenticação de login"
+
+[provider.oauth2.google.clientId]
+description = "O ID do cliente OAuth2 do Google no Google Cloud Console"
+label = "ID do cliente"
+
+[provider.oauth2.google.clientSecret]
+description = "O segredo do cliente OAuth2 do Google no Google Cloud Console"
+label = "Segredo do cliente"
+
+[provider.oauth2.google.scopes]
+description = "Escopos OAuth2 separados por vírgula"
+label = "Escopos"
+
+[provider.oauth2.google.useAsUsername]
+description = "Campo a ser usado como nome de usuário (email, name, given_name, family_name)"
+label = "Usar como nome de usuário"
+
+[provider.oauth2.keycloak]
+scope = "SSO"
+
+[provider.oauth2.keycloak.clientId]
+description = "O ID do cliente OAuth2 do Keycloak"
+label = "ID do cliente"
+
+[provider.oauth2.keycloak.clientSecret]
+description = "O segredo do cliente OAuth2 do Keycloak"
+label = "Segredo do cliente"
+
+[provider.oauth2.keycloak.issuer]
+description = "URL do endpoint de Descoberta do OpenID Connect do realm do Keycloak"
+label = "URL do emissor"
+
+[provider.oauth2.keycloak.scopes]
+description = "Escopos OAuth2 separados por vírgula"
+label = "Escopos"
+
+[provider.oauth2.keycloak.useAsUsername]
+description = "Campo a ser usado como nome de usuário (email, name, given_name, family_name, preferred_username)"
+label = "Usar como nome de usuário"
+
+[provider.saml2]
+name = "SAML2"
+scope = "SSO (SAML)"
+
+[provider.saml2.autoCreateUser]
+description = "Criar automaticamente contas de usuário no primeiro login via SAML2"
+label = "Criar usuários automaticamente"
+
+[provider.saml2.blockRegistration]
+description = "Impedir novo registro de usuário via SAML2"
+label = "Bloquear registro"
+
+[provider.saml2.enabled]
+description = "Ativar autenticação SAML2 (apenas Enterprise)"
+label = "Ativar SAML2"
+
+[provider.saml2.idpCert]
+description = "O caminho do certificado (ex.: classpath:okta.cert)"
+label = "Certificado do IDP"
+
+[provider.saml2.idpIssuer]
+description = "O ID do seu provedor"
+label = "IDP Issuer"
+
+[provider.saml2.idpMetadataUri]
+description = "A URI dos metadados do seu provedor"
+label = "IDP Metadata URI"
+
+[provider.saml2.idpSingleLoginUrl]
+description = "A URL para iniciar o SSO"
+label = "IDP Single Login URL"
+
+[provider.saml2.idpSingleLogoutUrl]
+description = "A URL para iniciar o SLO"
+label = "IDP Single Logout URL"
+
+[provider.saml2.privateKey]
+description = "O caminho da sua chave privada"
+label = "Chave privada"
+
+[provider.saml2.provider]
+description = "O nome do seu provedor SAML2"
+label = "Nome do provedor"
+
+[provider.saml2.registrationId]
+description = "O nome do seu aplicativo Provedor de Serviço (SP)"
+label = "ID de registro"
+
+[provider.saml2.spCert]
+description = "O caminho do seu certificado de assinatura"
+label = "Certificado do SP"
+
+[provider.smtp]
+name = "SMTP Mail"
+scope = "Notificações por e-mail"
+
+[provider.smtp.enabled]
+description = "Ativar notificações por e-mail e funcionalidade SMTP"
+label = "Ativar e-mail"
+
+[provider.smtp.from]
+description = "O endereço de e-mail a ser usado como remetente"
+label = "Endereço do remetente"
+
+[provider.smtp.host]
+description = "O nome do host ou endereço IP do seu servidor SMTP"
+label = "Host SMTP"
+
+[provider.smtp.password]
+description = "Senha para autenticação SMTP"
+label = "Senha SMTP"
+
+[provider.smtp.port]
+description = "O número da porta para conexão SMTP (normalmente 25, 465 ou 587)"
+label = "Porta SMTP"
+
+[provider.smtp.username]
+description = "Nome de usuário para autenticação SMTP"
+label = "Nome de usuário SMTP"
+
 [quickAccess]
+access = "Access"
+accessAddPerson = "Add another person"
+accessBack = "Back"
+accessCopyLink = "Copy link"
+accessEmail = "Email Address"
+accessEmailPlaceholder = "name@company.com"
+accessFileLabel = "File"
+accessGeneral = "General Access"
+accessInviteTitle = "Invite People"
+accessOwner = "Owner"
+accessPanel = "Document access"
+accessPeople = "People with access"
+accessRemove = "Remove"
+accessRestricted = "Restricted"
+accessRestrictedHint = "Only people with access can open"
+accessRole = "Role"
+accessRoleCommenter = "Commenter"
+accessRoleEditor = "Editor"
+accessRoleViewer = "Viewer"
+accessSelectedFile = "Selected file"
+accessSendInvite = "Send Invite"
+accessTitle = "Document Access"
+accessYou = "You"
 account = "Conta"
+activeSessions = "Active Sessions"
+activeTab = "Active"
 activity = "Ativ."
 adminSettings = "Ajustes admin"
+allSessions = "All Sessions"
 allTools = "Ferram."
 automate = "Automat."
+back = "Back"
+certSign = "Certificate Sign"
+completedSessions = "Completed Sessions"
+completedTab = "Completed"
 config = "Config"
+createNew = "Create New Request"
+createSession = "Create Signing Request"
+dueDate = "Due date (optional)"
 files = "Arquivos"
+filterDeclined = "Declined"
+filterMine = "Mine"
+filterOverdue = "Overdue"
+filterSigned = "Signed"
 help = "Ajuda"
+newRequest = "New Request"
+noActiveSessions = "No pending sign requests or active sessions"
+noCompletedSessions = "No completed sessions"
+noFile = "No file selected"
 read = "Ler"
 reader = "Leitor"
+refresh = "Refresh"
+requestSignatures = "Request Signatures"
+searchDocuments = "Search documents…"
+selectedFile = "Selected file"
+selectSingleFileToRequest = "Select a single PDF file to request signatures"
+selectUsers = "Select users to sign"
+selectUsersPlaceholder = "Choose participants..."
+sendingRequest = "Sending..."
 settings = "Ajustes"
 showMeAround = "Faça um tour"
 sign = "Assinar"
+signatureRequests = "Signature Requests"
+signYourself = "Sign Yourself"
 tours = "Tours"
+wetSign = "Add Signature"
 
 [quickAccess.helpMenu]
 adminTour = "Tour do administrador"
@@ -5461,15 +6016,15 @@ title = "Palavras para ocultar"
 failed = "Ocorreu um erro ao ocultar o PDF."
 
 [redact.manual]
+activate = "Ativar ferramenta de ocultação"
+active = "Modo de ocultação ativo"
 apply = "Aplicar"
 applyChanges = "Aplicar alterações"
 applyRedactions = "Apply Redactions"
 applyWarning = "⚠️ Aplicação permanente, não pode ser desfeita e os dados subjacentes serão excluídos"
 boxRedaction = "Ocultação por caixa"
-colourPicker = "Seletor de cor"
 colorLabel = "Cor da ocultação"
-active = "Modo de ocultação ativo"
-activate = "Ativar ferramenta de ocultação"
+colourPicker = "Seletor de cor"
 controlsTitle = "Controles de redação manual"
 convertPDFToImageLabel = "Converter PDF para PDF-imagem (usado para remover texto atrás da caixa)"
 export = "Exportar"
@@ -5865,6 +6420,45 @@ title = "Alto contraste"
 text = "Inverta completamente todas as cores do PDF, criando um efeito semelhante a negativo. Útil para criar versões em modo escuro de documentos ou reduzir a fadiga ocular em ambientes com pouca luz."
 title = "Inverter todas as cores"
 
+[rightRail]
+annotations = "Anotações"
+applyRedactionsFirst = "Aplicar redações primeiro"
+closePdf = "Fechar PDF"
+closeSelected = "Fechar arquivos selecionados"
+deleteSelected = "Excluir páginas selecionadas"
+deselectAll = "Desselecionar Tudo"
+downloadAll = "Baixar tudo"
+downloadSelected = "Baixar arquivos selecionados"
+draw = "Desenhar"
+exitRedaction = "Sair do modo de redação"
+exportAll = "Exportar PDF"
+exportSelected = "Exportar páginas selecionadas"
+formFill = "Preencher formulário"
+language = "Idioma"
+panMode = "Modo de panorâmica"
+print = "Imprimir PDF"
+readAloud = "Ler em voz alta"
+readAloudLanguage = "Idioma"
+readAloudSpeed = "Velocidade"
+redact = "Redigir"
+rotateLeft = "Girar à esquerda"
+rotateRight = "Girar à direita"
+ruler = "Régua / Medir"
+save = "Salvar"
+saveAll = "Salvar tudo"
+saveAs = "Salvar como"
+saveChanges = "Salvar alterações"
+search = "Pesquisar PDF"
+selectAll = "Selecionar Tudo"
+selectByNumber = "Selecionar por números de página"
+selectLanguage = "Selecionar idioma"
+toggleAnnotations = "Alternar visibilidade das anotações"
+toggleAttachments = "Alternar anexos"
+toggleBookmarks = "Alternar marcadores"
+toggleComments = "Comentários"
+toggleSidebar = "Alternar barra lateral"
+toggleTheme = "Alternar tema"
+
 [rotate]
 rotateLeft = "Girar no sentido anti-horário"
 rotateRight = "Girar no sentido horário"
@@ -5887,32 +6481,6 @@ text = "Gire as páginas do seu PDF no sentido horário ou anti-horário em incr
 
 [rotate.tooltip.header]
 title = "Visão geral das configurações de rotação"
-
-[timestampPdf]
-completed = "PDF carimbado com sucesso"
-desc = "Adicione um carimbo de data e hora RFC 3161 ao seu PDF usando um servidor TSA (Autoridade de Carimbo do Tempo) confiável."
-filenamePrefix = "carimbado"
-results = "Resultados do carimbo de data e hora"
-submit = "Aplicar carimbo de data e hora"
-title = "Carimbo de data e hora no PDF"
-
-[timestampPdf.error]
-failed = "Ocorreu um erro ao carimbar o PDF."
-generic = "Falha ao carimbar"
-
-[timestampPdf.files]
-placeholder = "Selecione um arquivo PDF na visualização principal para começar"
-
-[timestampPdf.options]
-note = "Apenas um hash SHA-256 do seu documento é enviado ao servidor TSA; o arquivo PDF em si nunca é enviado ao servidor TSA."
-title = "Servidor de carimbo de data e hora (TSA)"
-
-[timestampPdf.options.tsaUrl]
-desc = "Escolha uma Autoridade de Carimbo do Tempo confiável"
-label = "Selecione um servidor TSA"
-
-[timestampPdf.steps]
-settings = "Configurações"
 
 [sanitize]
 completed = "Sanitização concluída com sucesso"
@@ -6050,11 +6618,44 @@ toolNotAvailableLocally = "Seu servidor Stirling-PDF está offline e \"{{endpoin
 expired = "Sua sessão expirou. Por gentileza atualize a página e tente novamente."
 refreshPage = "Atualizar Página"
 
+[sessionManagement.tooltip]
+header = "Managing Signing Sessions"
+
+[sessionManagement.tooltip.addParticipants]
+bullet1 = "New participants added to the end of signing order"
+bullet2 = "Cannot add participants after session is finalized"
+bullet3 = "Each participant receives a notification when it's their turn"
+description = "You can add more participants to an active session at any time before finalization."
+title = "Adding Participants"
+
+[sessionManagement.tooltip.finalization]
+bullet1 = "<b>Full finalization</b>: All participants have signed"
+bullet2 = "<b>Partial finalization</b>: Some participants haven't signed yet"
+bullet3 = "Unsigned participants will be excluded from the final document"
+bullet4 = "Once finalized, you can load the signed PDF into active files"
+description = "Finalization combines all signatures into a single signed PDF. This action cannot be undone."
+title = "Session Finalization"
+
+[sessionManagement.tooltip.participantRemoval]
+bullet1 = "Cannot remove participants who have already signed"
+bullet2 = "Removed participants no longer receive notifications"
+bullet3 = "Signing order adjusts automatically"
+description = "Participants can be removed from sessions before they sign."
+title = "Removing Participants"
+
+[sessionManagement.tooltip.signatureOrder]
+bullet1 = "Each signature is applied sequentially to the PDF"
+bullet2 = "Later signers can see earlier signatures"
+bullet3 = "Critical for approval workflows and legal chains of custody"
+description = "The order you specify when creating the session determines who signs first."
+title = "Signature Order"
+
 [settings.configuration]
 advanced = "Avançado"
 database = "Banco de dados"
 endpoints = "Endpoints"
 features = "Recursos"
+storageSharing = "File Storage & Sharing"
 systemSettings = "Configurações do sistema"
 title = "Configuração"
 
@@ -6070,70 +6671,6 @@ user = "Logado como"
 local = "Apenas local"
 saas = "Stirling Cloud"
 selfhosted = "Auto-hospedado"
-
-[settings.planBilling]
-currentPlan = "Plano atual"
-loading = "Carregando informações de cobrança..."
-notAvailable = "Plano e Cobrança só estão disponíveis quando conectado ao Stirling Cloud (modo SaaS)."
-title = "Plano e Cobrança"
-
-[settings.planBilling.billing]
-manageBilling = "Gerenciar cobrança"
-nextBillingDate = "Próxima data de cobrança"
-overageCost = "Custo de excedente atual: {{amount}} ({{credits}} créditos)"
-
-[settings.planBilling.credits]
-estimatedCost = "Custo estimado: {{amount}}"
-freeTierInfo = "O plano gratuito inclui {{freeCredits}} créditos por mês. Atualize para Equipe para {{teamCredits}} créditos/mês e cobrança por excedente pague pelo que usar."
-included = "{{count}} créditos/mês (incluídos)"
-noOverage = "Sem cobranças por excedente neste mês. Você está usando seus {{count}} créditos incluídos."
-overage = "+ {{count}} excedente"
-overageInfo = "Créditos excedentes são cobrados a {{price}} por crédito. Você só pagará pelo que usar além da sua franquia mensal."
-title = "Uso de créditos"
-
-[settings.planBilling.errors]
-fetchFailed = "Não foi possível buscar dados de cobrança"
-retry = "Tentar novamente"
-
-[settings.planBilling.status]
-active = "Ativo"
-canceled = "Cancelado"
-pastDue = "Em atraso"
-trial = "Avaliação"
-
-[settings.planBilling.tier]
-enterprise = "Enterprise"
-enterpriseDescription = "Recursos e suporte empresariais personalizados"
-free = "Gratuito"
-freeDescription = "50 créditos por mês"
-team = "Equipe"
-teamBadge = "Equipe"
-teamDescription = "500 créditos/mês incluídos, cobrança automática por excedente para serviço ininterrupto"
-teamTooltipCredits = "O plano Equipe inclui {{credits}} créditos/mês."
-teamTooltipFineprint = "Pague apenas pelo que usar além dos créditos incluídos."
-teamTooltipOverage = "Cobrança automática por excedente a {{price}}/crédito garante serviço ininterrupto."
-
-[settings.planBilling.team]
-managedByTeam = "Gerenciado pela equipe"
-memberCount = "{{count}} membros"
-
-[settings.planBilling.trial]
-daysRemaining = "{{days}} dias restantes"
-daysRemainingFull = "Sua avaliação termina em {{days}} dias"
-endDate = "Expira: {{date}}"
-endsOn = "Término da avaliação"
-title = "Avaliação gratuita ativa"
-
-[settings.planBilling.upgrade]
-cta = "Atualizar para Equipe"
-featureApi = "Acesso à API para automação"
-featureCredits = "{{teamCredits}} créditos por mês (vs {{freeCredits}} no Gratuito)"
-featureMembers = "Membros de equipe ilimitados"
-featureSupport = "Suporte prioritário"
-featureThroughput = "Maior taxa de processamento"
-opensInBrowser = "Abre no navegador para concluir a atualização"
-subtitle = "Atualize para Equipe para:"
-title = "Atualize seu plano"
 
 [settings.developer]
 apiKeys = "Chaves de API"
@@ -6217,6 +6754,70 @@ plan = "Plano"
 title = "Licenciamento & Análises"
 usageAnalytics = "Análises de uso"
 
+[settings.planBilling]
+currentPlan = "Plano atual"
+loading = "Carregando informações de cobrança..."
+notAvailable = "Plano e Cobrança só estão disponíveis quando conectado ao Stirling Cloud (modo SaaS)."
+title = "Plano e Cobrança"
+
+[settings.planBilling.billing]
+manageBilling = "Gerenciar cobrança"
+nextBillingDate = "Próxima data de cobrança"
+overageCost = "Custo de excedente atual: {{amount}} ({{credits}} créditos)"
+
+[settings.planBilling.credits]
+estimatedCost = "Custo estimado: {{amount}}"
+freeTierInfo = "O plano gratuito inclui {{freeCredits}} créditos por mês. Atualize para Equipe para {{teamCredits}} créditos/mês e cobrança por excedente pague pelo que usar."
+included = "{{count}} créditos/mês (incluídos)"
+noOverage = "Sem cobranças por excedente neste mês. Você está usando seus {{count}} créditos incluídos."
+overage = "+ {{count}} excedente"
+overageInfo = "Créditos excedentes são cobrados a {{price}} por crédito. Você só pagará pelo que usar além da sua franquia mensal."
+title = "Uso de créditos"
+
+[settings.planBilling.errors]
+fetchFailed = "Não foi possível buscar dados de cobrança"
+retry = "Tentar novamente"
+
+[settings.planBilling.status]
+active = "Ativo"
+canceled = "Cancelado"
+pastDue = "Em atraso"
+trial = "Avaliação"
+
+[settings.planBilling.team]
+managedByTeam = "Gerenciado pela equipe"
+memberCount = "{{count}} membros"
+
+[settings.planBilling.tier]
+enterprise = "Enterprise"
+enterpriseDescription = "Recursos e suporte empresariais personalizados"
+free = "Gratuito"
+freeDescription = "50 créditos por mês"
+team = "Equipe"
+teamBadge = "Equipe"
+teamDescription = "500 créditos/mês incluídos, cobrança automática por excedente para serviço ininterrupto"
+teamTooltipCredits = "O plano Equipe inclui {{credits}} créditos/mês."
+teamTooltipFineprint = "Pague apenas pelo que usar além dos créditos incluídos."
+teamTooltipOverage = "Cobrança automática por excedente a {{price}}/crédito garante serviço ininterrupto."
+
+[settings.planBilling.trial]
+daysRemaining = "{{days}} dias restantes"
+daysRemainingFull = "Sua avaliação termina em {{days}} dias"
+endDate = "Expira: {{date}}"
+endsOn = "Término da avaliação"
+title = "Avaliação gratuita ativa"
+
+[settings.planBilling.upgrade]
+cta = "Atualizar para Equipe"
+featureApi = "Acesso à API para automação"
+featureCredits = "{{teamCredits}} créditos por mês (vs {{freeCredits}} no Gratuito)"
+featureMembers = "Membros de equipe ilimitados"
+featureSupport = "Suporte prioritário"
+featureThroughput = "Maior taxa de processamento"
+opensInBrowser = "Abre no navegador para concluir a atualização"
+subtitle = "Atualize para Equipe para:"
+title = "Atualize seu plano"
+
 [settings.policiesPrivacy]
 legal = "Jurídico"
 privacy = "Privacidade"
@@ -6253,6 +6854,9 @@ security = "Segurança"
 telegram = "Telegram"
 title = "Segurança & Autenticação"
 
+[settings.team]
+title = "Equipe"
+
 [settings.tooltips]
 enableLoginFirst = "Ative o modo de login primeiro"
 requiresEnterprise = "Requer licença Enterprise"
@@ -6262,21 +6866,6 @@ people = "Pessoas"
 teams = "Equipes"
 title = "Espaço de trabalho"
 
-[settings.team]
-title = "Equipe"
-
-[localMode]
-toolUnavailable = "Esta ferramenta requer uma conta. Entre no Stirling Cloud ou conecte-se a um servidor auto-hospedado para usá-la."
-
-[localMode.banner]
-message = "Entre para desbloquear todas as ferramentas."
-signIn = "Entrar"
-title = "Executando localmente"
-
-[localMode.toolPicker]
-message = "Entre para desbloquear todas as ferramentas."
-signIn = "Entrar"
-
 [setup]
 description = "Comece escolhendo como deseja usar o Stirling PDF"
 welcome = "Bem-vindo ao Stirling PDF"
@@ -6284,7 +6873,6 @@ welcome = "Bem-vindo ao Stirling PDF"
 [setup.login]
 connectingTo = "Conectando a:"
 hideInstructions = "Ocultar instruções"
-skipSignIn = "Continuar sem entrar"
 instructions = "Para ativar o login no seu servidor Stirling PDF:"
 instructionsEnvVar = "Defina a variável de ambiente:"
 instructionsOrYml = "Ou em settings.yml:"
@@ -6294,6 +6882,7 @@ orContinueWith = "Ou continue com e-mail"
 serverRequirement = "Observação: o servidor deve ter o login ativado."
 showInstructions = "Como ativar?"
 signInWith = "Entrar com"
+skipSignIn = "Continuar sem entrar"
 sso = "Single Sign-On"
 submit = "Login"
 subtitle = "Informe suas credenciais para continuar"
@@ -6529,6 +7118,46 @@ saved = "Salvas"
 text = "Texto"
 title = "Tipo de assinatura"
 
+[signatureSettings.tooltip]
+header = "Signature Appearance Settings"
+
+[signatureSettings.tooltip.location]
+bullet1 = "Examples: \"New York, USA\", \"London Office\", \"Remote\""
+bullet2 = "Not the same as page position"
+bullet3 = "May be required for certain legal jurisdictions"
+description = "Optional geographic location where the signature was applied. Stored in certificate metadata."
+title = "Signature Location"
+
+[signatureSettings.tooltip.logo]
+bullet1 = "Displayed alongside signature and text"
+bullet2 = "Supports PNG, JPG formats"
+bullet3 = "Enhances professional appearance"
+description = "Add a company logo to visible signatures for branding and authenticity."
+title = "Company Logo"
+
+[signatureSettings.tooltip.reason]
+bullet1 = "Examples: \"Approval\", \"Contract Agreement\", \"Review Complete\""
+bullet2 = "Visible in PDF signature properties"
+bullet3 = "Useful for audit trails and compliance"
+description = "Optional text explaining why the document is being signed. Stored in certificate metadata."
+title = "Signature Reason"
+
+[signatureSettings.tooltip.visibility]
+bullet1 = "<b>Visible</b>: Signature appears on PDF with custom appearance"
+bullet2 = "<b>Invisible</b>: Certificate embedded without visual mark"
+bullet3 = "Invisible signatures still provide cryptographic validation"
+description = "Controls whether the signature is visible on the document or embedded invisibly."
+title = "Signature Visibility"
+
+[signRequest]
+declined = "Sign request declined"
+fetchFailed = "Failed to load sign request"
+signed = "Document signed successfully"
+
+[signSession]
+created = "Signing request sent"
+createFailed = "Failed to create signing request"
+
 [signup]
 accountCreatedSuccessfully = "Conta criada com sucesso! Agora você pode entrar."
 alreadyHaveAccount = "Já tem uma conta? Entre"
@@ -6608,15 +7237,15 @@ desc = "Divisão automática com folhas divisoras"
 name = "Folha divisora"
 tooltip = "Use folhas divisoras com código QR entre documentos ao digitalizar"
 
-[split.methods.byPoster]
-name = "Blocos imprimíveis"
-desc = "Dividir páginas grandes em tamanhos imprimíveis"
-tooltip = "Divida páginas superdimensionadas em blocos menores adequados para impressão em papel padrão (A4, Carta etc.)"
-
 [split.methods.byPages]
 desc = "Extrair páginas específicas (1,3,5-10)"
 name = "Números de página"
 tooltip = "Insira números de página separados por vírgulas ou intervalos com hífens"
+
+[split.methods.byPoster]
+desc = "Dividir páginas grandes em tamanhos imprimíveis"
+name = "Blocos imprimíveis"
+tooltip = "Divida páginas superdimensionadas em blocos menores adequados para impressão em papel padrão (A4, Carta etc.)"
 
 [split.methods.bySections]
 desc = "Dividir páginas em seções de grade"
@@ -6644,27 +7273,27 @@ title = "Escolha seu método de divisão"
 text = "Escolha como deseja dividir seu documento PDF. Cada método é otimizado para diferentes casos de uso e tipos de documento."
 title = "Seleção do método de divisão"
 
+[split.poster]
+rightToLeft = "Dividir da direita para a esquerda"
+
+[split.poster.pageSize]
+description = "Tamanho das páginas de saída para impressão"
+label = "Tamanho da página de destino"
+
+[split.poster.xFactor]
+description = "Número de colunas em que cada página será dividida"
+label = "Divisões horizontais"
+
+[split.poster.yFactor]
+description = "Número de linhas em que cada página será dividida"
+label = "Divisões verticais"
+
 [split.settings]
 selectMethodFirst = "Selecione um método de divisão primeiro"
 
 [split.steps]
 chooseMethod = "Escolher método"
 settings = "Configurações"
-
-[split.poster]
-rightToLeft = "Dividir da direita para a esquerda"
-
-[split.poster.pageSize]
-label = "Tamanho da página de destino"
-description = "Tamanho das páginas de saída para impressão"
-
-[split.poster.xFactor]
-label = "Divisões horizontais"
-description = "Número de colunas em que cada página será dividida"
-
-[split.poster.yFactor]
-label = "Divisões verticais"
-description = "Número de linhas em que cada página será dividida"
 
 [split.tooltip.byChapters]
 bullet1 = "Nível de marcador: em qual nível dividir (1=nível superior)"
@@ -6703,6 +7332,13 @@ bullet5 = "Ative o modo duplex se estiver digitalizando ambos os lados das folha
 text = "Divida automaticamente documentos digitalizados usando folhas divisoras físicas com códigos QR. Perfeito para processar vários documentos digitalizados juntos."
 title = "Dividir por divisor de páginas"
 
+[split.tooltip.byPages]
+bullet1 = "Pontos únicos: 3,7 (divide após as páginas 3 e 7)"
+bullet2 = "Intervalos: 3-8 (divide antes da página 3 e após a 8)"
+bullet3 = "Misto: 2,5-10,15 (divide após 2, antes de 5, após 10 e após 15)"
+text = "Divida seu PDF em números de página específicos. Usar 'n' divide após a página n. Usar 'n-m' divide antes de n e após m."
+title = "Dividir por números de página"
+
 [split.tooltip.byPoster]
 bullet1 = "Tamanho da página de destino: escolha o tamanho do papel de saída (A4, Carta etc.)"
 bullet2 = "Divisões horizontais/verticais: tamanho da grade para divisão"
@@ -6710,13 +7346,6 @@ bullet3 = "Da direita para a esquerda: inverte a ordem das colunas para layouts 
 bullet4 = "Imprima e monte as partes para criar seu pôster"
 text = "Divida páginas grandes de PDF em blocos menores, imprimíveis, adequados a tamanhos de papel padrão. Perfeito para criar pôsteres a partir de páginas superdimensionadas."
 title = "Dividir para impressão de pôster"
-
-[split.tooltip.byPages]
-bullet1 = "Pontos únicos: 3,7 (divide após as páginas 3 e 7)"
-bullet2 = "Intervalos: 3-8 (divide antes da página 3 e após a 8)"
-bullet3 = "Misto: 2,5-10,15 (divide após 2, antes de 5, após 10 e após 15)"
-text = "Divida seu PDF em números de página específicos. Usar 'n' divide após a página n. Usar 'n-m' divide antes de n e após m."
-title = "Dividir por números de página"
 
 [split.tooltip.bySections]
 bullet1 = "Horizontal: número de linhas a criar"
@@ -6816,6 +7445,106 @@ storageQuotaExceeded = "Cota de armazenamento excedida. Remova alguns arquivos a
 storageUsed = "Armazenamento temporário usado"
 temporaryNotice = "Os arquivos são armazenados temporariamente no seu navegador e podem ser limpos automaticamente"
 
+[storageShare]
+accessDenied = "You do not have access to this shared file. Ask the owner to share it with you."
+accessDeniedBody = "You do not have access to this file. Ask the owner to share it with you."
+accessDeniedTitle = "No access"
+accessed = "Accessed"
+accessFailed = "Unable to load activity."
+accessLimitedCommenter = "Comment access is coming soon. Ask the owner for editor access if you need to download."
+accessLimitedTitle = "Limited access"
+accessLimitedViewer = "This link is view-only. Ask the owner for editor access if you need to download."
+addUser = "Add"
+bulkDescription = "Create one link to share all selected files with signed-in users."
+bulkTitle = "Share selected files"
+commenterHint = "Commenting is coming soon."
+copied = "Link copied to clipboard"
+copy = "Copy"
+copyFailed = "Copy failed"
+copyLink = "Copy share link"
+createdAt = "Created"
+description = "Create a share link for this file. Signed-in users with the link can access it."
+download = "Download"
+downloaded = "Downloaded"
+downloadFailed = "Unable to download this file."
+downloadsCount = "Downloads: {{count}}"
+emailWarningBody = "This looks like an email address. If this person is not already a Stirling PDF user, they will not be able to access the file."
+emailWarningConfirm = "Share anyway"
+emailWarningTitle = "Email address"
+errorTitle = "Share failed"
+expiredBody = "This share link is invalid or has expired."
+expiredTitle = "Link expired"
+failure = "Unable to generate a share link. Please try again."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+generate = "Generate Link"
+generated = "Share link generated"
+goToLogin = "Go to login"
+hideActivity = "Hide activity"
+invalidUsername = "Enter a valid username or email address."
+lastAccessed = "Last accessed"
+linkAccessTitle = "Share link access"
+linkLabel = "Share link"
+linksDisabled = "Share links are disabled."
+linksDisabledBody = "Share links are disabled by your server settings."
+loadFailed = "Unable to open shared file."
+loading = "Loading share link..."
+loginPrompt = "Sign in to access this shared file."
+loginRequired = "Login required"
+manage = "Manage sharing"
+manageDescription = "Create and manage links to share this file."
+manageLoadFailed = "Unable to load share links."
+manageTitle = "Manage Sharing"
+noActivity = "No activity yet."
+noLinks = "No active share links yet."
+noSharedUsers = "No users have access yet."
+openInApp = "Open in Stirling PDF"
+ownerLabel = "Owner"
+ownerOnly = "Only the owner can manage sharing."
+ownerUnknown = "Unknown"
+removeLink = "Remove link"
+removeUser = "Remove"
+requiresLogin = "This shared file requires login."
+revoked = "Share link removed"
+revokeFailed = "Unable to remove the share link."
+roleCommenter = "Commenter"
+roleEditor = "Editor"
+roleLabel = "Role"
+roleViewer = "Viewer"
+selectSingleFile = "Select a single file to manage sharing."
+sharedUsersTitle = "Shared users"
+shareHeading = "Shared file"
+sharingDisabled = "Sharing is disabled."
+sharingDisabledBody = "Sharing has been disabled by your server settings."
+title = "Share File"
+titleDefault = "Shared file"
+tryAgain = "Please try again later."
+unknownUser = "Unknown user"
+userAdded = "User added to shared list."
+userAddFailed = "Unable to share with that user."
+usernameLabel = "Username or email"
+usernamePlaceholder = "Enter a username or email"
+userRemoved = "User removed from shared list."
+userRemoveFailed = "Unable to remove that user."
+viewActivity = "View activity"
+viewed = "Viewed"
+viewsCount = "Views: {{count}}"
+
+[storageUpload]
+bulkDescription = "This uploads the selected files to your server storage."
+bulkTitle = "Upload selected files"
+description = "This uploads the current file to server storage for your own access."
+errorTitle = "Upload failed"
+failure = "Upload failed. Please check your login and storage settings."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+hint = "Public links and access modes are controlled by your server settings."
+more = " +{{count}} more"
+success = "Uploaded to server"
+title = "Upload to Server"
+updateButton = "Update on Server"
+uploadButton = "Upload to Server"
+
 [subscription]
 cancelsOn = "Cancela em {{date}}"
 renewsOn = "Renova em {{date}}"
@@ -6859,8 +7588,116 @@ title = "Documentação da API"
 [tableExtraxt]
 tags = "CSV,extração de tabela,extrair,converter"
 
+[team]
+cancelInviteError = "Falha ao cancelar o convite"
+confirmCancelInvite = "Tem certeza de que deseja cancelar este convite?"
+confirmLeave = "Tem certeza de que deseja sair desta equipe?"
+confirmLeaveLeader = "Como líder da equipe, ao sair você será removido da equipe. Tem certeza?"
+confirmRemove = "Tem certeza de que deseja remover este membro?"
+editName = "Editar nome da equipe"
+inviteCancelled = "Convite cancelado"
+inviteError = "Falha ao enviar o convite"
+inviteSent = "Convite enviado com sucesso"
+leader = "Líder"
+leaveButton = "Sair da equipe"
+leaveError = "Falha ao sair da equipe"
+leaveSuccess = "Saiu da equipe com sucesso"
+loading = "Carregando informações da equipe..."
+memberCount = "{{count}} membros"
+memberRemoved = "Membro removido com sucesso"
+namePlaceholder = "Digite o nome da equipe"
+personal = "Pessoal"
+removeError = "Falha ao remover membro"
+renameError = "Falha ao renomear a equipe"
+renameSuccess = "Equipe renomeada com sucesso"
+
+[team.features]
+badge = "Recursos da equipe"
+subtitle = "Colabore com sua equipe"
+title = "Colaboração em equipe"
+viewPlans = "Ver planos"
+
+[team.features.billing]
+description = "Gerencie cobrança e assinaturas"
+title = "Gerenciamento de cobrança"
+
+[team.features.credits]
+description = "Pool de créditos compartilhado para todos os membros"
+title = "Créditos compartilhados"
+
+[team.features.dashboard]
+description = "Veja a atividade e o uso da equipe"
+title = "Painel da equipe"
+
+[team.features.invite]
+description = "Adicione membros à sua equipe"
+title = "Convidar membros"
+
+[team.invitationBanner]
+acceptButton = "Aceitar"
+message = "convidou você para participar"
+rejectButton = "Recusar"
+
+[team.invite]
+cancelLabel = "Cancelar"
+invalidEmail = "Endereço de e-mail inválido"
+placeholder = "Digite o endereço de e-mail"
+sendButton = "Enviar convite"
+title = "Convidar membro da equipe"
+
+[team.members]
+emailColumn = "E-mail"
+empty = "Ainda não há membros na equipe"
+nameColumn = "Nome"
+pending = "Pendente"
+remove = "Remover"
+roleColumn = "Função"
+title = "Membros da equipe"
+
+[team.upgrade]
+button = "Atualizar para Equipe"
+description = "Desbloqueie recursos de colaboração em equipe"
+title = "Atualizar para o plano Equipe"
+
+[textAlign]
+center = "Centro"
+left = "Esquerda"
+right = "Direita"
+
 [theme]
 toggle = "Alternar tema"
+
+[timestampPdf]
+completed = "PDF carimbado com sucesso"
+desc = "Adicione um carimbo de data e hora RFC 3161 ao seu PDF usando um servidor TSA (Autoridade de Carimbo do Tempo) confiável."
+filenamePrefix = "carimbado"
+results = "Resultados do carimbo de data e hora"
+submit = "Aplicar carimbo de data e hora"
+title = "Carimbo de data e hora no PDF"
+
+[timestampPdf.error]
+failed = "Ocorreu um erro ao carimbar o PDF."
+generic = "Falha ao carimbar"
+
+[timestampPdf.files]
+placeholder = "Selecione um arquivo PDF na visualização principal para começar"
+
+[timestampPdf.options]
+note = "Apenas um hash SHA-256 do seu documento é enviado ao servidor TSA; o arquivo PDF em si nunca é enviado ao servidor TSA."
+title = "Servidor de carimbo de data e hora (TSA)"
+
+[timestampPdf.options.tsaUrl]
+desc = "Escolha uma Autoridade de Carimbo do Tempo confiável"
+label = "Selecione um servidor TSA"
+
+[timestampPdf.steps]
+settings = "Configurações"
+
+[tool]
+endpointUnavailable = "Esta ferramenta não está disponível no seu servidor."
+endpointUnavailableClickable = "Não disponível neste modo. Clique para entrar."
+invalidParams = "Preencha as configurações obrigatórias."
+noFiles = "Adicione um arquivo para começar."
 
 [toolPanel]
 alpha = "Alpha"
@@ -6920,12 +7757,6 @@ pageFormatting = "Formatação de página"
 removal = "Remoção"
 signing = "Assinatura"
 verification = "Verificação"
-
-[tool]
-endpointUnavailable = "Esta ferramenta não está disponível no seu servidor."
-endpointUnavailableClickable = "Não disponível neste modo. Clique para entrar."
-invalidParams = "Preencha as configurações obrigatórias."
-noFiles = "Adicione um arquivo para começar."
 
 [tools]
 noSearchResults = "Nenhuma ferramenta encontrada"
@@ -7145,6 +7976,66 @@ fileManager = "Gerenciador de arquivos"
 pageEditor = "Editor de páginas"
 viewer = "Visualizador"
 
+[viewer]
+cannotPreviewFile = "Não é possível visualizar o arquivo"
+disableColorFilter = "Disable Colour Filter"
+dualPageView = "Visualização de duas páginas"
+enableDarkFilter = "Enable Dark Filter"
+enableSepiaFilter = "Enable Sepia Filter"
+firstPage = "Primeira página"
+lastPage = "Última página"
+nextPage = "Próxima página"
+onlyPdfSupported = "O visualizador oferece suporte apenas a arquivos PDF. Este arquivo parece estar em um formato diferente."
+previousPage = "Página anterior"
+resetZoom = "Reset zoom"
+singlePageView = "Visualização de página única"
+unknownFile = "Arquivo desconhecido"
+zoomIn = "Ampliar"
+zoomOut = "Reduzir"
+
+[viewer.attachments]
+empty = "Não há anexos neste documento"
+loading = "Carregando anexos..."
+noDocument = "Abra um PDF para ver seus anexos."
+noMatch = "Nenhum anexo corresponde à sua pesquisa"
+noSupport = "O suporte a anexos não está disponível neste visualizador."
+searchPlaceholder = "Pesquisar anexos"
+title = "Anexos"
+
+[viewer.comments]
+addComment = "Adicionar comentário"
+addCommentPlaceholder = "Adicionar comentário..."
+addLink = "Adicionar link"
+addReplyPlaceholder = "Adicionar resposta..."
+deleteAnnotationAndComment = "Excluir anotação e comentário"
+deleteDescription = "Esta anotação tem um comentário associado. Você pode remover apenas o comentário da barra lateral, mantendo a anotação, ou excluir tudo."
+deleteTitle = "Remover anotação dos comentários?"
+goToLink = "Ir para o link"
+hint = "Adicione comentários com as ferramentas Comentário, Inserir texto ou Substituir texto. Eles aparecerão aqui por página."
+locateAnnotation = "Localizar no documento"
+moreActions = "Mais ações"
+nComments = "{{count}} comentários"
+oneComment = "1 comentário"
+pageLabel = "Página {{page}}"
+placeholder = "Digite seu comentário..."
+removeCommentOnly = "Remover apenas o comentário"
+saveReply = "Salvar resposta"
+send = "Enviar"
+title = "Comentários"
+typeComment = "Comentário"
+typeInsertText = "Inserir texto"
+typeReplaceText = "Substituir texto"
+viewComment = "Ver comentário"
+
+[viewer.formBar]
+apply = "Aplicar alterações"
+dismiss = "Ocultar"
+download = "Baixar PDF"
+hasFieldsDesc = "Este PDF contém campos preenchíveis"
+title = "Campos de formulário"
+unsavedBadge = "Não salvo"
+unsavedDesc = "Você tem alterações não salvas"
+
 [viewPdf]
 header = "Visualizar PDF"
 tags = "visualizar,ler,anotar,texto,imagem"
@@ -7323,6 +8214,30 @@ title = "Texto da marca d'água"
 [watermark.watermarkType]
 image = "Imagem"
 text = "Texto"
+
+[wetSignature.tooltip]
+header = "Signature Creation Methods"
+
+[wetSignature.tooltip.draw]
+bullet1 = "Customize pen color and thickness"
+bullet2 = "Clear and redraw until satisfied"
+bullet3 = "Works on touch devices (tablets, phones)"
+description = "Create a handwritten signature using your mouse or touchscreen. Best for personal, authentic signatures."
+title = "Draw Signature"
+
+[wetSignature.tooltip.type]
+bullet1 = "Choose from multiple fonts"
+bullet2 = "Customize text size and color"
+bullet3 = "Perfect for standardized signatures"
+description = "Generate a signature from typed text. Fast and consistent, suitable for business documents."
+title = "Type Signature"
+
+[wetSignature.tooltip.upload]
+bullet1 = "Supports PNG, JPG, and other image formats"
+bullet2 = "Transparent backgrounds recommended for best results"
+bullet3 = "Image will be resized to fit signature area"
+description = "Upload a pre-created signature image. Ideal if you have a scanned signature or company logo."
+title = "Upload Signature Image"
 
 [workspace]
 title = "Espaço de trabalho"
@@ -7584,278 +8499,3 @@ cancel = "Cancelar"
 confirm = "Extrair"
 message = "Este ZIP contém {{count}} arquivos. Extrair mesmo assim?"
 title = "Arquivo ZIP grande"
-
-[cloudBadge]
-tooltip = "Esta operação usará seus créditos de nuvem"
-
-[team]
-cancelInviteError = "Falha ao cancelar o convite"
-confirmCancelInvite = "Tem certeza de que deseja cancelar este convite?"
-confirmLeave = "Tem certeza de que deseja sair desta equipe?"
-confirmLeaveLeader = "Como líder da equipe, ao sair você será removido da equipe. Tem certeza?"
-confirmRemove = "Tem certeza de que deseja remover este membro?"
-editName = "Editar nome da equipe"
-inviteCancelled = "Convite cancelado"
-inviteError = "Falha ao enviar o convite"
-inviteSent = "Convite enviado com sucesso"
-leader = "Líder"
-leaveButton = "Sair da equipe"
-leaveError = "Falha ao sair da equipe"
-leaveSuccess = "Saiu da equipe com sucesso"
-loading = "Carregando informações da equipe..."
-memberCount = "{{count}} membros"
-memberRemoved = "Membro removido com sucesso"
-namePlaceholder = "Digite o nome da equipe"
-personal = "Pessoal"
-removeError = "Falha ao remover membro"
-renameError = "Falha ao renomear a equipe"
-renameSuccess = "Equipe renomeada com sucesso"
-
-[team.invitationBanner]
-message = "convidou você para participar"
-acceptButton = "Aceitar"
-rejectButton = "Recusar"
-
-[team.features]
-badge = "Recursos da equipe"
-subtitle = "Colabore com sua equipe"
-title = "Colaboração em equipe"
-viewPlans = "Ver planos"
-
-[team.features.billing]
-description = "Gerencie cobrança e assinaturas"
-title = "Gerenciamento de cobrança"
-
-[team.features.credits]
-description = "Pool de créditos compartilhado para todos os membros"
-title = "Créditos compartilhados"
-
-[team.features.dashboard]
-description = "Veja a atividade e o uso da equipe"
-title = "Painel da equipe"
-
-[team.features.invite]
-description = "Adicione membros à sua equipe"
-title = "Convidar membros"
-
-[team.invite]
-cancelLabel = "Cancelar"
-invalidEmail = "Endereço de e-mail inválido"
-placeholder = "Digite o endereço de e-mail"
-sendButton = "Enviar convite"
-title = "Convidar membro da equipe"
-
-[team.members]
-emailColumn = "E-mail"
-empty = "Ainda não há membros na equipe"
-nameColumn = "Nome"
-pending = "Pendente"
-remove = "Remover"
-roleColumn = "Função"
-title = "Membros da equipe"
-
-[team.upgrade]
-button = "Atualizar para Equipe"
-description = "Desbloqueie recursos de colaboração em equipe"
-title = "Atualizar para o plano Equipe"
-
-[provider.oauth2.google]
-scope = "Autenticação de login"
-
-[provider.oauth2.google.clientId]
-label = "ID do cliente"
-description = "O ID do cliente OAuth2 do Google no Google Cloud Console"
-
-[provider.oauth2.google.clientSecret]
-label = "Segredo do cliente"
-description = "O segredo do cliente OAuth2 do Google no Google Cloud Console"
-
-[provider.oauth2.google.scopes]
-label = "Escopos"
-description = "Escopos OAuth2 separados por vírgula"
-
-[provider.oauth2.google.useAsUsername]
-label = "Usar como nome de usuário"
-description = "Campo a ser usado como nome de usuário (email, name, given_name, family_name)"
-
-[provider.oauth2.github]
-scope = "Autenticação de login"
-
-[provider.oauth2.github.clientId]
-label = "ID do cliente"
-description = "O ID do cliente OAuth2 nas Configurações de Desenvolvedor do GitHub"
-
-[provider.oauth2.github.clientSecret]
-label = "Segredo do cliente"
-description = "O segredo do cliente OAuth2 nas Configurações de Desenvolvedor do GitHub"
-
-[provider.oauth2.github.scopes]
-label = "Escopos"
-description = "Escopos OAuth2 separados por vírgula"
-
-[provider.oauth2.github.useAsUsername]
-label = "Usar como nome de usuário"
-description = "Campo a ser usado como nome de usuário (email, login, name)"
-
-[provider.oauth2.keycloak]
-scope = "SSO"
-
-[provider.oauth2.keycloak.issuer]
-label = "URL do emissor"
-description = "URL do endpoint de Descoberta do OpenID Connect do realm do Keycloak"
-
-[provider.oauth2.keycloak.clientId]
-label = "ID do cliente"
-description = "O ID do cliente OAuth2 do Keycloak"
-
-[provider.oauth2.keycloak.clientSecret]
-label = "Segredo do cliente"
-description = "O segredo do cliente OAuth2 do Keycloak"
-
-[provider.oauth2.keycloak.scopes]
-label = "Escopos"
-description = "Escopos OAuth2 separados por vírgula"
-
-[provider.oauth2.keycloak.useAsUsername]
-label = "Usar como nome de usuário"
-description = "Campo a ser usado como nome de usuário (email, name, given_name, family_name, preferred_username)"
-
-[provider.oauth2.generic]
-name = "OAuth2 genérico"
-scope = "SSO"
-
-[provider.oauth2.generic.enabled]
-label = "Ativar OAuth2 genérico"
-description = "Ativar autenticação usando um provedor OAuth2 personalizado"
-
-[provider.oauth2.generic.provider]
-label = "Nome do provedor"
-description = "O nome do seu provedor OAuth2 (ex.: Azure AD, Okta)"
-
-[provider.oauth2.generic.issuer]
-label = "URL do emissor"
-description = "Provedor que suporta OpenID Connect Discovery (/.well-known/openid-configuration)"
-
-[provider.oauth2.generic.clientId]
-label = "ID do cliente"
-description = "O ID do cliente OAuth2 do seu provedor"
-
-[provider.oauth2.generic.clientSecret]
-label = "Segredo do cliente"
-description = "O segredo do cliente OAuth2 do seu provedor"
-
-[provider.oauth2.generic.scopes]
-label = "Escopos"
-description = "Escopos OAuth2 separados por vírgula"
-
-[provider.oauth2.generic.useAsUsername]
-label = "Usar como nome de usuário"
-description = "Campo a ser usado como nome de usuário"
-
-[provider.oauth2.generic.autoCreateUser]
-label = "Criar usuários automaticamente"
-description = "Criar automaticamente contas de usuário no primeiro login via OAuth2"
-
-[provider.oauth2.generic.blockRegistration]
-label = "Bloquear registro"
-description = "Impedir novo registro de usuário via OAuth2"
-
-[provider.smtp]
-name = "SMTP Mail"
-scope = "Notificações por e-mail"
-
-[provider.smtp.enabled]
-label = "Ativar e-mail"
-description = "Ativar notificações por e-mail e funcionalidade SMTP"
-
-[provider.smtp.host]
-label = "Host SMTP"
-description = "O nome do host ou endereço IP do seu servidor SMTP"
-
-[provider.smtp.port]
-label = "Porta SMTP"
-description = "O número da porta para conexão SMTP (normalmente 25, 465 ou 587)"
-
-[provider.smtp.username]
-label = "Nome de usuário SMTP"
-description = "Nome de usuário para autenticação SMTP"
-
-[provider.smtp.password]
-label = "Senha SMTP"
-description = "Senha para autenticação SMTP"
-
-[provider.smtp.from]
-label = "Endereço do remetente"
-description = "O endereço de e-mail a ser usado como remetente"
-
-[provider.saml2]
-name = "SAML2"
-scope = "SSO (SAML)"
-
-[provider.saml2.enabled]
-label = "Ativar SAML2"
-description = "Ativar autenticação SAML2 (apenas Enterprise)"
-
-[provider.saml2.provider]
-label = "Nome do provedor"
-description = "O nome do seu provedor SAML2"
-
-[provider.saml2.registrationId]
-label = "ID de registro"
-description = "O nome do seu aplicativo Provedor de Serviço (SP)"
-
-[provider.saml2.idpMetadataUri]
-label = "IDP Metadata URI"
-description = "A URI dos metadados do seu provedor"
-
-[provider.saml2.idpSingleLoginUrl]
-label = "IDP Single Login URL"
-description = "A URL para iniciar o SSO"
-
-[provider.saml2.idpSingleLogoutUrl]
-label = "IDP Single Logout URL"
-description = "A URL para iniciar o SLO"
-
-[provider.saml2.idpIssuer]
-label = "IDP Issuer"
-description = "O ID do seu provedor"
-
-[provider.saml2.idpCert]
-label = "Certificado do IDP"
-description = "O caminho do certificado (ex.: classpath:okta.cert)"
-
-[provider.saml2.privateKey]
-label = "Chave privada"
-description = "O caminho da sua chave privada"
-
-[provider.saml2.spCert]
-label = "Certificado do SP"
-description = "O caminho do seu certificado de assinatura"
-
-[provider.saml2.autoCreateUser]
-label = "Criar usuários automaticamente"
-description = "Criar automaticamente contas de usuário no primeiro login via SAML2"
-
-[provider.saml2.blockRegistration]
-label = "Bloquear registro"
-description = "Impedir novo registro de usuário via SAML2"
-
-[provider.googledrive]
-name = "Google Drive"
-scope = "Importação de arquivos"
-
-[provider.googledrive.enabled]
-label = "Ativar seletor de arquivos do Google Drive"
-description = "Permitir que os usuários importem arquivos diretamente do Google Drive"
-
-[provider.googledrive.clientId]
-label = "ID do cliente"
-description = "ID do cliente Google OAuth 2.0 no Google Cloud Console"
-
-[provider.googledrive.apiKey]
-label = "Chave da API"
-description = "Chave da API do Google para a Google Picker API no Google Cloud Console"
-
-[provider.googledrive.appId]
-label = "ID do app"
-description = "ID do app do Google Drive no Google Cloud Console"

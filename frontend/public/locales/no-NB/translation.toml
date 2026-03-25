@@ -1,3 +1,4 @@
+accessInvite = "Invite"
 addToDoc = "Legg til i dokument"
 alphabet = "Alfabet"
 apply = "Bruk"
@@ -13,16 +14,17 @@ chooseFile = "Velg fil"
 close = "Lukk"
 color = "Farge"
 comingSoon = "Kommer snart"
+confirm = "Confirm"
 confirmClose = "Bekreft lukking"
 confirmCloseCancel = "Avbryt"
 confirmCloseConfirm = "Lukk fil"
-confirmCloseMessage = "Er du sikker på at du vil lukke denne filen?"
 confirmCloseDiscard = "Forkast endringer og lukk"
+confirmCloseMessage = "Er du sikker på at du vil lukke denne filen?"
 confirmCloseSave = "Lagre og lukk"
+confirmCloseSaveFailed = "Lagret med feil. {{count}} fil{{plural}} kunne ikke lagres."
+confirmCloseSaveFailedTitle = "Lagring mislyktes"
 confirmCloseUnsaved = "Denne filen har ulagrede endringer."
 confirmCloseUnsavedList = "Du har {{count}} fil{{plural}} med ulagrede endringer.\n\n{{fileList}}"
-confirmCloseSaveFailedTitle = "Lagring mislyktes"
-confirmCloseSaveFailed = "Lagret med feil. {{count}} fil{{plural}} kunne ikke lagres."
 confirmPasswordErrorMessage = "Nytt passord og Bekreft nytt passord må være like."
 custom = "Tilpasset..."
 customPosition = "Egendefinert posisjon"
@@ -42,11 +44,12 @@ downloadComplete = "Nedlasting Fullført"
 downloadPdf = "Last ned PDF"
 downloadUnavailable = "Nedlasting ikke tilgjengelig for dette elementet"
 edit = "Rediger"
+editSecret = "Rediger denne verdien"
 editYourNewFiles = "Rediger den nye filen(e)"
 exportAndContinue = "Eksporter og fortsett"
 false = "Usann"
-fileSavedToDisk = "Fil lagret til disk"
 fileNotSavedToDisk = "Ikke lagret til disk"
+fileSavedToDisk = "Fil lagret til disk"
 fileSelected = "Valgt: {{filename}}"
 filesSelected = "filer valgt"
 font = "Skrifttype"
@@ -60,12 +63,15 @@ help = "Hjelp"
 imgPrompt = "Velg Bilde(r)"
 incorrectPasswordMessage = "Nåværende passord er feil."
 info = "Info"
+insufficientCredits = "Ikke nok kreditter. Påkrevd: {{requiredCredits}}, Tilgjengelig: {{currentBalance}}, Mangler: {{shortfall}}"
 invalidPasswordMessage = "Passordet kan ikke være tomt og må ikke ha mellomrom i begynnelsen eller slutten."
 invalidUndoData = "Kan ikke angre: ugyldige operasjonsdata"
 invalidUsernameMessage = "Ugyldig brukernavn, brukernavnet kan bare inneholde bokstaver, tall og følgende spesialtegn @._+- eller må være en gyldig e-postadresse."
 joinDiscord = "Bli med på vår Discord-server"
 keepWorking = "Fortsett å jobbe"
 loading = "Laster..."
+loadingCredits = "Sjekker kreditter..."
+loadingProStatus = "Sjekker abonnementsstatus..."
 logOut = "Logg ut"
 marginTooltip = "Avstand mellom sidetallet og kanten av siden."
 moreOptions = "Flere alternativer"
@@ -79,6 +85,7 @@ noFilesToUndo = "Kan ikke angre: ingen filer ble behandlet i forrige operasjon"
 noOperationToUndo = "Ingen operasjon å angre"
 notAuthenticatedMessage = "Bruker ikke autentisert."
 nothingToUndo = "Ingenting å angre"
+noticeTopUpOrPlan = "Ikke nok kreditter, fyll på eller oppgrader til et abonnement"
 noValidFiles = "Ingen gyldige filer å behandle"
 oops = "Ops!"
 openInViewer = "Åpne i visningsprogram"
@@ -95,9 +102,9 @@ pendingRedactionsTitle = "Ikke anvendte sladdinger"
 pin = "Fest fil (hold aktiv etter verktøykjøring)"
 poweredBy = "Drevet av"
 pro = "Pro"
-processTimeWarning = "Denne prosessen kan ta opptil ett minutt avhengig av filstørrelse"
 processingComplete = "Filen din er klar."
 processingCompleteMultiple = "{{count}} filer er klare."
+processTimeWarning = "Denne prosessen kan ta opptil ett minutt avhengig av filstørrelse"
 property = "Egenskap"
 quickPosition = "Hurtigposisjon"
 red = "Rød"
@@ -107,7 +114,6 @@ save = "Lagre"
 saveToBrowser = "Lagre til Nettleser"
 saveUnavailable = "Lagring er ikke tilgjengelig for dette elementet"
 seeDockerHub = "Se Docker Hub"
-editSecret = "Rediger denne verdien"
 selectFillter = "-- Velg --"
 size = "Størrelse"
 sponsor = "Sponsor"
@@ -142,10 +148,6 @@ welcome = "Velkommen"
 white = "Hvit"
 WorkInProgess = "Arbeid pågår, Kan være feil eller buggy, Vennligst rapporter eventuelle problemer!"
 yes = "Ja"
-insufficientCredits = "Ikke nok kreditter. Påkrevd: {{requiredCredits}}, Tilgjengelig: {{currentBalance}}, Mangler: {{shortfall}}"
-loadingCredits = "Sjekker kreditter..."
-loadingProStatus = "Sjekker abonnementsstatus..."
-noticeTopUpOrPlan = "Ikke nok kreditter, fyll på eller oppgrader til et abonnement"
 
 [account]
 accountSettings = "Kontoinnstillinger"
@@ -849,6 +851,14 @@ title = "API-endepunkter"
 userDefaults = "Standardverdier for brukerpreferanser"
 userDefaultsDescription = "Angi standardverdier for brukerpreferanser. Brukere kan overstyre disse i sine personlige innstillinger."
 
+[admin.settings.endpoints.defaultHideUnavailableConversions]
+description = "Fjern deaktiverte konverteringer i stedet for å vise dem nedtonet"
+label = "Skjul utilgjengelige konverteringer som standard"
+
+[admin.settings.endpoints.defaultHideUnavailableTools]
+description = "Fjern deaktiverte verktøy i stedet for å vise dem nedtonet"
+label = "Skjul utilgjengelige verktøy som standard"
+
 [admin.settings.endpoints.groupsToRemove]
 description = "Velg endepunktgrupper som skal deaktiveres"
 label = "Deaktiverte endepunktgrupper"
@@ -856,14 +866,6 @@ label = "Deaktiverte endepunktgrupper"
 [admin.settings.endpoints.toRemove]
 description = "Velg individuelle endepunkter som skal deaktiveres"
 label = "Deaktiverte endepunkter"
-
-[admin.settings.endpoints.defaultHideUnavailableTools]
-description = "Fjern deaktiverte verktøy i stedet for å vise dem nedtonet"
-label = "Skjul utilgjengelige verktøy som standard"
-
-[admin.settings.endpoints.defaultHideUnavailableConversions]
-description = "Fjern deaktiverte konverteringer i stedet for å vise dem nedtonet"
-label = "Skjul utilgjengelige konverteringer som standard"
 
 [admin.settings.enterpriseRequired]
 message = "En Enterprise-lisens kreves for å få tilgang til {{featureName}}. Du ser demodata som referanse."
@@ -972,6 +974,10 @@ label = "Standard lokalitet"
 description = "Maksimal filopplastingsstørrelse (f.eks. 100MB, 1GB)"
 label = "Grense for filopplasting"
 
+[admin.settings.general.frontendUrl]
+description = "Basis-URL for frontend (f.eks. https://pdf.example.com). Brukes for e-postinvitasjonslenker og mobile QR-kodeopplastinger. La stå tomt for å bruke backend-URL."
+label = "Frontend URL"
+
 [admin.settings.general.hideDisabledTools]
 description = "Skjul deaktiverte verktøy fra grensesnittet"
 label = "Skjul deaktiverte verktøy"
@@ -983,10 +989,6 @@ label = "Skjul Google Drive"
 [admin.settings.general.hideDisabledTools.mobileScanner]
 description = "Skjul mobil QR-skanner-knappen når den ikke er aktivert"
 label = "Skjul mobilskanner"
-
-[admin.settings.general.frontendUrl]
-description = "Basis-URL for frontend (f.eks. https://pdf.example.com). Brukes for e-postinvitasjonslenker og mobile QR-kodeopplastinger. La stå tomt for å bruke backend-URL."
-label = "Frontend URL"
 
 [admin.settings.general.homeDescription]
 description = "Beskrivelsesteksten som vises på startsiden"
@@ -1167,9 +1169,25 @@ description = "Konfigurer autentisering, innloggingsatferd og sikkerhetspolicyer
 title = "Sikkerhet"
 
 [admin.settings.security.audit]
+hideDetails = "Skjul detaljer for revisjonsnivå"
 label = "Revisjonslogging"
 showDetails = "Vis detaljer for revisjonsnivå"
-hideDetails = "Skjul detaljer for revisjonsnivå"
+
+[admin.settings.security.audit.advancedOptions]
+description = "Følgende alternativer øker prosesseringstid og minnebruk. Aktiver bare hvis det virkelig trengs."
+title = "Avanserte alternativer"
+
+[admin.settings.security.audit.captureFileHash]
+description = "Hent ut SHA-256-hash av opplastede PDF-filer for integritetsverifisering. Uavhengig av revisjonsnivå."
+label = "Registrer filhash (SHA-256)"
+
+[admin.settings.security.audit.captureOperationResults]
+description = "Registrer metoders returverdier. Anbefales ikke: øker loggvolum og diskbruk betydelig."
+label = "Registrer operasjonsresultater"
+
+[admin.settings.security.audit.capturePdfAuthor]
+description = "Hent ut forfatterfelt fra PDF-dokumenter under prosessering. Krever PDF-parsing, øker ventetiden. Uavhengig av revisjonsnivå."
+label = "Registrer PDF-forfattermetadata"
 
 [admin.settings.security.audit.enabled]
 description = "Spor brukerhandlinger og systemhendelser for etterlevelse og sikkerhetsovervåking"
@@ -1180,30 +1198,14 @@ description = "0=OFF, 1=BASIC, 2=STANDARD, 3=VERBOSE"
 label = "Revisjonsnivå"
 
 [admin.settings.security.audit.levelDetails]
-off = "Ingen revisjonslogging (unntatt kritiske sikkerhetshendelser)"
 basic = "PDF-filoperasjoner (komprimer, del, slå sammen osv.) og endringer i innstillinger. Registrerer: operasjonsstatus (suksess/feil), metodeparametere, tidsbruk. Minimalt loggvolum."
+off = "Ingen revisjonslogging (unntatt kritiske sikkerhetshendelser)"
 standard = "BASIC-hendelser pluss: brukerinnlogging/-utlogging, kontoendringer, generelle GET-forespørsler. Ekskluderer kontinuerlige polling-kall (/auth/me, /app-config, /health osv.) for å redusere loggstøy. Ideelt for de fleste installasjoner."
 verbose = "STANDARD-hendelser pluss: kontinuerlige polling-kall, alle GET-forespørsler, detaljert tidsbruk. Advarsel: høyt loggvolum og ytelsespåvirkning."
 
 [admin.settings.security.audit.retentionDays]
 description = "Antall dager revisjonslogger beholdes"
 label = "Bevaring av revisjon (dager)"
-
-[admin.settings.security.audit.advancedOptions]
-title = "Avanserte alternativer"
-description = "Følgende alternativer øker prosesseringstid og minnebruk. Aktiver bare hvis det virkelig trengs."
-
-[admin.settings.security.audit.captureFileHash]
-description = "Hent ut SHA-256-hash av opplastede PDF-filer for integritetsverifisering. Uavhengig av revisjonsnivå."
-label = "Registrer filhash (SHA-256)"
-
-[admin.settings.security.audit.capturePdfAuthor]
-description = "Hent ut forfatterfelt fra PDF-dokumenter under prosessering. Krever PDF-parsing, øker ventetiden. Uavhengig av revisjonsnivå."
-label = "Registrer PDF-forfattermetadata"
-
-[admin.settings.security.audit.captureOperationResults]
-description = "Registrer metoders returverdier. Anbefales ikke: øker loggvolum og diskbruk betydelig."
-label = "Registrer operasjonsresultater"
 
 [admin.settings.security.csrfDisabled]
 description = "Deaktiver Cross-Site Request Forgery-beskyttelse (anbefales ikke)"
@@ -1272,6 +1274,14 @@ label = "Første brukernavn"
 [admin.settings.security.jwt]
 label = "JWT-konfigurasjon"
 
+[admin.settings.security.jwt.allowedClockSkewSeconds]
+description = "Toleranse for klient/server tidsavvik under tokenvalidering (standard: 60 sekunder)"
+label = "Toleranse for klokkeavvik (sekunder)"
+
+[admin.settings.security.jwt.desktopTokenExpiryMinutes]
+description = "Levetid for tilgangstoken i minutter for desktop-klienter. Desktop-apper oppdages automatisk via User-Agent og får lengre økter for bedre brukeropplevelse (standard: 43200 = 30 dager)"
+label = "Utløp for desktop-token (minutter)"
+
 [admin.settings.security.jwt.enableKeyCleanup]
 description = "Fjern automatisk utløpte JWT-nøkler"
 label = "Aktiver opprydding av nøkler"
@@ -1280,29 +1290,21 @@ label = "Aktiver opprydding av nøkler"
 description = "Roter automatisk JWT-signeringsnøkler periodisk"
 label = "Aktiver nøkkelrotasjon"
 
-[admin.settings.security.jwt.tokenExpiryMinutes]
-description = "Levetid for tilgangstoken i minutter for nettklienter (standard: 1440 = 24 timer)"
-label = "Utløp for webtoken (minutter)"
-
-[admin.settings.security.jwt.desktopTokenExpiryMinutes]
-description = "Levetid for tilgangstoken i minutter for desktop-klienter. Desktop-apper oppdages automatisk via User-Agent og får lengre økter for bedre brukeropplevelse (standard: 43200 = 30 dager)"
-label = "Utløp for desktop-token (minutter)"
-
-[admin.settings.security.jwt.allowedClockSkewSeconds]
-description = "Toleranse for klient/server tidsavvik under tokenvalidering (standard: 60 sekunder)"
-label = "Toleranse for klokkeavvik (sekunder)"
+[admin.settings.security.jwt.persistence]
+description = "Lagre JWT-nøkler vedvarende for å tåle serveromstarter"
+label = "Aktiver nøkkelpersistens"
 
 [admin.settings.security.jwt.refreshGraceMinutes]
 description = "Tillat fornyelse av token innen så mange minutter etter utløp (standard: 15 minutter, maks 3 forsøk)"
 label = "Fornyelsesfrist (minutter)"
 
-[admin.settings.security.jwt.persistence]
-description = "Lagre JWT-nøkler vedvarende for å tåle serveromstarter"
-label = "Aktiver nøkkelpersistens"
-
 [admin.settings.security.jwt.secureCookie]
 description = "Krev HTTPS for JWT-informasjonskapsler (anbefales for produksjon)"
 label = "Sikker informasjonskapsel"
+
+[admin.settings.security.jwt.tokenExpiryMinutes]
+description = "Levetid for tilgangstoken i minutter for nettklienter (standard: 1440 = 24 timer)"
+label = "Utløp for webtoken (minutter)"
 
 [admin.settings.security.loginAttemptCount]
 description = "Maksimalt antall mislykkede innloggingsforsøk før kontolåsing"
@@ -1330,6 +1332,34 @@ description = "Controls whether the application can be embedded in iframes"
 disabled = "Disabled (No X-Frame-Options header)"
 label = "X-Frame-Options"
 sameorigin = "Same Origin (Allow framing from same domain)"
+
+[admin.settings.storage]
+description = "Control server storage and sharing options."
+title = "File Storage & Sharing"
+
+[admin.settings.storage.enabled]
+description = "Allow users to store files on the server."
+label = "Enable Server File Storage"
+
+[admin.settings.storage.sharing.email]
+description = "Allow sharing with email addresses."
+label = "Enable Email Sharing"
+mailLink = "Configure Mail Settings"
+mailNote = "Requires mail configuration. "
+
+[admin.settings.storage.sharing.enabled]
+description = "Allow users to share stored files."
+label = "Enable Sharing"
+
+[admin.settings.storage.sharing.links]
+description = "Allow sharing via signed-in links."
+frontendUrlLink = "Configure in System Settings"
+frontendUrlNote = "Requires a Frontend URL. "
+label = "Enable Share Links"
+
+[admin.settings.storage.signing.enabled]
+description = "Allow users to create multi-participant document signing sessions. Requires server file storage to be enabled."
+label = "Enable Group Signing (Alpha)"
 
 [admin.settings.telegram]
 description = "Konfigurer Telegram-bottilkobling, tilgangskontroll og tilbakemeldingsatferd."
@@ -1491,6 +1521,7 @@ settings = "Du kan endre innstillingene for analyse i config/settings.yml filen"
 title = "Vill du gjøre Stirling PDF bedre?"
 
 [annotation]
+annotationStyle = "Merknadsstil"
 applyChanges = "Bruk endringer"
 backgroundColor = "Bakgrunnsfarge"
 borderOff = "Kant: Av"
@@ -1500,6 +1531,8 @@ chooseColor = "Velg farge"
 circle = "Sirkel"
 clearBackground = "Fjern bakgrunn"
 color = "Farge"
+comment = "Kommentar"
+comments = "Kommentarer"
 contents = "Tekst"
 delete = "Slett"
 desc = "Bruk utheving, penn, tekst og notater. Endringer er levende—ingen utflating nødvendig."
@@ -1517,7 +1550,6 @@ editStampHint = "For å endre bildet, slett dette stempelet og legg til et nytt.
 editSwitchToSelect = "Bytt til Velg og rediger for å redigere denne merknaden."
 editText = "Rediger tekstboks"
 editTextMarkup = "Rediger tekstmarkering"
-annotationStyle = "Merknadsstil"
 ellipse = "Ellipse"
 exit = "Avslutt annotasjonsmodus"
 fillColor = "Fyllfarge"
@@ -1527,14 +1559,11 @@ freehandHighlighter = "Frihåndsmarkering"
 highlight = "Uthev"
 imagePreview = "Forhåndsvisning"
 inkHighlighter = "Frihåndsmarkering"
+insertText = "Sett inn tekst"
 line = "Linje"
 lineArrow = "Pil"
 noBackground = "Ingen bakgrunn"
 note = "Notat"
-comment = "Kommentar"
-comments = "Kommentarer"
-insertText = "Sett inn tekst"
-replaceText = "Erstatt tekst"
 noteIcon = "Notat-ikon"
 notesStamps = "Notater og stempler"
 opacity = "Opasitet"
@@ -1544,6 +1573,7 @@ polyline = "Polylinje"
 properties = "Egenskaper"
 rectangle = "Rektangel"
 redo = "Gjør om"
+replaceText = "Erstatt tekst"
 saveChanges = "Lagre endringer"
 saveFailed = "Kan ikke lagre kopi"
 saveReady = "Nedlasting klar"
@@ -1597,68 +1627,6 @@ goToSettings = "Gå til revisjonsinnstillinger"
 notAvailable = "Revisjonssystemet er ikke tilgjengelig"
 notAvailableMessage = "Revisjonssystemet er ikke konfigurert eller ikke tilgjengelig."
 
-[audit.error]
-title = "Feil ved innlasting av revisjonssystemet"
-
-[audit.export]
-clearFilters = "Tøm"
-description = "Eksporter revisjonshendelser til CSV- eller JSON-format. Bruk filtre for å begrense de eksporterte dataene."
-endDate = "Sluttdato"
-error = "Kunne ikke eksportere data"
-exportButton = "Eksporter data"
-fieldAuthor = "Forfatter (fra PDF)"
-fieldDate = "Dato"
-fieldDocumentName = "Dokumentnavn"
-fieldFileHash = "Filhash (SHA-256)"
-fieldIpAddress = "IP-adresse"
-fieldOperationResults = "Operasjonsresultater"
-fieldOutcome = "Resultat (suksess/feil)"
-fieldTool = "Verktøy"
-fieldUsername = "Brukernavn"
-filterByType = "Filtrer etter type"
-filterByUser = "Filtrer etter bruker"
-filters = "Filtre (valgfritt)"
-format = "Eksportformat"
-selectFields = "Velg felt som skal tas med"
-startDate = "Startdato"
-title = "Eksporter revisjonsdata"
-verboseRequired = "Krever VERBOSE revisjonsnivå"
-
-[audit.systemStatus]
-autoRefresh = "Automatisk oppdatering"
-autoRefreshLabel = "Oppdater automatisk hvert 30. sekund"
-captureBySettings = "Aktiver i innstillinger"
-capturedFields = "Registrerte felt"
-date = "Dato"
-days = "dager"
-disabled = "Deaktivert"
-documentName = "Dokumentnavn"
-enabled = "Aktivert"
-fileHash = "Filhash"
-level = "Revisjonsnivå"
-pdfAuthor = "PDF-forfatter"
-retention = "Oppbevaringsperiode"
-status = "Revisjonslogging"
-title = "Systemstatus"
-tool = "Verktøy"
-totalEvents = "Totalt antall hendelser"
-username = "Brukernavn"
-verboseOnly = "Kun VERBOSE"
-
-[audit.stats]
-activeUsers = "Aktive brukere"
-attention = "Krever oppmerksomhet"
-avgLatency = "Gjennomsnittlig ventetid"
-error = "Feil ved lasting av statistikk"
-errorLoadingStats = "Kunne ikke laste statistikk"
-excellent = "Utmerket"
-good = "Bra"
-noData = "N/A"
-successRate = "Suksessrate"
-title = "Sammendrag"
-totalEvents = "Totale hendelser"
-vsLastPeriod = "vs forrige periode"
-
 [audit.charts]
 byTool = "Mest brukte verktøy"
 byType = "Hendelser etter type"
@@ -1671,6 +1639,27 @@ noData = "Ingen data for denne perioden"
 overTime = "Hendelser over tid"
 title = "Revisjonsdashbord"
 week = "Uke"
+
+[audit.clearData]
+cancel = "Avbryt"
+codeDoesNotMatch = "Koden stemmer ikke"
+codePlaceholder = "Skriv inn koden her"
+confirmationCode = "Bekreftelseskode"
+confirmationRequired = "Slett alle revisjonsdata"
+confirmMessage = "Dette vil permanent fjerne alle revisjonslogger. Skriv inn bekreftelseskoden nedenfor for å fortsette."
+confirmTitle = "Bekreft at du vil slette"
+deleteButton = "Slett"
+enterCode = "Bekreftelseskode"
+enterCodeBelow = "Skriv inn koden nøyaktig som vist ovenfor (skiller mellom store og små bokstaver)"
+initiateDelete = "Slett alle data"
+irreversible = "IRREVERSIBELT"
+success = "Vellykket"
+successMessage = "Alle revisjonsdata er blitt slettet"
+warning1 = "Denne handlingen kan ikke angres"
+warning2 = "Sletting av revisjonsdata vil permanent fjerne alle historiske revisjonslogger, inkludert sikkerhetshendelser, brukeraktiviteter og filoperasjoner fra databasen."
+
+[audit.error]
+title = "Feil ved innlasting av revisjonssystemet"
 
 [audit.events]
 actions = "Handlinger"
@@ -1698,40 +1687,81 @@ type = "Type"
 user = "Bruker"
 viewDetails = "Vis detaljer"
 
+[audit.export]
+clearFilters = "Tøm"
+description = "Eksporter revisjonshendelser til CSV- eller JSON-format. Bruk filtre for å begrense de eksporterte dataene."
+endDate = "Sluttdato"
+error = "Kunne ikke eksportere data"
+exportButton = "Eksporter data"
+fieldAuthor = "Forfatter (fra PDF)"
+fieldDate = "Dato"
+fieldDocumentName = "Dokumentnavn"
+fieldFileHash = "Filhash (SHA-256)"
+fieldIpAddress = "IP-adresse"
+fieldOperationResults = "Operasjonsresultater"
+fieldOutcome = "Resultat (suksess/feil)"
+fieldTool = "Verktøy"
+fieldUsername = "Brukernavn"
+filterByType = "Filtrer etter type"
+filterByUser = "Filtrer etter bruker"
+filters = "Filtre (valgfritt)"
+format = "Eksportformat"
+selectFields = "Velg felt som skal tas med"
+startDate = "Startdato"
+title = "Eksporter revisjonsdata"
+verboseRequired = "Krever VERBOSE revisjonsnivå"
+
 [audit.filters]
 allOutcomes = "Alle"
 failureOnly = "Kun feil"
-last7Days = "Siste 7 dager"
 last30Days = "Siste 30 dager"
+last7Days = "Siste 7 dager"
 outcomeFilter = "Resultat"
 quickPresets = "Hurtigfiltre"
 successOnly = "Kun vellykket"
 thisMonth = "Denne måneden"
 today = "I dag"
 
+[audit.stats]
+activeUsers = "Aktive brukere"
+attention = "Krever oppmerksomhet"
+avgLatency = "Gjennomsnittlig ventetid"
+error = "Feil ved lasting av statistikk"
+errorLoadingStats = "Kunne ikke laste statistikk"
+excellent = "Utmerket"
+good = "Bra"
+noData = "N/A"
+successRate = "Suksessrate"
+title = "Sammendrag"
+totalEvents = "Totale hendelser"
+vsLastPeriod = "vs forrige periode"
+
+[audit.systemStatus]
+autoRefresh = "Automatisk oppdatering"
+autoRefreshLabel = "Oppdater automatisk hvert 30. sekund"
+captureBySettings = "Aktiver i innstillinger"
+capturedFields = "Registrerte felt"
+date = "Dato"
+days = "dager"
+disabled = "Deaktivert"
+documentName = "Dokumentnavn"
+enabled = "Aktivert"
+fileHash = "Filhash"
+level = "Revisjonsnivå"
+pdfAuthor = "PDF-forfatter"
+retention = "Oppbevaringsperiode"
+status = "Revisjonslogging"
+title = "Systemstatus"
+tool = "Verktøy"
+totalEvents = "Totalt antall hendelser"
+username = "Brukernavn"
+verboseOnly = "Kun VERBOSE"
+
 [audit.tabs]
 clearData = "Tøm data"
 dashboard = "Dashbord"
 events = "Revisjonshendelser"
 export = "Eksporter"
-
-[audit.clearData]
-cancel = "Avbryt"
-codeDoesNotMatch = "Koden stemmer ikke"
-codePlaceholder = "Skriv inn koden her"
-confirmationCode = "Bekreftelseskode"
-confirmationRequired = "Slett alle revisjonsdata"
-confirmMessage = "Dette vil permanent fjerne alle revisjonslogger. Skriv inn bekreftelseskoden nedenfor for å fortsette."
-confirmTitle = "Bekreft at du vil slette"
-deleteButton = "Slett"
-enterCode = "Bekreftelseskode"
-enterCodeBelow = "Skriv inn koden nøyaktig som vist ovenfor (skiller mellom store og små bokstaver)"
-initiateDelete = "Slett alle data"
-irreversible = "IRREVERSIBELT"
-success = "Vellykket"
-successMessage = "Alle revisjonsdata er blitt slettet"
-warning1 = "Denne handlingen kan ikke angres"
-warning2 = "Sletting av revisjonsdata vil permanent fjerne alle historiske revisjonslogger, inkludert sikkerhetshendelser, brukeraktiviteter og filoperasjoner fra databasen."
 
 [auth]
 accessDenied = "Tilgang nektet"
@@ -2058,29 +2088,69 @@ keywords = "Nøkkelord: odd, even"
 numbers = "Tall/intervaller: 5, 10-20"
 progressions = "Progresjoner: 3n, 4n+1"
 
+[certificateChoice.tooltip]
+header = "Certificate Types"
+
+[certificateChoice.tooltip.organization]
+bullet1 = "Managed by system administrators"
+bullet2 = "Shared across authorized users"
+bullet3 = "Represents company identity, not individual"
+bullet4 = "Best for: Official documents, team signatures"
+description = "A shared certificate provided by your organization. Used for company-wide signing authority."
+title = "Organization Certificate"
+
+[certificateChoice.tooltip.personal]
+bullet1 = "Generated automatically on first use"
+bullet2 = "Tied to your user account"
+bullet3 = "Cannot be shared with other users"
+bullet4 = "Best for: Personal documents, individual accountability"
+description = "An auto-generated certificate unique to your user account. Suitable for individual signatures."
+title = "Personal Certificate"
+
+[certificateChoice.tooltip.upload]
+bullet1 = "Requires P12/PFX file and password"
+bullet2 = "Can be issued by external Certificate Authorities"
+bullet3 = "Higher trust level for legal documents"
+bullet4 = "Best for: Legally binding contracts, external validation"
+description = "Use your own PKCS#12 certificate file. Provides full control over certificate properties."
+title = "Upload Custom P12"
+
 [certSign]
+allSigned = "All participants have signed. Ready to finalize."
+awaitingSignatures = "Awaiting signatures"
 chooseCertificate = "Velg sertifikatfil"
 chooseJksFile = "Velg JKS-fil"
 chooseP12File = "Velg PKCS12-fil"
 choosePfxFile = "Velg PFX-fil"
 choosePrivateKey = "Velg fil for privat nøkkel"
+declined = "Declined"
+fetchFailed = "Failed to load signing data"
 filenamePrefix = "signert"
+finalized = "Finalized"
 location = "Sted"
 logoTitle = "Logo"
 name = "Navn"
 noLogo = "Ingen logo"
+notified = "Pending"
 pageNumber = "Sidenummer"
+partialNote = "You can finalize early with current signatures. Unsigned participants will be excluded."
 password = "Skriv inn passordet for keystore eller privat nøkkel (hvis noen):"
 passwordOptional = "La stå tomt hvis ingen passord"
+pending = "Pending"
+readyToFinalize = "Ready to finalize"
 reason = "Årsak"
 serverCertMessage = "Bruker serversertifikat – ingen filer eller passord kreves"
 showLogo = "Vis logo"
+signatureProgress = "{{signedCount}}/{{totalCount}} signatures"
+signed = "Signed"
 tags = "autentisere,PEM,P12,offisiell,krypter"
 title = "Sertifikatsignering"
+viewed = "Viewed"
 
 [certSign.appearance]
 invisible = "Usynlig"
 stepTitle = "Signaturutseende"
+visibility = "Visibility"
 visible = "Synlig"
 
 [certSign.appearance.options]
@@ -2129,8 +2199,214 @@ title = "Hvilket alternativ bør jeg bruke?"
 [certSign.certTypeStep]
 stepTitle = "Sertifikatformat"
 
+[certSign.collab.addParticipants]
+add = "Add {{count}} Participant(s)"
+back = "Back"
+configureSignatures = "Configure Signature Settings"
+continue = "Continue to Signature Settings"
+reasonHelp = "Pre-set a signing reason for these participants (optional, they can override when signing)"
+reasonPlaceholder = "e.g. Approval, Review..."
+selectUsers = "Select Users"
+
+[certSign.collab.finalize]
+button = "Finalize and Load Signed PDF"
+early = "Finalize with Current Signatures"
+
+[certSign.collab.sessionCreation]
+includeSummaryPage = "Include Signature Summary Page"
+includeSummaryPageHelp = "A summary page will be added at the end with all signature metadata. The digital certificate signature boxes on individual pages will be suppressed (wet signatures are unaffected)."
+
+[certSign.collab.sessionDetail]
+addButton = "Add Participants"
+addParticipants = "Add Participants"
+addParticipantsError = "Failed to add participants"
+backToList = "Back to Sessions"
+deleteConfirm = "Are you sure? This cannot be undone."
+deleted = "Session deleted"
+deleteError = "Failed to delete session"
+deleteSession = "Delete Session"
+dueDate = "Due Date"
+finalizeError = "Failed to finalize session"
+loadPdfError = "Failed to load signed PDF"
+loadSignedPdf = "Load Signed PDF into Active Files"
+messageLabel = "Message"
+noAdditionalInfo = "No additional information"
+owner = "Owner"
+participantRemoved = "Participant removed"
+participants = "Participants"
+participantsAdded = "Participants added successfully"
+removeParticipant = "Remove"
+removeParticipantError = "Failed to remove participant"
+selectUsers = "Select users..."
+sessionInfo = "Session Info"
+workbenchTitle = "Session Management"
+
+[certSign.collab.sessionList]
+active = "Active"
+finalized = "Finalized"
+
+[certSign.collab.signatureSettings]
+description = "Configure how signatures will appear for all participants"
+title = "Signature Appearance"
+
+[certSign.collab.signRequest]
+addedToFiles = "Document added to active files"
+addSignature = "Add Your Signature"
+addToFiles = "Add to Active Files"
+advancedSettings = "Advanced Settings"
+backToList = "Back to Sign Requests"
+certificateChoice = "Select a certificate to sign with"
+changeSignature = "Change signature"
+clearSignature = "Clear Signature"
+completeAndSign = "Complete & Sign"
+createNewSignature = "Create New Signature"
+decline = "Decline Request"
+declineButton = "Decline"
+deleteSelected = "Delete selected signature"
+drawSignature = "Draw your signature below"
+dueDate = "Due Date"
+fileTooLarge = "File size must be less than 5MB"
+fontFamily = "Font Family"
+fontSize = "Font Size: {{size}}px"
+fontSizePlaceholder = "Size"
+from = "From"
+invalidCertFile = "Please select a P12 or PFX certificate file"
+invalidFileType = "Please select an image file"
+location = "Location (Optional)"
+locationPlaceholder = "Where are you signing from?"
+message = "Message"
+noCertificate = "Please select a certificate file"
+noSignatures = "Please place at least one signature on the PDF"
+p12File = "P12/PFX Certificate File"
+password = "Certificate Password"
+passwordPlaceholder = "Enter password..."
+penColor = "Pen Color"
+penSize = "Pen Size: {{size}}px"
+placementActive = "Click PDF to place"
+placeSignatureButton = "Place Signature on PDF"
+reason = "Reason (Optional)"
+reasonPlaceholder = "Why are you signing?"
+removeCertFile = "Remove File"
+removeImage = "Remove Image"
+savedSignatures = "Saved Signatures"
+selectFile = "Select Image File"
+selectSignatureTitle = "Select or Create Signature"
+signatureInfo = "These settings are configured by the document owner"
+signaturePlaced = "Signature placed on page"
+signatureSettings = "Signature Settings"
+signatureText = "Signature Text"
+signatureTextPlaceholder = "Enter your name..."
+signatureTypeLabel = "Signature Type"
+signButton = "Sign Document"
+signingTitle = "Signing"
+textColor = "Text Color"
+typeSignature = "Type your name to create a signature"
+uploadCert = "Custom Certificate"
+uploadCertDesc = "Use your own P12/PFX certificate"
+uploadSignature = "Upload your signature image"
+usePersonalCert = "Personal Certificate"
+usePersonalCertDesc = "Auto-generated for your account"
+useServerCert = "Organization Certificate"
+useServerCertDesc = "Shared organization certificate"
+workbenchTitle = "Sign Request"
+
+[certSign.collab.signRequest.canvas]
+colorPickerTitle = "Choose stroke colour"
+continue = "Continue"
+
+[certSign.collab.signRequest.certModal]
+description = "You have placed {{count}} signature(s). Choose your certificate to complete signing."
+sign = "Sign Document"
+title = "Configure Certificate"
+
+[certSign.collab.signRequest.image]
+hint = "Upload a PNG or JPG image of your signature"
+
+[certSign.collab.signRequest.mode]
+move = "Move Signature"
+place = "Place Signature"
+title = "Sign or move mode"
+
+[certSign.collab.signRequest.modeTabs]
+draw = "Draw"
+image = "Upload"
+text = "Type"
+
+[certSign.collab.signRequest.placeSignature]
+message = "Click on the PDF to place your signature"
+title = "Place Signature"
+
+[certSign.collab.signRequest.preview]
+imageAlt = "Selected signature"
+missing = "No preview"
+textFallback = "Signature"
+
+[certSign.collab.signRequest.saved]
+defaultCanvasLabel = "Drawing signature"
+defaultImageLabel = "Uploaded signature"
+defaultLabel = "Signature"
+defaultTextLabel = "Typed signature"
+delete = "Delete signature"
+none = "No saved signatures"
+
+[certSign.collab.signRequest.signatureType]
+draw = "Draw"
+type = "Type"
+upload = "Upload"
+
+[certSign.collab.signRequest.steps]
+back = "Back"
+cancelPlacement = "Cancel Placement"
+certificate = "Certificate"
+clickMultipleTimes = "Click on the PDF multiple times to place signatures. Drag any signature to move or resize it."
+clickToPlace = "Click on the PDF where you would like your signature to appear."
+continue = "Continue to Certificate Selection"
+continueToPlacement = "Continue to Placement"
+continueToReview = "Continue to Review"
+createSignature = "Create Signature"
+invisible = "Invisible"
+location = "Location:"
+multipleSignatures = "{{count}} signatures will be applied to the PDF"
+oneSignature = "1 signature will be applied to the PDF"
+placeOnPdf = "Place on PDF"
+reason = "Reason:"
+reviewTitle = "Review Before Signing"
+signaturePlaced = "Signature placed on page {{page}}. You can adjust the position by clicking again or continue to review."
+visibility = "Visibility:"
+visible = "Visible"
+yourSignatures = "Your Signatures ({{count}})"
+
+[certSign.collab.signRequest.text]
+colorLabel = "Color"
+fontLabel = "Font"
+fontSizeLabel = "Size"
+fontSizePlaceholder = "16"
+label = "Signature Text"
+modalHint = "Enter your name, then click Continue to place it on the PDF."
+placeholder = "Enter your name..."
+
+[certSign.collab.userSelector]
+inviteUsers = "Add Users"
+loadError = "Failed to load users"
+noTeam = "No Team"
+noUsers = "No other users found."
+placeholder = "Select users..."
+
 [certSign.error]
 failed = "Det oppstod en feil under behandling av signaturer."
+
+[certSign.mobile]
+panelActions = "Actions"
+panelDocument = "Document"
+panelPeople = "People"
+
+[certSign.sessions]
+deleted = "Session deleted"
+fetchFailed = "Failed to load session details"
+finalized = "Session finalized"
+loaded = "Signed PDF loaded"
+pdfNotReady = "PDF Not Ready"
+pdfNotReadyDesc = "The signed PDF is being generated. Please try again in a moment."
 
 [certSign.sign]
 results = "Signert PDF"
@@ -2368,6 +2644,9 @@ title = "Endre tillatelser"
 
 [changePermissions.tooltip.warning]
 text = "For å gjøre disse tillatelsene uforanderlige, bruk verktøyet Legg til passord for å sette et eierpassord."
+
+[cloudBadge]
+tooltip = "Denne operasjonen vil bruke skykreditter"
 
 [colorPicker]
 title = "Velg farge"
@@ -2709,9 +2988,11 @@ blackwhite = "Svart-hvitt"
 cbrDpi = "DPI for bildegjengivelse"
 cbrOptions = "CBR-alternativer"
 cbrOutputOptions = "Alternativer for PDF til CBR"
+cbrToPdf = "CBR → PDF"
 cbzDpi = "DPI for bildegjengivelse"
 cbzOptions = "Alternativer for CBZ til PDF"
 cbzOutputOptions = "Alternativer for PDF til CBZ"
+cbzToPdf = "CBZ → PDF"
 color = "Farge"
 colorType = "Fargetype"
 combineImages = "Kombiner bilder"
@@ -2729,13 +3010,16 @@ desc = "Konverter filer mellom ulike formater"
 downloadConverted = "Last ned konvertert fil"
 downloadHtml = "Last ned HTML-mellomfil i stedet for PDF"
 dpi = "DPI"
+ebookToPdf = "E-bok → PDF"
 emailOptions = "Alternativer for e-post til PDF"
+emlToPdf = "E-post → PDF"
 errorConversion = "Det oppstod en feil under konvertering av filen."
 errorNoFiles = "Velg minst én fil å konvertere."
 errorNoFormat = "Velg både kilde- og målformat."
 errorNotSupported = "Konvertering fra {{from}} til {{to}} støttes ikke."
 fileFormat = "Filformat"
 files = "Filer"
+fileToPdf = "Office/Dokument → PDF"
 fillPage = "Fyll side"
 fitDocumentToPage = "Tilpass dokument til side"
 fitOption = "Tilpasningsvalg"
@@ -2763,6 +3047,9 @@ pdfaFormat = "PDF/A-format"
 pdfaNote = "PDF/A-1b er mer kompatibel, PDF/A-2b støtter flere funksjoner."
 pdfaOptions = "PDF/A-alternativer"
 pdfOptions = "PDF-alternativer"
+pdfToCbr = "PDF → CBR"
+pdfToCbz = "PDF → CBZ"
+pdfToEpub = "PDF → EPUB"
 pdfxDescription = "PDF/X er en ISO-standardisert PDF-undermengde for pålitelig utskrift og grafikkutveksling."
 pdfxDigitalSignatureWarning = "PDF-en inneholder en digital signatur. Denne vil bli fjernet i neste trinn."
 pptExt = "PowerPoint (.pptx)"
@@ -2777,6 +3064,7 @@ sourceFormatPlaceholder = "Kildeformat"
 strictMode = "Strict Mode"
 strictModeDesc = "Error if conversion is not perfect (uses VeraPDF verification)"
 svgPdfOptions = "SVG to PDF Options"
+svgToPdf = "SVG → PDF"
 svgVectorNote = "SVG files are rendered as vector graphics for crisp output at any resolution. Dimensions from the SVG determine the PDF page size."
 targetFormatPlaceholder = "Målformat"
 textRtf = "Tekst/RTF"
@@ -2786,15 +3074,6 @@ webOptions = "Alternativer for web til PDF"
 wordDoc = "Word-dokument"
 wordDocExt = "Word-dokument (.docx)"
 zoomLevel = "Zoomnivå"
-cbrToPdf = "CBR → PDF"
-cbzToPdf = "CBZ → PDF"
-ebookToPdf = "E-bok → PDF"
-emlToPdf = "E-post → PDF"
-fileToPdf = "Office/Dokument → PDF"
-pdfToCbr = "PDF → CBR"
-pdfToCbz = "PDF → CBZ"
-pdfToEpub = "PDF → EPUB"
-svgToPdf = "SVG → PDF"
 
 [convert.ebookOptions]
 ebookOptions = "Alternativer for eBook til PDF"
@@ -2858,6 +3137,77 @@ description = "These cookies are essential for the website to function properly.
 [cookieBanner.services]
 posthog = "PostHog Analytics"
 scarf = "Scarf Pixel"
+
+[credits]
+enableOverageBilling = "Aktiver overforbruksfakturering"
+maybeLater = "Kanskje senere"
+upgrade = "Oppgrader"
+
+[credits.insufficient]
+brief = "Utilstrekkelige kreditter. Du trenger {{required}} kreditter, men har {{current}}."
+freeTier = "Oppgrader til Team for 10x flere kreditter og ubegrenset overforbruksfakturering."
+managedMember = "Ta kontakt med teamlederen din for hjelp."
+message = "Du har ikke nok kreditter til å kjøre {{tool}}. Du har for øyeblikket {{current}} kreditter."
+messageWithAmount = "Du trenger {{required}} kreditter for å kjøre {{tool}}, men du har bare {{current}}."
+teamMember = "Aktiver overforbruksfakturering for aldri å gå tom for kreditter."
+title = "Utilstrekkelige kreditter"
+
+[credits.modal]
+advancedMonitoring = "Avansert overvåking"
+allInOneWorkspace = "Alt-i-ett PDF-arbeidsområde (viser, verktøy og agent)"
+apiSandbox = "API-sandkasse"
+contactSales = "Kontakt salg"
+creditsRemaining = "{{current}} av {{total}} gjenstår"
+creditsThisMonth = "Månedlige kreditter"
+current = "Gjeldende plan"
+customPricing = "Egendefinert"
+customSmartFolders = "Egendefinerte smarte mapper"
+dedicatedSupportSlas = "Dedikert støtte og SLA-er"
+enterpriseSubscription = "Enterprise"
+everythingInCredits = "Alt i Credits, pluss:"
+everythingInFree = "Alt i Free, pluss:"
+fasterThroughput = "10x raskere gjennomstrømming"
+forRegularWork = "For vanlig PDF-arbeid:"
+freeTier = "Gratisnivå"
+fullyPrivateFiles = "Fullt private filer"
+largeFileProcessing = "Behandling av store filer"
+managedMemberMessage = "Du har ubegrenset tilgang til kreditter gjennom teamet ditt. Hvis du trenger hjelp, kontakt teamlederen din."
+managedMemberTitle = "Ubegrensede kreditter"
+meteringBillingNote = "Overforbrukskreditter faktureres månedlig sammen med Team-abonnementet ditt. Følg med på bruken din når som helst i kontoinnstillingene."
+meteringExplanation = "Team-planen din inkluderer {{credits}} kreditter per måned. Når de tar slutt, gir overforbruksfakturering automatisk ekstra kreditter slik at du aldri må stoppe arbeidet."
+meteringIncluded = "{{credits}} kreditter/måned inkludert i Team"
+meteringNeverRunOut = "Gå aldri tom for kreditter"
+meteringNoCommitment = "Ingen binding, kan sies opp når som helst"
+meteringPayAsYouGo = "Betal kun for det du bruker"
+meteringPrice = "Ekstra kreditter til {{price}}/kreditt"
+meteringTitle = "Overforbruksfakturering – betal for det du bruker"
+monthlyCredits = "månedlige kreditter"
+orgWideAccess = "Organisasjonsomfattende tilgangskontroller"
+overage = "overforbruk"
+perMonth = "/måned"
+popular = "Populær"
+premiumAiModels = "Premium AI-modeller"
+prioritySupport = "Prioritert støtte"
+privateDocCloud = "Privat dokumentsky"
+ragFineTuning = "RAG + finjustering"
+secureApiAccess = "Sikker API-tilgang"
+selfHostLink = "Se gjennom dokumentasjon og planer"
+selfHostPrompt = "Vil du egenhoste?"
+standardThroughput = "Standard gjennomstrømming"
+subtitle = "Oppgrader til Team for 10x flere kreditter og raskere prosessering."
+subtitlePro = "Aktiver automatisk overforbruksfakturering for aldri å gå tom for kreditter."
+teamLeaderOnly = "Bare teamledere kan aktivere overforbruksfakturering"
+teamSubscription = "Team"
+titleExhausted = "Du har brukt opp gratiskredittene dine"
+titleExhaustedPro = "Du har gått tom for kreditter"
+unlimitedApiAccess = "Ubegrenset API-tilgang"
+unlimitedMonthlyCredits = "Site-lisens"
+unlimitedSeats = "Ubegrensede plasser"
+
+[credits.modal.features]
+everythingInCredits = "Alt i Credits, pluss:"
+everythingInFree = "Alt i Free, pluss:"
+forRegularWork = "For vanlig PDF-arbeid:"
 
 [crop]
 autoCrop = "Beskjær hvite mellomrom automatisk"
@@ -3175,10 +3525,14 @@ addFiles = "Legg til filer"
 [fileManager]
 active = "Aktiv"
 addToUpload = "Legg til i opplasting"
+changesNotUploaded = "Changes not uploaded"
 clearAll = "Tøm alt"
 clearSelection = "Fjern markering"
 clickToUpload = "Klikk for å laste opp filer"
 closeFile = "Lukk fil"
+cloudFile = "Cloud file"
+copyCreated = "Copy saved to this device."
+copyFailed = "Could not create a copy."
 delete = "Slett"
 deleteAll = "Slett alt"
 deleteSelected = "Slett valgte"
@@ -3197,14 +3551,24 @@ fileSize = "Størrelse"
 filesSelected = "filer valgt"
 filesStored = "filer lagret"
 fileVersion = "Versjon"
+filterAll = "All"
+filterLocal = "Local"
+filterSharedByMe = "Shared by me"
+filterSharedWithMe = "Shared with me"
 googleDrive = "Google Drive"
 googleDriveNotAvailable = "Google Drive-integrasjon er ikke tilgjengelig"
 googleDriveShort = "Drive"
 hideHistory = "Skjul historikk"
 lastModified = "Sist endret"
+lastSynced = "Last synced"
+leaveShare = "Remove from my list"
+leaveShareFailed = "Could not remove the shared file."
+leaveShareSuccess = "Removed from your shared list."
 loadingFiles = "Laster filer..."
 loadingHistory = "Laster historikk..."
 localFiles = "Lokale filer"
+localOnly = "Local only"
+makeCopy = "Make a copy"
 mobileShort = "Mobil"
 mobileUpload = "Mobilopplasting"
 mobileUploadNotAvailable = "Mobilopplasting er ikke aktivert"
@@ -3217,14 +3581,35 @@ openFile = "Åpne fil"
 openFiles = "Åpne filer"
 openInFileEditor = "Åpne i filredigerer"
 openInPageEditor = "Åpne i Sideeditor"
+owner = "Owner"
+ownerUnknown = "Unknown"
 recent = "Nylige"
 reloadFiles = "Last inn filer på nytt"
+removeBoth = "Remove from both"
+removeFilePrompt = "This file is saved on this device and on your server. Where would you like to remove it from?"
+removeFileTitle = "Remove file"
+removeLocalOnly = "This device only"
+removeServerFailed = "Could not remove the file from the server."
+removeServerOnly = "Server only"
+removeServerOnlyPrompt = "This file is stored only on your server. Would you like to remove it from the server?"
+removeServerSuccess = "Removed from server."
+removeSharedPrompt = "This file is shared with you. You can remove it from this device or your shared list."
+removeSharedServerOnlyBlockedPrompt = "This file is shared with you and stored only on the server."
+removeSharedServerOnlyPrompt = "This file is shared with you and stored only on the server. Remove it from your list?"
 restore = "Gjenopprett"
 saveSelected = "Lagre valgte"
 searchFiles = "Søk i filer..."
 selectAll = "Velg alle"
 selectedCount = "{{count}} valgt"
 selectedFiles = "Valgte filer"
+share = "Share"
+sharedByYou = "Shared by you"
+sharedEditNoticeBody = "You do not have edit rights to the server version of this file. Any edits you make will be saved as a local copy."
+sharedEditNoticeConfirm = "Got it"
+sharedEditNoticeTitle = "Read-only server copy"
+sharedWithYou = "Shared with you"
+shareSelected = "Share Selected"
+sharing = "Sharing"
 showAll = "Vis alle"
 showHistory = "Vis historikk"
 sortByDate = "Sorter etter dato"
@@ -3234,14 +3619,19 @@ storage = "Lagring"
 storageCleared = "Nettleseren tømte lagringen. Filer er fjernet. Last opp på nytt."
 storageError = "Det oppstod en lagringsfeil"
 storageLow = "Lite lagringsplass. Vurder å fjerne gamle filer."
+storageState = "Storage"
 subtitle = "Legg til filer i lagringen din for enkel tilgang på tvers av verktøy"
 supportMessage = "Drevet av nettleserens databaselagring for ubegrenset kapasitet"
+synced = "Synced"
 title = "Last opp PDF-filer"
 toolChain = "Brukte verktøy"
 totalSelected = "Totalt valgt"
 unsupported = "Ikke støttet"
 unzip = "Pakk ut"
+updateOnServer = "Update on Server"
 uploadError = "Noen filer kunne ikke lastes opp."
+uploadSelected = "Upload Selected"
+uploadToServer = "Upload to Server"
 
 [files]
 addFiles = "Legg til filer"
@@ -3473,6 +3863,77 @@ javaScript = "JavaScript"
 layers = "Lag"
 multimedia = "Multimedia"
 
+[groupSigning.steps]
+back = "Back"
+completed = "Completed"
+current = "Current"
+stepLabel = "Step {{number}}"
+
+[groupSigning.steps.configureDefaults]
+continue = "Continue to Review"
+invisible = "Signatures will be invisible (metadata only)"
+locationLabel = "Location:"
+preview = "Preview"
+reasonLabel = "Reason:"
+title = "Configure Signature Settings"
+visible = "Signatures will be visible on page {{page}}"
+
+[groupSigning.steps.review]
+document = "Document"
+dueDate = "Due Date (Optional)"
+dueDatePlaceholder = "Select due date..."
+invisible = "Invisible (metadata only)"
+location = "Location:"
+logo = "Logo:"
+logoHidden = "No logo"
+logoShown = "Stirling PDF logo shown"
+participantCount = "{{count}} participant(s) will sign in order"
+participants = "Participants"
+reason = "Reason:"
+send = "Send Signing Requests"
+signatureSettings = "Signature Settings"
+title = "Review Session Details"
+titleShort = "Review & Send"
+visibility = "Visibility:"
+visible = "Visible on page {{page}}"
+
+[groupSigning.steps.selectDocument]
+continue = "Continue to Participant Selection"
+noFile = "Please select a single PDF file from your active files to create a signing session."
+selectedFile = "Selected document"
+title = "Select Document"
+
+[groupSigning.steps.selectParticipants]
+continue = "Continue to Signature Settings"
+count = "{{count}} participant(s) selected"
+label = "Select participants"
+placeholder = "Choose participants to sign..."
+title = "Choose Participants"
+
+[groupSigning.tooltip]
+header = "About Group Signing"
+
+[groupSigning.tooltip.finalization]
+bullet1 = "All signatures are applied in the participant order you specified"
+bullet2 = "You can finalize with partial signatures if needed"
+bullet3 = "Once finalized, the session cannot be modified"
+description = "Once all participants have signed (or you choose to finalize early), you can generate the final signed PDF."
+title = "Finalization Process"
+
+[groupSigning.tooltip.roles]
+bullet1 = "Owner (you): Creates session, configures signature defaults, finalizes document"
+bullet2 = "Participants: Create their signature, choose certificate, place on PDF"
+bullet3 = "Participants cannot modify signature visibility, reason, or location settings"
+description = "You control the signature appearance settings for all participants."
+title = "Participant Roles"
+
+[groupSigning.tooltip.sequential]
+bullet1 = "First participant must sign before the second can access the document"
+bullet2 = "Ensures proper signing order for legal compliance"
+bullet3 = "You can reorder participants by dragging them in the list"
+description = "Participants sign documents in the order you specify. Each signer receives a notification when it is their turn."
+title = "Sequential Signing"
+
 [guestBanner]
 dismiss = "Lukk banner"
 message = "Opprett en gratis konto for å lagre arbeidet ditt, få tilgang til flere funksjoner og støtte prosjektet."
@@ -3535,10 +3996,6 @@ title = "Annoter"
 desc = "Bygg flertrinns arbeidsflyter ved å lenke sammen PDF-handlinger. Ideelt for gjentakende oppgaver."
 tags = "arbeidsflyt,sekvens,automatisering"
 title = "Automatiser"
-
-[home.formFill]
-desc = "Fyll ut felter i PDF-skjemaer interaktivt med en visuell editor"
-title = "Fyll ut skjema"
 
 [home.autoRename]
 desc = "Gir automatisk nytt navn til en PDF-fil basert på den oppdagede overskriften"
@@ -3634,6 +4091,10 @@ title = "Trekk ut Sider"
 desc = "Fjern alle interaktive elementer og skjemaer fra en PDF"
 tags = "forenkle,fjern,interaktiv"
 title = "Gjøre flat"
+
+[home.formFill]
+desc = "Fyll ut felter i PDF-skjemaer interaktivt med en visuell editor"
+title = "Fyll ut skjema"
 
 [home.getPdfInfo]
 desc = "Fanger opp all tilgjengelig informasjon om PDF-er"
@@ -3785,11 +4246,6 @@ desc = "Legger til signatur i PDF ved tegning, tekst eller bilde"
 tags = "signatur,autograf"
 title = "Signer"
 
-[home.timestampPdf]
-desc = "Legg til et RFC 3161-dokumenttidsstempel for å bevise når PDF-en din eksisterte"
-tags = "tidsstempel,RFC 3161,TSA,time stamp authority,dokumenttidsstempel,eksistensbevis,tidsstempel-token,pålitelig tidsstempel,signer tidsstempel,notarisere"
-title = "Tidsstemple PDF"
-
 [home.split]
 desc = "Del PDF-er i flere dokumenter"
 tags = "del,skill,del opp"
@@ -3809,6 +4265,11 @@ title = "Del PDF etter seksjoner"
 desc = "Vis API-dokumentasjon og test endepunkter"
 tags = "API,dokumentasjon,test"
 title = "API Docs"
+
+[home.timestampPdf]
+desc = "Legg til et RFC 3161-dokumenttidsstempel for å bevise når PDF-en din eksisterte"
+tags = "tidsstempel,RFC 3161,TSA,time stamp authority,dokumenttidsstempel,eksistensbevis,tidsstempel-token,pålitelig tidsstempel,signer tidsstempel,notarisere"
+title = "Tidsstemple PDF"
 
 [home.unlockPDFForms]
 desc = "Fjern skrivebeskyttet egenskap for skjemafelt i et PDF-dokument."
@@ -3922,6 +4383,18 @@ nav = "Lisenser"
 title = "Tredjeparts lisenser"
 version = "Versjon"
 
+[localMode]
+toolUnavailable = "Dette verktøyet krever en konto. Logg inn på Stirling Cloud eller koble til en selvhostet server for å bruke det."
+
+[localMode.banner]
+message = "Logg inn for å låse opp alle verktøy."
+signIn = "Logg inn"
+title = "Kjører lokalt"
+
+[localMode.toolPicker]
+message = "Logg inn for å låse opp alle verktøy."
+signIn = "Logg inn"
+
 [login]
 accountCreatedSuccess = "Konto opprettet! Du kan nå logge inn."
 alreadyLoggedIn = "Du er allerede innlogget på"
@@ -3982,12 +4455,12 @@ sendResetLink = "Send tilbakestillingslenke"
 sessionExpired = "Økten din har utløpt. Logg inn på nytt."
 signin = "Logg inn"
 signInAnonymously = "Registrer deg som gjest"
-subtitle = "Logg inn igjen på Stirling PDF"
 signingIn = "Logger inn..."
 signinTitle = "Vennligst logg inn"
 signInWith = "Logg inn med"
 signOut = "Logg ut"
 ssoSignIn = "Logg inn via Enkel Pålogging"
+subtitle = "Logg inn igjen på Stirling PDF"
 title = "Logg inn"
 toManySessions = "Du har for mange aktive økter"
 unexpectedError = "Uventet feil: {{message}}"
@@ -4301,15 +4774,6 @@ viewSwitcher = "Bruk disse kontrollene for å velge hvordan du vil vise PDF-ene 
 workbench = "Dette er <strong>Arbeidsbenken</strong> - hovedområdet der du viser og redigerer PDF-ene dine."
 wrapUp = "Da er du klar! Du har lært om hovedområdene i appen og hvordan du bruker dem. Klikk på <strong>Hjelp</strong>-knappen når som helst for å se denne omvisningen igjen."
 
-[onboarding.freeTrial]
-afterTrialWithoutPayment = "Når prøveperioden avsluttes, fortsetter du med gratisnivået vårt. Legg til en betalingsmetode for å beholde Pro-tilgang."
-afterTrialWithPayment = "Pro-abonnementet ditt begynner automatisk når prøveperioden slutter."
-body = "Du har full tilgang til Stirling PDF Pro-funksjoner under prøveperioden. Nyt ubegrensede konverteringer, større filstørrelser og prioritert behandling."
-daysRemaining = "{{days}} dager igjen"
-daysRemainingSingular = "{{days}} dag igjen"
-title = "Din 30-dagers Pro-prøveperiode"
-trialEnds = "Prøveperioden slutter {{date}}"
-
 [onboarding.buttons]
 back = "Tilbake"
 download = "Last ned →"
@@ -4322,6 +4786,15 @@ skipTheTour = "Hopp over omvisningen"
 body = "Stirling fungerer best som en skrivebordsapp. Du kan bruke den offline, få raskere tilgang til dokumenter og gjøre redigeringer lokalt på datamaskinen."
 title = "Last ned"
 titleWithOs = "Last ned for {{osLabel}}"
+
+[onboarding.freeTrial]
+afterTrialWithoutPayment = "Når prøveperioden avsluttes, fortsetter du med gratisnivået vårt. Legg til en betalingsmetode for å beholde Pro-tilgang."
+afterTrialWithPayment = "Pro-abonnementet ditt begynner automatisk når prøveperioden slutter."
+body = "Du har full tilgang til Stirling PDF Pro-funksjoner under prøveperioden. Nyt ubegrensede konverteringer, større filstørrelser og prioritert behandling."
+daysRemaining = "{{days}} dager igjen"
+daysRemainingSingular = "{{days}} dag igjen"
+title = "Din 30-dagers Pro-prøveperiode"
+trialEnds = "Prøveperioden slutter {{date}}"
 
 [onboarding.planOverview]
 adminBodyLoginDisabled = "Når du aktiverer innloggingsmodus, kan du administrere brukere, konfigurere innstillinger og overvåke serverstatus. De første <strong>{{freeTierLimit}}</strong> på serveren din kan bruke Stirling gratis."
@@ -4458,106 +4931,6 @@ title = "Sideeditor"
 zoomIn = "Zoom inn"
 zoomOut = "Zoom ut"
 
-[viewer]
-cannotPreviewFile = "Kan ikke forhåndsvise fil"
-dualPageView = "Dobbelsidevisning"
-firstPage = "Første side"
-lastPage = "Siste side"
-nextPage = "Neste side"
-onlyPdfSupported = "Visningsprogrammet støtter bare PDF-filer. Denne filen ser ut til å ha et annet format."
-previousPage = "Forrige side"
-singlePageView = "Enkeltsidevisning"
-unknownFile = "Ukjent fil"
-zoomIn = "Zoom inn"
-zoomOut = "Zoom ut"
-
-[viewer.attachments]
-title = "Vedlegg"
-searchPlaceholder = "Søk i vedlegg"
-noSupport = "Støtte for vedlegg er ikke tilgjengelig i denne viseren."
-noDocument = "Åpne en PDF for å se vedleggene."
-loading = "Laster vedlegg..."
-empty = "Ingen vedlegg i dette dokumentet"
-noMatch = "Ingen vedlegg samsvarer med søket ditt"
-
-[viewer.comments]
-title = "Kommentarer"
-hint = "Plasser kommentarer med verktøyene Kommentar, Sett inn tekst eller Erstatt tekst. De vises her per side."
-placeholder = "Skriv kommentaren din..."
-pageLabel = "Side {{page}}"
-oneComment = "1 kommentar"
-nComments = "{{count}} kommentarer"
-addCommentPlaceholder = "Legg til kommentar..."
-addLink = "Legg til lenke"
-goToLink = "Gå til lenke"
-addComment = "Legg til kommentar"
-viewComment = "Vis kommentar"
-addReplyPlaceholder = "Legg til svar..."
-saveReply = "Lagre svar"
-send = "Send"
-moreActions = "Flere handlinger"
-typeComment = "Kommentar"
-typeInsertText = "Sett inn tekst"
-typeReplaceText = "Erstatt tekst"
-locateAnnotation = "Finn i dokument"
-deleteTitle = "Fjerne merknad fra kommentarer?"
-deleteDescription = "Denne merknaden har en kommentar tilknyttet. Du kan fjerne bare kommentaren fra sidepanelet og beholde merknaden, eller slette alt."
-removeCommentOnly = "Fjern bare kommentaren"
-deleteAnnotationAndComment = "Slett merknad og kommentar"
-
-[viewer.formBar]
-title = "Skjemafelter"
-unsavedBadge = "Ulagret"
-unsavedDesc = "Du har ulagrede endringer"
-hasFieldsDesc = "Denne PDF-en inneholder utfyllbare felter"
-dismiss = "Avvis"
-apply = "Bruk endringer"
-download = "Last ned PDF"
-
-[rightRail]
-closeSelected = "Lukk valgte filer"
-selectAll = "Velg alle"
-deselectAll = "Fjern all markering"
-selectByNumber = "Velg etter sidenummer"
-deleteSelected = "Slett valgte sider"
-closePdf = "Lukk PDF"
-exportAll = "Eksporter PDF"
-downloadSelected = "Last ned valgte filer"
-annotations = "Merknader"
-exportSelected = "Eksporter valgte sider"
-formFill = "Fyll ut skjema"
-saveChanges = "Lagre endringer"
-toggleAttachments = "Vis/skjul vedlegg"
-toggleTheme = "Bytt tema"
-language = "Språk"
-toggleAnnotations = "Vis/skjul merknader"
-search = "Søk i PDF"
-panMode = "Panoreringsmodus"
-applyRedactionsFirst = "Bruk sladding først"
-rotateLeft = "Roter til venstre"
-rotateRight = "Roter til høyre"
-toggleSidebar = "Vis/skjul sidepanel"
-toggleBookmarks = "Veksle bokmerker"
-toggleComments = "Kommentarer"
-print = "Skriv ut PDF"
-ruler = "Linjal / Måling"
-readAloud = "Opplesing"
-readAloudSpeed = "Hastighet"
-readAloudLanguage = "Språk"
-selectLanguage = "Velg språk"
-draw = "Tegn"
-redact = "Sladd"
-exitRedaction = "Avslutt sladdemodus"
-save = "Lagre"
-downloadAll = "Last ned alle"
-saveAll = "Lagre alle"
-saveAs = "Lagre som"
-
-[textAlign]
-left = "Venstre"
-center = "Sentrert"
-right = "Høyre"
-
 [pageExtracter]
 header = "Trekk ut Sider"
 placeholder = "(f.eks. 1,2,8 eller 4,7,12-16 eller 2n-1)"
@@ -4580,10 +4953,24 @@ tags = "slå sammen,kompositt,enkel-visning,organisere"
 title = "Flersideoppsett"
 top = "Øvre marg"
 
-[pageLayout.mode]
-default = "Standard"
-custom = "Egendefinert"
-label = "Modus:"
+[pageLayout.advanced.tooltip.arrangement]
+bullet1 = "Etter rader: Fyll hver rad først."
+bullet2 = "Etter kolonner: Fyll hver kolonne først."
+text = "Styrer om sider fyller rutenettet rad-for-rad eller kolonne-for-kolonne."
+title = "Sidearrangement"
+
+[pageLayout.advanced.tooltip.header]
+title = "Avanserte oppsettvalg"
+
+[pageLayout.advanced.tooltip.orientation]
+text = "Velg endelig arkretning. Stående fungerer bedre for høyt innhold, mens liggende passer for bredere oppsett."
+title = "Retning"
+
+[pageLayout.advanced.tooltip.readingDirection]
+bullet1 = "LTR: Venstre til høyre-rekkefølge."
+bullet2 = "RTL: Høyre til venstre-rekkefølge."
+text = "Angir horisontal rekkefølge i rutenettet, nyttig for venstre-til-høyre og høyre-til-venstre-dokumenter."
+title = "Leseretning"
 
 [pageLayout.arrangement]
 byColumns = "Etter kolonner"
@@ -4598,100 +4985,86 @@ label = "Sidearrangement:"
 
 [pageLayout.error]
 failed = "Det oppstod en feil under oppretting av flersidelayout."
-outerVerticalMarginsTooLarge = "Øvre/nedre marger er for store for denne sidestørrelsen."
-outerHorizontalMarginsTooLarge = "Venstre/høyre marger er for store for denne sidestørrelsen."
 innerMarginTooLarge = "Indre marg er for stor for det valgte oppsettet."
+outerHorizontalMarginsTooLarge = "Venstre/høyre marger er for store for denne sidestørrelsen."
+outerVerticalMarginsTooLarge = "Øvre/nedre marger er for store for denne sidestørrelsen."
 
-[pageLayout.orientation]
-landscape = "Liggende"
-portrait = "Stående"
-label = "Retning:"
-
-[pageLayout.readingDirection]
-ltr = "Venstre til høyre"
-rtl = "Høyre til venstre"
-label = "Leseretning:"
-
-[pageLayout.tooltip.header]
-title = "Veiledning for sideoppsett"
-
-[pageLayout.tooltip.overview]
-title = "Hva er sideoppsett?"
-text = "Plasser flere sider på ett ark for utdelinger eller for å spare papir."
-
-[pageLayout.tooltip.mode]
-title = "Modus"
-text = "Velg hvordan rutenettet konfigureres:"
-bullet1 = "Standard: Velg en forhåndsinnstilling, så beregnes rutenettet automatisk."
-bullet2 = "Egendefinert: Angi rader og kolonner manuelt."
-
-[pageLayout.tooltip.pagesPerSheet]
-title = "Sider per ark (standardmodus)"
-text = "Velg hvor mange sider per ark (f.eks. 4 → 2×2, 9 → 3×3)."
-
-[pageLayout.tooltip.rowsCols]
-title = "Rader og kolonner (egendefinert modus)"
-text = "Angi nøyaktige rutenettmål. Totalt sider per ark = rader × kolonner."
-
-[pageLayout.tooltip.orientation]
-title = "Retning"
-text = "Angir retningen på utdataarket:"
-bullet1 = "Stående: Høyere enn bred."
-bullet2 = "Liggende: Bredere enn høyt."
-
-[pageLayout.tooltip.arrangement]
-title = "Sidearrangement"
-text = "Styrer rekkefølgen sidene fyller rutenettet:"
-bullet1 = "Etter rader: Fyll rad for rad (venstre-til-høyre eller høyre-til-venstre)."
-bullet2 = "Etter kolonner: Fyll ovenfra og ned, kolonne for kolonne."
-
-[pageLayout.tooltip.readingDirection]
-title = "Leseretning"
-text = "Styrer den horisontale rekkefølgen på sider:"
-bullet1 = "LTR: Venstre til høyre."
-bullet2 = "RTL: Høyre til venstre."
-
-[pageLayout.tooltip.addBorder]
+[pageLayout.marginsBorders.tooltip.borders]
+text = "Aktiver kanter for å tegne linjer rundt hver plassert side. Dette kan hjelpe med visuell separasjon eller beskjæring."
 title = "Legg til kanter"
-text = "Tegner kantlinjer rundt hver siderute for skjæreguider eller visuell separasjon."
+
+[pageLayout.marginsBorders.tooltip.borderWidth]
+text = "Kanttykkelse brukes bare når kanter er aktivert. Høyere verdier gir tykkere linjer."
+title = "Kanttykkelse"
 
 [pageLayout.marginsBorders.tooltip.header]
 title = "Marger og kanter"
 
-[pageLayout.marginsBorders.tooltip.margins]
-title = "Marger"
-text = "Bruk øvre, nedre, venstre og høyre marger til å styre avstanden rundt hele arket."
-
 [pageLayout.marginsBorders.tooltip.innerMargin]
-title = "Indre marg"
 text = "Indre marg legger til mellomrom mellom rutene i siderutenettet for bedre separasjon og lesbarhet."
+title = "Indre marg"
 
-[pageLayout.marginsBorders.tooltip.borders]
+[pageLayout.marginsBorders.tooltip.margins]
+text = "Bruk øvre, nedre, venstre og høyre marger til å styre avstanden rundt hele arket."
+title = "Marger"
+
+[pageLayout.mode]
+custom = "Egendefinert"
+default = "Standard"
+label = "Modus:"
+
+[pageLayout.orientation]
+label = "Retning:"
+landscape = "Liggende"
+portrait = "Stående"
+
+[pageLayout.readingDirection]
+label = "Leseretning:"
+ltr = "Venstre til høyre"
+rtl = "Høyre til venstre"
+
+[pageLayout.tooltip.addBorder]
+text = "Tegner kantlinjer rundt hver siderute for skjæreguider eller visuell separasjon."
 title = "Legg til kanter"
-text = "Aktiver kanter for å tegne linjer rundt hver plassert side. Dette kan hjelpe med visuell separasjon eller beskjæring."
 
-[pageLayout.marginsBorders.tooltip.borderWidth]
-title = "Kanttykkelse"
-text = "Kanttykkelse brukes bare når kanter er aktivert. Høyere verdier gir tykkere linjer."
-
-[pageLayout.advanced.tooltip.header]
-title = "Avanserte oppsettvalg"
-
-[pageLayout.advanced.tooltip.orientation]
-title = "Retning"
-text = "Velg endelig arkretning. Stående fungerer bedre for høyt innhold, mens liggende passer for bredere oppsett."
-
-[pageLayout.advanced.tooltip.arrangement]
+[pageLayout.tooltip.arrangement]
+bullet1 = "Etter rader: Fyll rad for rad (venstre-til-høyre eller høyre-til-venstre)."
+bullet2 = "Etter kolonner: Fyll ovenfra og ned, kolonne for kolonne."
+text = "Styrer rekkefølgen sidene fyller rutenettet:"
 title = "Sidearrangement"
-text = "Styrer om sider fyller rutenettet rad-for-rad eller kolonne-for-kolonne."
-bullet1 = "Etter rader: Fyll hver rad først."
-bullet2 = "Etter kolonner: Fyll hver kolonne først."
 
-[pageLayout.advanced.tooltip.readingDirection]
+[pageLayout.tooltip.header]
+title = "Veiledning for sideoppsett"
+
+[pageLayout.tooltip.mode]
+bullet1 = "Standard: Velg en forhåndsinnstilling, så beregnes rutenettet automatisk."
+bullet2 = "Egendefinert: Angi rader og kolonner manuelt."
+text = "Velg hvordan rutenettet konfigureres:"
+title = "Modus"
+
+[pageLayout.tooltip.orientation]
+bullet1 = "Stående: Høyere enn bred."
+bullet2 = "Liggende: Bredere enn høyt."
+text = "Angir retningen på utdataarket:"
+title = "Retning"
+
+[pageLayout.tooltip.overview]
+text = "Plasser flere sider på ett ark for utdelinger eller for å spare papir."
+title = "Hva er sideoppsett?"
+
+[pageLayout.tooltip.pagesPerSheet]
+text = "Velg hvor mange sider per ark (f.eks. 4 → 2×2, 9 → 3×3)."
+title = "Sider per ark (standardmodus)"
+
+[pageLayout.tooltip.readingDirection]
+bullet1 = "LTR: Venstre til høyre."
+bullet2 = "RTL: Høyre til venstre."
+text = "Styrer den horisontale rekkefølgen på sider:"
 title = "Leseretning"
-text = "Angir horisontal rekkefølge i rutenettet, nyttig for venstre-til-høyre og høyre-til-venstre-dokumenter."
-bullet1 = "LTR: Venstre til høyre-rekkefølge."
-bullet2 = "RTL: Høyre til venstre-rekkefølge."
+
+[pageLayout.tooltip.rowsCols]
+text = "Angi nøyaktige rutenettmål. Totalt sider per ark = rader × kolonner."
+title = "Rader og kolonner (egendefinert modus)"
 
 [pageRemover]
 header = "PDF-sidefjerner"
@@ -4777,6 +5150,9 @@ title = "Tips"
 autoClose = "Dette vinduet lukkes automatisk..."
 billingPeriod = "Faktureringsperiode"
 canCloseWindow = "Du kan nå lukke dette vinduet."
+checkoutInstructions = "Fullfør kjøpet i nettleservinduet som nettopp åpnet. Etter at betalingen er fullført, kom tilbake hit og klikk knappen nedenfor for å oppdatere faktureringsinformasjonen."
+checkoutOpened = "Kasse åpnet i nettleser"
+closeLater = "Jeg gjør dette senere"
 emailInvalid = "Angi en gyldig e-postadresse"
 enterpriseNote = "Plasser kan justeres i kassen (1–1000)."
 error = "Betalingsfeil"
@@ -4798,6 +5174,7 @@ perMonth = "/måned"
 perYear = "/år"
 preparing = "Forbereder kassen..."
 redirecting = "Videresender til sikker betaling..."
+refreshBilling = "Jeg har fullført betalingen – oppdater fakturering"
 stripeNotConfigured = "Stripe ikke konfigurert"
 stripeNotConfiguredMessage = "Stripe-betalingsintegrasjon er ikke konfigurert. Kontakt administratoren din."
 success = "Betaling vellykket!"
@@ -4809,10 +5186,6 @@ upgradeCompleteMessage = "Abonnementet ditt er oppgradert. Den eksisterende lise
 upgradeSuccess = "Betaling vellykket! Abonnementet ditt er oppgradert. Lisensen er oppdatert på serveren din. Du mottar snart en bekreftelses-e-post."
 upgradeTitle = "Oppgrader til {{planName}}"
 yearly = "Årlig"
-checkoutOpened = "Kasse åpnet i nettleser"
-checkoutInstructions = "Fullfør kjøpet i nettleservinduet som nettopp åpnet. Etter at betalingen er fullført, kom tilbake hit og klikk knappen nedenfor for å oppdatere faktureringsinformasjonen."
-refreshBilling = "Jeg har fullført betalingen – oppdater fakturering"
-closeLater = "Jeg gjør dette senere"
 
 [payment.emailStage]
 continue = "Fortsett"
@@ -5036,13 +5409,6 @@ prompt = "Velg side for å trekke ut tabell"
 submit = "Trekke ut"
 title = "PDF til CSV"
 
-[PDFToXLSX]
-header = "PDF til Excel"
-prompt = "Velg sider for å hente ut tabeller"
-submit = "Konverter"
-title = "PDF til Excel (XLSX)"
-tags = "regneark,excel,xlsx,tabell,ekstraher,konverter"
-
 [PDFToHTML]
 credit = "Denne tjenesten bruker pdftohtml for filkonvertering."
 header = "PDF til HTML"
@@ -5141,6 +5507,13 @@ title = "PDF til Word"
 [PDFToWord.selectText]
 1 = "Utdatafilformat"
 
+[PDFToXLSX]
+header = "PDF til Excel"
+prompt = "Velg sider for å hente ut tabeller"
+submit = "Konverter"
+tags = "regneark,excel,xlsx,tabell,ekstraher,konverter"
+title = "PDF til Excel (XLSX)"
+
 [PDFToXML]
 credit = "Denne tjenesten bruker LibreOffice for filkonvertering."
 header = "PDF til XML"
@@ -5206,10 +5579,10 @@ manage = "Administrer"
 perMonth = "/måned"
 perSeat = "/plass"
 popular = "Populær"
-selectPlan = "Velg plan"
-selectCredits = "Velg kreditbeløp"
-showComparison = "Sammenlign alle funksjoner"
 purchase = "Kjøp"
+selectCredits = "Velg kreditbeløp"
+selectPlan = "Velg plan"
+showComparison = "Sammenlign alle funksjoner"
 totalCost = "Totalkostnad"
 upgrade = "Oppgrader"
 withServer = "+ Server-plan"
@@ -5218,19 +5591,29 @@ withServer = "+ Server-plan"
 subtitle = "Detaljer om ditt nåværende abonnement"
 title = "Aktiv plan"
 
+[plan.api]
+large = "5,000 kreditter"
+medium = "1,000 kreditter"
+small = "500 kreditter"
+xsmall = "100 kreditter"
+
+[plan.apiPackages]
+subtitle = "Kjøp API-kreditter for applikasjonene dine"
+title = "API-kredittpakker"
+
 [plan.availablePlans]
-subtitle = "Velg planen som passer dine behov"
 loadError = "Kan ikke laste planpriser. Bruker standardverdier."
+subtitle = "Velg planen som passer dine behov"
 title = "Tilgjengelige planer"
 
 [plan.enterprise]
-siteLicense = "Site-lisens"
 highlight1 = "Tilpasset prising"
 highlight2 = "Dedikert støtte"
 highlight3 = "Nyeste funksjoner"
 name = "Enterprise"
 requiresServer = "Krever server"
 requiresServerMessage = "Oppgrader til Server-planen først før du oppgraderer til Enterprise."
+siteLicense = "Site-lisens"
 
 [plan.feature]
 api = "API-tilgang"
@@ -5302,16 +5685,6 @@ successMessage = "Lisensen din er aktivert. Du kan nå lukke dette vinduet."
 name = "Team"
 siteLicense = "Site-lisens"
 
-[plan.api]
-large = "5,000 kreditter"
-medium = "1,000 kreditter"
-small = "500 kreditter"
-xsmall = "100 kreditter"
-
-[plan.apiPackages]
-subtitle = "Kjøp API-kreditter for applikasjonene dine"
-title = "API-kredittpakker"
-
 [plan.trial]
 badge = "Prøve"
 continueWithFree = "Fortsett med gratis"
@@ -5326,77 +5699,6 @@ subscribeToPro = "Abonner på Pro"
 subscriptionScheduled = "Abonnement planlagt – starter {{date}}"
 title = "Prøveperiode aktiv"
 
-[credits]
-enableOverageBilling = "Aktiver overforbruksfakturering"
-maybeLater = "Kanskje senere"
-upgrade = "Oppgrader"
-
-[credits.modal]
-advancedMonitoring = "Avansert overvåking"
-allInOneWorkspace = "Alt-i-ett PDF-arbeidsområde (viser, verktøy og agent)"
-apiSandbox = "API-sandkasse"
-contactSales = "Kontakt salg"
-creditsRemaining = "{{current}} av {{total}} gjenstår"
-creditsThisMonth = "Månedlige kreditter"
-current = "Gjeldende plan"
-customPricing = "Egendefinert"
-customSmartFolders = "Egendefinerte smarte mapper"
-dedicatedSupportSlas = "Dedikert støtte og SLA-er"
-enterpriseSubscription = "Enterprise"
-everythingInCredits = "Alt i Credits, pluss:"
-everythingInFree = "Alt i Free, pluss:"
-fasterThroughput = "10x raskere gjennomstrømming"
-forRegularWork = "For vanlig PDF-arbeid:"
-freeTier = "Gratisnivå"
-fullyPrivateFiles = "Fullt private filer"
-largeFileProcessing = "Behandling av store filer"
-managedMemberMessage = "Du har ubegrenset tilgang til kreditter gjennom teamet ditt. Hvis du trenger hjelp, kontakt teamlederen din."
-managedMemberTitle = "Ubegrensede kreditter"
-meteringBillingNote = "Overforbrukskreditter faktureres månedlig sammen med Team-abonnementet ditt. Følg med på bruken din når som helst i kontoinnstillingene."
-meteringExplanation = "Team-planen din inkluderer {{credits}} kreditter per måned. Når de tar slutt, gir overforbruksfakturering automatisk ekstra kreditter slik at du aldri må stoppe arbeidet."
-meteringIncluded = "{{credits}} kreditter/måned inkludert i Team"
-meteringNoCommitment = "Ingen binding, kan sies opp når som helst"
-meteringNeverRunOut = "Gå aldri tom for kreditter"
-meteringPayAsYouGo = "Betal kun for det du bruker"
-meteringPrice = "Ekstra kreditter til {{price}}/kreditt"
-meteringTitle = "Overforbruksfakturering – betal for det du bruker"
-monthlyCredits = "månedlige kreditter"
-orgWideAccess = "Organisasjonsomfattende tilgangskontroller"
-overage = "overforbruk"
-perMonth = "/måned"
-popular = "Populær"
-premiumAiModels = "Premium AI-modeller"
-prioritySupport = "Prioritert støtte"
-privateDocCloud = "Privat dokumentsky"
-ragFineTuning = "RAG + finjustering"
-secureApiAccess = "Sikker API-tilgang"
-selfHostLink = "Se gjennom dokumentasjon og planer"
-selfHostPrompt = "Vil du egenhoste?"
-standardThroughput = "Standard gjennomstrømming"
-subtitle = "Oppgrader til Team for 10x flere kreditter og raskere prosessering."
-subtitlePro = "Aktiver automatisk overforbruksfakturering for aldri å gå tom for kreditter."
-teamLeaderOnly = "Bare teamledere kan aktivere overforbruksfakturering"
-teamSubscription = "Team"
-titleExhausted = "Du har brukt opp gratiskredittene dine"
-titleExhaustedPro = "Du har gått tom for kreditter"
-unlimitedApiAccess = "Ubegrenset API-tilgang"
-unlimitedMonthlyCredits = "Site-lisens"
-unlimitedSeats = "Ubegrensede plasser"
-
-[credits.modal.features]
-everythingInCredits = "Alt i Credits, pluss:"
-everythingInFree = "Alt i Free, pluss:"
-forRegularWork = "For vanlig PDF-arbeid:"
-
-[credits.insufficient]
-brief = "Utilstrekkelige kreditter. Du trenger {{required}} kreditter, men har {{current}}."
-freeTier = "Oppgrader til Team for 10x flere kreditter og ubegrenset overforbruksfakturering."
-managedMember = "Ta kontakt med teamlederen din for hjelp."
-message = "Du har ikke nok kreditter til å kjøre {{tool}}. Du har for øyeblikket {{current}} kreditter."
-messageWithAmount = "Du trenger {{required}} kreditter for å kjøre {{tool}}, men du har bare {{current}}."
-teamMember = "Aktiver overforbruksfakturering for aldri å gå tom for kreditter."
-title = "Utilstrekkelige kreditter"
-
 [printFile]
 header = "Skriv ut fil til skriver"
 submit = "Skriv ut"
@@ -5406,21 +5708,274 @@ title = "Skriv ut fil"
 1 = "Velg fil som skal skrives ut"
 2 = "Skriv inn skrivernavn"
 
+[provider.googledrive]
+name = "Google Drive"
+scope = "Filimport"
+
+[provider.googledrive.apiKey]
+description = "Google API-nøkkel for Google Picker API fra Google Cloud Console"
+label = "API-nøkkel"
+
+[provider.googledrive.appId]
+description = "Google Drive App-ID fra Google Cloud Console"
+label = "App-ID"
+
+[provider.googledrive.clientId]
+description = "Google OAuth 2.0-klient-ID fra Google Cloud Console"
+label = "Klient-ID"
+
+[provider.googledrive.enabled]
+description = "Tillat brukere å importere filer direkte fra Google Drive"
+label = "Aktiver Google Drive-filvelger"
+
+[provider.oauth2.generic]
+name = "Generisk OAuth2"
+scope = "SSO"
+
+[provider.oauth2.generic.autoCreateUser]
+description = "Opprett automatisk brukerkontoer ved første OAuth2-pålogging"
+label = "Opprett brukere automatisk"
+
+[provider.oauth2.generic.blockRegistration]
+description = "Hindre ny brukerregistrering via OAuth2"
+label = "Blokker registrering"
+
+[provider.oauth2.generic.clientId]
+description = "OAuth2-klient-ID fra leverandøren din"
+label = "Klient-ID"
+
+[provider.oauth2.generic.clientSecret]
+description = "OAuth2-klienthemmeligheten fra leverandøren din"
+label = "Klienthemmelighet"
+
+[provider.oauth2.generic.enabled]
+description = "Aktiver autentisering med en egendefinert OAuth2-leverandør"
+label = "Aktiver generisk OAuth2"
+
+[provider.oauth2.generic.issuer]
+description = "Leverandør som støtter OpenID Connect Discovery (/.well-known/openid-configuration)"
+label = "Utsteder-URL"
+
+[provider.oauth2.generic.provider]
+description = "Navnet på OAuth2-leverandøren din (f.eks. Azure AD, Okta)"
+label = "Leverandørnavn"
+
+[provider.oauth2.generic.scopes]
+description = "Kommaseparerte OAuth2-scopes"
+label = "Scopes"
+
+[provider.oauth2.generic.useAsUsername]
+description = "Felt som skal brukes som brukernavn"
+label = "Bruk som brukernavn"
+
+[provider.oauth2.github]
+scope = "Innloggingsautentisering"
+
+[provider.oauth2.github.clientId]
+description = "OAuth2-klient-ID fra GitHub Developer Settings"
+label = "Klient-ID"
+
+[provider.oauth2.github.clientSecret]
+description = "OAuth2-klienthemmeligheten fra GitHub Developer Settings"
+label = "Klienthemmelighet"
+
+[provider.oauth2.github.scopes]
+description = "Kommaseparerte OAuth2-scopes"
+label = "Scopes"
+
+[provider.oauth2.github.useAsUsername]
+description = "Felt som skal brukes som brukernavn (email, login, name)"
+label = "Bruk som brukernavn"
+
+[provider.oauth2.google]
+scope = "Innloggingsautentisering"
+
+[provider.oauth2.google.clientId]
+description = "OAuth2-klient-ID fra Google Cloud Console"
+label = "Klient-ID"
+
+[provider.oauth2.google.clientSecret]
+description = "OAuth2-klienthemmeligheten fra Google Cloud Console"
+label = "Klienthemmelighet"
+
+[provider.oauth2.google.scopes]
+description = "Kommaseparerte OAuth2-scopes"
+label = "Scopes"
+
+[provider.oauth2.google.useAsUsername]
+description = "Felt som skal brukes som brukernavn (email, name, given_name, family_name)"
+label = "Bruk som brukernavn"
+
+[provider.oauth2.keycloak]
+scope = "SSO"
+
+[provider.oauth2.keycloak.clientId]
+description = "OAuth2-klient-ID fra Keycloak"
+label = "Klient-ID"
+
+[provider.oauth2.keycloak.clientSecret]
+description = "OAuth2-klienthemmeligheten fra Keycloak"
+label = "Klienthemmelighet"
+
+[provider.oauth2.keycloak.issuer]
+description = "URL-en til Keycloak-realmens OpenID Connect Discovery-endepunkt"
+label = "Utsteder-URL"
+
+[provider.oauth2.keycloak.scopes]
+description = "Kommaseparerte OAuth2-scopes"
+label = "Scopes"
+
+[provider.oauth2.keycloak.useAsUsername]
+description = "Felt som skal brukes som brukernavn (email, name, given_name, family_name, preferred_username)"
+label = "Bruk som brukernavn"
+
+[provider.saml2]
+name = "SAML2"
+scope = "SSO (SAML)"
+
+[provider.saml2.autoCreateUser]
+description = "Opprett automatisk brukerkontoer ved første SAML2-pålogging"
+label = "Opprett brukere automatisk"
+
+[provider.saml2.blockRegistration]
+description = "Hindre ny brukerregistrering via SAML2"
+label = "Blokker registrering"
+
+[provider.saml2.enabled]
+description = "Aktiver SAML2-autentisering (kun Enterprise)"
+label = "Aktiver SAML2"
+
+[provider.saml2.idpCert]
+description = "Sertifikatsti (f.eks. classpath:okta.cert)"
+label = "IDP-sertifikat"
+
+[provider.saml2.idpIssuer]
+description = "ID-en til leverandøren din"
+label = "IDP-utsteder"
+
+[provider.saml2.idpMetadataUri]
+description = "URI for leverandørens metadata"
+label = "IDP Metadata URI"
+
+[provider.saml2.idpSingleLoginUrl]
+description = "URL for å initiere SSO"
+label = "IDP Single Login URL"
+
+[provider.saml2.idpSingleLogoutUrl]
+description = "URL for å initiere SLO"
+label = "IDP Single Logout URL"
+
+[provider.saml2.privateKey]
+description = "Stien til din private nøkkel"
+label = "Privat nøkkel"
+
+[provider.saml2.provider]
+description = "Navnet på SAML2-leverandøren din"
+label = "Leverandørnavn"
+
+[provider.saml2.registrationId]
+description = "Navnet på Service Provider (SP)-appen din"
+label = "Registrerings-ID"
+
+[provider.saml2.spCert]
+description = "Stien til ditt signeringssertifikat"
+label = "SP-sertifikat"
+
+[provider.smtp]
+name = "SMTP-e-post"
+scope = "E-postvarsler"
+
+[provider.smtp.enabled]
+description = "Aktiver e-postvarsler og SMTP-funksjonalitet"
+label = "Aktiver e-post"
+
+[provider.smtp.from]
+description = "E-postadressen som skal brukes som avsender"
+label = "Fra-adresse"
+
+[provider.smtp.host]
+description = "Vertsnavn eller IP-adresse til SMTP-serveren din"
+label = "SMTP-vert"
+
+[provider.smtp.password]
+description = "Passord for SMTP-autentisering"
+label = "SMTP-passord"
+
+[provider.smtp.port]
+description = "Portnummer for SMTP-tilkobling (vanligvis 25, 465 eller 587)"
+label = "SMTP-port"
+
+[provider.smtp.username]
+description = "Brukernavn for SMTP-autentisering"
+label = "SMTP-brukernavn"
+
 [quickAccess]
+access = "Access"
+accessAddPerson = "Add another person"
+accessBack = "Back"
+accessCopyLink = "Copy link"
+accessEmail = "Email Address"
+accessEmailPlaceholder = "name@company.com"
+accessFileLabel = "File"
+accessGeneral = "General Access"
+accessInviteTitle = "Invite People"
+accessOwner = "Owner"
+accessPanel = "Document access"
+accessPeople = "People with access"
+accessRemove = "Remove"
+accessRestricted = "Restricted"
+accessRestrictedHint = "Only people with access can open"
+accessRole = "Role"
+accessRoleCommenter = "Commenter"
+accessRoleEditor = "Editor"
+accessRoleViewer = "Viewer"
+accessSelectedFile = "Selected file"
+accessSendInvite = "Send Invite"
+accessTitle = "Document Access"
+accessYou = "You"
 account = "Konto"
+activeSessions = "Active Sessions"
+activeTab = "Active"
 activity = "Logg"
 adminSettings = "Admin Innst."
+allSessions = "All Sessions"
 allTools = "All Tools"
 automate = "Auto"
+back = "Back"
+certSign = "Certificate Sign"
+completedSessions = "Completed Sessions"
+completedTab = "Completed"
 config = "Oppsett"
+createNew = "Create New Request"
+createSession = "Create Signing Request"
+dueDate = "Due date (optional)"
 files = "Filer"
+filterDeclined = "Declined"
+filterMine = "Mine"
+filterOverdue = "Overdue"
+filterSigned = "Signed"
 help = "Hjelp"
+newRequest = "New Request"
+noActiveSessions = "No pending sign requests or active sessions"
+noCompletedSessions = "No completed sessions"
+noFile = "No file selected"
 read = "Les"
 reader = "Leser"
+refresh = "Refresh"
+requestSignatures = "Request Signatures"
+searchDocuments = "Search documents…"
+selectedFile = "Selected file"
+selectSingleFileToRequest = "Select a single PDF file to request signatures"
+selectUsers = "Select users to sign"
+selectUsersPlaceholder = "Choose participants..."
+sendingRequest = "Sending..."
 settings = "Innst."
 showMeAround = "Vis meg rundt"
 sign = "Signer"
+signatureRequests = "Signature Requests"
+signYourself = "Sign Yourself"
 tours = "Omvisninger"
+wetSign = "Add Signature"
 
 [quickAccess.helpMenu]
 adminTour = "Admin-omvisning"
@@ -5461,15 +6016,15 @@ title = "Ord som skal sladdes"
 failed = "Det oppstod en feil under sladding av PDF-en."
 
 [redact.manual]
+activate = "Aktiver sladdeverktøy"
+active = "Sladdemodus aktiv"
 apply = "Bruk"
 applyChanges = "Bruk endringer"
 applyRedactions = "Apply Redactions"
 applyWarning = "⚠️ Permanent handling, kan ikke angres og data under blir slettet"
 boxRedaction = "Sladding ved å tegne boks"
-colourPicker = "Fargevelger"
 colorLabel = "Farge for sladding"
-active = "Sladdemodus aktiv"
-activate = "Aktiver sladdeverktøy"
+colourPicker = "Fargevelger"
 controlsTitle = "Manuelle sladdekontroller"
 convertPDFToImageLabel = "Konverter PDF til PDF-bilde (brukes til å fjerne tekst bak boksen)"
 export = "Eksporter"
@@ -5865,6 +6420,45 @@ title = "Høy kontrast"
 text = "Inverterer alle farger i PDF-en fullstendig og skaper en negativ-effekt. Nyttig for å lage mørk-modus-versjoner av dokumenter eller redusere øyebelastning i lite lys."
 title = "Inverter alle farger"
 
+[rightRail]
+annotations = "Merknader"
+applyRedactionsFirst = "Bruk sladding først"
+closePdf = "Lukk PDF"
+closeSelected = "Lukk valgte filer"
+deleteSelected = "Slett valgte sider"
+deselectAll = "Fjern all markering"
+downloadAll = "Last ned alle"
+downloadSelected = "Last ned valgte filer"
+draw = "Tegn"
+exitRedaction = "Avslutt sladdemodus"
+exportAll = "Eksporter PDF"
+exportSelected = "Eksporter valgte sider"
+formFill = "Fyll ut skjema"
+language = "Språk"
+panMode = "Panoreringsmodus"
+print = "Skriv ut PDF"
+readAloud = "Opplesing"
+readAloudLanguage = "Språk"
+readAloudSpeed = "Hastighet"
+redact = "Sladd"
+rotateLeft = "Roter til venstre"
+rotateRight = "Roter til høyre"
+ruler = "Linjal / Måling"
+save = "Lagre"
+saveAll = "Lagre alle"
+saveAs = "Lagre som"
+saveChanges = "Lagre endringer"
+search = "Søk i PDF"
+selectAll = "Velg alle"
+selectByNumber = "Velg etter sidenummer"
+selectLanguage = "Velg språk"
+toggleAnnotations = "Vis/skjul merknader"
+toggleAttachments = "Vis/skjul vedlegg"
+toggleBookmarks = "Veksle bokmerker"
+toggleComments = "Kommentarer"
+toggleSidebar = "Vis/skjul sidepanel"
+toggleTheme = "Bytt tema"
+
 [rotate]
 rotateLeft = "Roter mot klokken"
 rotateRight = "Roter med klokken"
@@ -5887,32 +6481,6 @@ text = "Roter PDF-sidene med eller mot klokken i 90-graders trinn. Alle sider i 
 
 [rotate.tooltip.header]
 title = "Oversikt over rotasjonsinnstillinger"
-
-[timestampPdf]
-completed = "PDF er tidsstemplet"
-desc = "Legg til et RFC 3161-tidsstempel i PDF-en din ved hjelp av en pålitelig Time Stamp Authority (TSA)-server."
-filenamePrefix = "tidsstemplet"
-results = "Tidsstempelresultater"
-submit = "Bruk tidsstempel"
-title = "Tidsstemple PDF"
-
-[timestampPdf.error]
-failed = "Det oppsto en feil under tidsstempling av PDF-en."
-generic = "Tidsstempling mislyktes"
-
-[timestampPdf.files]
-placeholder = "Velg en PDF i hovedvisningen for å komme i gang"
-
-[timestampPdf.options]
-note = "Bare en SHA-256-hash av dokumentet ditt sendes til TSA-serveren; selve PDF-filen sendes aldri til TSA-serveren."
-title = "Tidsstempelserver (TSA)"
-
-[timestampPdf.options.tsaUrl]
-desc = "Velg en pålitelig Time Stamp Authority"
-label = "Velg en TSA-server"
-
-[timestampPdf.steps]
-settings = "Innstillinger"
 
 [sanitize]
 completed = "Sanitering fullført"
@@ -6050,11 +6618,44 @@ toolNotAvailableLocally = "Stirling-PDF-serveren din er frakoblet og \"{{endpoin
 expired = "Økten din har utløpt. Vennligst oppdater siden og prøv igjen."
 refreshPage = "Oppdater Side"
 
+[sessionManagement.tooltip]
+header = "Managing Signing Sessions"
+
+[sessionManagement.tooltip.addParticipants]
+bullet1 = "New participants added to the end of signing order"
+bullet2 = "Cannot add participants after session is finalized"
+bullet3 = "Each participant receives a notification when it's their turn"
+description = "You can add more participants to an active session at any time before finalization."
+title = "Adding Participants"
+
+[sessionManagement.tooltip.finalization]
+bullet1 = "<b>Full finalization</b>: All participants have signed"
+bullet2 = "<b>Partial finalization</b>: Some participants haven't signed yet"
+bullet3 = "Unsigned participants will be excluded from the final document"
+bullet4 = "Once finalized, you can load the signed PDF into active files"
+description = "Finalization combines all signatures into a single signed PDF. This action cannot be undone."
+title = "Session Finalization"
+
+[sessionManagement.tooltip.participantRemoval]
+bullet1 = "Cannot remove participants who have already signed"
+bullet2 = "Removed participants no longer receive notifications"
+bullet3 = "Signing order adjusts automatically"
+description = "Participants can be removed from sessions before they sign."
+title = "Removing Participants"
+
+[sessionManagement.tooltip.signatureOrder]
+bullet1 = "Each signature is applied sequentially to the PDF"
+bullet2 = "Later signers can see earlier signatures"
+bullet3 = "Critical for approval workflows and legal chains of custody"
+description = "The order you specify when creating the session determines who signs first."
+title = "Signature Order"
+
 [settings.configuration]
 advanced = "Avansert"
 database = "Database"
 endpoints = "Endepunkter"
 features = "Funksjoner"
+storageSharing = "File Storage & Sharing"
 systemSettings = "Systeminnstillinger"
 title = "Konfigurasjon"
 
@@ -6070,70 +6671,6 @@ user = "Logget inn som"
 local = "Kun lokalt"
 saas = "Stirling Cloud"
 selfhosted = "Selvhostet"
-
-[settings.planBilling]
-currentPlan = "Gjeldende plan"
-loading = "Laster faktureringsinformasjon..."
-notAvailable = "Plan og fakturering er bare tilgjengelig når du er koblet til Stirling Cloud (SaaS-modus)."
-title = "Plan og fakturering"
-
-[settings.planBilling.billing]
-manageBilling = "Administrer fakturering"
-nextBillingDate = "Neste faktureringsdato"
-overageCost = "Nåværende overforbrukskostnad: {{amount}} ({{credits}} kreditter)"
-
-[settings.planBilling.credits]
-estimatedCost = "Estimert kostnad: {{amount}}"
-freeTierInfo = "Gratisplanen inkluderer {{freeCredits}} kreditter per måned. Oppgrader til Team for {{teamCredits}} kreditter/måned og forbruksbasert overforbruksfakturering."
-included = "{{count}} kreditter/måned (inkludert)"
-noOverage = "Ingen overforbrukskostnader denne måneden. Du bruker dine inkluderte {{count}} kreditter."
-overage = "+ {{count}} overforbruk"
-overageInfo = "Overforbrukskreditter faktureres med {{price}} per kreditt. Du betaler bare for det du bruker utover din månedlige kvote."
-title = "Kredittbruk"
-
-[settings.planBilling.errors]
-fetchFailed = "Kan ikke hente faktureringsdata"
-retry = "Prøv igjen"
-
-[settings.planBilling.status]
-active = "Aktiv"
-canceled = "Kansellert"
-pastDue = "Forfalt"
-trial = "Prøve"
-
-[settings.planBilling.tier]
-enterprise = "Enterprise"
-enterpriseDescription = "Egendefinerte enterprise-funksjoner og støtte"
-free = "Gratis"
-freeDescription = "50 kreditter per måned"
-team = "Team"
-teamBadge = "Team"
-teamDescription = "500 kreditter/måned inkludert, automatisk overforbruksfakturering for uavbrutt tjeneste"
-teamTooltipCredits = "Team-planen inkluderer {{credits}} kreditter/måned."
-teamTooltipFineprint = "Betal kun for det du bruker utover inkluderte kreditter."
-teamTooltipOverage = "Automatisk overforbruksfakturering på {{price}}/kreditt sikrer uavbrutt tjeneste."
-
-[settings.planBilling.team]
-managedByTeam = "Administrert av team"
-memberCount = "{{count}} teammedlemmer"
-
-[settings.planBilling.trial]
-daysRemaining = "{{days}} dager igjen"
-daysRemainingFull = "Prøveperioden din avsluttes om {{days}} dager"
-endDate = "Utløper: {{date}}"
-endsOn = "Prøveperioden slutter"
-title = "Aktiv gratis prøveperiode"
-
-[settings.planBilling.upgrade]
-cta = "Oppgrader til Team"
-featureApi = "API-tilgang for automatisering"
-featureCredits = "{{teamCredits}} kreditter per måned (mot {{freeCredits}} på Gratis)"
-featureMembers = "Ubegrensede teammedlemmer"
-featureSupport = "Prioritert støtte"
-featureThroughput = "Raskere prosesseringshastighet"
-opensInBrowser = "Åpnes i nettleser for å fullføre oppgraderingen"
-subtitle = "Oppgrader til Team for:"
-title = "Oppgrader planen din"
 
 [settings.developer]
 apiKeys = "API-nøkler"
@@ -6217,6 +6754,70 @@ plan = "Plan"
 title = "Lisensiering og analyse"
 usageAnalytics = "Bruksanalyse"
 
+[settings.planBilling]
+currentPlan = "Gjeldende plan"
+loading = "Laster faktureringsinformasjon..."
+notAvailable = "Plan og fakturering er bare tilgjengelig når du er koblet til Stirling Cloud (SaaS-modus)."
+title = "Plan og fakturering"
+
+[settings.planBilling.billing]
+manageBilling = "Administrer fakturering"
+nextBillingDate = "Neste faktureringsdato"
+overageCost = "Nåværende overforbrukskostnad: {{amount}} ({{credits}} kreditter)"
+
+[settings.planBilling.credits]
+estimatedCost = "Estimert kostnad: {{amount}}"
+freeTierInfo = "Gratisplanen inkluderer {{freeCredits}} kreditter per måned. Oppgrader til Team for {{teamCredits}} kreditter/måned og forbruksbasert overforbruksfakturering."
+included = "{{count}} kreditter/måned (inkludert)"
+noOverage = "Ingen overforbrukskostnader denne måneden. Du bruker dine inkluderte {{count}} kreditter."
+overage = "+ {{count}} overforbruk"
+overageInfo = "Overforbrukskreditter faktureres med {{price}} per kreditt. Du betaler bare for det du bruker utover din månedlige kvote."
+title = "Kredittbruk"
+
+[settings.planBilling.errors]
+fetchFailed = "Kan ikke hente faktureringsdata"
+retry = "Prøv igjen"
+
+[settings.planBilling.status]
+active = "Aktiv"
+canceled = "Kansellert"
+pastDue = "Forfalt"
+trial = "Prøve"
+
+[settings.planBilling.team]
+managedByTeam = "Administrert av team"
+memberCount = "{{count}} teammedlemmer"
+
+[settings.planBilling.tier]
+enterprise = "Enterprise"
+enterpriseDescription = "Egendefinerte enterprise-funksjoner og støtte"
+free = "Gratis"
+freeDescription = "50 kreditter per måned"
+team = "Team"
+teamBadge = "Team"
+teamDescription = "500 kreditter/måned inkludert, automatisk overforbruksfakturering for uavbrutt tjeneste"
+teamTooltipCredits = "Team-planen inkluderer {{credits}} kreditter/måned."
+teamTooltipFineprint = "Betal kun for det du bruker utover inkluderte kreditter."
+teamTooltipOverage = "Automatisk overforbruksfakturering på {{price}}/kreditt sikrer uavbrutt tjeneste."
+
+[settings.planBilling.trial]
+daysRemaining = "{{days}} dager igjen"
+daysRemainingFull = "Prøveperioden din avsluttes om {{days}} dager"
+endDate = "Utløper: {{date}}"
+endsOn = "Prøveperioden slutter"
+title = "Aktiv gratis prøveperiode"
+
+[settings.planBilling.upgrade]
+cta = "Oppgrader til Team"
+featureApi = "API-tilgang for automatisering"
+featureCredits = "{{teamCredits}} kreditter per måned (mot {{freeCredits}} på Gratis)"
+featureMembers = "Ubegrensede teammedlemmer"
+featureSupport = "Prioritert støtte"
+featureThroughput = "Raskere prosesseringshastighet"
+opensInBrowser = "Åpnes i nettleser for å fullføre oppgraderingen"
+subtitle = "Oppgrader til Team for:"
+title = "Oppgrader planen din"
+
 [settings.policiesPrivacy]
 legal = "Juridisk"
 privacy = "Personvern"
@@ -6253,6 +6854,9 @@ security = "Sikkerhet"
 telegram = "Telegram"
 title = "Sikkerhet og autentisering"
 
+[settings.team]
+title = "Team"
+
 [settings.tooltips]
 enableLoginFirst = "Aktiver påloggingsmodus først"
 requiresEnterprise = "Krever Enterprise-lisens"
@@ -6262,21 +6866,6 @@ people = "Personer"
 teams = "Team"
 title = "Arbeidsområde"
 
-[settings.team]
-title = "Team"
-
-[localMode]
-toolUnavailable = "Dette verktøyet krever en konto. Logg inn på Stirling Cloud eller koble til en selvhostet server for å bruke det."
-
-[localMode.banner]
-message = "Logg inn for å låse opp alle verktøy."
-signIn = "Logg inn"
-title = "Kjører lokalt"
-
-[localMode.toolPicker]
-message = "Logg inn for å låse opp alle verktøy."
-signIn = "Logg inn"
-
 [setup]
 description = "Kom i gang ved å velge hvordan du vil bruke Stirling PDF"
 welcome = "Velkommen til Stirling PDF"
@@ -6284,7 +6873,6 @@ welcome = "Velkommen til Stirling PDF"
 [setup.login]
 connectingTo = "Kobler til:"
 hideInstructions = "Skjul instruksjoner"
-skipSignIn = "Fortsett uten å logge inn"
 instructions = "Slik aktiverer du pålogging på din Stirling PDF-server:"
 instructionsEnvVar = "Sett miljøvariabelen:"
 instructionsOrYml = "Eller i settings.yml:"
@@ -6294,6 +6882,7 @@ orContinueWith = "Eller fortsett med e-post"
 serverRequirement = "Merk: Serveren må ha pålogging aktivert."
 showInstructions = "Hvordan aktivere?"
 signInWith = "Logg inn med"
+skipSignIn = "Fortsett uten å logge inn"
 sso = "Single Sign-On"
 submit = "Logg inn"
 subtitle = "Skriv inn legitimasjonen din for å fortsette"
@@ -6529,6 +7118,46 @@ saved = "Lagret"
 text = "Tekst"
 title = "Signaturtype"
 
+[signatureSettings.tooltip]
+header = "Signature Appearance Settings"
+
+[signatureSettings.tooltip.location]
+bullet1 = "Examples: \"New York, USA\", \"London Office\", \"Remote\""
+bullet2 = "Not the same as page position"
+bullet3 = "May be required for certain legal jurisdictions"
+description = "Optional geographic location where the signature was applied. Stored in certificate metadata."
+title = "Signature Location"
+
+[signatureSettings.tooltip.logo]
+bullet1 = "Displayed alongside signature and text"
+bullet2 = "Supports PNG, JPG formats"
+bullet3 = "Enhances professional appearance"
+description = "Add a company logo to visible signatures for branding and authenticity."
+title = "Company Logo"
+
+[signatureSettings.tooltip.reason]
+bullet1 = "Examples: \"Approval\", \"Contract Agreement\", \"Review Complete\""
+bullet2 = "Visible in PDF signature properties"
+bullet3 = "Useful for audit trails and compliance"
+description = "Optional text explaining why the document is being signed. Stored in certificate metadata."
+title = "Signature Reason"
+
+[signatureSettings.tooltip.visibility]
+bullet1 = "<b>Visible</b>: Signature appears on PDF with custom appearance"
+bullet2 = "<b>Invisible</b>: Certificate embedded without visual mark"
+bullet3 = "Invisible signatures still provide cryptographic validation"
+description = "Controls whether the signature is visible on the document or embedded invisibly."
+title = "Signature Visibility"
+
+[signRequest]
+declined = "Sign request declined"
+fetchFailed = "Failed to load sign request"
+signed = "Document signed successfully"
+
+[signSession]
+created = "Signing request sent"
+createFailed = "Failed to create signing request"
+
 [signup]
 accountCreatedSuccessfully = "Konto opprettet! Du kan nå logge inn."
 alreadyHaveAccount = "Har du allerede en konto? Logg inn"
@@ -6608,15 +7237,15 @@ desc = "Automatisk deling med skilleark"
 name = "Skilleark"
 tooltip = "Bruk QR-kode-skilleark mellom dokumenter ved skanning"
 
-[split.methods.byPoster]
-name = "Utskrivbare deler"
-desc = "Del opp store sider i utskriftsvennlige størrelser"
-tooltip = "Del opp overdimensjonerte sider i mindre deler egnet for utskrift på standardpapir (A4, Letter osv.)"
-
 [split.methods.byPages]
 desc = "Trekk ut bestemte sider (1,3,5-10)"
 name = "Sidetall"
 tooltip = "Skriv inn sidetall separert med komma eller områder med bindestrek"
+
+[split.methods.byPoster]
+desc = "Del opp store sider i utskriftsvennlige størrelser"
+name = "Utskrivbare deler"
+tooltip = "Del opp overdimensjonerte sider i mindre deler egnet for utskrift på standardpapir (A4, Letter osv.)"
 
 [split.methods.bySections]
 desc = "Del sider i rutenettseksjoner"
@@ -6644,27 +7273,27 @@ title = "Velg delingsmetode"
 text = "Velg hvordan du vil dele PDF-dokumentet. Hver metode er optimalisert for ulike brukstilfeller og dokumenttyper."
 title = "Valg av delingsmetode"
 
+[split.poster]
+rightToLeft = "Del høyre-til-venstre"
+
+[split.poster.pageSize]
+description = "Størrelse på sidene som skal skrives ut"
+label = "Mål-sidestørrelse"
+
+[split.poster.xFactor]
+description = "Antall kolonner hver side skal deles i"
+label = "Horisontale inndelinger"
+
+[split.poster.yFactor]
+description = "Antall rader hver side skal deles i"
+label = "Vertikale inndelinger"
+
 [split.settings]
 selectMethodFirst = "Velg en delingsmetode først"
 
 [split.steps]
 chooseMethod = "Velg metode"
 settings = "Innstillinger"
-
-[split.poster]
-rightToLeft = "Del høyre-til-venstre"
-
-[split.poster.pageSize]
-label = "Mål-sidestørrelse"
-description = "Størrelse på sidene som skal skrives ut"
-
-[split.poster.xFactor]
-label = "Horisontale inndelinger"
-description = "Antall kolonner hver side skal deles i"
-
-[split.poster.yFactor]
-label = "Vertikale inndelinger"
-description = "Antall rader hver side skal deles i"
 
 [split.tooltip.byChapters]
 bullet1 = "Bokmerkenivå: Hvilket nivå det skal deles på (1=toppnivå)"
@@ -6703,6 +7332,13 @@ bullet5 = "Aktiver dupleksmodus hvis du skanner begge sider av skillearkene"
 text = "Del automatisk skannede dokumenter ved hjelp av fysiske skilleark med QR-koder. Perfekt for å behandle flere dokumenter skannet sammen."
 title = "Del etter skilleark"
 
+[split.tooltip.byPages]
+bullet1 = "Enkle delingspunkter: 3,7 (deler etter sidene 3 og 7)"
+bullet2 = "Områdepunkter: 3-8 (deler før side 3 og etter side 8)"
+bullet3 = "Blandet: 2,5-10,15 (deler etter side 2, før side 5, etter side 10 og etter side 15)"
+text = "Del PDF-en ved bestemte sidetall. Ved bruk av 'n' splittes etter side n. Ved bruk av 'n-m' splittes før side n og etter side m."
+title = "Del ved sidetall"
+
 [split.tooltip.byPoster]
 bullet1 = "Mål-sidestørrelse: Velg utgående papirstørrelse (A4, Letter osv.)"
 bullet2 = "Horisontale/vertikale inndelinger: Rutenettstørrelse for deling"
@@ -6710,13 +7346,6 @@ bullet3 = "Høyre-til-venstre: Reverser kolonnerekkefølgen for RTL-oppsett"
 bullet4 = "Skriv ut og sett sammen delene for å lage plakaten din"
 text = "Del opp store PDF-sider i mindre, utskriftsvennlige deler som passer til standard papirstørrelser. Perfekt for å lage plakatutskrifter fra overdimensjonerte sider."
 title = "Del for plakatutskrift"
-
-[split.tooltip.byPages]
-bullet1 = "Enkle delingspunkter: 3,7 (deler etter sidene 3 og 7)"
-bullet2 = "Områdepunkter: 3-8 (deler før side 3 og etter side 8)"
-bullet3 = "Blandet: 2,5-10,15 (deler etter side 2, før side 5, etter side 10 og etter side 15)"
-text = "Del PDF-en ved bestemte sidetall. Ved bruk av 'n' splittes etter side n. Ved bruk av 'n-m' splittes før side n og etter side m."
-title = "Del ved sidetall"
 
 [split.tooltip.bySections]
 bullet1 = "Horisontal: Antall rader som skal lages"
@@ -6816,6 +7445,106 @@ storageQuotaExceeded = "Lagringskvoten er overskredet. Fjern noen filer før du 
 storageUsed = "Midlertidig lagring brukt"
 temporaryNotice = "Filer lagres midlertidig i nettleseren din og kan slettes automatisk"
 
+[storageShare]
+accessDenied = "You do not have access to this shared file. Ask the owner to share it with you."
+accessDeniedBody = "You do not have access to this file. Ask the owner to share it with you."
+accessDeniedTitle = "No access"
+accessed = "Accessed"
+accessFailed = "Unable to load activity."
+accessLimitedCommenter = "Comment access is coming soon. Ask the owner for editor access if you need to download."
+accessLimitedTitle = "Limited access"
+accessLimitedViewer = "This link is view-only. Ask the owner for editor access if you need to download."
+addUser = "Add"
+bulkDescription = "Create one link to share all selected files with signed-in users."
+bulkTitle = "Share selected files"
+commenterHint = "Commenting is coming soon."
+copied = "Link copied to clipboard"
+copy = "Copy"
+copyFailed = "Copy failed"
+copyLink = "Copy share link"
+createdAt = "Created"
+description = "Create a share link for this file. Signed-in users with the link can access it."
+download = "Download"
+downloaded = "Downloaded"
+downloadFailed = "Unable to download this file."
+downloadsCount = "Downloads: {{count}}"
+emailWarningBody = "This looks like an email address. If this person is not already a Stirling PDF user, they will not be able to access the file."
+emailWarningConfirm = "Share anyway"
+emailWarningTitle = "Email address"
+errorTitle = "Share failed"
+expiredBody = "This share link is invalid or has expired."
+expiredTitle = "Link expired"
+failure = "Unable to generate a share link. Please try again."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+generate = "Generate Link"
+generated = "Share link generated"
+goToLogin = "Go to login"
+hideActivity = "Hide activity"
+invalidUsername = "Enter a valid username or email address."
+lastAccessed = "Last accessed"
+linkAccessTitle = "Share link access"
+linkLabel = "Share link"
+linksDisabled = "Share links are disabled."
+linksDisabledBody = "Share links are disabled by your server settings."
+loadFailed = "Unable to open shared file."
+loading = "Loading share link..."
+loginPrompt = "Sign in to access this shared file."
+loginRequired = "Login required"
+manage = "Manage sharing"
+manageDescription = "Create and manage links to share this file."
+manageLoadFailed = "Unable to load share links."
+manageTitle = "Manage Sharing"
+noActivity = "No activity yet."
+noLinks = "No active share links yet."
+noSharedUsers = "No users have access yet."
+openInApp = "Open in Stirling PDF"
+ownerLabel = "Owner"
+ownerOnly = "Only the owner can manage sharing."
+ownerUnknown = "Unknown"
+removeLink = "Remove link"
+removeUser = "Remove"
+requiresLogin = "This shared file requires login."
+revoked = "Share link removed"
+revokeFailed = "Unable to remove the share link."
+roleCommenter = "Commenter"
+roleEditor = "Editor"
+roleLabel = "Role"
+roleViewer = "Viewer"
+selectSingleFile = "Select a single file to manage sharing."
+sharedUsersTitle = "Shared users"
+shareHeading = "Shared file"
+sharingDisabled = "Sharing is disabled."
+sharingDisabledBody = "Sharing has been disabled by your server settings."
+title = "Share File"
+titleDefault = "Shared file"
+tryAgain = "Please try again later."
+unknownUser = "Unknown user"
+userAdded = "User added to shared list."
+userAddFailed = "Unable to share with that user."
+usernameLabel = "Username or email"
+usernamePlaceholder = "Enter a username or email"
+userRemoved = "User removed from shared list."
+userRemoveFailed = "Unable to remove that user."
+viewActivity = "View activity"
+viewed = "Viewed"
+viewsCount = "Views: {{count}}"
+
+[storageUpload]
+bulkDescription = "This uploads the selected files to your server storage."
+bulkTitle = "Upload selected files"
+description = "This uploads the current file to server storage for your own access."
+errorTitle = "Upload failed"
+failure = "Upload failed. Please check your login and storage settings."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+hint = "Public links and access modes are controlled by your server settings."
+more = " +{{count}} more"
+success = "Uploaded to server"
+title = "Upload to Server"
+updateButton = "Update on Server"
+uploadButton = "Upload to Server"
+
 [subscription]
 cancelsOn = "Kanselleres {{date}}"
 renewsOn = "Fornyes {{date}}"
@@ -6859,8 +7588,116 @@ title = "API-dokumentasjon"
 [tableExtraxt]
 tags = "CSV,tabelluttrekk,ekstrahere,konvertere"
 
+[team]
+cancelInviteError = "Kunne ikke avbryte invitasjonen"
+confirmCancelInvite = "Er du sikker på at du vil avbryte denne invitasjonen?"
+confirmLeave = "Er du sikker på at du vil forlate dette teamet?"
+confirmLeaveLeader = "Som teamleder vil du bli fjernet fra teamet hvis du forlater. Er du sikker?"
+confirmRemove = "Er du sikker på at du vil fjerne dette medlemmet?"
+editName = "Rediger teamnavn"
+inviteCancelled = "Invitasjon avbrutt"
+inviteError = "Kunne ikke sende invitasjon"
+inviteSent = "Invitasjon sendt"
+leader = "Leder"
+leaveButton = "Forlat team"
+leaveError = "Kunne ikke forlate teamet"
+leaveSuccess = "Forlot teamet"
+loading = "Laster teaminformasjon..."
+memberCount = "{{count}} medlemmer"
+memberRemoved = "Medlem fjernet"
+namePlaceholder = "Skriv inn teamnavn"
+personal = "Personlig"
+removeError = "Kunne ikke fjerne medlem"
+renameError = "Kunne ikke gi nytt navn til teamet"
+renameSuccess = "Teamet har fått nytt navn"
+
+[team.features]
+badge = "Teamfunksjoner"
+subtitle = "Samarbeid med teamet ditt"
+title = "Teamsamarbeid"
+viewPlans = "Se planer"
+
+[team.features.billing]
+description = "Administrer fakturering og abonnementer"
+title = "Faktureringsadministrasjon"
+
+[team.features.credits]
+description = "Delt kredittpott for alle medlemmer"
+title = "Delte kreditter"
+
+[team.features.dashboard]
+description = "Se teamaktivitet og bruk"
+title = "Team-dashbord"
+
+[team.features.invite]
+description = "Legg til medlemmer i teamet ditt"
+title = "Inviter medlemmer"
+
+[team.invitationBanner]
+acceptButton = "Godta"
+message = "har invitert deg til å bli med"
+rejectButton = "Avslå"
+
+[team.invite]
+cancelLabel = "Avbryt"
+invalidEmail = "Ugyldig e-postadresse"
+placeholder = "Skriv inn e-postadresse"
+sendButton = "Send invitasjon"
+title = "Inviter teammedlem"
+
+[team.members]
+emailColumn = "E-post"
+empty = "Ingen teammedlemmer ennå"
+nameColumn = "Navn"
+pending = "Avventer"
+remove = "Fjern"
+roleColumn = "Rolle"
+title = "Teammedlemmer"
+
+[team.upgrade]
+button = "Oppgrader til Team"
+description = "Lås opp team-samarbeidsfunksjoner"
+title = "Oppgrader til Team-plan"
+
+[textAlign]
+center = "Sentrert"
+left = "Venstre"
+right = "Høyre"
+
 [theme]
 toggle = "Bytt tema"
+
+[timestampPdf]
+completed = "PDF er tidsstemplet"
+desc = "Legg til et RFC 3161-tidsstempel i PDF-en din ved hjelp av en pålitelig Time Stamp Authority (TSA)-server."
+filenamePrefix = "tidsstemplet"
+results = "Tidsstempelresultater"
+submit = "Bruk tidsstempel"
+title = "Tidsstemple PDF"
+
+[timestampPdf.error]
+failed = "Det oppsto en feil under tidsstempling av PDF-en."
+generic = "Tidsstempling mislyktes"
+
+[timestampPdf.files]
+placeholder = "Velg en PDF i hovedvisningen for å komme i gang"
+
+[timestampPdf.options]
+note = "Bare en SHA-256-hash av dokumentet ditt sendes til TSA-serveren; selve PDF-filen sendes aldri til TSA-serveren."
+title = "Tidsstempelserver (TSA)"
+
+[timestampPdf.options.tsaUrl]
+desc = "Velg en pålitelig Time Stamp Authority"
+label = "Velg en TSA-server"
+
+[timestampPdf.steps]
+settings = "Innstillinger"
+
+[tool]
+endpointUnavailable = "Dette verktøyet er ikke tilgjengelig på serveren din."
+endpointUnavailableClickable = "Ikke tilgjengelig i denne modusen. Klikk for å logge inn."
+invalidParams = "Fyll inn de nødvendige innstillingene."
+noFiles = "Legg til en fil for å komme i gang."
 
 [toolPanel]
 alpha = "Alpha"
@@ -6920,12 +7757,6 @@ pageFormatting = "Sideformatering"
 removal = "Fjerning"
 signing = "Signering"
 verification = "Verifisering"
-
-[tool]
-endpointUnavailable = "Dette verktøyet er ikke tilgjengelig på serveren din."
-endpointUnavailableClickable = "Ikke tilgjengelig i denne modusen. Klikk for å logge inn."
-invalidParams = "Fyll inn de nødvendige innstillingene."
-noFiles = "Legg til en fil for å komme i gang."
 
 [tools]
 noSearchResults = "Ingen verktøy funnet"
@@ -7145,6 +7976,66 @@ fileManager = "Filbehandling"
 pageEditor = "Sideeditor"
 viewer = "Visning"
 
+[viewer]
+cannotPreviewFile = "Kan ikke forhåndsvise fil"
+disableColorFilter = "Disable Colour Filter"
+dualPageView = "Dobbelsidevisning"
+enableDarkFilter = "Enable Dark Filter"
+enableSepiaFilter = "Enable Sepia Filter"
+firstPage = "Første side"
+lastPage = "Siste side"
+nextPage = "Neste side"
+onlyPdfSupported = "Visningsprogrammet støtter bare PDF-filer. Denne filen ser ut til å ha et annet format."
+previousPage = "Forrige side"
+resetZoom = "Reset zoom"
+singlePageView = "Enkeltsidevisning"
+unknownFile = "Ukjent fil"
+zoomIn = "Zoom inn"
+zoomOut = "Zoom ut"
+
+[viewer.attachments]
+empty = "Ingen vedlegg i dette dokumentet"
+loading = "Laster vedlegg..."
+noDocument = "Åpne en PDF for å se vedleggene."
+noMatch = "Ingen vedlegg samsvarer med søket ditt"
+noSupport = "Støtte for vedlegg er ikke tilgjengelig i denne viseren."
+searchPlaceholder = "Søk i vedlegg"
+title = "Vedlegg"
+
+[viewer.comments]
+addComment = "Legg til kommentar"
+addCommentPlaceholder = "Legg til kommentar..."
+addLink = "Legg til lenke"
+addReplyPlaceholder = "Legg til svar..."
+deleteAnnotationAndComment = "Slett merknad og kommentar"
+deleteDescription = "Denne merknaden har en kommentar tilknyttet. Du kan fjerne bare kommentaren fra sidepanelet og beholde merknaden, eller slette alt."
+deleteTitle = "Fjerne merknad fra kommentarer?"
+goToLink = "Gå til lenke"
+hint = "Plasser kommentarer med verktøyene Kommentar, Sett inn tekst eller Erstatt tekst. De vises her per side."
+locateAnnotation = "Finn i dokument"
+moreActions = "Flere handlinger"
+nComments = "{{count}} kommentarer"
+oneComment = "1 kommentar"
+pageLabel = "Side {{page}}"
+placeholder = "Skriv kommentaren din..."
+removeCommentOnly = "Fjern bare kommentaren"
+saveReply = "Lagre svar"
+send = "Send"
+title = "Kommentarer"
+typeComment = "Kommentar"
+typeInsertText = "Sett inn tekst"
+typeReplaceText = "Erstatt tekst"
+viewComment = "Vis kommentar"
+
+[viewer.formBar]
+apply = "Bruk endringer"
+dismiss = "Avvis"
+download = "Last ned PDF"
+hasFieldsDesc = "Denne PDF-en inneholder utfyllbare felter"
+title = "Skjemafelter"
+unsavedBadge = "Ulagret"
+unsavedDesc = "Du har ulagrede endringer"
+
 [viewPdf]
 header = "Vis PDF"
 tags = "vis,les,annoter,tekst,bilde"
@@ -7323,6 +8214,30 @@ title = "Vannmerketekst"
 [watermark.watermarkType]
 image = "Bilde"
 text = "Tekst"
+
+[wetSignature.tooltip]
+header = "Signature Creation Methods"
+
+[wetSignature.tooltip.draw]
+bullet1 = "Customize pen color and thickness"
+bullet2 = "Clear and redraw until satisfied"
+bullet3 = "Works on touch devices (tablets, phones)"
+description = "Create a handwritten signature using your mouse or touchscreen. Best for personal, authentic signatures."
+title = "Draw Signature"
+
+[wetSignature.tooltip.type]
+bullet1 = "Choose from multiple fonts"
+bullet2 = "Customize text size and color"
+bullet3 = "Perfect for standardized signatures"
+description = "Generate a signature from typed text. Fast and consistent, suitable for business documents."
+title = "Type Signature"
+
+[wetSignature.tooltip.upload]
+bullet1 = "Supports PNG, JPG, and other image formats"
+bullet2 = "Transparent backgrounds recommended for best results"
+bullet3 = "Image will be resized to fit signature area"
+description = "Upload a pre-created signature image. Ideal if you have a scanned signature or company logo."
+title = "Upload Signature Image"
 
 [workspace]
 title = "Arbeidsområde"
@@ -7584,278 +8499,3 @@ cancel = "Avbryt"
 confirm = "Pakk ut"
 message = "Denne ZIP-en inneholder {{count}} filer. Pakk ut likevel?"
 title = "Stor ZIP-fil"
-
-[cloudBadge]
-tooltip = "Denne operasjonen vil bruke skykreditter"
-
-[team]
-cancelInviteError = "Kunne ikke avbryte invitasjonen"
-confirmCancelInvite = "Er du sikker på at du vil avbryte denne invitasjonen?"
-confirmLeave = "Er du sikker på at du vil forlate dette teamet?"
-confirmLeaveLeader = "Som teamleder vil du bli fjernet fra teamet hvis du forlater. Er du sikker?"
-confirmRemove = "Er du sikker på at du vil fjerne dette medlemmet?"
-editName = "Rediger teamnavn"
-inviteCancelled = "Invitasjon avbrutt"
-inviteError = "Kunne ikke sende invitasjon"
-inviteSent = "Invitasjon sendt"
-leader = "Leder"
-leaveButton = "Forlat team"
-leaveError = "Kunne ikke forlate teamet"
-leaveSuccess = "Forlot teamet"
-loading = "Laster teaminformasjon..."
-memberCount = "{{count}} medlemmer"
-memberRemoved = "Medlem fjernet"
-namePlaceholder = "Skriv inn teamnavn"
-personal = "Personlig"
-removeError = "Kunne ikke fjerne medlem"
-renameError = "Kunne ikke gi nytt navn til teamet"
-renameSuccess = "Teamet har fått nytt navn"
-
-[team.invitationBanner]
-message = "har invitert deg til å bli med"
-acceptButton = "Godta"
-rejectButton = "Avslå"
-
-[team.features]
-badge = "Teamfunksjoner"
-subtitle = "Samarbeid med teamet ditt"
-title = "Teamsamarbeid"
-viewPlans = "Se planer"
-
-[team.features.billing]
-description = "Administrer fakturering og abonnementer"
-title = "Faktureringsadministrasjon"
-
-[team.features.credits]
-description = "Delt kredittpott for alle medlemmer"
-title = "Delte kreditter"
-
-[team.features.dashboard]
-description = "Se teamaktivitet og bruk"
-title = "Team-dashbord"
-
-[team.features.invite]
-description = "Legg til medlemmer i teamet ditt"
-title = "Inviter medlemmer"
-
-[team.invite]
-cancelLabel = "Avbryt"
-invalidEmail = "Ugyldig e-postadresse"
-placeholder = "Skriv inn e-postadresse"
-sendButton = "Send invitasjon"
-title = "Inviter teammedlem"
-
-[team.members]
-emailColumn = "E-post"
-empty = "Ingen teammedlemmer ennå"
-nameColumn = "Navn"
-pending = "Avventer"
-remove = "Fjern"
-roleColumn = "Rolle"
-title = "Teammedlemmer"
-
-[team.upgrade]
-button = "Oppgrader til Team"
-description = "Lås opp team-samarbeidsfunksjoner"
-title = "Oppgrader til Team-plan"
-
-[provider.oauth2.google]
-scope = "Innloggingsautentisering"
-
-[provider.oauth2.google.clientId]
-label = "Klient-ID"
-description = "OAuth2-klient-ID fra Google Cloud Console"
-
-[provider.oauth2.google.clientSecret]
-label = "Klienthemmelighet"
-description = "OAuth2-klienthemmeligheten fra Google Cloud Console"
-
-[provider.oauth2.google.scopes]
-label = "Scopes"
-description = "Kommaseparerte OAuth2-scopes"
-
-[provider.oauth2.google.useAsUsername]
-label = "Bruk som brukernavn"
-description = "Felt som skal brukes som brukernavn (email, name, given_name, family_name)"
-
-[provider.oauth2.github]
-scope = "Innloggingsautentisering"
-
-[provider.oauth2.github.clientId]
-label = "Klient-ID"
-description = "OAuth2-klient-ID fra GitHub Developer Settings"
-
-[provider.oauth2.github.clientSecret]
-label = "Klienthemmelighet"
-description = "OAuth2-klienthemmeligheten fra GitHub Developer Settings"
-
-[provider.oauth2.github.scopes]
-label = "Scopes"
-description = "Kommaseparerte OAuth2-scopes"
-
-[provider.oauth2.github.useAsUsername]
-label = "Bruk som brukernavn"
-description = "Felt som skal brukes som brukernavn (email, login, name)"
-
-[provider.oauth2.keycloak]
-scope = "SSO"
-
-[provider.oauth2.keycloak.issuer]
-label = "Utsteder-URL"
-description = "URL-en til Keycloak-realmens OpenID Connect Discovery-endepunkt"
-
-[provider.oauth2.keycloak.clientId]
-label = "Klient-ID"
-description = "OAuth2-klient-ID fra Keycloak"
-
-[provider.oauth2.keycloak.clientSecret]
-label = "Klienthemmelighet"
-description = "OAuth2-klienthemmeligheten fra Keycloak"
-
-[provider.oauth2.keycloak.scopes]
-label = "Scopes"
-description = "Kommaseparerte OAuth2-scopes"
-
-[provider.oauth2.keycloak.useAsUsername]
-label = "Bruk som brukernavn"
-description = "Felt som skal brukes som brukernavn (email, name, given_name, family_name, preferred_username)"
-
-[provider.oauth2.generic]
-name = "Generisk OAuth2"
-scope = "SSO"
-
-[provider.oauth2.generic.enabled]
-label = "Aktiver generisk OAuth2"
-description = "Aktiver autentisering med en egendefinert OAuth2-leverandør"
-
-[provider.oauth2.generic.provider]
-label = "Leverandørnavn"
-description = "Navnet på OAuth2-leverandøren din (f.eks. Azure AD, Okta)"
-
-[provider.oauth2.generic.issuer]
-label = "Utsteder-URL"
-description = "Leverandør som støtter OpenID Connect Discovery (/.well-known/openid-configuration)"
-
-[provider.oauth2.generic.clientId]
-label = "Klient-ID"
-description = "OAuth2-klient-ID fra leverandøren din"
-
-[provider.oauth2.generic.clientSecret]
-label = "Klienthemmelighet"
-description = "OAuth2-klienthemmeligheten fra leverandøren din"
-
-[provider.oauth2.generic.scopes]
-label = "Scopes"
-description = "Kommaseparerte OAuth2-scopes"
-
-[provider.oauth2.generic.useAsUsername]
-label = "Bruk som brukernavn"
-description = "Felt som skal brukes som brukernavn"
-
-[provider.oauth2.generic.autoCreateUser]
-label = "Opprett brukere automatisk"
-description = "Opprett automatisk brukerkontoer ved første OAuth2-pålogging"
-
-[provider.oauth2.generic.blockRegistration]
-label = "Blokker registrering"
-description = "Hindre ny brukerregistrering via OAuth2"
-
-[provider.smtp]
-name = "SMTP-e-post"
-scope = "E-postvarsler"
-
-[provider.smtp.enabled]
-label = "Aktiver e-post"
-description = "Aktiver e-postvarsler og SMTP-funksjonalitet"
-
-[provider.smtp.host]
-label = "SMTP-vert"
-description = "Vertsnavn eller IP-adresse til SMTP-serveren din"
-
-[provider.smtp.port]
-label = "SMTP-port"
-description = "Portnummer for SMTP-tilkobling (vanligvis 25, 465 eller 587)"
-
-[provider.smtp.username]
-label = "SMTP-brukernavn"
-description = "Brukernavn for SMTP-autentisering"
-
-[provider.smtp.password]
-label = "SMTP-passord"
-description = "Passord for SMTP-autentisering"
-
-[provider.smtp.from]
-label = "Fra-adresse"
-description = "E-postadressen som skal brukes som avsender"
-
-[provider.saml2]
-name = "SAML2"
-scope = "SSO (SAML)"
-
-[provider.saml2.enabled]
-label = "Aktiver SAML2"
-description = "Aktiver SAML2-autentisering (kun Enterprise)"
-
-[provider.saml2.provider]
-label = "Leverandørnavn"
-description = "Navnet på SAML2-leverandøren din"
-
-[provider.saml2.registrationId]
-label = "Registrerings-ID"
-description = "Navnet på Service Provider (SP)-appen din"
-
-[provider.saml2.idpMetadataUri]
-label = "IDP Metadata URI"
-description = "URI for leverandørens metadata"
-
-[provider.saml2.idpSingleLoginUrl]
-label = "IDP Single Login URL"
-description = "URL for å initiere SSO"
-
-[provider.saml2.idpSingleLogoutUrl]
-label = "IDP Single Logout URL"
-description = "URL for å initiere SLO"
-
-[provider.saml2.idpIssuer]
-label = "IDP-utsteder"
-description = "ID-en til leverandøren din"
-
-[provider.saml2.idpCert]
-label = "IDP-sertifikat"
-description = "Sertifikatsti (f.eks. classpath:okta.cert)"
-
-[provider.saml2.privateKey]
-label = "Privat nøkkel"
-description = "Stien til din private nøkkel"
-
-[provider.saml2.spCert]
-label = "SP-sertifikat"
-description = "Stien til ditt signeringssertifikat"
-
-[provider.saml2.autoCreateUser]
-label = "Opprett brukere automatisk"
-description = "Opprett automatisk brukerkontoer ved første SAML2-pålogging"
-
-[provider.saml2.blockRegistration]
-label = "Blokker registrering"
-description = "Hindre ny brukerregistrering via SAML2"
-
-[provider.googledrive]
-name = "Google Drive"
-scope = "Filimport"
-
-[provider.googledrive.enabled]
-label = "Aktiver Google Drive-filvelger"
-description = "Tillat brukere å importere filer direkte fra Google Drive"
-
-[provider.googledrive.clientId]
-label = "Klient-ID"
-description = "Google OAuth 2.0-klient-ID fra Google Cloud Console"
-
-[provider.googledrive.apiKey]
-label = "API-nøkkel"
-description = "Google API-nøkkel for Google Picker API fra Google Cloud Console"
-
-[provider.googledrive.appId]
-label = "App-ID"
-description = "Google Drive App-ID fra Google Cloud Console"

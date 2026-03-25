@@ -1,3 +1,4 @@
+accessInvite = "Invite"
 addToDoc = "Dodaj v dokument"
 alphabet = "Abeceda"
 apply = "Uporabi"
@@ -13,16 +14,17 @@ chooseFile = "Izberi datoteko"
 close = "Zapri"
 color = "Barva"
 comingSoon = "Kmalu na voljo"
+confirm = "Confirm"
 confirmClose = "Potrdi zapiranje"
 confirmCloseCancel = "Prekliči"
 confirmCloseConfirm = "Zapri datoteko"
-confirmCloseMessage = "Ali ste prepričani, da želite zapreti to datoteko?"
 confirmCloseDiscard = "Zavrzi spremembe in zapri"
+confirmCloseMessage = "Ali ste prepričani, da želite zapreti to datoteko?"
 confirmCloseSave = "Shrani in zapri"
+confirmCloseSaveFailed = "Shranjeno z napakami. {{count}} file{{plural}} ni bilo mogoče shraniti."
+confirmCloseSaveFailedTitle = "Shranjevanje ni uspelo"
 confirmCloseUnsaved = "Ta datoteka ima neshranjene spremembe."
 confirmCloseUnsavedList = "Imate {{count}} file{{plural}} z neshranjenimi spremembami.\n\n{{fileList}}"
-confirmCloseSaveFailedTitle = "Shranjevanje ni uspelo"
-confirmCloseSaveFailed = "Shranjeno z napakami. {{count}} file{{plural}} ni bilo mogoče shraniti."
 confirmPasswordErrorMessage = "Novo geslo in Potrditev novega gesla se morata ujemati."
 custom = "Po meri..."
 customPosition = "Poljubni položaj"
@@ -42,11 +44,12 @@ downloadComplete = "Prenos končan"
 downloadPdf = "Prenesi PDF"
 downloadUnavailable = "Prenos za ta element ni na voljo"
 edit = "Uredi"
+editSecret = "Uredi to vrednost"
 editYourNewFiles = "Uredite nove datoteke"
 exportAndContinue = "Izvozi in nadaljuj"
 false = "Napačno"
-fileSavedToDisk = "Datoteka shranjena na disk"
 fileNotSavedToDisk = "Ni shranjeno na disk"
+fileSavedToDisk = "Datoteka shranjena na disk"
 fileSelected = "Izbrano: {{filename}}"
 filesSelected = "izbrane datoteke"
 font = "Pisava"
@@ -60,12 +63,15 @@ help = "Pomoč"
 imgPrompt = "Izberite sliko(e)"
 incorrectPasswordMessage = "Trenutno geslo ni pravilno."
 info = "Podatki"
+insufficientCredits = "Premalo kreditov. Zahtevano: {{requiredCredits}}, Na voljo: {{currentBalance}}, Primanjkljaj: {{shortfall}}"
 invalidPasswordMessage = "Geslo ne sme biti prazno in ne sme imeti presledkov na začetku ali koncu."
 invalidUndoData = "Razveljavitev ni mogoča: neveljavni podatki o operaciji"
 invalidUsernameMessage = "Neveljavno uporabniško ime, uporabniško ime lahko vsebuje samo črke, številke in naslednje posebne znake @._+- ali mora biti veljaven e-poštni naslov."
 joinDiscord = "Pridružite se našemu strežniku Discord"
 keepWorking = "Nadaljuj z delom"
 loading = "Nalaganje..."
+loadingCredits = "Preverjanje kreditov..."
+loadingProStatus = "Preverjanje stanja naročnine..."
 logOut = "Odjava"
 marginTooltip = "Razdalja med številko strani in robom strani."
 moreOptions = "Več možnosti"
@@ -79,6 +85,7 @@ noFilesToUndo = "Razveljavitev ni mogoča: pri zadnji operaciji ni bila obdelana
 noOperationToUndo = "Ni operacije za razveljavitev"
 notAuthenticatedMessage = "Uporabnik ni preverjen."
 nothingToUndo = "Ni ničesar za razveljaviti"
+noticeTopUpOrPlan = "Ni dovolj kreditov, kupite dodatne kredite ali nadgradite na paket"
 noValidFiles = "Ni veljavnih datotek za obdelavo"
 oops = "Ojoj!"
 openInViewer = "Odpri v pregledovalniku"
@@ -95,9 +102,9 @@ pendingRedactionsTitle = "Neuporabljena prekrivanja"
 pin = "Pripni datoteko (ostane aktivna po zagonu orodja)"
 poweredBy = "Poganja"
 pro = "Pro"
-processTimeWarning = "Opozorilo: ta postopek lahko traja do minute, odvisno od velikosti datoteke"
 processingComplete = "Vaša datoteka je pripravljena."
 processingCompleteMultiple = "{{count}} datotek je pripravljenih."
+processTimeWarning = "Opozorilo: ta postopek lahko traja do minute, odvisno od velikosti datoteke"
 property = "Lastnost"
 quickPosition = "Hiter položaj"
 red = "rdeča"
@@ -107,7 +114,6 @@ save = "Shrani"
 saveToBrowser = "Shrani v brskalnik"
 saveUnavailable = "Shranjevanje za ta element ni na voljo"
 seeDockerHub = "Glej Docker Hub"
-editSecret = "Uredi to vrednost"
 selectFillter = "-- Izberite --"
 size = "Velikost"
 sponsor = "Sponzor"
@@ -142,10 +148,6 @@ welcome = "Dobrodošli"
 white = "bela"
 WorkInProgess = "Delo je v teku, morda ne bo delovalo ali bo hroščalo, prosimo, prijavite morebitne težave!"
 yes = "Da"
-insufficientCredits = "Premalo kreditov. Zahtevano: {{requiredCredits}}, Na voljo: {{currentBalance}}, Primanjkljaj: {{shortfall}}"
-loadingCredits = "Preverjanje kreditov..."
-loadingProStatus = "Preverjanje stanja naročnine..."
-noticeTopUpOrPlan = "Ni dovolj kreditov, kupite dodatne kredite ali nadgradite na paket"
 
 [account]
 accountSettings = "Nastavitve računa"
@@ -849,6 +851,14 @@ title = "API končne točke"
 userDefaults = "Privzete vrednosti uporabniških nastavitev"
 userDefaultsDescription = "Nastavite privzete vrednosti za uporabniške nastavitve. Uporabniki jih lahko preglasijo v svojih osebnih nastavitvah."
 
+[admin.settings.endpoints.defaultHideUnavailableConversions]
+description = "Odstrani onemogočene možnosti pretvorbe namesto prikaza kot posivljene"
+label = "Privzeto skrij pretvorbe, ki niso na voljo"
+
+[admin.settings.endpoints.defaultHideUnavailableTools]
+description = "Odstrani onemogočena orodja namesto prikaza kot posivljena"
+label = "Privzeto skrij orodja, ki niso na voljo"
+
 [admin.settings.endpoints.groupsToRemove]
 description = "Izberite skupine končnih točk za onemogočanje"
 label = "Onemogočene skupine končnih točk"
@@ -856,14 +866,6 @@ label = "Onemogočene skupine končnih točk"
 [admin.settings.endpoints.toRemove]
 description = "Izberite posamezne končne točke za onemogočanje"
 label = "Onemogočene končne točke"
-
-[admin.settings.endpoints.defaultHideUnavailableTools]
-description = "Odstrani onemogočena orodja namesto prikaza kot posivljena"
-label = "Privzeto skrij orodja, ki niso na voljo"
-
-[admin.settings.endpoints.defaultHideUnavailableConversions]
-description = "Odstrani onemogočene možnosti pretvorbe namesto prikaza kot posivljene"
-label = "Privzeto skrij pretvorbe, ki niso na voljo"
 
 [admin.settings.enterpriseRequired]
 message = "Za dostop do {{featureName}} je potrebna licenca Enterprise. Ogledate si predstavitvene podatke za referenco."
@@ -972,6 +974,10 @@ label = "Privzeti jezik"
 description = "Največja velikost nalaganja datotek (npr. 100MB, 1GB)"
 label = "Omejitev nalaganja datotek"
 
+[admin.settings.general.frontendUrl]
+description = "Osnovni URL za frontend (npr. https://pdf.example.com). Uporablja se za povezave v e-poštnih povabilih in mobilna nalaganja prek QR kode. Pustite prazno za uporabo URL-ja zaledja."
+label = "Frontend URL"
+
 [admin.settings.general.hideDisabledTools]
 description = "Skrij onemogočena orodja iz vmesnika"
 label = "Skrij onemogočena orodja"
@@ -983,10 +989,6 @@ label = "Skrij Google Drive"
 [admin.settings.general.hideDisabledTools.mobileScanner]
 description = "Skrij gumb mobilnega QR skenerja, ko ni omogočen"
 label = "Skrij mobilni skener"
-
-[admin.settings.general.frontendUrl]
-description = "Osnovni URL za frontend (npr. https://pdf.example.com). Uporablja se za povezave v e-poštnih povabilih in mobilna nalaganja prek QR kode. Pustite prazno za uporabo URL-ja zaledja."
-label = "Frontend URL"
 
 [admin.settings.general.homeDescription]
 description = "Opisno besedilo, prikazano na domači strani"
@@ -1167,9 +1169,25 @@ description = "Konfigurirajte preverjanje pristnosti, vedenje prijave in varnost
 title = "Varnost"
 
 [admin.settings.security.audit]
+hideDetails = "Skrij podrobnosti revizijske ravni"
 label = "Revizijsko beleženje"
 showDetails = "Prikaži podrobnosti revizijske ravni"
-hideDetails = "Skrij podrobnosti revizijske ravni"
+
+[admin.settings.security.audit.advancedOptions]
+description = "Naslednje možnosti povečajo čas obdelave in porabo pomnilnika. Omogočite jih le, če je res potrebno."
+title = "Napredne možnosti"
+
+[admin.settings.security.audit.captureFileHash]
+description = "Izvleci zgoščeno vrednost SHA-256 naloženih datotek PDF za preverjanje celovitosti. Neodvisno od revizijske ravni."
+label = "Zajemi zgoščeno vrednost datoteke (SHA-256)"
+
+[admin.settings.security.audit.captureOperationResults]
+description = "Zajemaj vrnjene vrednosti metod. Ni priporočeno: znatno poveča količino dnevnikov in uporabo diska."
+label = "Zajemi rezultate operacij"
+
+[admin.settings.security.audit.capturePdfAuthor]
+description = "Med obdelavo izvleci polje avtorja iz dokumentov PDF. Zahteva razčlenjevanje PDF in poveča zakasnitev. Neodvisno od revizijske ravni."
+label = "Zajemi metapodatke o avtorju PDF"
 
 [admin.settings.security.audit.enabled]
 description = "Spremljaj dejanja uporabnikov in sistemske dogodke za skladnost in varnostni nadzor"
@@ -1180,30 +1198,14 @@ description = "0=IZKLOPLJENO, 1=OSNOVNO, 2=STANDARD, 3=PODROBNO"
 label = "Raven revizije"
 
 [admin.settings.security.audit.levelDetails]
-off = "Brez beleženja revizije (razen kritičnih varnostnih dogodkov)"
 basic = "Operacije z datotekami PDF (stiskanje, razdelitev, združevanje itd.) in spremembe nastavitev. Zajema: stanje operacije (uspeh/neuspeh), parametre metod, časovne podatke. Minimalna količina dnevnika."
+off = "Brez beleženja revizije (razen kritičnih varnostnih dogodkov)"
 standard = "Dogodki BASIC ter: prijava/odjava uporabnika, spremembe računa, splošne zahteve GET. Izključuje neprekinjene klice spraševanja (/auth/me, /app-config, /health itd.), da se zmanjša šum v dnevnikih. Idealno za večino namestitev."
 verbose = "Dogodki STANDARD ter: neprekinjeni klici spraševanja, vse zahteve GET, podrobno merjenje časa. Opozorilo: velika količina dnevnika in vpliv na učinkovitost."
 
 [admin.settings.security.audit.retentionDays]
 description = "Število dni hrambe revizijskih dnevnikov"
 label = "Hramba revizij (dni)"
-
-[admin.settings.security.audit.advancedOptions]
-title = "Napredne možnosti"
-description = "Naslednje možnosti povečajo čas obdelave in porabo pomnilnika. Omogočite jih le, če je res potrebno."
-
-[admin.settings.security.audit.captureFileHash]
-description = "Izvleci zgoščeno vrednost SHA-256 naloženih datotek PDF za preverjanje celovitosti. Neodvisno od revizijske ravni."
-label = "Zajemi zgoščeno vrednost datoteke (SHA-256)"
-
-[admin.settings.security.audit.capturePdfAuthor]
-description = "Med obdelavo izvleci polje avtorja iz dokumentov PDF. Zahteva razčlenjevanje PDF in poveča zakasnitev. Neodvisno od revizijske ravni."
-label = "Zajemi metapodatke o avtorju PDF"
-
-[admin.settings.security.audit.captureOperationResults]
-description = "Zajemaj vrnjene vrednosti metod. Ni priporočeno: znatno poveča količino dnevnikov in uporabo diska."
-label = "Zajemi rezultate operacij"
 
 [admin.settings.security.csrfDisabled]
 description = "Onemogoči zaščito pred ponarejanjem zahtev (ni priporočljivo)"
@@ -1272,6 +1274,14 @@ label = "Začetno uporabniško ime"
 [admin.settings.security.jwt]
 label = "Konfiguracija JWT"
 
+[admin.settings.security.jwt.allowedClockSkewSeconds]
+description = "Toleranca časovnega odmika med odjemalcem in strežnikom pri preverjanju žetona (privzeto: 60 sekund)"
+label = "Toleranca časovnega odmika (sekunde)"
+
+[admin.settings.security.jwt.desktopTokenExpiryMinutes]
+description = "Življenjska doba žetona za dostop v minutah za namizne odjemalce. Namizne aplikacije se samodejno zaznajo prek User-Agent in prejmejo daljše seje za boljšo uporabniško izkušnjo (privzeto: 43200 = 30 dni)"
+label = "Potek žetona za namizje (minute)"
+
 [admin.settings.security.jwt.enableKeyCleanup]
 description = "Samodejno odstrani potekle ključe JWT"
 label = "Omogoči čiščenje ključev"
@@ -1280,29 +1290,21 @@ label = "Omogoči čiščenje ključev"
 description = "Samodejno periodično menjaj podpisne ključe JWT"
 label = "Omogoči rotacijo ključev"
 
-[admin.settings.security.jwt.tokenExpiryMinutes]
-description = "Življenjska doba žetona za dostop v minutah za spletne odjemalce (privzeto: 1440 = 24 ur)"
-label = "Potek žetona za splet (minute)"
-
-[admin.settings.security.jwt.desktopTokenExpiryMinutes]
-description = "Življenjska doba žetona za dostop v minutah za namizne odjemalce. Namizne aplikacije se samodejno zaznajo prek User-Agent in prejmejo daljše seje za boljšo uporabniško izkušnjo (privzeto: 43200 = 30 dni)"
-label = "Potek žetona za namizje (minute)"
-
-[admin.settings.security.jwt.allowedClockSkewSeconds]
-description = "Toleranca časovnega odmika med odjemalcem in strežnikom pri preverjanju žetona (privzeto: 60 sekund)"
-label = "Toleranca časovnega odmika (sekunde)"
+[admin.settings.security.jwt.persistence]
+description = "Trajno shranjevanje ključev JWT za preživetje ponovnih zagonov strežnika"
+label = "Omogoči trajnost ključev"
 
 [admin.settings.security.jwt.refreshGraceMinutes]
 description = "Dovoli osvežitev žetona v toliko minutah po poteku (privzeto: 15 minut, največ 3 poskusi)"
 label = "Obdobje milosti za osvežitev (minute)"
 
-[admin.settings.security.jwt.persistence]
-description = "Trajno shranjevanje ključev JWT za preživetje ponovnih zagonov strežnika"
-label = "Omogoči trajnost ključev"
-
 [admin.settings.security.jwt.secureCookie]
 description = "Zahtevaj HTTPS za piškotke JWT (priporočeno za produkcijo)"
 label = "Varni piškotek"
+
+[admin.settings.security.jwt.tokenExpiryMinutes]
+description = "Življenjska doba žetona za dostop v minutah za spletne odjemalce (privzeto: 1440 = 24 ur)"
+label = "Potek žetona za splet (minute)"
 
 [admin.settings.security.loginAttemptCount]
 description = "Največje število neuspelih poskusov prijave pred zaklepom računa"
@@ -1330,6 +1332,34 @@ description = "Controls whether the application can be embedded in iframes"
 disabled = "Disabled (No X-Frame-Options header)"
 label = "X-Frame-Options"
 sameorigin = "Same Origin (Allow framing from same domain)"
+
+[admin.settings.storage]
+description = "Control server storage and sharing options."
+title = "File Storage & Sharing"
+
+[admin.settings.storage.enabled]
+description = "Allow users to store files on the server."
+label = "Enable Server File Storage"
+
+[admin.settings.storage.sharing.email]
+description = "Allow sharing with email addresses."
+label = "Enable Email Sharing"
+mailLink = "Configure Mail Settings"
+mailNote = "Requires mail configuration. "
+
+[admin.settings.storage.sharing.enabled]
+description = "Allow users to share stored files."
+label = "Enable Sharing"
+
+[admin.settings.storage.sharing.links]
+description = "Allow sharing via signed-in links."
+frontendUrlLink = "Configure in System Settings"
+frontendUrlNote = "Requires a Frontend URL. "
+label = "Enable Share Links"
+
+[admin.settings.storage.signing.enabled]
+description = "Allow users to create multi-participant document signing sessions. Requires server file storage to be enabled."
+label = "Enable Group Signing (Alpha)"
 
 [admin.settings.telegram]
 description = "Konfigurirajte povezljivost Telegram bota, nadzor dostopa in vedenje povratnih sporočil."
@@ -1491,6 +1521,7 @@ settings = "Nastavitve za analitiko lahko spremenite v datoteki config/settings.
 title = "Ali želite izboljšati Stirling PDF?"
 
 [annotation]
+annotationStyle = "Slog pripombe"
 applyChanges = "Uveljavi spremembe"
 backgroundColor = "Barva ozadja"
 borderOff = "Obroba: Izklopljeno"
@@ -1500,6 +1531,8 @@ chooseColor = "Izberite barvo"
 circle = "Krog"
 clearBackground = "Odstrani ozadje"
 color = "Barva"
+comment = "Komentar"
+comments = "Komentarji"
 contents = "Besedilo"
 delete = "Izbriši"
 desc = "Uporabite poudarjanje, pero, besedilo in opombe. Spremembe ostanejo v živo — ni potrebno sploščenje."
@@ -1517,7 +1550,6 @@ editStampHint = "Za spremembo slike izbrišite ta žig in dodajte novega."
 editSwitchToSelect = "Za urejanje te opombe preklopite na Izberi in uredi."
 editText = "Uredi besedilno polje"
 editTextMarkup = "Uredi označevanje besedila"
-annotationStyle = "Slog pripombe"
 ellipse = "Elipsa"
 exit = "Izhod iz načina opomb"
 fillColor = "Barva polnila"
@@ -1527,14 +1559,11 @@ freehandHighlighter = "Prostoročni označevalnik"
 highlight = "Poudarjanje"
 imagePreview = "Predogled"
 inkHighlighter = "Prostoročni označevalnik"
+insertText = "Vstavi besedilo"
 line = "Črta"
 lineArrow = "Puščica"
 noBackground = "Brez ozadja"
 note = "Opomba"
-comment = "Komentar"
-comments = "Komentarji"
-insertText = "Vstavi besedilo"
-replaceText = "Zamenjaj besedilo"
 noteIcon = "Ikona opombe"
 notesStamps = "Opombe in žigi"
 opacity = "Prosojnost"
@@ -1544,6 +1573,7 @@ polyline = "Polilinija"
 properties = "Lastnosti"
 rectangle = "Pravokotnik"
 redo = "Ponovi"
+replaceText = "Zamenjaj besedilo"
 saveChanges = "Shrani spremembe"
 saveFailed = "Kopije ni mogoče shraniti"
 saveReady = "Prenos pripravljen"
@@ -1597,68 +1627,6 @@ goToSettings = "Pojdi na nastavitve revizije"
 notAvailable = "Revizijski sistem ni na voljo"
 notAvailableMessage = "Revizijski sistem ni konfiguriran ali ni na voljo."
 
-[audit.error]
-title = "Napaka pri nalaganju revizijskega sistema"
-
-[audit.export]
-clearFilters = "Počisti"
-description = "Izvozite revizijske dogodke v format CSV ali JSON. Uporabite filtre za omejitev izvoznih podatkov."
-endDate = "Končni datum"
-error = "Podatkov ni bilo mogoče izvoziti"
-exportButton = "Izvozi podatke"
-fieldAuthor = "Avtor (iz PDF)"
-fieldDate = "Datum"
-fieldDocumentName = "Ime dokumenta"
-fieldFileHash = "Zgoščena vrednost datoteke (SHA-256)"
-fieldIpAddress = "IP naslov"
-fieldOperationResults = "Rezultati operacij"
-fieldOutcome = "Rezultat (uspeh/neuspeh)"
-fieldTool = "Orodje"
-fieldUsername = "Uporabniško ime"
-filterByType = "Filtriraj po vrsti"
-filterByUser = "Filtriraj po uporabniku"
-filters = "Filtri (neobvezno)"
-format = "Format izvoza"
-selectFields = "Izberite polja za vključitev"
-startDate = "Začetni datum"
-title = "Izvoz revizijskih podatkov"
-verboseRequired = "Zahteva revizijsko raven VERBOSE"
-
-[audit.systemStatus]
-autoRefresh = "Samodejno osveževanje"
-autoRefreshLabel = "Samodejno osveži vsakih 30 s"
-captureBySettings = "Omogoči v nastavitvah"
-capturedFields = "Zajeta polja"
-date = "Datum"
-days = "dni"
-disabled = "Onemogočeno"
-documentName = "Ime dokumenta"
-enabled = "Omogočeno"
-fileHash = "Zgoščena vrednost datoteke"
-level = "Raven revizije"
-pdfAuthor = "Avtor PDF"
-retention = "Obdobje hrambe"
-status = "Revizijsko beleženje"
-title = "Stanje sistema"
-tool = "Orodje"
-totalEvents = "Skupaj dogodkov"
-username = "Uporabniško ime"
-verboseOnly = "Samo VERBOSE"
-
-[audit.stats]
-activeUsers = "Aktivni uporabniki"
-attention = "Potrebna pozornost"
-avgLatency = "Povp. zakasnitev"
-error = "Napaka pri nalaganju statistike"
-errorLoadingStats = "Ni bilo mogoče naložiti statistike"
-excellent = "Odlično"
-good = "Dobro"
-noData = "Ni na voljo"
-successRate = "Stopnja uspešnosti"
-title = "Povzetek"
-totalEvents = "Skupno dogodkov"
-vsLastPeriod = "v primerjavi s prejšnjim obdobjem"
-
 [audit.charts]
 byTool = "Najbolj uporabljena orodja"
 byType = "Dogodki po vrsti"
@@ -1671,6 +1639,27 @@ noData = "Za to obdobje ni podatkov"
 overTime = "Dogodki skozi čas"
 title = "Revizijska nadzorna plošča"
 week = "Teden"
+
+[audit.clearData]
+cancel = "Prekliči"
+codeDoesNotMatch = "Koda se ne ujema"
+codePlaceholder = "Vnesite kodo tukaj"
+confirmationCode = "Potrditvena koda"
+confirmationRequired = "Izbriši vse revizijske podatke"
+confirmMessage = "To bo trajno odstranilo vse revizijske dnevnike. Za nadaljevanje spodaj vnesite potrditveno kodo."
+confirmTitle = "Potrdite, da želite izbrisati"
+deleteButton = "Izbriši"
+enterCode = "Potrditvena koda"
+enterCodeBelow = "Vnesite kodo točno tako, kot je prikazana zgoraj (razlikovanje velikosti črk)"
+initiateDelete = "Izbriši vse podatke"
+irreversible = "NEPOVRATLJIVO"
+success = "Uspeh"
+successMessage = "Vsi revizijski podatki so bili uspešno izbrisani"
+warning1 = "Tega dejanja ni mogoče razveljaviti"
+warning2 = "Brisanje revizijskih podatkov bo trajno odstranilo vse zgodovinske revizijske dnevnike, vključno z varnostnimi dogodki, dejavnostmi uporabnikov in operacijami z datotekami iz zbirke podatkov."
+
+[audit.error]
+title = "Napaka pri nalaganju revizijskega sistema"
 
 [audit.events]
 actions = "Dejanja"
@@ -1698,40 +1687,81 @@ type = "Vrsta"
 user = "Uporabnik"
 viewDetails = "Ogled podrobnosti"
 
+[audit.export]
+clearFilters = "Počisti"
+description = "Izvozite revizijske dogodke v format CSV ali JSON. Uporabite filtre za omejitev izvoznih podatkov."
+endDate = "Končni datum"
+error = "Podatkov ni bilo mogoče izvoziti"
+exportButton = "Izvozi podatke"
+fieldAuthor = "Avtor (iz PDF)"
+fieldDate = "Datum"
+fieldDocumentName = "Ime dokumenta"
+fieldFileHash = "Zgoščena vrednost datoteke (SHA-256)"
+fieldIpAddress = "IP naslov"
+fieldOperationResults = "Rezultati operacij"
+fieldOutcome = "Rezultat (uspeh/neuspeh)"
+fieldTool = "Orodje"
+fieldUsername = "Uporabniško ime"
+filterByType = "Filtriraj po vrsti"
+filterByUser = "Filtriraj po uporabniku"
+filters = "Filtri (neobvezno)"
+format = "Format izvoza"
+selectFields = "Izberite polja za vključitev"
+startDate = "Začetni datum"
+title = "Izvoz revizijskih podatkov"
+verboseRequired = "Zahteva revizijsko raven VERBOSE"
+
 [audit.filters]
 allOutcomes = "Vse"
 failureOnly = "Samo neuspehi"
-last7Days = "Zadnjih 7 dni"
 last30Days = "Zadnjih 30 dni"
+last7Days = "Zadnjih 7 dni"
 outcomeFilter = "Rezultat"
 quickPresets = "Hitri filtri"
 successOnly = "Samo uspehi"
 thisMonth = "Ta mesec"
 today = "Danes"
 
+[audit.stats]
+activeUsers = "Aktivni uporabniki"
+attention = "Potrebna pozornost"
+avgLatency = "Povp. zakasnitev"
+error = "Napaka pri nalaganju statistike"
+errorLoadingStats = "Ni bilo mogoče naložiti statistike"
+excellent = "Odlično"
+good = "Dobro"
+noData = "Ni na voljo"
+successRate = "Stopnja uspešnosti"
+title = "Povzetek"
+totalEvents = "Skupno dogodkov"
+vsLastPeriod = "v primerjavi s prejšnjim obdobjem"
+
+[audit.systemStatus]
+autoRefresh = "Samodejno osveževanje"
+autoRefreshLabel = "Samodejno osveži vsakih 30 s"
+captureBySettings = "Omogoči v nastavitvah"
+capturedFields = "Zajeta polja"
+date = "Datum"
+days = "dni"
+disabled = "Onemogočeno"
+documentName = "Ime dokumenta"
+enabled = "Omogočeno"
+fileHash = "Zgoščena vrednost datoteke"
+level = "Raven revizije"
+pdfAuthor = "Avtor PDF"
+retention = "Obdobje hrambe"
+status = "Revizijsko beleženje"
+title = "Stanje sistema"
+tool = "Orodje"
+totalEvents = "Skupaj dogodkov"
+username = "Uporabniško ime"
+verboseOnly = "Samo VERBOSE"
+
 [audit.tabs]
 clearData = "Počisti podatke"
 dashboard = "Nadzorna plošča"
 events = "Revizijski dogodki"
 export = "Izvoz"
-
-[audit.clearData]
-cancel = "Prekliči"
-codeDoesNotMatch = "Koda se ne ujema"
-codePlaceholder = "Vnesite kodo tukaj"
-confirmationCode = "Potrditvena koda"
-confirmationRequired = "Izbriši vse revizijske podatke"
-confirmMessage = "To bo trajno odstranilo vse revizijske dnevnike. Za nadaljevanje spodaj vnesite potrditveno kodo."
-confirmTitle = "Potrdite, da želite izbrisati"
-deleteButton = "Izbriši"
-enterCode = "Potrditvena koda"
-enterCodeBelow = "Vnesite kodo točno tako, kot je prikazana zgoraj (razlikovanje velikosti črk)"
-initiateDelete = "Izbriši vse podatke"
-irreversible = "NEPOVRATLJIVO"
-success = "Uspeh"
-successMessage = "Vsi revizijski podatki so bili uspešno izbrisani"
-warning1 = "Tega dejanja ni mogoče razveljaviti"
-warning2 = "Brisanje revizijskih podatkov bo trajno odstranilo vse zgodovinske revizijske dnevnike, vključno z varnostnimi dogodki, dejavnostmi uporabnikov in operacijami z datotekami iz zbirke podatkov."
 
 [auth]
 accessDenied = "Dostop zavrnjen"
@@ -2058,29 +2088,69 @@ keywords = "Ključne besede: odd, even"
 numbers = "Številke/obsegi: 5, 10-20"
 progressions = "Zaporedja: 3n, 4n+1"
 
+[certificateChoice.tooltip]
+header = "Certificate Types"
+
+[certificateChoice.tooltip.organization]
+bullet1 = "Managed by system administrators"
+bullet2 = "Shared across authorized users"
+bullet3 = "Represents company identity, not individual"
+bullet4 = "Best for: Official documents, team signatures"
+description = "A shared certificate provided by your organization. Used for company-wide signing authority."
+title = "Organization Certificate"
+
+[certificateChoice.tooltip.personal]
+bullet1 = "Generated automatically on first use"
+bullet2 = "Tied to your user account"
+bullet3 = "Cannot be shared with other users"
+bullet4 = "Best for: Personal documents, individual accountability"
+description = "An auto-generated certificate unique to your user account. Suitable for individual signatures."
+title = "Personal Certificate"
+
+[certificateChoice.tooltip.upload]
+bullet1 = "Requires P12/PFX file and password"
+bullet2 = "Can be issued by external Certificate Authorities"
+bullet3 = "Higher trust level for legal documents"
+bullet4 = "Best for: Legally binding contracts, external validation"
+description = "Use your own PKCS#12 certificate file. Provides full control over certificate properties."
+title = "Upload Custom P12"
+
 [certSign]
+allSigned = "All participants have signed. Ready to finalize."
+awaitingSignatures = "Awaiting signatures"
 chooseCertificate = "Izberite datoteko potrdila"
 chooseJksFile = "Izberite datoteko JKS"
 chooseP12File = "Izberite datoteko PKCS12"
 choosePfxFile = "Izberite datoteko PFX"
 choosePrivateKey = "Izberite datoteko zasebnega ključa"
+declined = "Declined"
+fetchFailed = "Failed to load signing data"
 filenamePrefix = "podpisano"
+finalized = "Finalized"
 location = "Lokacija"
 logoTitle = "Logotip"
 name = "Ime"
 noLogo = "Brez logotipa"
+notified = "Pending"
 pageNumber = "Številka strani"
+partialNote = "You can finalize early with current signatures. Unsigned participants will be excluded."
 password = "Vnesite geslo shrambe ključev ali zasebnega ključa (če obstaja):"
 passwordOptional = "Pustite prazno, če ni gesla"
+pending = "Pending"
+readyToFinalize = "Ready to finalize"
 reason = "Razlog"
 serverCertMessage = "Uporablja se strežniško potrdilo – datoteke ali geslo niso potrebni"
 showLogo = "Prikaži logotip"
+signatureProgress = "{{signedCount}}/{{totalCount}} signatures"
+signed = "Signed"
 tags = "avtentikacija,PEM,P12,uradno,šifriranje"
 title = "Podpisovanje potrdila"
+viewed = "Viewed"
 
 [certSign.appearance]
 invisible = "Neviden"
 stepTitle = "Videz podpisa"
+visibility = "Visibility"
 visible = "Viden"
 
 [certSign.appearance.options]
@@ -2129,8 +2199,214 @@ title = "Katero možnost izbrati?"
 [certSign.certTypeStep]
 stepTitle = "Format potrdila"
 
+[certSign.collab.addParticipants]
+add = "Add {{count}} Participant(s)"
+back = "Back"
+configureSignatures = "Configure Signature Settings"
+continue = "Continue to Signature Settings"
+reasonHelp = "Pre-set a signing reason for these participants (optional, they can override when signing)"
+reasonPlaceholder = "e.g. Approval, Review..."
+selectUsers = "Select Users"
+
+[certSign.collab.finalize]
+button = "Finalize and Load Signed PDF"
+early = "Finalize with Current Signatures"
+
+[certSign.collab.sessionCreation]
+includeSummaryPage = "Include Signature Summary Page"
+includeSummaryPageHelp = "A summary page will be added at the end with all signature metadata. The digital certificate signature boxes on individual pages will be suppressed (wet signatures are unaffected)."
+
+[certSign.collab.sessionDetail]
+addButton = "Add Participants"
+addParticipants = "Add Participants"
+addParticipantsError = "Failed to add participants"
+backToList = "Back to Sessions"
+deleteConfirm = "Are you sure? This cannot be undone."
+deleted = "Session deleted"
+deleteError = "Failed to delete session"
+deleteSession = "Delete Session"
+dueDate = "Due Date"
+finalizeError = "Failed to finalize session"
+loadPdfError = "Failed to load signed PDF"
+loadSignedPdf = "Load Signed PDF into Active Files"
+messageLabel = "Message"
+noAdditionalInfo = "No additional information"
+owner = "Owner"
+participantRemoved = "Participant removed"
+participants = "Participants"
+participantsAdded = "Participants added successfully"
+removeParticipant = "Remove"
+removeParticipantError = "Failed to remove participant"
+selectUsers = "Select users..."
+sessionInfo = "Session Info"
+workbenchTitle = "Session Management"
+
+[certSign.collab.sessionList]
+active = "Active"
+finalized = "Finalized"
+
+[certSign.collab.signatureSettings]
+description = "Configure how signatures will appear for all participants"
+title = "Signature Appearance"
+
+[certSign.collab.signRequest]
+addedToFiles = "Document added to active files"
+addSignature = "Add Your Signature"
+addToFiles = "Add to Active Files"
+advancedSettings = "Advanced Settings"
+backToList = "Back to Sign Requests"
+certificateChoice = "Select a certificate to sign with"
+changeSignature = "Change signature"
+clearSignature = "Clear Signature"
+completeAndSign = "Complete & Sign"
+createNewSignature = "Create New Signature"
+decline = "Decline Request"
+declineButton = "Decline"
+deleteSelected = "Delete selected signature"
+drawSignature = "Draw your signature below"
+dueDate = "Due Date"
+fileTooLarge = "File size must be less than 5MB"
+fontFamily = "Font Family"
+fontSize = "Font Size: {{size}}px"
+fontSizePlaceholder = "Size"
+from = "From"
+invalidCertFile = "Please select a P12 or PFX certificate file"
+invalidFileType = "Please select an image file"
+location = "Location (Optional)"
+locationPlaceholder = "Where are you signing from?"
+message = "Message"
+noCertificate = "Please select a certificate file"
+noSignatures = "Please place at least one signature on the PDF"
+p12File = "P12/PFX Certificate File"
+password = "Certificate Password"
+passwordPlaceholder = "Enter password..."
+penColor = "Pen Color"
+penSize = "Pen Size: {{size}}px"
+placementActive = "Click PDF to place"
+placeSignatureButton = "Place Signature on PDF"
+reason = "Reason (Optional)"
+reasonPlaceholder = "Why are you signing?"
+removeCertFile = "Remove File"
+removeImage = "Remove Image"
+savedSignatures = "Saved Signatures"
+selectFile = "Select Image File"
+selectSignatureTitle = "Select or Create Signature"
+signatureInfo = "These settings are configured by the document owner"
+signaturePlaced = "Signature placed on page"
+signatureSettings = "Signature Settings"
+signatureText = "Signature Text"
+signatureTextPlaceholder = "Enter your name..."
+signatureTypeLabel = "Signature Type"
+signButton = "Sign Document"
+signingTitle = "Signing"
+textColor = "Text Color"
+typeSignature = "Type your name to create a signature"
+uploadCert = "Custom Certificate"
+uploadCertDesc = "Use your own P12/PFX certificate"
+uploadSignature = "Upload your signature image"
+usePersonalCert = "Personal Certificate"
+usePersonalCertDesc = "Auto-generated for your account"
+useServerCert = "Organization Certificate"
+useServerCertDesc = "Shared organization certificate"
+workbenchTitle = "Sign Request"
+
+[certSign.collab.signRequest.canvas]
+colorPickerTitle = "Choose stroke colour"
+continue = "Continue"
+
+[certSign.collab.signRequest.certModal]
+description = "You have placed {{count}} signature(s). Choose your certificate to complete signing."
+sign = "Sign Document"
+title = "Configure Certificate"
+
+[certSign.collab.signRequest.image]
+hint = "Upload a PNG or JPG image of your signature"
+
+[certSign.collab.signRequest.mode]
+move = "Move Signature"
+place = "Place Signature"
+title = "Sign or move mode"
+
+[certSign.collab.signRequest.modeTabs]
+draw = "Draw"
+image = "Upload"
+text = "Type"
+
+[certSign.collab.signRequest.placeSignature]
+message = "Click on the PDF to place your signature"
+title = "Place Signature"
+
+[certSign.collab.signRequest.preview]
+imageAlt = "Selected signature"
+missing = "No preview"
+textFallback = "Signature"
+
+[certSign.collab.signRequest.saved]
+defaultCanvasLabel = "Drawing signature"
+defaultImageLabel = "Uploaded signature"
+defaultLabel = "Signature"
+defaultTextLabel = "Typed signature"
+delete = "Delete signature"
+none = "No saved signatures"
+
+[certSign.collab.signRequest.signatureType]
+draw = "Draw"
+type = "Type"
+upload = "Upload"
+
+[certSign.collab.signRequest.steps]
+back = "Back"
+cancelPlacement = "Cancel Placement"
+certificate = "Certificate"
+clickMultipleTimes = "Click on the PDF multiple times to place signatures. Drag any signature to move or resize it."
+clickToPlace = "Click on the PDF where you would like your signature to appear."
+continue = "Continue to Certificate Selection"
+continueToPlacement = "Continue to Placement"
+continueToReview = "Continue to Review"
+createSignature = "Create Signature"
+invisible = "Invisible"
+location = "Location:"
+multipleSignatures = "{{count}} signatures will be applied to the PDF"
+oneSignature = "1 signature will be applied to the PDF"
+placeOnPdf = "Place on PDF"
+reason = "Reason:"
+reviewTitle = "Review Before Signing"
+signaturePlaced = "Signature placed on page {{page}}. You can adjust the position by clicking again or continue to review."
+visibility = "Visibility:"
+visible = "Visible"
+yourSignatures = "Your Signatures ({{count}})"
+
+[certSign.collab.signRequest.text]
+colorLabel = "Color"
+fontLabel = "Font"
+fontSizeLabel = "Size"
+fontSizePlaceholder = "16"
+label = "Signature Text"
+modalHint = "Enter your name, then click Continue to place it on the PDF."
+placeholder = "Enter your name..."
+
+[certSign.collab.userSelector]
+inviteUsers = "Add Users"
+loadError = "Failed to load users"
+noTeam = "No Team"
+noUsers = "No other users found."
+placeholder = "Select users..."
+
 [certSign.error]
 failed = "Pri obdelavi podpisov je prišlo do napake."
+
+[certSign.mobile]
+panelActions = "Actions"
+panelDocument = "Document"
+panelPeople = "People"
+
+[certSign.sessions]
+deleted = "Session deleted"
+fetchFailed = "Failed to load session details"
+finalized = "Session finalized"
+loaded = "Signed PDF loaded"
+pdfNotReady = "PDF Not Ready"
+pdfNotReadyDesc = "The signed PDF is being generated. Please try again in a moment."
 
 [certSign.sign]
 results = "Podpisan PDF"
@@ -2368,6 +2644,9 @@ title = "Spremeni dovoljenja"
 
 [changePermissions.tooltip.warning]
 text = "Da bodo ta dovoljenja nespremenljiva, uporabite orodje Dodaj geslo za nastavitev lastniškega gesla."
+
+[cloudBadge]
+tooltip = "Ta operacija bo uporabila vaše kredite v oblaku"
 
 [colorPicker]
 title = "Izberite barvo"
@@ -2709,9 +2988,11 @@ blackwhite = "Črno-belo"
 cbrDpi = "DPI za upodabljanje slik"
 cbrOptions = "Možnosti CBR"
 cbrOutputOptions = "Možnosti PDF v CBR"
+cbrToPdf = "CBR → PDF"
 cbzDpi = "DPI za upodabljanje slik"
 cbzOptions = "Možnosti CBZ v PDF"
 cbzOutputOptions = "Možnosti PDF v CBZ"
+cbzToPdf = "CBZ → PDF"
 color = "Barva"
 colorType = "Vrsta barv"
 combineImages = "Združi slike"
@@ -2729,13 +3010,16 @@ desc = "Pretvorite datoteke med različnimi formati"
 downloadConverted = "Prenesi pretvorjeno datoteko"
 downloadHtml = "Prenesi vmesno datoteko HTML namesto PDF"
 dpi = "DPI"
+ebookToPdf = "E-knjiga → PDF"
 emailOptions = "Možnosti E-pošta v PDF"
+emlToPdf = "E-pošta → PDF"
 errorConversion = "Pri pretvorbi datoteke je prišlo do napake."
 errorNoFiles = "Izberite vsaj eno datoteko za pretvorbo."
 errorNoFormat = "Izberite tako izvorni kot ciljni format."
 errorNotSupported = "Pretvorba iz {{from}} v {{to}} ni podprta."
 fileFormat = "Format datoteke"
 files = "Datoteke"
+fileToPdf = "Office/dokument → PDF"
 fillPage = "Izpolni stran"
 fitDocumentToPage = "Prilagodi dokument strani"
 fitOption = "Možnost prilagoditve"
@@ -2763,6 +3047,9 @@ pdfaFormat = "Format PDF/A"
 pdfaNote = "PDF/A-1b je bolj združljiv, PDF/A-2b podpira več funkcij."
 pdfaOptions = "Možnosti PDF/A"
 pdfOptions = "Možnosti PDF"
+pdfToCbr = "PDF → CBR"
+pdfToCbz = "PDF → CBZ"
+pdfToEpub = "PDF → EPUB"
 pdfxDescription = "PDF/X je podmnožica PDF po standardu ISO za zanesljivo tiskanje in izmenjavo grafike."
 pdfxDigitalSignatureWarning = "PDF vsebuje digitalni podpis. Ta bo odstranjen v naslednjem koraku."
 pptExt = "PowerPoint (.pptx)"
@@ -2777,6 +3064,7 @@ sourceFormatPlaceholder = "Izvorni format"
 strictMode = "Strict Mode"
 strictModeDesc = "Error if conversion is not perfect (uses VeraPDF verification)"
 svgPdfOptions = "SVG to PDF Options"
+svgToPdf = "SVG → PDF"
 svgVectorNote = "SVG files are rendered as vector graphics for crisp output at any resolution. Dimensions from the SVG determine the PDF page size."
 targetFormatPlaceholder = "Ciljni format"
 textRtf = "Besedilo/RTF"
@@ -2786,15 +3074,6 @@ webOptions = "Možnosti Splet v PDF"
 wordDoc = "Dokument Word"
 wordDocExt = "Dokument Word (.docx)"
 zoomLevel = "Raven povečave"
-cbrToPdf = "CBR → PDF"
-cbzToPdf = "CBZ → PDF"
-ebookToPdf = "E-knjiga → PDF"
-emlToPdf = "E-pošta → PDF"
-fileToPdf = "Office/dokument → PDF"
-pdfToCbr = "PDF → CBR"
-pdfToCbz = "PDF → CBZ"
-pdfToEpub = "PDF → EPUB"
-svgToPdf = "SVG → PDF"
 
 [convert.ebookOptions]
 ebookOptions = "Možnosti eBook v PDF"
@@ -2858,6 +3137,77 @@ description = "These cookies are essential for the website to function properly.
 [cookieBanner.services]
 posthog = "PostHog Analytics"
 scarf = "Scarf Pixel"
+
+[credits]
+enableOverageBilling = "Omogoči zaračunavanje prekoračitve"
+maybeLater = "Morda pozneje"
+upgrade = "Nadgradi"
+
+[credits.insufficient]
+brief = "Premalo kreditov. Potrebujete {{required}} kreditov, imate pa {{current}}."
+freeTier = "Nadgradite na Team za 10x več kreditov in neomejeno zaračunavanje prekoračitve."
+managedMember = "Za pomoč se obrnite na svojega vodjo ekipe."
+message = "Nimate dovolj kreditov za zagon {{tool}}. Trenutno imate {{current}} kreditov."
+messageWithAmount = "Za zagon {{tool}} potrebujete {{required}} kreditov, imate pa le {{current}}."
+teamMember = "Omogočite zaračunavanje prekoračitve, da vam nikoli ne zmanjka kreditov."
+title = "Premalo kreditov"
+
+[credits.modal]
+advancedMonitoring = "Napredno spremljanje"
+allInOneWorkspace = "Vse-v-enem delovni prostor za PDF (pregledovalnik, orodja in agent)"
+apiSandbox = "API sandbox"
+contactSales = "Kontaktirajte prodajo"
+creditsRemaining = "Preostalih {{current}} od {{total}}"
+creditsThisMonth = "Mesečni krediti"
+current = "Trenutni načrt"
+customPricing = "Po meri"
+customSmartFolders = "Pametne mape po meri"
+dedicatedSupportSlas = "Namenska podpora in SLA-ji"
+enterpriseSubscription = "Enterprise"
+everythingInCredits = "Vse v Credits, poleg tega:"
+everythingInFree = "Vse v Free, poleg tega:"
+fasterThroughput = "10x hitrejša prepustnost"
+forRegularWork = "Za redno delo s PDF:"
+freeTier = "Brezplačni paket"
+fullyPrivateFiles = "Popolnoma zasebne datoteke"
+largeFileProcessing = "Obdelava velikih datotek"
+managedMemberMessage = "Imate neomejen dostop do kreditov prek svoje ekipe. Če potrebujete pomoč, se obrnite na vodjo ekipe."
+managedMemberTitle = "Neomejeni krediti"
+meteringBillingNote = "Krediti prekoračitve se obračunajo mesečno skupaj z vašo naročnino Team. Svojo porabo lahko kadarkoli spremljate v nastavitvah računa."
+meteringExplanation = "Vaš načrt Team vključuje {{credits}} kreditov na mesec. Ko jih zmanjka, samodejno zaračunavanje prekoračitve zagotovi dodatne kredite, da vam ni treba prenehati z delom."
+meteringIncluded = "{{credits}} kreditov/mesec vključeno v Team"
+meteringNeverRunOut = "Nikoli ne zmanjka kreditov"
+meteringNoCommitment = "Brez vezave, prekličete kadarkoli"
+meteringPayAsYouGo = "Plačajte le za dejansko porabo"
+meteringPrice = "Dodatni krediti po {{price}}/kredit"
+meteringTitle = "Plačilo po porabi za prekoračitve"
+monthlyCredits = "mesečni krediti"
+orgWideAccess = "Organizacijski nadzori dostopa"
+overage = "prekoračitev"
+perMonth = "/mesec"
+popular = "Priljubljeno"
+premiumAiModels = "Premium AI modeli"
+prioritySupport = "Prednostna podpora"
+privateDocCloud = "Zasebni oblak dokumentov"
+ragFineTuning = "RAG + fine-tuning"
+secureApiAccess = "Varni dostop do API"
+selfHostLink = "Preglejte dokumentacijo in načrte"
+selfHostPrompt = "Želite samostojno gostovati?"
+standardThroughput = "Standardna prepustnost"
+subtitle = "Nadgradite na Team za 10x več kreditov in hitrejšo obdelavo."
+subtitlePro = "Omogočite samodejno zaračunavanje prekoračitve, da vam nikoli ne zmanjka kreditov."
+teamLeaderOnly = "Le vodje ekip lahko omogočijo zaračunavanje prekoračitve"
+teamSubscription = "Team"
+titleExhausted = "Porabili ste brezplačne kredite"
+titleExhaustedPro = "Zmanjkalo vam je kreditov"
+unlimitedApiAccess = "Neomejen dostop do API"
+unlimitedMonthlyCredits = "Licenca za celotno podjetje"
+unlimitedSeats = "Neomejeno število uporabnikov"
+
+[credits.modal.features]
+everythingInCredits = "Vse v Credits, poleg tega:"
+everythingInFree = "Vse v Free, poleg tega:"
+forRegularWork = "Za redno delo s PDF:"
 
 [crop]
 autoCrop = "Samodejno obreži prazne robove"
@@ -3175,10 +3525,14 @@ addFiles = "Dodaj datoteke"
 [fileManager]
 active = "Aktivno"
 addToUpload = "Dodaj k nalaganju"
+changesNotUploaded = "Changes not uploaded"
 clearAll = "Počisti vse"
 clearSelection = "Počisti izbor"
 clickToUpload = "Kliknite za nalaganje datotek"
 closeFile = "Zapri datoteko"
+cloudFile = "Cloud file"
+copyCreated = "Copy saved to this device."
+copyFailed = "Could not create a copy."
 delete = "Izbriši"
 deleteAll = "Izbriši vse"
 deleteSelected = "Izbriši izbrano"
@@ -3197,14 +3551,24 @@ fileSize = "Velikost"
 filesSelected = "izbranih datotek"
 filesStored = "datotek v shrambi"
 fileVersion = "Različica"
+filterAll = "All"
+filterLocal = "Local"
+filterSharedByMe = "Shared by me"
+filterSharedWithMe = "Shared with me"
 googleDrive = "Google Drive"
 googleDriveNotAvailable = "Integracija z Google Drive ni na voljo"
 googleDriveShort = "Drive"
 hideHistory = "Skrij zgodovino"
 lastModified = "Zadnja sprememba"
+lastSynced = "Last synced"
+leaveShare = "Remove from my list"
+leaveShareFailed = "Could not remove the shared file."
+leaveShareSuccess = "Removed from your shared list."
 loadingFiles = "Nalaganje datotek..."
 loadingHistory = "Nalaganje zgodovine..."
 localFiles = "Lokalne datoteke"
+localOnly = "Local only"
+makeCopy = "Make a copy"
 mobileShort = "Mobilno"
 mobileUpload = "Mobilno nalaganje"
 mobileUploadNotAvailable = "Mobilno nalaganje ni omogočeno"
@@ -3217,14 +3581,35 @@ openFile = "Odpri datoteko"
 openFiles = "Odpri datoteke"
 openInFileEditor = "Odpri v urejevalniku datotek"
 openInPageEditor = "Odpri v urejevalniku strani"
+owner = "Owner"
+ownerUnknown = "Unknown"
 recent = "Nedavno"
 reloadFiles = "Znova naloži datoteke"
+removeBoth = "Remove from both"
+removeFilePrompt = "This file is saved on this device and on your server. Where would you like to remove it from?"
+removeFileTitle = "Remove file"
+removeLocalOnly = "This device only"
+removeServerFailed = "Could not remove the file from the server."
+removeServerOnly = "Server only"
+removeServerOnlyPrompt = "This file is stored only on your server. Would you like to remove it from the server?"
+removeServerSuccess = "Removed from server."
+removeSharedPrompt = "This file is shared with you. You can remove it from this device or your shared list."
+removeSharedServerOnlyBlockedPrompt = "This file is shared with you and stored only on the server."
+removeSharedServerOnlyPrompt = "This file is shared with you and stored only on the server. Remove it from your list?"
 restore = "Obnovi"
 saveSelected = "Shrani izbrano"
 searchFiles = "Išči datoteke..."
 selectAll = "Izberi vse"
 selectedCount = "{{count}} izbranih"
 selectedFiles = "Izbrane datoteke"
+share = "Share"
+sharedByYou = "Shared by you"
+sharedEditNoticeBody = "You do not have edit rights to the server version of this file. Any edits you make will be saved as a local copy."
+sharedEditNoticeConfirm = "Got it"
+sharedEditNoticeTitle = "Read-only server copy"
+sharedWithYou = "Shared with you"
+shareSelected = "Share Selected"
+sharing = "Sharing"
 showAll = "Prikaži vse"
 showHistory = "Prikaži zgodovino"
 sortByDate = "Razvrsti po datumu"
@@ -3234,14 +3619,19 @@ storage = "Shramba"
 storageCleared = "Brskalnik je počistil shrambo. Datoteke so bile odstranjene. Prosimo, naložite jih znova."
 storageError = "Prišlo je do napake pri shrambi"
 storageLow = "Zmanjkuje prostora v shrambi. Razmislite o odstranitvi starih datotek."
+storageState = "Storage"
 subtitle = "Dodajte datoteke v svojo shrambo za lažji dostop med orodji"
 supportMessage = "Poganja ga shramba podatkovne baze brskalnika za neomejeno kapaciteto"
+synced = "Synced"
 title = "Naloži datoteke PDF"
 toolChain = "Uporabljena orodja"
 totalSelected = "Skupaj izbrano"
 unsupported = "Nepodprto"
 unzip = "Razpakiraj"
+updateOnServer = "Update on Server"
 uploadError = "Nekaterih datotek ni bilo mogoče naložiti."
+uploadSelected = "Upload Selected"
+uploadToServer = "Upload to Server"
 
 [files]
 addFiles = "Dodaj datoteke"
@@ -3473,6 +3863,77 @@ javaScript = "JavaScript"
 layers = "Plasti"
 multimedia = "Večpredstavnost"
 
+[groupSigning.steps]
+back = "Back"
+completed = "Completed"
+current = "Current"
+stepLabel = "Step {{number}}"
+
+[groupSigning.steps.configureDefaults]
+continue = "Continue to Review"
+invisible = "Signatures will be invisible (metadata only)"
+locationLabel = "Location:"
+preview = "Preview"
+reasonLabel = "Reason:"
+title = "Configure Signature Settings"
+visible = "Signatures will be visible on page {{page}}"
+
+[groupSigning.steps.review]
+document = "Document"
+dueDate = "Due Date (Optional)"
+dueDatePlaceholder = "Select due date..."
+invisible = "Invisible (metadata only)"
+location = "Location:"
+logo = "Logo:"
+logoHidden = "No logo"
+logoShown = "Stirling PDF logo shown"
+participantCount = "{{count}} participant(s) will sign in order"
+participants = "Participants"
+reason = "Reason:"
+send = "Send Signing Requests"
+signatureSettings = "Signature Settings"
+title = "Review Session Details"
+titleShort = "Review & Send"
+visibility = "Visibility:"
+visible = "Visible on page {{page}}"
+
+[groupSigning.steps.selectDocument]
+continue = "Continue to Participant Selection"
+noFile = "Please select a single PDF file from your active files to create a signing session."
+selectedFile = "Selected document"
+title = "Select Document"
+
+[groupSigning.steps.selectParticipants]
+continue = "Continue to Signature Settings"
+count = "{{count}} participant(s) selected"
+label = "Select participants"
+placeholder = "Choose participants to sign..."
+title = "Choose Participants"
+
+[groupSigning.tooltip]
+header = "About Group Signing"
+
+[groupSigning.tooltip.finalization]
+bullet1 = "All signatures are applied in the participant order you specified"
+bullet2 = "You can finalize with partial signatures if needed"
+bullet3 = "Once finalized, the session cannot be modified"
+description = "Once all participants have signed (or you choose to finalize early), you can generate the final signed PDF."
+title = "Finalization Process"
+
+[groupSigning.tooltip.roles]
+bullet1 = "Owner (you): Creates session, configures signature defaults, finalizes document"
+bullet2 = "Participants: Create their signature, choose certificate, place on PDF"
+bullet3 = "Participants cannot modify signature visibility, reason, or location settings"
+description = "You control the signature appearance settings for all participants."
+title = "Participant Roles"
+
+[groupSigning.tooltip.sequential]
+bullet1 = "First participant must sign before the second can access the document"
+bullet2 = "Ensures proper signing order for legal compliance"
+bullet3 = "You can reorder participants by dragging them in the list"
+description = "Participants sign documents in the order you specify. Each signer receives a notification when it is their turn."
+title = "Sequential Signing"
+
 [guestBanner]
 dismiss = "Skrij pasico"
 message = "Ustvarite brezplačen račun, da shranite svoje delo, dostopate do več funkcij in podprete projekt."
@@ -3535,10 +3996,6 @@ title = "Opombe"
 desc = "Sestavite večkorakovne poteke z veriženjem dejanj PDF. Idealno za ponavljajoče se naloge."
 tags = "potek,sekvenca,avtomatizacija"
 title = "Avtomatiziraj"
-
-[home.formFill]
-desc = "Interaktivno izpolnite polja obrazca PDF z vizualnim urejevalnikom"
-title = "Izpolni obrazec"
 
 [home.autoRename]
 desc = "Samodejno preimenuje datoteko PDF na podlagi zaznane glave"
@@ -3634,6 +4091,10 @@ title = "Izvleči strani"
 desc = "Odstrani vse interaktivne elemente in obrazce iz PDF-ja"
 tags = "poenostavi,odstrani,interaktivno"
 title = "Zravnaj"
+
+[home.formFill]
+desc = "Interaktivno izpolnite polja obrazca PDF z vizualnim urejevalnikom"
+title = "Izpolni obrazec"
 
 [home.getPdfInfo]
 desc = "Zgrabi vse možne informacije o PDF-jih"
@@ -3785,11 +4246,6 @@ desc = "Doda podpis v PDF z risbo, besedilom ali sliko"
 tags = "podpis,avtogram"
 title = "Podpiši"
 
-[home.timestampPdf]
-desc = "Dodajte časovni žig dokumenta po RFC 3161, da dokažete, kdaj je vaš PDF obstajal"
-tags = "časovni žig,RFC 3161,TSA,time stamp authority,časovni žig dokumenta,dokaz obstoja,žeton časovnega žiga,zaupanja vreden časovni žig,podpiši časovni žig,notarsko overi"
-title = "Časovni žig PDF"
-
 [home.split]
 desc = "Razdeli PDF-je v več dokumentov"
 tags = "razdeli,ločuj,razbij"
@@ -3809,6 +4265,11 @@ title = "Razdeli PDF po odsekih"
 desc = "Oglejte si dokumentacijo API in preizkusite končne točke"
 tags = "API,dokumentacija,test"
 title = "API dokumentacija"
+
+[home.timestampPdf]
+desc = "Dodajte časovni žig dokumenta po RFC 3161, da dokažete, kdaj je vaš PDF obstajal"
+tags = "časovni žig,RFC 3161,TSA,time stamp authority,časovni žig dokumenta,dokaz obstoja,žeton časovnega žiga,zaupanja vreden časovni žig,podpiši časovni žig,notarsko overi"
+title = "Časovni žig PDF"
 
 [home.unlockPDFForms]
 desc = "Odstrani lastnost samo za branje polj obrazcev v dokumentu PDF."
@@ -3922,6 +4383,18 @@ nav = "Licence"
 title = "Licence tretjih oseb"
 version = "Različica"
 
+[localMode]
+toolUnavailable = "To orodje zahteva račun. Prijavite se v Stirling Cloud ali se povežite z lastno gostovanim strežnikom, da ga uporabite."
+
+[localMode.banner]
+message = "Prijavite se, da odklenete vsa orodja."
+signIn = "Prijava"
+title = "Deluje lokalno"
+
+[localMode.toolPicker]
+message = "Prijavite se, da odklenete vsa orodja."
+signIn = "Prijava"
+
 [login]
 accountCreatedSuccess = "Račun je uspešno ustvarjen! Zdaj se lahko prijavite."
 alreadyLoggedIn = "Prijavljeni ste že v"
@@ -3982,12 +4455,12 @@ sendResetLink = "Pošlji povezavo za ponastavitev"
 sessionExpired = "Vaša seja je potekla. Prijavite se znova."
 signin = "Prijava"
 signInAnonymously = "Prijava kot gost"
-subtitle = "Znova se prijavite v Stirling PDF"
 signingIn = "Prijavljanje..."
 signinTitle = "Prosim prijavite se"
 signInWith = "Prijavite se z"
 signOut = "Odjava"
 ssoSignIn = "Prijava prek enotne prijave"
+subtitle = "Znova se prijavite v Stirling PDF"
 title = "Prijava"
 toManySessions = "Imate preveč aktivnih sej"
 unexpectedError = "Nepričakovana napaka: {{message}}"
@@ -4301,15 +4774,6 @@ viewSwitcher = "S temi kontrolniki izberete, kako želite prikazati svoje PDF-je
 workbench = "To je <strong>Delovna miza</strong> - glavno območje, kjer si ogledujete in urejate svoje PDF-je."
 wrapUp = "Vse je pripravljeno! Spoznali ste glavna področja aplikacije in kako jih uporabljati. Kadarkoli kliknite gumb <strong>Pomoč</strong>, da ponovno odprete ta vodnik."
 
-[onboarding.freeTrial]
-afterTrialWithoutPayment = "Po koncu preizkusnega obdobja boste nadaljevali z brezplačnim paketom. Dodajte plačilno sredstvo, da ohranite dostop do Pro."
-afterTrialWithPayment = "Vaša naročnina Pro se bo samodejno začela po koncu preizkusa."
-body = "Med preizkusom imate poln dostop do funkcij Stirling PDF Pro. Uživajte v neomejenih pretvorbah, večjih velikostih datotek in prednostni obdelavi."
-daysRemaining = "Preostaja {{days}} dni"
-daysRemainingSingular = "Preostaja {{days}} dan"
-title = "Vaš 30-dnevni preizkus Pro"
-trialEnds = "Preizkus se konča {{date}}"
-
 [onboarding.buttons]
 back = "Nazaj"
 download = "Prenesi →"
@@ -4322,6 +4786,15 @@ skipTheTour = "Preskoči ogled"
 body = "Stirling najbolje deluje kot namizna aplikacija. Uporabljate ga lahko brez povezave, hitreje dostopate do dokumentov in urejate lokalno na računalniku."
 title = "Prenesi"
 titleWithOs = "Prenesi za {{osLabel}}"
+
+[onboarding.freeTrial]
+afterTrialWithoutPayment = "Po koncu preizkusnega obdobja boste nadaljevali z brezplačnim paketom. Dodajte plačilno sredstvo, da ohranite dostop do Pro."
+afterTrialWithPayment = "Vaša naročnina Pro se bo samodejno začela po koncu preizkusa."
+body = "Med preizkusom imate poln dostop do funkcij Stirling PDF Pro. Uživajte v neomejenih pretvorbah, večjih velikostih datotek in prednostni obdelavi."
+daysRemaining = "Preostaja {{days}} dni"
+daysRemainingSingular = "Preostaja {{days}} dan"
+title = "Vaš 30-dnevni preizkus Pro"
+trialEnds = "Preizkus se konča {{date}}"
 
 [onboarding.planOverview]
 adminBodyLoginDisabled = "Ko omogočite način prijave, lahko upravljate uporabnike, nastavite možnosti in spremljate stanje strežnika. Prvih <strong>{{freeTierLimit}}</strong> oseb na vašem strežniku lahko Stirling uporablja brezplačno."
@@ -4458,106 +4931,6 @@ title = "Urejevalnik strani"
 zoomIn = "Povečaj"
 zoomOut = "Pomanjšaj"
 
-[viewer]
-cannotPreviewFile = "Predogled datoteke ni mogoč"
-dualPageView = "Dvo-stranski pogled"
-firstPage = "Prva stran"
-lastPage = "Zadnja stran"
-nextPage = "Naslednja stran"
-onlyPdfSupported = "Pregledovalnik podpira samo PDF datoteke. Ta datoteka je videti v drugačnem formatu."
-previousPage = "Prejšnja stran"
-singlePageView = "Enostranski pogled"
-unknownFile = "Neznana datoteka"
-zoomIn = "Povečaj"
-zoomOut = "Pomanjšaj"
-
-[viewer.attachments]
-title = "Priloge"
-searchPlaceholder = "Išči priloge"
-noSupport = "Podpora za priloge v tem pregledovalniku ni na voljo."
-noDocument = "Odprite PDF, da si ogledate njegove priloge."
-loading = "Nalaganje prilog..."
-empty = "Ta dokument ne vsebuje prilog"
-noMatch = "Nobena priloga ne ustreza vašemu iskanju"
-
-[viewer.comments]
-title = "Komentarji"
-hint = "Dodajte komentarje z orodji Komentar, Vstavi besedilo ali Zamenjaj besedilo. Tukaj bodo prikazani po straneh."
-placeholder = "Vnesite svoj komentar..."
-pageLabel = "Stran {{page}}"
-oneComment = "1 komentar"
-nComments = "{{count}} komentarjev"
-addCommentPlaceholder = "Dodaj komentar..."
-addLink = "Dodaj povezavo"
-goToLink = "Pojdi na povezavo"
-addComment = "Dodaj komentar"
-viewComment = "Prikaži komentar"
-addReplyPlaceholder = "Dodaj odgovor..."
-saveReply = "Shrani odgovor"
-send = "Pošlji"
-moreActions = "Več dejanj"
-typeComment = "Komentar"
-typeInsertText = "Vstavi besedilo"
-typeReplaceText = "Zamenjaj besedilo"
-locateAnnotation = "Najdi v dokumentu"
-deleteTitle = "Odstraniti pripombo iz komentarjev?"
-deleteDescription = "Ta pripomba ima priložen komentar. Iz stranske vrstice lahko odstranite samo komentar in ohranite pripombo ali pa izbrišete vse."
-removeCommentOnly = "Odstrani samo komentar"
-deleteAnnotationAndComment = "Izbriši pripombo in komentar"
-
-[viewer.formBar]
-title = "Polja obrazca"
-unsavedBadge = "Neshranjeno"
-unsavedDesc = "Imate neshranjene spremembe"
-hasFieldsDesc = "Ta PDF vsebuje izpolnljiva polja"
-dismiss = "Zapri"
-apply = "Uveljavi spremembe"
-download = "Prenesi PDF"
-
-[rightRail]
-closeSelected = "Zapri izbrane datoteke"
-selectAll = "Izberi vse"
-deselectAll = "Prekliči izbor vseh"
-selectByNumber = "Izberi po številkah strani"
-deleteSelected = "Izbriši izbrane strani"
-closePdf = "Zapri PDF"
-exportAll = "Izvozi PDF"
-downloadSelected = "Prenesi izbrane datoteke"
-annotations = "Opombe"
-exportSelected = "Izvozi izbrane strani"
-formFill = "Izpolni obrazec"
-saveChanges = "Shrani spremembe"
-toggleAttachments = "Preklopi priloge"
-toggleTheme = "Preklopi temo"
-language = "Jezik"
-toggleAnnotations = "Preklopi vidnost opomb"
-search = "Išči v PDF"
-panMode = "Način premikanja"
-applyRedactionsFirst = "Najprej uveljavi prekrivanja"
-rotateLeft = "Zavrti levo"
-rotateRight = "Zavrti desno"
-toggleSidebar = "Preklopi stransko vrstico"
-toggleBookmarks = "Preklopi zaznamke"
-toggleComments = "Komentarji"
-print = "Natisni PDF"
-ruler = "Ravnilo / merjenje"
-readAloud = "Branje na glas"
-readAloudSpeed = "Hitrost"
-readAloudLanguage = "Jezik"
-selectLanguage = "Izberite jezik"
-draw = "Riši"
-redact = "Prekrij"
-exitRedaction = "Izhod iz načina prekrivanja"
-save = "Shrani"
-downloadAll = "Prenesi vse"
-saveAll = "Shrani vse"
-saveAs = "Shrani kot"
-
-[textAlign]
-left = "Levo"
-center = "Na sredino"
-right = "Desno"
-
 [pageExtracter]
 header = "Izvleči strani"
 placeholder = "(npr. 1,2,8 ali 4,7,12-16 ali 2n-1)"
@@ -4580,10 +4953,24 @@ tags = "spoji,sestavi,enojni pogled,organiziraj"
 title = "Postavitev več strani"
 top = "Zgornji rob"
 
-[pageLayout.mode]
-default = "Privzeto"
-custom = "Po meri"
-label = "Način:"
+[pageLayout.advanced.tooltip.arrangement]
+bullet1 = "Po vrsticah: Najprej zapolni vsako vrstico."
+bullet2 = "Po stolpcih: Najprej zapolni vsak stolpec."
+text = "Nadzira, ali strani zapolnijo mrežo po vrstah ali po stolpcih."
+title = "Razporeditev strani"
+
+[pageLayout.advanced.tooltip.header]
+title = "Napredne možnosti postavitve"
+
+[pageLayout.advanced.tooltip.orientation]
+text = "Izberite končno usmerjenost lista. Pokončno je boljše za visoke vsebine, ležeče pa za širše postavitve."
+title = "Usmerjenost"
+
+[pageLayout.advanced.tooltip.readingDirection]
+bullet1 = "LTR: Vrstni red z leve proti desni."
+bullet2 = "RTL: Vrstni red z desne proti levi."
+text = "Določi vodoravni vrstni red v mreži, uporabno za konvencije dokumentov z branjem z leve proti desni in z desne proti levi."
+title = "Smer branja"
 
 [pageLayout.arrangement]
 byColumns = "Po stolpcih"
@@ -4598,100 +4985,86 @@ label = "Razporeditev strani:"
 
 [pageLayout.error]
 failed = "Pri ustvarjanju postavitve več strani je prišlo do napake."
-outerVerticalMarginsTooLarge = "Zgornji/spodnji robovi so preveliki za to velikost strani."
-outerHorizontalMarginsTooLarge = "Levi/desni robovi so preveliki za to velikost strani."
 innerMarginTooLarge = "Notranji razmik je prevelik za izbrano postavitev."
+outerHorizontalMarginsTooLarge = "Levi/desni robovi so preveliki za to velikost strani."
+outerVerticalMarginsTooLarge = "Zgornji/spodnji robovi so preveliki za to velikost strani."
 
-[pageLayout.orientation]
-landscape = "Ležeče"
-portrait = "Pokončno"
-label = "Usmerjenost:"
-
-[pageLayout.readingDirection]
-ltr = "Z leve proti desni"
-rtl = "Z desne proti levi"
-label = "Smer branja:"
-
-[pageLayout.tooltip.header]
-title = "Vodnik za postavitev strani"
-
-[pageLayout.tooltip.overview]
-title = "Kaj je postavitev strani?"
-text = "Na en list razporedite več strani za izročke ali za prihranek papirja."
-
-[pageLayout.tooltip.mode]
-title = "Način"
-text = "Izberite, kako je nastavljena mreža:"
-bullet1 = "Privzeto: Izberite prednastavitev in mreža se izračuna samodejno."
-bullet2 = "Po meri: Vrstice in stolpce nastavite ročno."
-
-[pageLayout.tooltip.pagesPerSheet]
-title = "Strani na list (privzeti način)"
-text = "Izberite, koliko strani na list (npr. 4 → 2×2, 9 → 3×3)."
-
-[pageLayout.tooltip.rowsCols]
-title = "Vrstice in stolpci (način po meri)"
-text = "Nastavite natančne dimenzije mreže. Skupno strani na list = vrstice × stolpci."
-
-[pageLayout.tooltip.orientation]
-title = "Usmerjenost"
-text = "Določi usmerjenost izhodnega lista:"
-bullet1 = "Pokončno: Višje kot široko."
-bullet2 = "Ležeče: Širše kot visoko."
-
-[pageLayout.tooltip.arrangement]
-title = "Razporeditev strani"
-text = "Upravlja vrstni red zapolnjevanja mreže:"
-bullet1 = "Po vrsticah: Polni po vrstah (z leve proti desni ali z desne proti levi)."
-bullet2 = "Po stolpcih: Polni od zgoraj navzdol, stolpec za stolpcem."
-
-[pageLayout.tooltip.readingDirection]
-title = "Smer branja"
-text = "Nadzoruje vodoravni vrstni red strani:"
-bullet1 = "LTR: Z leve proti desni."
-bullet2 = "RTL: Z desne proti levi."
-
-[pageLayout.tooltip.addBorder]
+[pageLayout.marginsBorders.tooltip.borders]
+text = "Omogočite obrobe za risanje črt okoli vsake nameščene strani. To lahko pomaga pri vizualni ločitvi ali obrezovanju."
 title = "Dodaj obrobe"
-text = "Nariše črte obrobe okoli vsake celice strani za vodila rezanja ali vizualno ločitev."
+
+[pageLayout.marginsBorders.tooltip.borderWidth]
+text = "Debelina obrobe se uporabi le, ko so obrobe omogočene. Višje vrednosti narišejo debelejše črte."
+title = "Debelina obrobe"
 
 [pageLayout.marginsBorders.tooltip.header]
 title = "Robovi in obrobe"
 
-[pageLayout.marginsBorders.tooltip.margins]
-title = "Robovi"
-text = "Uporabite zgornji, spodnji, levi in desni rob za nadzor razmika okoli celotnega izhodnega lista."
-
 [pageLayout.marginsBorders.tooltip.innerMargin]
-title = "Notranji razmik"
 text = "Notranji razmik doda prostor med celicami v mreži strani za boljšo ločitev in berljivost."
+title = "Notranji razmik"
 
-[pageLayout.marginsBorders.tooltip.borders]
+[pageLayout.marginsBorders.tooltip.margins]
+text = "Uporabite zgornji, spodnji, levi in desni rob za nadzor razmika okoli celotnega izhodnega lista."
+title = "Robovi"
+
+[pageLayout.mode]
+custom = "Po meri"
+default = "Privzeto"
+label = "Način:"
+
+[pageLayout.orientation]
+label = "Usmerjenost:"
+landscape = "Ležeče"
+portrait = "Pokončno"
+
+[pageLayout.readingDirection]
+label = "Smer branja:"
+ltr = "Z leve proti desni"
+rtl = "Z desne proti levi"
+
+[pageLayout.tooltip.addBorder]
+text = "Nariše črte obrobe okoli vsake celice strani za vodila rezanja ali vizualno ločitev."
 title = "Dodaj obrobe"
-text = "Omogočite obrobe za risanje črt okoli vsake nameščene strani. To lahko pomaga pri vizualni ločitvi ali obrezovanju."
 
-[pageLayout.marginsBorders.tooltip.borderWidth]
-title = "Debelina obrobe"
-text = "Debelina obrobe se uporabi le, ko so obrobe omogočene. Višje vrednosti narišejo debelejše črte."
-
-[pageLayout.advanced.tooltip.header]
-title = "Napredne možnosti postavitve"
-
-[pageLayout.advanced.tooltip.orientation]
-title = "Usmerjenost"
-text = "Izberite končno usmerjenost lista. Pokončno je boljše za visoke vsebine, ležeče pa za širše postavitve."
-
-[pageLayout.advanced.tooltip.arrangement]
+[pageLayout.tooltip.arrangement]
+bullet1 = "Po vrsticah: Polni po vrstah (z leve proti desni ali z desne proti levi)."
+bullet2 = "Po stolpcih: Polni od zgoraj navzdol, stolpec za stolpcem."
+text = "Upravlja vrstni red zapolnjevanja mreže:"
 title = "Razporeditev strani"
-text = "Nadzira, ali strani zapolnijo mrežo po vrstah ali po stolpcih."
-bullet1 = "Po vrsticah: Najprej zapolni vsako vrstico."
-bullet2 = "Po stolpcih: Najprej zapolni vsak stolpec."
 
-[pageLayout.advanced.tooltip.readingDirection]
+[pageLayout.tooltip.header]
+title = "Vodnik za postavitev strani"
+
+[pageLayout.tooltip.mode]
+bullet1 = "Privzeto: Izberite prednastavitev in mreža se izračuna samodejno."
+bullet2 = "Po meri: Vrstice in stolpce nastavite ročno."
+text = "Izberite, kako je nastavljena mreža:"
+title = "Način"
+
+[pageLayout.tooltip.orientation]
+bullet1 = "Pokončno: Višje kot široko."
+bullet2 = "Ležeče: Širše kot visoko."
+text = "Določi usmerjenost izhodnega lista:"
+title = "Usmerjenost"
+
+[pageLayout.tooltip.overview]
+text = "Na en list razporedite več strani za izročke ali za prihranek papirja."
+title = "Kaj je postavitev strani?"
+
+[pageLayout.tooltip.pagesPerSheet]
+text = "Izberite, koliko strani na list (npr. 4 → 2×2, 9 → 3×3)."
+title = "Strani na list (privzeti način)"
+
+[pageLayout.tooltip.readingDirection]
+bullet1 = "LTR: Z leve proti desni."
+bullet2 = "RTL: Z desne proti levi."
+text = "Nadzoruje vodoravni vrstni red strani:"
 title = "Smer branja"
-text = "Določi vodoravni vrstni red v mreži, uporabno za konvencije dokumentov z branjem z leve proti desni in z desne proti levi."
-bullet1 = "LTR: Vrstni red z leve proti desni."
-bullet2 = "RTL: Vrstni red z desne proti levi."
+
+[pageLayout.tooltip.rowsCols]
+text = "Nastavite natančne dimenzije mreže. Skupno strani na list = vrstice × stolpci."
+title = "Vrstice in stolpci (način po meri)"
 
 [pageRemover]
 header = "Odstranjevalnik strani PDF"
@@ -4777,6 +5150,9 @@ title = "Nasveti"
 autoClose = "To okno se bo samodejno zaprlo..."
 billingPeriod = "Obračunsko obdobje"
 canCloseWindow = "Zdaj lahko zaprete to okno."
+checkoutInstructions = "Nakup dokončajte v brskalniškem oknu, ki se je pravkar odprlo. Po zaključilu plačila se vrnite sem in kliknite spodnji gumb za osvežitev podatkov o zaračunavanju."
+checkoutOpened = "Blagajna je odprta v brskalniku"
+closeLater = "To bom naredil pozneje"
 emailInvalid = "Vnesite veljaven e-poštni naslov"
 enterpriseNote = "Število mest lahko prilagodite ob zaključku nakupa (1–1000)."
 error = "Napaka pri plačilu"
@@ -4798,6 +5174,7 @@ perMonth = "/mesec"
 perYear = "/leto"
 preparing = "Pripravljamo vaš nakup..."
 redirecting = "Preusmerjanje na varno blagajno..."
+refreshBilling = "Plačilo je zaključeno – osveži obračun"
 stripeNotConfigured = "Stripe ni konfiguriran"
 stripeNotConfiguredMessage = "Integracija plačil Stripe ni konfigurirana. Kontaktirajte svojega skrbnika."
 success = "Plačilo uspešno!"
@@ -4809,10 +5186,6 @@ upgradeCompleteMessage = "Vaša naročnina je bila uspešno nadgrajena. Vaš obs
 upgradeSuccess = "Plačilo uspešno! Vaša naročnina je nadgrajena. Licenca na vašem strežniku je posodobljena. Kmalu boste prejeli potrditveno e-pošto."
 upgradeTitle = "Nadgradite na {{planName}}"
 yearly = "Letno"
-checkoutOpened = "Blagajna je odprta v brskalniku"
-checkoutInstructions = "Nakup dokončajte v brskalniškem oknu, ki se je pravkar odprlo. Po zaključilu plačila se vrnite sem in kliknite spodnji gumb za osvežitev podatkov o zaračunavanju."
-refreshBilling = "Plačilo je zaključeno – osveži obračun"
-closeLater = "To bom naredil pozneje"
 
 [payment.emailStage]
 continue = "Nadaljuj"
@@ -5036,13 +5409,6 @@ prompt = "Izberite stran za ekstrahiranje tabele"
 submit = "Izvleček"
 title = "PDF v CSV"
 
-[PDFToXLSX]
-header = "PDF v Excel"
-prompt = "Izberite strani za izluščitev tabel"
-submit = "Pretvori"
-title = "PDF v Excel (XLSX)"
-tags = "spreadsheet,excel,xlsx,table,extract,convert"
-
 [PDFToHTML]
 credit = "Ta storitev uporablja pdftohtml za pretvorbo datotek."
 header = "PDF v HTML"
@@ -5141,6 +5507,13 @@ title = "PDF v Word"
 [PDFToWord.selectText]
 1 = "Oblika izhodne datoteke"
 
+[PDFToXLSX]
+header = "PDF v Excel"
+prompt = "Izberite strani za izluščitev tabel"
+submit = "Pretvori"
+tags = "spreadsheet,excel,xlsx,table,extract,convert"
+title = "PDF v Excel (XLSX)"
+
 [PDFToXML]
 credit = "Ta storitev uporablja LibreOffice za pretvorbo datotek."
 header = "PDF v XML"
@@ -5206,10 +5579,10 @@ manage = "Upravljaj"
 perMonth = "/mesec"
 perSeat = "/mesto"
 popular = "Priljubljeno"
-selectPlan = "Izberi načrt"
-selectCredits = "Izberite količino kreditov"
-showComparison = "Primerjaj vse funkcije"
 purchase = "Kupi"
+selectCredits = "Izberite količino kreditov"
+selectPlan = "Izberi načrt"
+showComparison = "Primerjaj vse funkcije"
 totalCost = "Skupni znesek"
 upgrade = "Nadgradi"
 withServer = "+ Načrt strežnika"
@@ -5218,19 +5591,29 @@ withServer = "+ Načrt strežnika"
 subtitle = "Podrobnosti vaše trenutne naročnine"
 title = "Aktivni paket"
 
+[plan.api]
+large = "5.000 kreditov"
+medium = "1.000 kreditov"
+small = "500 kreditov"
+xsmall = "100 kreditov"
+
+[plan.apiPackages]
+subtitle = "Kupite API kredite za svoje aplikacije"
+title = "Paketi kreditov API"
+
 [plan.availablePlans]
-subtitle = "Izberite paket, ki ustreza vašim potrebam"
 loadError = "Cenika načrtov ni mogoče naložiti. Uporabljene bodo privzete vrednosti."
+subtitle = "Izberite paket, ki ustreza vašim potrebam"
 title = "Razpoložljivi paketi"
 
 [plan.enterprise]
-siteLicense = "Licenca za celotno podjetje"
 highlight1 = "Cenik po meri"
 highlight2 = "Namenska podpora"
 highlight3 = "Najnovejše funkcije"
 name = "Enterprise"
 requiresServer = "Zahteva strežnik"
 requiresServerMessage = "Najprej nadgradite na načrt Server, nato na Enterprise."
+siteLicense = "Licenca za celotno podjetje"
 
 [plan.feature]
 api = "Dostop do API"
@@ -5302,16 +5685,6 @@ successMessage = "Vaša licenca je bila uspešno aktivirana. To okno lahko zapre
 name = "Ekipa"
 siteLicense = "Licenca za celotno podjetje"
 
-[plan.api]
-large = "5.000 kreditov"
-medium = "1.000 kreditov"
-small = "500 kreditov"
-xsmall = "100 kreditov"
-
-[plan.apiPackages]
-subtitle = "Kupite API kredite za svoje aplikacije"
-title = "Paketi kreditov API"
-
 [plan.trial]
 badge = "Preizkus"
 continueWithFree = "Nadaljuj z brezplačnim paketom"
@@ -5326,77 +5699,6 @@ subscribeToPro = "Naroči se na Pro"
 subscriptionScheduled = "Naročnina je načrtovana - začne se {{date}}"
 title = "Aktiven brezplačni preizkus"
 
-[credits]
-enableOverageBilling = "Omogoči zaračunavanje prekoračitve"
-maybeLater = "Morda pozneje"
-upgrade = "Nadgradi"
-
-[credits.modal]
-advancedMonitoring = "Napredno spremljanje"
-allInOneWorkspace = "Vse-v-enem delovni prostor za PDF (pregledovalnik, orodja in agent)"
-apiSandbox = "API sandbox"
-contactSales = "Kontaktirajte prodajo"
-creditsRemaining = "Preostalih {{current}} od {{total}}"
-creditsThisMonth = "Mesečni krediti"
-current = "Trenutni načrt"
-customPricing = "Po meri"
-customSmartFolders = "Pametne mape po meri"
-dedicatedSupportSlas = "Namenska podpora in SLA-ji"
-enterpriseSubscription = "Enterprise"
-everythingInCredits = "Vse v Credits, poleg tega:"
-everythingInFree = "Vse v Free, poleg tega:"
-fasterThroughput = "10x hitrejša prepustnost"
-forRegularWork = "Za redno delo s PDF:"
-freeTier = "Brezplačni paket"
-fullyPrivateFiles = "Popolnoma zasebne datoteke"
-largeFileProcessing = "Obdelava velikih datotek"
-managedMemberMessage = "Imate neomejen dostop do kreditov prek svoje ekipe. Če potrebujete pomoč, se obrnite na vodjo ekipe."
-managedMemberTitle = "Neomejeni krediti"
-meteringBillingNote = "Krediti prekoračitve se obračunajo mesečno skupaj z vašo naročnino Team. Svojo porabo lahko kadarkoli spremljate v nastavitvah računa."
-meteringExplanation = "Vaš načrt Team vključuje {{credits}} kreditov na mesec. Ko jih zmanjka, samodejno zaračunavanje prekoračitve zagotovi dodatne kredite, da vam ni treba prenehati z delom."
-meteringIncluded = "{{credits}} kreditov/mesec vključeno v Team"
-meteringNoCommitment = "Brez vezave, prekličete kadarkoli"
-meteringNeverRunOut = "Nikoli ne zmanjka kreditov"
-meteringPayAsYouGo = "Plačajte le za dejansko porabo"
-meteringPrice = "Dodatni krediti po {{price}}/kredit"
-meteringTitle = "Plačilo po porabi za prekoračitve"
-monthlyCredits = "mesečni krediti"
-orgWideAccess = "Organizacijski nadzori dostopa"
-overage = "prekoračitev"
-perMonth = "/mesec"
-popular = "Priljubljeno"
-premiumAiModels = "Premium AI modeli"
-prioritySupport = "Prednostna podpora"
-privateDocCloud = "Zasebni oblak dokumentov"
-ragFineTuning = "RAG + fine-tuning"
-secureApiAccess = "Varni dostop do API"
-selfHostLink = "Preglejte dokumentacijo in načrte"
-selfHostPrompt = "Želite samostojno gostovati?"
-standardThroughput = "Standardna prepustnost"
-subtitle = "Nadgradite na Team za 10x več kreditov in hitrejšo obdelavo."
-subtitlePro = "Omogočite samodejno zaračunavanje prekoračitve, da vam nikoli ne zmanjka kreditov."
-teamLeaderOnly = "Le vodje ekip lahko omogočijo zaračunavanje prekoračitve"
-teamSubscription = "Team"
-titleExhausted = "Porabili ste brezplačne kredite"
-titleExhaustedPro = "Zmanjkalo vam je kreditov"
-unlimitedApiAccess = "Neomejen dostop do API"
-unlimitedMonthlyCredits = "Licenca za celotno podjetje"
-unlimitedSeats = "Neomejeno število uporabnikov"
-
-[credits.modal.features]
-everythingInCredits = "Vse v Credits, poleg tega:"
-everythingInFree = "Vse v Free, poleg tega:"
-forRegularWork = "Za redno delo s PDF:"
-
-[credits.insufficient]
-brief = "Premalo kreditov. Potrebujete {{required}} kreditov, imate pa {{current}}."
-freeTier = "Nadgradite na Team za 10x več kreditov in neomejeno zaračunavanje prekoračitve."
-managedMember = "Za pomoč se obrnite na svojega vodjo ekipe."
-message = "Nimate dovolj kreditov za zagon {{tool}}. Trenutno imate {{current}} kreditov."
-messageWithAmount = "Za zagon {{tool}} potrebujete {{required}} kreditov, imate pa le {{current}}."
-teamMember = "Omogočite zaračunavanje prekoračitve, da vam nikoli ne zmanjka kreditov."
-title = "Premalo kreditov"
-
 [printFile]
 header = "Natisni datoteko na tiskalnik"
 submit = "Natisni"
@@ -5406,21 +5708,274 @@ title = "Natisni datoteko"
 1 = "Izberite datoteko za tiskanje"
 2 = "Vnesite ime tiskalnika"
 
+[provider.googledrive]
+name = "Google Drive"
+scope = "Uvoz datotek"
+
+[provider.googledrive.apiKey]
+description = "Google API ključ za Google Picker API iz Google Cloud Console"
+label = "API ključ"
+
+[provider.googledrive.appId]
+description = "Google Drive App ID iz Google Cloud Console"
+label = "ID aplikacije"
+
+[provider.googledrive.clientId]
+description = "Google OAuth 2.0 Client ID iz Google Cloud Console"
+label = "ID odjemalca"
+
+[provider.googledrive.enabled]
+description = "Dovoli uporabnikom neposreden uvoz datotek iz Google Drive"
+label = "Omogoči izbirnik datotek Google Drive"
+
+[provider.oauth2.generic]
+name = "Splošni OAuth2"
+scope = "SSO"
+
+[provider.oauth2.generic.autoCreateUser]
+description = "Samodejno ustvari uporabniške račune ob prvi prijavi prek OAuth2"
+label = "Samodejno ustvari uporabnike"
+
+[provider.oauth2.generic.blockRegistration]
+description = "Prepreči registracijo novih uporabnikov prek OAuth2"
+label = "Blokiraj registracijo"
+
+[provider.oauth2.generic.clientId]
+description = "ID odjemalca OAuth2 vašega ponudnika"
+label = "ID odjemalca"
+
+[provider.oauth2.generic.clientSecret]
+description = "Skrivnost odjemalca OAuth2 vašega ponudnika"
+label = "Skrivnost odjemalca"
+
+[provider.oauth2.generic.enabled]
+description = "Omogoči overjanje z uporabo poljubnega ponudnika OAuth2"
+label = "Omogoči Splošni OAuth2"
+
+[provider.oauth2.generic.issuer]
+description = "Ponudnik, ki podpira OpenID Connect Discovery (/.well-known/openid-configuration)"
+label = "URL izdajatelja"
+
+[provider.oauth2.generic.provider]
+description = "Ime vašega ponudnika OAuth2 (npr. Azure AD, Okta)"
+label = "Ime ponudnika"
+
+[provider.oauth2.generic.scopes]
+description = "Z vejicami ločeni obsegi OAuth2"
+label = "Obsegi"
+
+[provider.oauth2.generic.useAsUsername]
+description = "Polje za uporabo kot uporabniško ime"
+label = "Uporabi kot uporabniško ime"
+
+[provider.oauth2.github]
+scope = "Overjanje prijave"
+
+[provider.oauth2.github.clientId]
+description = "ID odjemalca OAuth2 iz GitHub Developer Settings"
+label = "ID odjemalca"
+
+[provider.oauth2.github.clientSecret]
+description = "Skrivnost odjemalca OAuth2 iz GitHub Developer Settings"
+label = "Skrivnost odjemalca"
+
+[provider.oauth2.github.scopes]
+description = "Z vejicami ločeni obsegi OAuth2"
+label = "Obsegi"
+
+[provider.oauth2.github.useAsUsername]
+description = "Polje za uporabo kot uporabniško ime (email, login, name)"
+label = "Uporabi kot uporabniško ime"
+
+[provider.oauth2.google]
+scope = "Overjanje prijave"
+
+[provider.oauth2.google.clientId]
+description = "ID odjemalca OAuth2 iz Google Cloud Console"
+label = "ID odjemalca"
+
+[provider.oauth2.google.clientSecret]
+description = "Skrivnost odjemalca OAuth2 iz Google Cloud Console"
+label = "Skrivnost odjemalca"
+
+[provider.oauth2.google.scopes]
+description = "Z vejicami ločeni obsegi OAuth2"
+label = "Obsegi"
+
+[provider.oauth2.google.useAsUsername]
+description = "Polje za uporabo kot uporabniško ime (email, name, given_name, family_name)"
+label = "Uporabi kot uporabniško ime"
+
+[provider.oauth2.keycloak]
+scope = "SSO"
+
+[provider.oauth2.keycloak.clientId]
+description = "ID odjemalca OAuth2 iz Keycloak"
+label = "ID odjemalca"
+
+[provider.oauth2.keycloak.clientSecret]
+description = "Skrivnost odjemalca OAuth2 iz Keycloak"
+label = "Skrivnost odjemalca"
+
+[provider.oauth2.keycloak.issuer]
+description = "URL končne točke OpenID Connect Discovery področja (realm) Keycloak"
+label = "URL izdajatelja"
+
+[provider.oauth2.keycloak.scopes]
+description = "Z vejicami ločeni obsegi OAuth2"
+label = "Obsegi"
+
+[provider.oauth2.keycloak.useAsUsername]
+description = "Polje za uporabo kot uporabniško ime (email, name, given_name, family_name, preferred_username)"
+label = "Uporabi kot uporabniško ime"
+
+[provider.saml2]
+name = "SAML2"
+scope = "SSO (SAML)"
+
+[provider.saml2.autoCreateUser]
+description = "Samodejno ustvari uporabniške račune ob prvi prijavi prek SAML2"
+label = "Samodejno ustvari uporabnike"
+
+[provider.saml2.blockRegistration]
+description = "Prepreči registracijo novih uporabnikov prek SAML2"
+label = "Blokiraj registracijo"
+
+[provider.saml2.enabled]
+description = "Omogoči SAML2 overjanje (samo Enterprise)"
+label = "Omogoči SAML2"
+
+[provider.saml2.idpCert]
+description = "Pot certifikata (npr. classpath:okta.cert)"
+label = "Certifikat IDP"
+
+[provider.saml2.idpIssuer]
+description = "ID vašega ponudnika"
+label = "Izdajatelj IDP"
+
+[provider.saml2.idpMetadataUri]
+description = "URI za metapodatke vašega ponudnika"
+label = "URI metapodatkov IDP"
+
+[provider.saml2.idpSingleLoginUrl]
+description = "URL za začetek SSO"
+label = "URL enotne prijave IDP"
+
+[provider.saml2.idpSingleLogoutUrl]
+description = "URL za začetek SLO"
+label = "URL enotne odjave IDP"
+
+[provider.saml2.privateKey]
+description = "Pot do vašega zasebnega ključa"
+label = "Zasebni ključ"
+
+[provider.saml2.provider]
+description = "Ime vašega ponudnika SAML2"
+label = "Ime ponudnika"
+
+[provider.saml2.registrationId]
+description = "Ime vaše aplikacije ponudnika storitev (SP)"
+label = "ID registracije"
+
+[provider.saml2.spCert]
+description = "Pot do vašega podpisnega certifikata"
+label = "Certifikat SP"
+
+[provider.smtp]
+name = "SMTP pošta"
+scope = "E-poštna obvestila"
+
+[provider.smtp.enabled]
+description = "Omogoči e-poštna obvestila in funkcionalnost SMTP"
+label = "Omogoči pošto"
+
+[provider.smtp.from]
+description = "E-poštni naslov, uporabljen kot pošiljatelj"
+label = "Naslov pošiljatelja"
+
+[provider.smtp.host]
+description = "Ime gostitelja ali IP naslov vašega strežnika SMTP"
+label = "Gostitelj SMTP"
+
+[provider.smtp.password]
+description = "Geslo za overjanje SMTP"
+label = "Geslo SMTP"
+
+[provider.smtp.port]
+description = "Številka vrat za povezavo SMTP (običajno 25, 465 ali 587)"
+label = "Vrata SMTP"
+
+[provider.smtp.username]
+description = "Uporabniško ime za overjanje SMTP"
+label = "Uporabniško ime SMTP"
+
 [quickAccess]
+access = "Access"
+accessAddPerson = "Add another person"
+accessBack = "Back"
+accessCopyLink = "Copy link"
+accessEmail = "Email Address"
+accessEmailPlaceholder = "name@company.com"
+accessFileLabel = "File"
+accessGeneral = "General Access"
+accessInviteTitle = "Invite People"
+accessOwner = "Owner"
+accessPanel = "Document access"
+accessPeople = "People with access"
+accessRemove = "Remove"
+accessRestricted = "Restricted"
+accessRestrictedHint = "Only people with access can open"
+accessRole = "Role"
+accessRoleCommenter = "Commenter"
+accessRoleEditor = "Editor"
+accessRoleViewer = "Viewer"
+accessSelectedFile = "Selected file"
+accessSendInvite = "Send Invite"
+accessTitle = "Document Access"
+accessYou = "You"
 account = "Račun"
+activeSessions = "Active Sessions"
+activeTab = "Active"
 activity = "Dnevnik"
 adminSettings = "Skrbnik"
+allSessions = "All Sessions"
 allTools = "All Tools"
 automate = "Poteki"
+back = "Back"
+certSign = "Certificate Sign"
+completedSessions = "Completed Sessions"
+completedTab = "Completed"
 config = "Konfig."
+createNew = "Create New Request"
+createSession = "Create Signing Request"
+dueDate = "Due date (optional)"
 files = "Datoteke"
+filterDeclined = "Declined"
+filterMine = "Mine"
+filterOverdue = "Overdue"
+filterSigned = "Signed"
 help = "Pomoč"
+newRequest = "New Request"
+noActiveSessions = "No pending sign requests or active sessions"
+noCompletedSessions = "No completed sessions"
+noFile = "No file selected"
 read = "Preberi"
 reader = "Bralnik"
+refresh = "Refresh"
+requestSignatures = "Request Signatures"
+searchDocuments = "Search documents…"
+selectedFile = "Selected file"
+selectSingleFileToRequest = "Select a single PDF file to request signatures"
+selectUsers = "Select users to sign"
+selectUsersPlaceholder = "Choose participants..."
+sendingRequest = "Sending..."
 settings = "Možnosti"
 showMeAround = "Pokaži mi naokrog"
 sign = "Podpiši"
+signatureRequests = "Signature Requests"
+signYourself = "Sign Yourself"
 tours = "Ogledi"
+wetSign = "Add Signature"
 
 [quickAccess.helpMenu]
 adminTour = "Ogled za skrbnike"
@@ -5461,15 +6016,15 @@ title = "Besede za redakcijo"
 failed = "Pri redakciji PDF-ja je prišlo do napake."
 
 [redact.manual]
+activate = "Aktiviraj orodje za začrnitev"
+active = "Način začrnitve je aktiven"
 apply = "Uveljavi"
 applyChanges = "Uveljavi spremembe"
 applyRedactions = "Apply Redactions"
 applyWarning = "⚠️ Trajna uveljavitev, ni je mogoče razveljaviti in podatki spodaj bodo izbrisani"
 boxRedaction = "Redakcija z risanjem polja"
-colourPicker = "Izbirnik barv"
 colorLabel = "Barva začrnitve"
-active = "Način začrnitve je aktiven"
-activate = "Aktiviraj orodje za začrnitev"
+colourPicker = "Izbirnik barv"
 controlsTitle = "Ročni nadzor prekrivanja"
 convertPDFToImageLabel = "Pretvori PDF v PDF-Image (za odstranitev besedila za poljem)"
 export = "Izvozi"
@@ -5865,6 +6420,45 @@ title = "Visok kontrast"
 text = "Popolnoma preobrne vse barve v PDF-ju in ustvari učinek negativa. Uporabno za »temni način« dokumentov ali zmanjšanje utrujenosti oči v slabih svetlobnih pogojih."
 title = "Preobrni vse barve"
 
+[rightRail]
+annotations = "Opombe"
+applyRedactionsFirst = "Najprej uveljavi prekrivanja"
+closePdf = "Zapri PDF"
+closeSelected = "Zapri izbrane datoteke"
+deleteSelected = "Izbriši izbrane strani"
+deselectAll = "Prekliči izbor vseh"
+downloadAll = "Prenesi vse"
+downloadSelected = "Prenesi izbrane datoteke"
+draw = "Riši"
+exitRedaction = "Izhod iz načina prekrivanja"
+exportAll = "Izvozi PDF"
+exportSelected = "Izvozi izbrane strani"
+formFill = "Izpolni obrazec"
+language = "Jezik"
+panMode = "Način premikanja"
+print = "Natisni PDF"
+readAloud = "Branje na glas"
+readAloudLanguage = "Jezik"
+readAloudSpeed = "Hitrost"
+redact = "Prekrij"
+rotateLeft = "Zavrti levo"
+rotateRight = "Zavrti desno"
+ruler = "Ravnilo / merjenje"
+save = "Shrani"
+saveAll = "Shrani vse"
+saveAs = "Shrani kot"
+saveChanges = "Shrani spremembe"
+search = "Išči v PDF"
+selectAll = "Izberi vse"
+selectByNumber = "Izberi po številkah strani"
+selectLanguage = "Izberite jezik"
+toggleAnnotations = "Preklopi vidnost opomb"
+toggleAttachments = "Preklopi priloge"
+toggleBookmarks = "Preklopi zaznamke"
+toggleComments = "Komentarji"
+toggleSidebar = "Preklopi stransko vrstico"
+toggleTheme = "Preklopi temo"
+
 [rotate]
 rotateLeft = "Zavrti v nasprotni smeri urinega kazalca"
 rotateRight = "Zavrti v smeri urinega kazalca"
@@ -5887,32 +6481,6 @@ text = "Zavrtite strani PDF v smeri urinega kazalca ali nasprotno v 90-stopinjsk
 
 [rotate.tooltip.header]
 title = "Pregled nastavitev vrtenja"
-
-[timestampPdf]
-completed = "PDF je uspešno časovno žigosan"
-desc = "Dodajte časovni žig dokumenta po RFC 3161 v svoj PDF z uporabo zaupanja vrednega strežnika Time Stamp Authority (TSA)."
-filenamePrefix = "timestamped"
-results = "Rezultati časovnega žiga"
-submit = "Uporabi časovni žig"
-title = "Časovni žig PDF"
-
-[timestampPdf.error]
-failed = "Pri časovnem žigosanju PDF je prišlo do napake."
-generic = "Časovno žigosanje ni uspelo"
-
-[timestampPdf.files]
-placeholder = "Začnite tako, da v glavnem pogledu izberete datoteko PDF"
-
-[timestampPdf.options]
-note = "Samo zgoščena vrednost SHA-256 vašega dokumenta se pošlje na strežnik TSA; datoteka PDF se nikoli ne pošlje na strežnik TSA."
-title = "Strežnik za časovne žige (TSA)"
-
-[timestampPdf.options.tsaUrl]
-desc = "Izberite zaupanja vredno Time Stamp Authority"
-label = "Izberite strežnik TSA"
-
-[timestampPdf.steps]
-settings = "Nastavitve"
 
 [sanitize]
 completed = "Sanacija uspešno zaključena"
@@ -6050,11 +6618,44 @@ toolNotAvailableLocally = "Vaš strežnik Stirling-PDF je brez povezave in \"{{e
 expired = "Vaša seja je potekla. Osvežite stran in poskusite znova."
 refreshPage = "Osveži stran"
 
+[sessionManagement.tooltip]
+header = "Managing Signing Sessions"
+
+[sessionManagement.tooltip.addParticipants]
+bullet1 = "New participants added to the end of signing order"
+bullet2 = "Cannot add participants after session is finalized"
+bullet3 = "Each participant receives a notification when it's their turn"
+description = "You can add more participants to an active session at any time before finalization."
+title = "Adding Participants"
+
+[sessionManagement.tooltip.finalization]
+bullet1 = "<b>Full finalization</b>: All participants have signed"
+bullet2 = "<b>Partial finalization</b>: Some participants haven't signed yet"
+bullet3 = "Unsigned participants will be excluded from the final document"
+bullet4 = "Once finalized, you can load the signed PDF into active files"
+description = "Finalization combines all signatures into a single signed PDF. This action cannot be undone."
+title = "Session Finalization"
+
+[sessionManagement.tooltip.participantRemoval]
+bullet1 = "Cannot remove participants who have already signed"
+bullet2 = "Removed participants no longer receive notifications"
+bullet3 = "Signing order adjusts automatically"
+description = "Participants can be removed from sessions before they sign."
+title = "Removing Participants"
+
+[sessionManagement.tooltip.signatureOrder]
+bullet1 = "Each signature is applied sequentially to the PDF"
+bullet2 = "Later signers can see earlier signatures"
+bullet3 = "Critical for approval workflows and legal chains of custody"
+description = "The order you specify when creating the session determines who signs first."
+title = "Signature Order"
+
 [settings.configuration]
 advanced = "Napredno"
 database = "Podatkovna baza"
 endpoints = "Končne točke"
 features = "Funkcije"
+storageSharing = "File Storage & Sharing"
 systemSettings = "Sistemske nastavitve"
 title = "Konfiguracija"
 
@@ -6070,70 +6671,6 @@ user = "Prijavljeni kot"
 local = "Samo lokalno"
 saas = "Stirling Cloud"
 selfhosted = "Samogostovano"
-
-[settings.planBilling]
-currentPlan = "Trenutni načrt"
-loading = "Nalaganje podatkov o zaračunavanju ..."
-notAvailable = "Načrt in zaračunavanje sta na voljo le ob povezavi s Stirling Cloud (način SaaS)."
-title = "Načrt in zaračunavanje"
-
-[settings.planBilling.billing]
-manageBilling = "Upravljaj zaračunavanje"
-nextBillingDate = "Naslednji datum zaračunavanja"
-overageCost = "Trenutni strošek prekoračitve: {{amount}} ({{credits}} kreditov)"
-
-[settings.planBilling.credits]
-estimatedCost = "Ocenjeni strošek: {{amount}}"
-freeTierInfo = "Brezplačni načrt vključuje {{freeCredits}} kreditov na mesec. Nadgradite na Team za {{teamCredits}} kreditov/mesec in zaračunavanje prekoračitve po porabi."
-included = "{{count}} kreditov/mesec (vključeno)"
-noOverage = "Ta mesec ni stroškov prekoračitve. Uporabljate vključenih {{count}} kreditov."
-overage = "+ {{count}} prekoračitve"
-overageInfo = "Krediti prekoračitve se zaračunajo po {{price}} na kredit. Plačali boste le za porabo nad vašim mesečnim zneskom."
-title = "Poraba kreditov"
-
-[settings.planBilling.errors]
-fetchFailed = "Podatkov o zaračunavanju ni mogoče pridobiti"
-retry = "Poskusi znova"
-
-[settings.planBilling.status]
-active = "Aktiven"
-canceled = "Preklican"
-pastDue = "Zapadlo v plačilo"
-trial = "Preskus"
-
-[settings.planBilling.tier]
-enterprise = "Enterprise"
-enterpriseDescription = "Prilagojene funkcije in podpora za podjetja"
-free = "Brezplačno"
-freeDescription = "50 kreditov na mesec"
-team = "Team"
-teamBadge = "Team"
-teamDescription = "Vključenih 500 kreditov/mesec, samodejno zaračunavanje prekoračitve za nemoteno storitev"
-teamTooltipCredits = "Načrt Team vključuje {{credits}} kreditov/mesec."
-teamTooltipFineprint = "Plačate le za porabo nad vključenimi krediti."
-teamTooltipOverage = "Samodejno zaračunavanje prekoračitve po {{price}}/kredit zagotavlja nemoteno storitev."
-
-[settings.planBilling.team]
-managedByTeam = "Upravlja ekipa"
-memberCount = "{{count}} članov ekipe"
-
-[settings.planBilling.trial]
-daysRemaining = "Preostaja {{days}} dni"
-daysRemainingFull = "Vaš preskus se izteče čez {{days}} dni"
-endDate = "Poteče: {{date}}"
-endsOn = "Konec preskusa"
-title = "Brezplačni preskus je aktiven"
-
-[settings.planBilling.upgrade]
-cta = "Nadgradi na Team"
-featureApi = "Dostop do API za avtomatizacijo"
-featureCredits = "{{teamCredits}} kreditov na mesec (v primerjavi z {{freeCredits}} pri Free)"
-featureMembers = "Neomejeno članov ekipe"
-featureSupport = "Prednostna podpora"
-featureThroughput = "Hitrejša prepustnost obdelave"
-opensInBrowser = "Za dokončanje nadgradnje se odpre v brskalniku"
-subtitle = "Nadgradite na Team za:"
-title = "Nadgradite svoj načrt"
 
 [settings.developer]
 apiKeys = "API ključi"
@@ -6217,6 +6754,70 @@ plan = "Načrt"
 title = "Licenciranje in analitika"
 usageAnalytics = "Analitika uporabe"
 
+[settings.planBilling]
+currentPlan = "Trenutni načrt"
+loading = "Nalaganje podatkov o zaračunavanju ..."
+notAvailable = "Načrt in zaračunavanje sta na voljo le ob povezavi s Stirling Cloud (način SaaS)."
+title = "Načrt in zaračunavanje"
+
+[settings.planBilling.billing]
+manageBilling = "Upravljaj zaračunavanje"
+nextBillingDate = "Naslednji datum zaračunavanja"
+overageCost = "Trenutni strošek prekoračitve: {{amount}} ({{credits}} kreditov)"
+
+[settings.planBilling.credits]
+estimatedCost = "Ocenjeni strošek: {{amount}}"
+freeTierInfo = "Brezplačni načrt vključuje {{freeCredits}} kreditov na mesec. Nadgradite na Team za {{teamCredits}} kreditov/mesec in zaračunavanje prekoračitve po porabi."
+included = "{{count}} kreditov/mesec (vključeno)"
+noOverage = "Ta mesec ni stroškov prekoračitve. Uporabljate vključenih {{count}} kreditov."
+overage = "+ {{count}} prekoračitve"
+overageInfo = "Krediti prekoračitve se zaračunajo po {{price}} na kredit. Plačali boste le za porabo nad vašim mesečnim zneskom."
+title = "Poraba kreditov"
+
+[settings.planBilling.errors]
+fetchFailed = "Podatkov o zaračunavanju ni mogoče pridobiti"
+retry = "Poskusi znova"
+
+[settings.planBilling.status]
+active = "Aktiven"
+canceled = "Preklican"
+pastDue = "Zapadlo v plačilo"
+trial = "Preskus"
+
+[settings.planBilling.team]
+managedByTeam = "Upravlja ekipa"
+memberCount = "{{count}} članov ekipe"
+
+[settings.planBilling.tier]
+enterprise = "Enterprise"
+enterpriseDescription = "Prilagojene funkcije in podpora za podjetja"
+free = "Brezplačno"
+freeDescription = "50 kreditov na mesec"
+team = "Team"
+teamBadge = "Team"
+teamDescription = "Vključenih 500 kreditov/mesec, samodejno zaračunavanje prekoračitve za nemoteno storitev"
+teamTooltipCredits = "Načrt Team vključuje {{credits}} kreditov/mesec."
+teamTooltipFineprint = "Plačate le za porabo nad vključenimi krediti."
+teamTooltipOverage = "Samodejno zaračunavanje prekoračitve po {{price}}/kredit zagotavlja nemoteno storitev."
+
+[settings.planBilling.trial]
+daysRemaining = "Preostaja {{days}} dni"
+daysRemainingFull = "Vaš preskus se izteče čez {{days}} dni"
+endDate = "Poteče: {{date}}"
+endsOn = "Konec preskusa"
+title = "Brezplačni preskus je aktiven"
+
+[settings.planBilling.upgrade]
+cta = "Nadgradi na Team"
+featureApi = "Dostop do API za avtomatizacijo"
+featureCredits = "{{teamCredits}} kreditov na mesec (v primerjavi z {{freeCredits}} pri Free)"
+featureMembers = "Neomejeno članov ekipe"
+featureSupport = "Prednostna podpora"
+featureThroughput = "Hitrejša prepustnost obdelave"
+opensInBrowser = "Za dokončanje nadgradnje se odpre v brskalniku"
+subtitle = "Nadgradite na Team za:"
+title = "Nadgradite svoj načrt"
+
 [settings.policiesPrivacy]
 legal = "Pravno"
 privacy = "Zasebnost"
@@ -6253,6 +6854,9 @@ security = "Varnost"
 telegram = "Telegram"
 title = "Varnost in avtentikacija"
 
+[settings.team]
+title = "Ekipa"
+
 [settings.tooltips]
 enableLoginFirst = "Najprej omogočite način prijave"
 requiresEnterprise = "Zahteva licenco Enterprise"
@@ -6262,21 +6866,6 @@ people = "Osebe"
 teams = "Skupine"
 title = "Delovni prostor"
 
-[settings.team]
-title = "Ekipa"
-
-[localMode]
-toolUnavailable = "To orodje zahteva račun. Prijavite se v Stirling Cloud ali se povežite z lastno gostovanim strežnikom, da ga uporabite."
-
-[localMode.banner]
-message = "Prijavite se, da odklenete vsa orodja."
-signIn = "Prijava"
-title = "Deluje lokalno"
-
-[localMode.toolPicker]
-message = "Prijavite se, da odklenete vsa orodja."
-signIn = "Prijava"
-
 [setup]
 description = "Začnite z izbiro načina uporabe Stirling PDF"
 welcome = "Dobrodošli v Stirling PDF"
@@ -6284,7 +6873,6 @@ welcome = "Dobrodošli v Stirling PDF"
 [setup.login]
 connectingTo = "Povezovanje z:"
 hideInstructions = "Skrij navodila"
-skipSignIn = "Nadaljuj brez prijave"
 instructions = "Za omogočanje prijave na vašem strežniku Stirling PDF:"
 instructionsEnvVar = "Nastavite okoljsko spremenljivko:"
 instructionsOrYml = "Ali v settings.yml:"
@@ -6294,6 +6882,7 @@ orContinueWith = "Ali nadaljujte z e-pošto"
 serverRequirement = "Opomba: Strežnik mora imeti omogočeno prijavo."
 showInstructions = "Kako omogočiti?"
 signInWith = "Prijavite se z"
+skipSignIn = "Nadaljuj brez prijave"
 sso = "Enotna prijava"
 submit = "Prijava"
 subtitle = "Za nadaljevanje vnesite svoje poverilnice"
@@ -6529,6 +7118,46 @@ saved = "Shranjeno"
 text = "Besedilo"
 title = "Vrsta podpisa"
 
+[signatureSettings.tooltip]
+header = "Signature Appearance Settings"
+
+[signatureSettings.tooltip.location]
+bullet1 = "Examples: \"New York, USA\", \"London Office\", \"Remote\""
+bullet2 = "Not the same as page position"
+bullet3 = "May be required for certain legal jurisdictions"
+description = "Optional geographic location where the signature was applied. Stored in certificate metadata."
+title = "Signature Location"
+
+[signatureSettings.tooltip.logo]
+bullet1 = "Displayed alongside signature and text"
+bullet2 = "Supports PNG, JPG formats"
+bullet3 = "Enhances professional appearance"
+description = "Add a company logo to visible signatures for branding and authenticity."
+title = "Company Logo"
+
+[signatureSettings.tooltip.reason]
+bullet1 = "Examples: \"Approval\", \"Contract Agreement\", \"Review Complete\""
+bullet2 = "Visible in PDF signature properties"
+bullet3 = "Useful for audit trails and compliance"
+description = "Optional text explaining why the document is being signed. Stored in certificate metadata."
+title = "Signature Reason"
+
+[signatureSettings.tooltip.visibility]
+bullet1 = "<b>Visible</b>: Signature appears on PDF with custom appearance"
+bullet2 = "<b>Invisible</b>: Certificate embedded without visual mark"
+bullet3 = "Invisible signatures still provide cryptographic validation"
+description = "Controls whether the signature is visible on the document or embedded invisibly."
+title = "Signature Visibility"
+
+[signRequest]
+declined = "Sign request declined"
+fetchFailed = "Failed to load sign request"
+signed = "Document signed successfully"
+
+[signSession]
+created = "Signing request sent"
+createFailed = "Failed to create signing request"
+
 [signup]
 accountCreatedSuccessfully = "Račun je uspešno ustvarjen! Zdaj se lahko prijavite."
 alreadyHaveAccount = "Že imate račun? Prijavite se"
@@ -6608,15 +7237,15 @@ desc = "Samodejna razdelitev z ločilnimi listi"
 name = "Vmesna ločilna stran"
 tooltip = "Uporabite ločilne liste z QR kodo med dokumenti pri skeniranju"
 
-[split.methods.byPoster]
-name = "Natisljivi odseki"
-desc = "Razdeli velike strani na velikosti primerne za tisk"
-tooltip = "Razdeli prevelike strani na manjše odseke, primerne za tisk na standardni papir (A4, Letter itd.)"
-
 [split.methods.byPages]
 desc = "Izvleci določene strani (1,3,5-10)"
 name = "Številke strani"
 tooltip = "Vnesite številke strani, ločene z vejicami, ali obsege z vezaji"
+
+[split.methods.byPoster]
+desc = "Razdeli velike strani na velikosti primerne za tisk"
+name = "Natisljivi odseki"
+tooltip = "Razdeli prevelike strani na manjše odseke, primerne za tisk na standardni papir (A4, Letter itd.)"
 
 [split.methods.bySections]
 desc = "Razdeli strani v mrežne odseke"
@@ -6644,27 +7273,27 @@ title = "Izberite način razdelitve"
 text = "Izberite, kako želite razdeliti svoj dokument PDF. Vsak način je optimiziran za različne primere uporabe in tipe dokumentov."
 title = "Izbira načina razdelitve"
 
+[split.poster]
+rightToLeft = "Razdeli od desne proti levi"
+
+[split.poster.pageSize]
+description = "Velikost izhodnih strani za tisk"
+label = "Ciljna velikost strani"
+
+[split.poster.xFactor]
+description = "Število stolpcev, na katere se razdeli vsaka stran"
+label = "Vodoravne delitve"
+
+[split.poster.yFactor]
+description = "Število vrstic, na katere se razdeli vsaka stran"
+label = "Navpične delitve"
+
 [split.settings]
 selectMethodFirst = "Najprej izberite način razdelitve"
 
 [split.steps]
 chooseMethod = "Izberite način"
 settings = "Nastavitve"
-
-[split.poster]
-rightToLeft = "Razdeli od desne proti levi"
-
-[split.poster.pageSize]
-label = "Ciljna velikost strani"
-description = "Velikost izhodnih strani za tisk"
-
-[split.poster.xFactor]
-label = "Vodoravne delitve"
-description = "Število stolpcev, na katere se razdeli vsaka stran"
-
-[split.poster.yFactor]
-label = "Navpične delitve"
-description = "Število vrstic, na katere se razdeli vsaka stran"
 
 [split.tooltip.byChapters]
 bullet1 = "Raven zaznamka: katero raven razdeliti (1=vrhnja raven)"
@@ -6703,6 +7332,13 @@ bullet5 = "Omogočite dvostranski način, če skenirate obe strani ločilnih lis
 text = "Samodejno razdelite skenirane dokumente z uporabo fizičnih ločilnih listov z QR kodami. Odlično za obdelavo več dokumentov, skeniranih skupaj."
 title = "Razdeli z ločilnimi listi"
 
+[split.tooltip.byPages]
+bullet1 = "Posamične točke razdelitve: 3,7 (razdeli po straneh 3 in 7)"
+bullet2 = "Razpon točk razdelitve: 3-8 (razdeli pred stranjo 3 in po strani 8)"
+bullet3 = "Mešano: 2,5-10,15 (razdeli po strani 2, pred stranjo 5, po strani 10 in po strani 15)"
+text = "Razdelite svoj PDF na določenih številkah strani. Z 'n' razdeli po strani n. Z 'n-m' razdeli pred stranjo n in po strani m."
+title = "Razdeli pri številkah strani"
+
 [split.tooltip.byPoster]
 bullet1 = "Ciljna velikost strani: izberite izhodno velikost papirja (A4, Letter itd.)"
 bullet2 = "Vodoravne/navpične delitve: velikost mreže za razdelitev"
@@ -6710,13 +7346,6 @@ bullet3 = "Od desne proti levi: obrni vrstni red stolpcev za RTL postavitve"
 bullet4 = "Natisnite in sestavite dele, da ustvarite svoj poster"
 text = "Razdelite velike strani PDF na manjše, za tisk primerne odseke, primerne za standardne velikosti papirja. Odlično za ustvarjanje plakatov iz prevelikih strani."
 title = "Razdeli za tisk plakata"
-
-[split.tooltip.byPages]
-bullet1 = "Posamične točke razdelitve: 3,7 (razdeli po straneh 3 in 7)"
-bullet2 = "Razpon točk razdelitve: 3-8 (razdeli pred stranjo 3 in po strani 8)"
-bullet3 = "Mešano: 2,5-10,15 (razdeli po strani 2, pred stranjo 5, po strani 10 in po strani 15)"
-text = "Razdelite svoj PDF na določenih številkah strani. Z 'n' razdeli po strani n. Z 'n-m' razdeli pred stranjo n in po strani m."
-title = "Razdeli pri številkah strani"
 
 [split.tooltip.bySections]
 bullet1 = "Vodoravno: število vrstic za ustvariti"
@@ -6816,6 +7445,106 @@ storageQuotaExceeded = "Presežena kvota shrambe. Prosimo, odstranite nekaj dato
 storageUsed = "Porabljena začasna shramba"
 temporaryNotice = "Datoteke so začasno shranjene v vašem brskalniku in se lahko samodejno izbrišejo"
 
+[storageShare]
+accessDenied = "You do not have access to this shared file. Ask the owner to share it with you."
+accessDeniedBody = "You do not have access to this file. Ask the owner to share it with you."
+accessDeniedTitle = "No access"
+accessed = "Accessed"
+accessFailed = "Unable to load activity."
+accessLimitedCommenter = "Comment access is coming soon. Ask the owner for editor access if you need to download."
+accessLimitedTitle = "Limited access"
+accessLimitedViewer = "This link is view-only. Ask the owner for editor access if you need to download."
+addUser = "Add"
+bulkDescription = "Create one link to share all selected files with signed-in users."
+bulkTitle = "Share selected files"
+commenterHint = "Commenting is coming soon."
+copied = "Link copied to clipboard"
+copy = "Copy"
+copyFailed = "Copy failed"
+copyLink = "Copy share link"
+createdAt = "Created"
+description = "Create a share link for this file. Signed-in users with the link can access it."
+download = "Download"
+downloaded = "Downloaded"
+downloadFailed = "Unable to download this file."
+downloadsCount = "Downloads: {{count}}"
+emailWarningBody = "This looks like an email address. If this person is not already a Stirling PDF user, they will not be able to access the file."
+emailWarningConfirm = "Share anyway"
+emailWarningTitle = "Email address"
+errorTitle = "Share failed"
+expiredBody = "This share link is invalid or has expired."
+expiredTitle = "Link expired"
+failure = "Unable to generate a share link. Please try again."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+generate = "Generate Link"
+generated = "Share link generated"
+goToLogin = "Go to login"
+hideActivity = "Hide activity"
+invalidUsername = "Enter a valid username or email address."
+lastAccessed = "Last accessed"
+linkAccessTitle = "Share link access"
+linkLabel = "Share link"
+linksDisabled = "Share links are disabled."
+linksDisabledBody = "Share links are disabled by your server settings."
+loadFailed = "Unable to open shared file."
+loading = "Loading share link..."
+loginPrompt = "Sign in to access this shared file."
+loginRequired = "Login required"
+manage = "Manage sharing"
+manageDescription = "Create and manage links to share this file."
+manageLoadFailed = "Unable to load share links."
+manageTitle = "Manage Sharing"
+noActivity = "No activity yet."
+noLinks = "No active share links yet."
+noSharedUsers = "No users have access yet."
+openInApp = "Open in Stirling PDF"
+ownerLabel = "Owner"
+ownerOnly = "Only the owner can manage sharing."
+ownerUnknown = "Unknown"
+removeLink = "Remove link"
+removeUser = "Remove"
+requiresLogin = "This shared file requires login."
+revoked = "Share link removed"
+revokeFailed = "Unable to remove the share link."
+roleCommenter = "Commenter"
+roleEditor = "Editor"
+roleLabel = "Role"
+roleViewer = "Viewer"
+selectSingleFile = "Select a single file to manage sharing."
+sharedUsersTitle = "Shared users"
+shareHeading = "Shared file"
+sharingDisabled = "Sharing is disabled."
+sharingDisabledBody = "Sharing has been disabled by your server settings."
+title = "Share File"
+titleDefault = "Shared file"
+tryAgain = "Please try again later."
+unknownUser = "Unknown user"
+userAdded = "User added to shared list."
+userAddFailed = "Unable to share with that user."
+usernameLabel = "Username or email"
+usernamePlaceholder = "Enter a username or email"
+userRemoved = "User removed from shared list."
+userRemoveFailed = "Unable to remove that user."
+viewActivity = "View activity"
+viewed = "Viewed"
+viewsCount = "Views: {{count}}"
+
+[storageUpload]
+bulkDescription = "This uploads the selected files to your server storage."
+bulkTitle = "Upload selected files"
+description = "This uploads the current file to server storage for your own access."
+errorTitle = "Upload failed"
+failure = "Upload failed. Please check your login and storage settings."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+hint = "Public links and access modes are controlled by your server settings."
+more = " +{{count}} more"
+success = "Uploaded to server"
+title = "Upload to Server"
+updateButton = "Update on Server"
+uploadButton = "Upload to Server"
+
 [subscription]
 cancelsOn = "Prekliče se {{date}}"
 renewsOn = "Obnovi se {{date}}"
@@ -6859,8 +7588,116 @@ title = "Dokumentacija API"
 [tableExtraxt]
 tags = "CSV, ekstrakcija tabele, ekstrah, pretvorba"
 
+[team]
+cancelInviteError = "Preklic povabila ni uspel"
+confirmCancelInvite = "Ali ste prepričani, da želite preklicati to povabilo?"
+confirmLeave = "Ali ste prepričani, da želite zapustiti to ekipo?"
+confirmLeaveLeader = "Kot vodja ekipe vas bo zapustitev odstranila iz ekipe. Ali ste prepričani?"
+confirmRemove = "Ali ste prepričani, da želite odstraniti tega člana?"
+editName = "Uredi ime ekipe"
+inviteCancelled = "Povabilo preklicano"
+inviteError = "Pošiljanje povabila ni uspelo"
+inviteSent = "Povabilo uspešno poslano"
+leader = "Vodja"
+leaveButton = "Zapusti ekipo"
+leaveError = "Zapustitev ekipe ni uspela"
+leaveSuccess = "Uspešno ste zapustili ekipo"
+loading = "Nalaganje podatkov o ekipi ..."
+memberCount = "{{count}} članov"
+memberRemoved = "Član uspešno odstranjen"
+namePlaceholder = "Vnesite ime ekipe"
+personal = "Osebno"
+removeError = "Odstranjevanje člana ni uspelo"
+renameError = "Preimenovanje ekipe ni uspelo"
+renameSuccess = "Ekipa je bila uspešno preimenovana"
+
+[team.features]
+badge = "Funkcije za ekipe"
+subtitle = "Sodelujte s svojo ekipo"
+title = "Sodelovanje v ekipi"
+viewPlans = "Ogled načrtov"
+
+[team.features.billing]
+description = "Upravljajte zaračunavanje in naročnine"
+title = "Upravljanje zaračunavanja"
+
+[team.features.credits]
+description = "Skupni kreditni sklad za vse člane"
+title = "Deljeni krediti"
+
+[team.features.dashboard]
+description = "Ogled dejavnosti in porabe ekipe"
+title = "Nadzorna plošča ekipe"
+
+[team.features.invite]
+description = "Dodajte člane v svojo ekipo"
+title = "Povabite člane"
+
+[team.invitationBanner]
+acceptButton = "Sprejmi"
+message = "vas je povabil, da se pridružite"
+rejectButton = "Zavrni"
+
+[team.invite]
+cancelLabel = "Prekliči"
+invalidEmail = "Neveljaven e-poštni naslov"
+placeholder = "Vnesite e-poštni naslov"
+sendButton = "Pošlji povabilo"
+title = "Povabi člana ekipe"
+
+[team.members]
+emailColumn = "E-pošta"
+empty = "Še ni članov ekipe"
+nameColumn = "Ime"
+pending = "V teku"
+remove = "Odstrani"
+roleColumn = "Vloga"
+title = "Člani ekipe"
+
+[team.upgrade]
+button = "Nadgradi na Team"
+description = "Odklenite funkcije za sodelovanje v ekipi"
+title = "Nadgradite na načrt Team"
+
+[textAlign]
+center = "Na sredino"
+left = "Levo"
+right = "Desno"
+
 [theme]
 toggle = "Preklopi temo"
+
+[timestampPdf]
+completed = "PDF je uspešno časovno žigosan"
+desc = "Dodajte časovni žig dokumenta po RFC 3161 v svoj PDF z uporabo zaupanja vrednega strežnika Time Stamp Authority (TSA)."
+filenamePrefix = "timestamped"
+results = "Rezultati časovnega žiga"
+submit = "Uporabi časovni žig"
+title = "Časovni žig PDF"
+
+[timestampPdf.error]
+failed = "Pri časovnem žigosanju PDF je prišlo do napake."
+generic = "Časovno žigosanje ni uspelo"
+
+[timestampPdf.files]
+placeholder = "Začnite tako, da v glavnem pogledu izberete datoteko PDF"
+
+[timestampPdf.options]
+note = "Samo zgoščena vrednost SHA-256 vašega dokumenta se pošlje na strežnik TSA; datoteka PDF se nikoli ne pošlje na strežnik TSA."
+title = "Strežnik za časovne žige (TSA)"
+
+[timestampPdf.options.tsaUrl]
+desc = "Izberite zaupanja vredno Time Stamp Authority"
+label = "Izberite strežnik TSA"
+
+[timestampPdf.steps]
+settings = "Nastavitve"
+
+[tool]
+endpointUnavailable = "To orodje na vašem strežniku ni na voljo."
+endpointUnavailableClickable = "V tem načinu ni na voljo. Kliknite za prijavo."
+invalidParams = "Izpolnite zahtevane nastavitve."
+noFiles = "Za začetek dodajte datoteko."
 
 [toolPanel]
 alpha = "Alfa"
@@ -6920,12 +7757,6 @@ pageFormatting = "Oblikovanje strani"
 removal = "Odstranjevanje"
 signing = "Podpisovanje"
 verification = "Preverjanje"
-
-[tool]
-endpointUnavailable = "To orodje na vašem strežniku ni na voljo."
-endpointUnavailableClickable = "V tem načinu ni na voljo. Kliknite za prijavo."
-invalidParams = "Izpolnite zahtevane nastavitve."
-noFiles = "Za začetek dodajte datoteko."
 
 [tools]
 noSearchResults = "Ni najdenih orodij"
@@ -7145,6 +7976,66 @@ fileManager = "Upravitelj datotek"
 pageEditor = "Urejevalnik strani"
 viewer = "Pregledovalnik"
 
+[viewer]
+cannotPreviewFile = "Predogled datoteke ni mogoč"
+disableColorFilter = "Disable Colour Filter"
+dualPageView = "Dvo-stranski pogled"
+enableDarkFilter = "Enable Dark Filter"
+enableSepiaFilter = "Enable Sepia Filter"
+firstPage = "Prva stran"
+lastPage = "Zadnja stran"
+nextPage = "Naslednja stran"
+onlyPdfSupported = "Pregledovalnik podpira samo PDF datoteke. Ta datoteka je videti v drugačnem formatu."
+previousPage = "Prejšnja stran"
+resetZoom = "Reset zoom"
+singlePageView = "Enostranski pogled"
+unknownFile = "Neznana datoteka"
+zoomIn = "Povečaj"
+zoomOut = "Pomanjšaj"
+
+[viewer.attachments]
+empty = "Ta dokument ne vsebuje prilog"
+loading = "Nalaganje prilog..."
+noDocument = "Odprite PDF, da si ogledate njegove priloge."
+noMatch = "Nobena priloga ne ustreza vašemu iskanju"
+noSupport = "Podpora za priloge v tem pregledovalniku ni na voljo."
+searchPlaceholder = "Išči priloge"
+title = "Priloge"
+
+[viewer.comments]
+addComment = "Dodaj komentar"
+addCommentPlaceholder = "Dodaj komentar..."
+addLink = "Dodaj povezavo"
+addReplyPlaceholder = "Dodaj odgovor..."
+deleteAnnotationAndComment = "Izbriši pripombo in komentar"
+deleteDescription = "Ta pripomba ima priložen komentar. Iz stranske vrstice lahko odstranite samo komentar in ohranite pripombo ali pa izbrišete vse."
+deleteTitle = "Odstraniti pripombo iz komentarjev?"
+goToLink = "Pojdi na povezavo"
+hint = "Dodajte komentarje z orodji Komentar, Vstavi besedilo ali Zamenjaj besedilo. Tukaj bodo prikazani po straneh."
+locateAnnotation = "Najdi v dokumentu"
+moreActions = "Več dejanj"
+nComments = "{{count}} komentarjev"
+oneComment = "1 komentar"
+pageLabel = "Stran {{page}}"
+placeholder = "Vnesite svoj komentar..."
+removeCommentOnly = "Odstrani samo komentar"
+saveReply = "Shrani odgovor"
+send = "Pošlji"
+title = "Komentarji"
+typeComment = "Komentar"
+typeInsertText = "Vstavi besedilo"
+typeReplaceText = "Zamenjaj besedilo"
+viewComment = "Prikaži komentar"
+
+[viewer.formBar]
+apply = "Uveljavi spremembe"
+dismiss = "Zapri"
+download = "Prenesi PDF"
+hasFieldsDesc = "Ta PDF vsebuje izpolnljiva polja"
+title = "Polja obrazca"
+unsavedBadge = "Neshranjeno"
+unsavedDesc = "Imate neshranjene spremembe"
+
 [viewPdf]
 header = "Ogled PDF-ja"
 tags = "ogled, branje, opomba, besedilo, slika"
@@ -7323,6 +8214,30 @@ title = "Besedilo vodnega žiga"
 [watermark.watermarkType]
 image = "Slika"
 text = "Besedilo"
+
+[wetSignature.tooltip]
+header = "Signature Creation Methods"
+
+[wetSignature.tooltip.draw]
+bullet1 = "Customize pen color and thickness"
+bullet2 = "Clear and redraw until satisfied"
+bullet3 = "Works on touch devices (tablets, phones)"
+description = "Create a handwritten signature using your mouse or touchscreen. Best for personal, authentic signatures."
+title = "Draw Signature"
+
+[wetSignature.tooltip.type]
+bullet1 = "Choose from multiple fonts"
+bullet2 = "Customize text size and color"
+bullet3 = "Perfect for standardized signatures"
+description = "Generate a signature from typed text. Fast and consistent, suitable for business documents."
+title = "Type Signature"
+
+[wetSignature.tooltip.upload]
+bullet1 = "Supports PNG, JPG, and other image formats"
+bullet2 = "Transparent backgrounds recommended for best results"
+bullet3 = "Image will be resized to fit signature area"
+description = "Upload a pre-created signature image. Ideal if you have a scanned signature or company logo."
+title = "Upload Signature Image"
 
 [workspace]
 title = "Delovni prostor"
@@ -7584,278 +8499,3 @@ cancel = "Prekliči"
 confirm = "Razpakiraj"
 message = "Ta ZIP vsebuje {{count}} datotek. Vseeno razpakiram?"
 title = "Velika datoteka ZIP"
-
-[cloudBadge]
-tooltip = "Ta operacija bo uporabila vaše kredite v oblaku"
-
-[team]
-cancelInviteError = "Preklic povabila ni uspel"
-confirmCancelInvite = "Ali ste prepričani, da želite preklicati to povabilo?"
-confirmLeave = "Ali ste prepričani, da želite zapustiti to ekipo?"
-confirmLeaveLeader = "Kot vodja ekipe vas bo zapustitev odstranila iz ekipe. Ali ste prepričani?"
-confirmRemove = "Ali ste prepričani, da želite odstraniti tega člana?"
-editName = "Uredi ime ekipe"
-inviteCancelled = "Povabilo preklicano"
-inviteError = "Pošiljanje povabila ni uspelo"
-inviteSent = "Povabilo uspešno poslano"
-leader = "Vodja"
-leaveButton = "Zapusti ekipo"
-leaveError = "Zapustitev ekipe ni uspela"
-leaveSuccess = "Uspešno ste zapustili ekipo"
-loading = "Nalaganje podatkov o ekipi ..."
-memberCount = "{{count}} članov"
-memberRemoved = "Član uspešno odstranjen"
-namePlaceholder = "Vnesite ime ekipe"
-personal = "Osebno"
-removeError = "Odstranjevanje člana ni uspelo"
-renameError = "Preimenovanje ekipe ni uspelo"
-renameSuccess = "Ekipa je bila uspešno preimenovana"
-
-[team.invitationBanner]
-message = "vas je povabil, da se pridružite"
-acceptButton = "Sprejmi"
-rejectButton = "Zavrni"
-
-[team.features]
-badge = "Funkcije za ekipe"
-subtitle = "Sodelujte s svojo ekipo"
-title = "Sodelovanje v ekipi"
-viewPlans = "Ogled načrtov"
-
-[team.features.billing]
-description = "Upravljajte zaračunavanje in naročnine"
-title = "Upravljanje zaračunavanja"
-
-[team.features.credits]
-description = "Skupni kreditni sklad za vse člane"
-title = "Deljeni krediti"
-
-[team.features.dashboard]
-description = "Ogled dejavnosti in porabe ekipe"
-title = "Nadzorna plošča ekipe"
-
-[team.features.invite]
-description = "Dodajte člane v svojo ekipo"
-title = "Povabite člane"
-
-[team.invite]
-cancelLabel = "Prekliči"
-invalidEmail = "Neveljaven e-poštni naslov"
-placeholder = "Vnesite e-poštni naslov"
-sendButton = "Pošlji povabilo"
-title = "Povabi člana ekipe"
-
-[team.members]
-emailColumn = "E-pošta"
-empty = "Še ni članov ekipe"
-nameColumn = "Ime"
-pending = "V teku"
-remove = "Odstrani"
-roleColumn = "Vloga"
-title = "Člani ekipe"
-
-[team.upgrade]
-button = "Nadgradi na Team"
-description = "Odklenite funkcije za sodelovanje v ekipi"
-title = "Nadgradite na načrt Team"
-
-[provider.oauth2.google]
-scope = "Overjanje prijave"
-
-[provider.oauth2.google.clientId]
-label = "ID odjemalca"
-description = "ID odjemalca OAuth2 iz Google Cloud Console"
-
-[provider.oauth2.google.clientSecret]
-label = "Skrivnost odjemalca"
-description = "Skrivnost odjemalca OAuth2 iz Google Cloud Console"
-
-[provider.oauth2.google.scopes]
-label = "Obsegi"
-description = "Z vejicami ločeni obsegi OAuth2"
-
-[provider.oauth2.google.useAsUsername]
-label = "Uporabi kot uporabniško ime"
-description = "Polje za uporabo kot uporabniško ime (email, name, given_name, family_name)"
-
-[provider.oauth2.github]
-scope = "Overjanje prijave"
-
-[provider.oauth2.github.clientId]
-label = "ID odjemalca"
-description = "ID odjemalca OAuth2 iz GitHub Developer Settings"
-
-[provider.oauth2.github.clientSecret]
-label = "Skrivnost odjemalca"
-description = "Skrivnost odjemalca OAuth2 iz GitHub Developer Settings"
-
-[provider.oauth2.github.scopes]
-label = "Obsegi"
-description = "Z vejicami ločeni obsegi OAuth2"
-
-[provider.oauth2.github.useAsUsername]
-label = "Uporabi kot uporabniško ime"
-description = "Polje za uporabo kot uporabniško ime (email, login, name)"
-
-[provider.oauth2.keycloak]
-scope = "SSO"
-
-[provider.oauth2.keycloak.issuer]
-label = "URL izdajatelja"
-description = "URL končne točke OpenID Connect Discovery področja (realm) Keycloak"
-
-[provider.oauth2.keycloak.clientId]
-label = "ID odjemalca"
-description = "ID odjemalca OAuth2 iz Keycloak"
-
-[provider.oauth2.keycloak.clientSecret]
-label = "Skrivnost odjemalca"
-description = "Skrivnost odjemalca OAuth2 iz Keycloak"
-
-[provider.oauth2.keycloak.scopes]
-label = "Obsegi"
-description = "Z vejicami ločeni obsegi OAuth2"
-
-[provider.oauth2.keycloak.useAsUsername]
-label = "Uporabi kot uporabniško ime"
-description = "Polje za uporabo kot uporabniško ime (email, name, given_name, family_name, preferred_username)"
-
-[provider.oauth2.generic]
-name = "Splošni OAuth2"
-scope = "SSO"
-
-[provider.oauth2.generic.enabled]
-label = "Omogoči Splošni OAuth2"
-description = "Omogoči overjanje z uporabo poljubnega ponudnika OAuth2"
-
-[provider.oauth2.generic.provider]
-label = "Ime ponudnika"
-description = "Ime vašega ponudnika OAuth2 (npr. Azure AD, Okta)"
-
-[provider.oauth2.generic.issuer]
-label = "URL izdajatelja"
-description = "Ponudnik, ki podpira OpenID Connect Discovery (/.well-known/openid-configuration)"
-
-[provider.oauth2.generic.clientId]
-label = "ID odjemalca"
-description = "ID odjemalca OAuth2 vašega ponudnika"
-
-[provider.oauth2.generic.clientSecret]
-label = "Skrivnost odjemalca"
-description = "Skrivnost odjemalca OAuth2 vašega ponudnika"
-
-[provider.oauth2.generic.scopes]
-label = "Obsegi"
-description = "Z vejicami ločeni obsegi OAuth2"
-
-[provider.oauth2.generic.useAsUsername]
-label = "Uporabi kot uporabniško ime"
-description = "Polje za uporabo kot uporabniško ime"
-
-[provider.oauth2.generic.autoCreateUser]
-label = "Samodejno ustvari uporabnike"
-description = "Samodejno ustvari uporabniške račune ob prvi prijavi prek OAuth2"
-
-[provider.oauth2.generic.blockRegistration]
-label = "Blokiraj registracijo"
-description = "Prepreči registracijo novih uporabnikov prek OAuth2"
-
-[provider.smtp]
-name = "SMTP pošta"
-scope = "E-poštna obvestila"
-
-[provider.smtp.enabled]
-label = "Omogoči pošto"
-description = "Omogoči e-poštna obvestila in funkcionalnost SMTP"
-
-[provider.smtp.host]
-label = "Gostitelj SMTP"
-description = "Ime gostitelja ali IP naslov vašega strežnika SMTP"
-
-[provider.smtp.port]
-label = "Vrata SMTP"
-description = "Številka vrat za povezavo SMTP (običajno 25, 465 ali 587)"
-
-[provider.smtp.username]
-label = "Uporabniško ime SMTP"
-description = "Uporabniško ime za overjanje SMTP"
-
-[provider.smtp.password]
-label = "Geslo SMTP"
-description = "Geslo za overjanje SMTP"
-
-[provider.smtp.from]
-label = "Naslov pošiljatelja"
-description = "E-poštni naslov, uporabljen kot pošiljatelj"
-
-[provider.saml2]
-name = "SAML2"
-scope = "SSO (SAML)"
-
-[provider.saml2.enabled]
-label = "Omogoči SAML2"
-description = "Omogoči SAML2 overjanje (samo Enterprise)"
-
-[provider.saml2.provider]
-label = "Ime ponudnika"
-description = "Ime vašega ponudnika SAML2"
-
-[provider.saml2.registrationId]
-label = "ID registracije"
-description = "Ime vaše aplikacije ponudnika storitev (SP)"
-
-[provider.saml2.idpMetadataUri]
-label = "URI metapodatkov IDP"
-description = "URI za metapodatke vašega ponudnika"
-
-[provider.saml2.idpSingleLoginUrl]
-label = "URL enotne prijave IDP"
-description = "URL za začetek SSO"
-
-[provider.saml2.idpSingleLogoutUrl]
-label = "URL enotne odjave IDP"
-description = "URL za začetek SLO"
-
-[provider.saml2.idpIssuer]
-label = "Izdajatelj IDP"
-description = "ID vašega ponudnika"
-
-[provider.saml2.idpCert]
-label = "Certifikat IDP"
-description = "Pot certifikata (npr. classpath:okta.cert)"
-
-[provider.saml2.privateKey]
-label = "Zasebni ključ"
-description = "Pot do vašega zasebnega ključa"
-
-[provider.saml2.spCert]
-label = "Certifikat SP"
-description = "Pot do vašega podpisnega certifikata"
-
-[provider.saml2.autoCreateUser]
-label = "Samodejno ustvari uporabnike"
-description = "Samodejno ustvari uporabniške račune ob prvi prijavi prek SAML2"
-
-[provider.saml2.blockRegistration]
-label = "Blokiraj registracijo"
-description = "Prepreči registracijo novih uporabnikov prek SAML2"
-
-[provider.googledrive]
-name = "Google Drive"
-scope = "Uvoz datotek"
-
-[provider.googledrive.enabled]
-label = "Omogoči izbirnik datotek Google Drive"
-description = "Dovoli uporabnikom neposreden uvoz datotek iz Google Drive"
-
-[provider.googledrive.clientId]
-label = "ID odjemalca"
-description = "Google OAuth 2.0 Client ID iz Google Cloud Console"
-
-[provider.googledrive.apiKey]
-label = "API ključ"
-description = "Google API ključ za Google Picker API iz Google Cloud Console"
-
-[provider.googledrive.appId]
-label = "ID aplikacije"
-description = "Google Drive App ID iz Google Cloud Console"

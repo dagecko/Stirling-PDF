@@ -1,3 +1,4 @@
+accessInvite = "Invite"
 addToDoc = "Προσθήκη στο έγγραφο"
 alphabet = "Αλφάβητο"
 apply = "Εφαρμογή"
@@ -13,16 +14,17 @@ chooseFile = "Επιλέξτε αρχείο"
 close = "Κλείσιμο"
 color = "Χρώμα"
 comingSoon = "Σύντομα διαθέσιμο"
+confirm = "Confirm"
 confirmClose = "Επιβεβαίωση κλεισίματος"
 confirmCloseCancel = "Άκυρο"
 confirmCloseConfirm = "Κλείσιμο αρχείου"
-confirmCloseMessage = "Είστε βέβαιοι ότι θέλετε να κλείσετε αυτό το αρχείο;"
 confirmCloseDiscard = "Απόρριψη αλλαγών και κλείσιμο"
+confirmCloseMessage = "Είστε βέβαιοι ότι θέλετε να κλείσετε αυτό το αρχείο;"
 confirmCloseSave = "Αποθήκευση και κλείσιμο"
+confirmCloseSaveFailed = "Αποθηκεύτηκε με σφάλματα. {{count}} αρχείο{{plural}} δεν μπόρεσε να αποθηκευτεί."
+confirmCloseSaveFailedTitle = "Αποτυχία αποθήκευσης"
 confirmCloseUnsaved = "Αυτό το αρχείο έχει μη αποθηκευμένες αλλαγές."
 confirmCloseUnsavedList = "Έχετε {{count}} αρχείο{{plural}} με μη αποθηκευμένες αλλαγές.\n\n{{fileList}}"
-confirmCloseSaveFailedTitle = "Αποτυχία αποθήκευσης"
-confirmCloseSaveFailed = "Αποθηκεύτηκε με σφάλματα. {{count}} αρχείο{{plural}} δεν μπόρεσε να αποθηκευτεί."
 confirmPasswordErrorMessage = "Ο νέος κωδικός και η επιβεβαίωση νέου κωδικού πρέπει να ταιριάζουν."
 custom = "Προσαρμογή..."
 customPosition = "Προσαρμοσμένη θέση"
@@ -42,11 +44,12 @@ downloadComplete = "Η λήψη ολοκληρώθηκε"
 downloadPdf = "Λήψη PDF"
 downloadUnavailable = "Η λήψη δεν είναι διαθέσιμη για αυτό το στοιχείο"
 edit = "Επεξεργασία"
+editSecret = "Επεξεργασία αυτής της τιμής"
 editYourNewFiles = "Επεξεργαστείτε τα νέα αρχεία σας"
 exportAndContinue = "Εξαγωγή & Συνέχεια"
 false = "Ψευδές"
-fileSavedToDisk = "Το αρχείο αποθηκεύτηκε στον δίσκο"
 fileNotSavedToDisk = "Δεν αποθηκεύτηκε στον δίσκο"
+fileSavedToDisk = "Το αρχείο αποθηκεύτηκε στον δίσκο"
 fileSelected = "Επιλέχθηκε: {{filename}}"
 filesSelected = "αρχεία επιλεγμένα"
 font = "Γραμματοσειρά"
@@ -60,12 +63,15 @@ help = "Βοήθεια"
 imgPrompt = "Επιλέξτε εικόνα(ες)"
 incorrectPasswordMessage = "Ο τρέχων κωδικός είναι λανθασμένος."
 info = "Πληροφορίες"
+insufficientCredits = "Ανεπαρκείς μονάδες. Απαιτούνται: {{requiredCredits}}, Διαθέσιμες: {{currentBalance}}, Έλλειμμα: {{shortfall}}"
 invalidPasswordMessage = "Ο κωδικός δεν μπορεί να είναι κενός και δεν μπορεί να έχει κενά στην αρχή ή στο τέλος."
 invalidUndoData = "Αδύνατη η αναίρεση: μη έγκυρα δεδομένα ενέργειας"
 invalidUsernameMessage = "Μη έγκυρο όνομα χρήστη, το όνομα χρήστη μπορεί να περιέχει μόνο γράμματα, αριθμούς και τους ειδικούς χαρακτήρες @._+- ή πρέπει να είναι έγκυρη διεύθυνση email."
 joinDiscord = "Συμμετοχή στον Discord server μας"
 keepWorking = "Συνέχεια εργασίας"
 loading = "Φόρτωση..."
+loadingCredits = "Έλεγχος μονάδων..."
+loadingProStatus = "Έλεγχος κατάστασης συνδρομής..."
 logOut = "Αποσύνδεση"
 marginTooltip = "Απόσταση μεταξύ του αριθμού σελίδας και του άκρου της σελίδας."
 moreOptions = "Περισσότερες επιλογές"
@@ -79,6 +85,7 @@ noFilesToUndo = "Αδύνατη η αναίρεση: δεν επεξεργάστ
 noOperationToUndo = "Καμία ενέργεια για αναίρεση"
 notAuthenticatedMessage = "Ο χρήστης δεν έχει πιστοποιηθεί."
 nothingToUndo = "Δεν υπάρχει τίποτα για αναίρεση"
+noticeTopUpOrPlan = "Μη επαρκείς μονάδες, παρακαλούμε ανανεώστε το υπόλοιπο ή αναβαθμίστε σε πλάνο"
 noValidFiles = "Δεν υπάρχουν έγκυρα αρχεία προς επεξεργασία"
 oops = "Ωχ!"
 openInViewer = "Άνοιγμα στον προβολέα"
@@ -95,9 +102,9 @@ pendingRedactionsTitle = "Μη εφαρμοσμένες αποκρύψεις"
 pin = "Καρφίτσωμα αρχείου (παραμένει ενεργό μετά την εκτέλεση εργαλείου)"
 poweredBy = "Με την υποστήριξη του"
 pro = "Pro"
-processTimeWarning = "Προειδοποίηση: Αυτή η διαδικασία μπορεί να διαρκέσει έως ένα λεπτό ανάλογα με το μέγεθος του αρχείου"
 processingComplete = "Το αρχείο σας είναι έτοιμο."
 processingCompleteMultiple = "{{count}} αρχεία είναι έτοιμα."
+processTimeWarning = "Προειδοποίηση: Αυτή η διαδικασία μπορεί να διαρκέσει έως ένα λεπτό ανάλογα με το μέγεθος του αρχείου"
 property = "Ιδιότητα"
 quickPosition = "Γρήγορη θέση"
 red = "Κόκκινο"
@@ -107,7 +114,6 @@ save = "Αποθήκευση"
 saveToBrowser = "Αποθήκευση στον περιηγητή"
 saveUnavailable = "Η αποθήκευση δεν είναι διαθέσιμη για αυτό το στοιχείο"
 seeDockerHub = "Δείτε το Docker Hub"
-editSecret = "Επεξεργασία αυτής της τιμής"
 selectFillter = "-- Επιλέξτε --"
 size = "Μέγεθος"
 sponsor = "Χορηγός"
@@ -142,10 +148,6 @@ welcome = "Καλώς ήρθατε"
 white = "Λευκό"
 WorkInProgess = "Εργασία σε εξέλιξη, μπορεί να μην λειτουργεί ή να έχει σφάλματα, παρακαλώ αναφέρετε τυχόν προβλήματα!"
 yes = "Ναι"
-insufficientCredits = "Ανεπαρκείς μονάδες. Απαιτούνται: {{requiredCredits}}, Διαθέσιμες: {{currentBalance}}, Έλλειμμα: {{shortfall}}"
-loadingCredits = "Έλεγχος μονάδων..."
-loadingProStatus = "Έλεγχος κατάστασης συνδρομής..."
-noticeTopUpOrPlan = "Μη επαρκείς μονάδες, παρακαλούμε ανανεώστε το υπόλοιπο ή αναβαθμίστε σε πλάνο"
 
 [account]
 accountSettings = "Ρυθμίσεις λογαριασμού"
@@ -849,6 +851,14 @@ title = "Τελικά σημεία API"
 userDefaults = "Προεπιλεγμένες προτιμήσεις χρήστη"
 userDefaultsDescription = "Ορίστε προεπιλεγμένες τιμές για τις προτιμήσεις χρήστη. Οι χρήστες μπορούν να τις παρακάμψουν στις προσωπικές ρυθμίσεις τους."
 
+[admin.settings.endpoints.defaultHideUnavailableConversions]
+description = "Αφαίρεση απενεργοποιημένων επιλογών μετατροπής αντί να εμφανίζονται με γκρι χρώμα"
+label = "Απόκρυψη μη διαθέσιμων μετατροπών από προεπιλογή"
+
+[admin.settings.endpoints.defaultHideUnavailableTools]
+description = "Αφαίρεση απενεργοποιημένων εργαλείων αντί να εμφανίζονται με γκρι χρώμα"
+label = "Απόκρυψη μη διαθέσιμων εργαλείων από προεπιλογή"
+
 [admin.settings.endpoints.groupsToRemove]
 description = "Επιλέξτε ομάδες endpoints προς απενεργοποίηση"
 label = "Απενεργοποιημένες ομάδες endpoints"
@@ -856,14 +866,6 @@ label = "Απενεργοποιημένες ομάδες endpoints"
 [admin.settings.endpoints.toRemove]
 description = "Επιλέξτε μεμονωμένα endpoints προς απενεργοποίηση"
 label = "Απενεργοποιημένα endpoints"
-
-[admin.settings.endpoints.defaultHideUnavailableTools]
-description = "Αφαίρεση απενεργοποιημένων εργαλείων αντί να εμφανίζονται με γκρι χρώμα"
-label = "Απόκρυψη μη διαθέσιμων εργαλείων από προεπιλογή"
-
-[admin.settings.endpoints.defaultHideUnavailableConversions]
-description = "Αφαίρεση απενεργοποιημένων επιλογών μετατροπής αντί να εμφανίζονται με γκρι χρώμα"
-label = "Απόκρυψη μη διαθέσιμων μετατροπών από προεπιλογή"
 
 [admin.settings.enterpriseRequired]
 message = "Απαιτείται άδεια Enterprise για πρόσβαση στο {{featureName}}. Βλέπετε δεδομένα επίδειξης για αναφορά."
@@ -972,6 +974,10 @@ label = "Προεπιλεγμένη γλώσσα/τοπικότητα"
 description = "Μέγιστο μέγεθος μεταφόρτωσης αρχείου (π.χ., 100MB, 1GB)"
 label = "Όριο μεταφόρτωσης αρχείων"
 
+[admin.settings.general.frontendUrl]
+description = "Βασικό URL για το frontend (π.χ., https://pdf.example.com). Χρησιμοποιείται για συνδέσμους πρόσκλησης email και μεταφορές μέσω QR από κινητό. Αφήστε κενό για χρήση του backend URL."
+label = "Frontend URL"
+
 [admin.settings.general.hideDisabledTools]
 description = "Απόκρυψη απενεργοποιημένων εργαλείων από τη διεπαφή"
 label = "Απόκρυψη απενεργοποιημένων εργαλείων"
@@ -983,10 +989,6 @@ label = "Απόκρυψη Google Drive"
 [admin.settings.general.hideDisabledTools.mobileScanner]
 description = "Απόκρυψη του κουμπιού σαρωτή QR για κινητά όταν δεν είναι ενεργό"
 label = "Απόκρυψη κινητού σαρωτή"
-
-[admin.settings.general.frontendUrl]
-description = "Βασικό URL για το frontend (π.χ., https://pdf.example.com). Χρησιμοποιείται για συνδέσμους πρόσκλησης email και μεταφορές μέσω QR από κινητό. Αφήστε κενό για χρήση του backend URL."
-label = "Frontend URL"
 
 [admin.settings.general.homeDescription]
 description = "Το κείμενο περιγραφής που εμφανίζεται στην αρχική σελίδα"
@@ -1167,9 +1169,25 @@ description = "Ρυθμίστε τον έλεγχο ταυτότητας, τη �
 title = "Ασφάλεια"
 
 [admin.settings.security.audit]
+hideDetails = "Απόκρυψη λεπτομερειών επιπέδου ελέγχου"
 label = "Καταγραφή ελέγχου"
 showDetails = "Εμφάνιση λεπτομερειών επιπέδου ελέγχου"
-hideDetails = "Απόκρυψη λεπτομερειών επιπέδου ελέγχου"
+
+[admin.settings.security.audit.advancedOptions]
+description = "Οι παρακάτω επιλογές αυξάνουν τον χρόνο επεξεργασίας και τη χρήση μνήμης. Ενεργοποιήστε μόνο αν είναι πραγματικά απαραίτητο."
+title = "Προηγμένες επιλογές"
+
+[admin.settings.security.audit.captureFileHash]
+description = "Εξαγωγή κατακερματισμού SHA-256 των ανεβασμένων αρχείων PDF για επαλήθευση ακεραιότητας. Ανεξάρτητα από το επίπεδο ελέγχου."
+label = "Καταγραφή κατακερματισμού αρχείου (SHA-256)"
+
+[admin.settings.security.audit.captureOperationResults]
+description = "Καταγραφή τιμών επιστροφής μεθόδων. Δεν συνιστάται: αυξάνει σημαντικά τον όγκο καταγραφών και τη χρήση δίσκου."
+label = "Καταγραφή αποτελεσμάτων λειτουργιών"
+
+[admin.settings.security.audit.capturePdfAuthor]
+description = "Εξαγωγή πεδίου συγγραφέα από έγγραφα PDF κατά την επεξεργασία. Απαιτεί ανάλυση PDF, αυξάνει την καθυστέρηση. Ανεξάρτητα από το επίπεδο ελέγχου."
+label = "Καταγραφή μεταδεδομένων συγγραφέα PDF"
 
 [admin.settings.security.audit.enabled]
 description = "Παρακολούθηση ενεργειών χρηστών και συμβάντων συστήματος για συμμόρφωση και ασφάλεια"
@@ -1180,30 +1198,14 @@ description = "0=OFF, 1=BASIC, 2=STANDARD, 3=VERBOSE"
 label = "Επίπεδο ελέγχου"
 
 [admin.settings.security.audit.levelDetails]
-off = "Χωρίς καταγραφή ελέγχου (εκτός από κρίσιμα συμβάντα ασφαλείας)"
 basic = "Λειτουργίες αρχείων PDF (συμπίεση, διαίρεση, συγχώνευση κ.λπ.) και αλλαγές ρυθμίσεων. Καταγράφει: κατάσταση λειτουργίας (επιτυχία/αποτυχία), παραμέτρους μεθόδου, χρονισμούς. Ελάχιστος όγκος καταγραφών."
+off = "Χωρίς καταγραφή ελέγχου (εκτός από κρίσιμα συμβάντα ασφαλείας)"
 standard = "Συμβάντα BASIC συν: σύνδεση/αποσύνδεση χρήστη, αλλαγές λογαριασμού, γενικά αιτήματα GET. Εξαιρεί συνεχείς κλήσεις polling (/auth/me, /app-config, /health, κ.λπ.) για μείωση θορύβου. Ιδανικό για τις περισσότερες εγκαταστάσεις."
 verbose = "Συμβάντα STANDARD συν: συνεχείς κλήσεις polling, όλα τα αιτήματα GET, λεπτομερείς χρονισμοί. Προσοχή: υψηλός όγκος καταγραφών και επίπτωση στην απόδοση."
 
 [admin.settings.security.audit.retentionDays]
 description = "Αριθμός ημερών διατήρησης των καταγραφών ελέγχου"
 label = "Διατήρηση αρχείων ελέγχου (ημέρες)"
-
-[admin.settings.security.audit.advancedOptions]
-title = "Προηγμένες επιλογές"
-description = "Οι παρακάτω επιλογές αυξάνουν τον χρόνο επεξεργασίας και τη χρήση μνήμης. Ενεργοποιήστε μόνο αν είναι πραγματικά απαραίτητο."
-
-[admin.settings.security.audit.captureFileHash]
-description = "Εξαγωγή κατακερματισμού SHA-256 των ανεβασμένων αρχείων PDF για επαλήθευση ακεραιότητας. Ανεξάρτητα από το επίπεδο ελέγχου."
-label = "Καταγραφή κατακερματισμού αρχείου (SHA-256)"
-
-[admin.settings.security.audit.capturePdfAuthor]
-description = "Εξαγωγή πεδίου συγγραφέα από έγγραφα PDF κατά την επεξεργασία. Απαιτεί ανάλυση PDF, αυξάνει την καθυστέρηση. Ανεξάρτητα από το επίπεδο ελέγχου."
-label = "Καταγραφή μεταδεδομένων συγγραφέα PDF"
-
-[admin.settings.security.audit.captureOperationResults]
-description = "Καταγραφή τιμών επιστροφής μεθόδων. Δεν συνιστάται: αυξάνει σημαντικά τον όγκο καταγραφών και τη χρήση δίσκου."
-label = "Καταγραφή αποτελεσμάτων λειτουργιών"
 
 [admin.settings.security.csrfDisabled]
 description = "Απενεργοποίηση προστασίας Cross-Site Request Forgery (δεν συνιστάται)"
@@ -1272,6 +1274,14 @@ label = "Αρχικό όνομα χρήστη"
 [admin.settings.security.jwt]
 label = "Ρύθμιση JWT"
 
+[admin.settings.security.jwt.allowedClockSkewSeconds]
+description = "Ανοχή για απόκλιση ώρας πελάτη/διακομιστή κατά την επικύρωση token (προεπιλογή: 60 δευτερόλεπτα)"
+label = "Ανοχή απόκλισης ρολογιού (δευτερόλεπτα)"
+
+[admin.settings.security.jwt.desktopTokenExpiryMinutes]
+description = "Διάρκεια ζωής access token σε λεπτά για πελάτες desktop. Οι εφαρμογές Desktop ανιχνεύονται αυτόματα μέσω User-Agent και λαμβάνουν μεγαλύτερες συνεδρίες για καλύτερο UX (προεπιλογή: 43200 = 30 ημέρες)"
+label = "Λήξη Desktop Token (λεπτά)"
+
 [admin.settings.security.jwt.enableKeyCleanup]
 description = "Αυτόματη αφαίρεση ληγμένων κλειδιών JWT"
 label = "Ενεργοποίηση καθαρισμού κλειδιών"
@@ -1280,29 +1290,21 @@ label = "Ενεργοποίηση καθαρισμού κλειδιών"
 description = "Αυτόματη περιοδική εναλλαγή κλειδιών υπογραφής JWT"
 label = "Ενεργοποίηση εναλλαγής κλειδιών"
 
-[admin.settings.security.jwt.tokenExpiryMinutes]
-description = "Διάρκεια ζωής access token σε λεπτά για πελάτες ιστού (προεπιλογή: 1440 = 24 ώρες)"
-label = "Λήξη Web Token (λεπτά)"
-
-[admin.settings.security.jwt.desktopTokenExpiryMinutes]
-description = "Διάρκεια ζωής access token σε λεπτά για πελάτες desktop. Οι εφαρμογές Desktop ανιχνεύονται αυτόματα μέσω User-Agent και λαμβάνουν μεγαλύτερες συνεδρίες για καλύτερο UX (προεπιλογή: 43200 = 30 ημέρες)"
-label = "Λήξη Desktop Token (λεπτά)"
-
-[admin.settings.security.jwt.allowedClockSkewSeconds]
-description = "Ανοχή για απόκλιση ώρας πελάτη/διακομιστή κατά την επικύρωση token (προεπιλογή: 60 δευτερόλεπτα)"
-label = "Ανοχή απόκλισης ρολογιού (δευτερόλεπτα)"
+[admin.settings.security.jwt.persistence]
+description = "Αποθήκευση κλειδιών JWT μόνιμα ώστε να επιβιώνουν επανεκκινήσεις διακομιστή"
+label = "Ενεργοποίηση μόνιμης αποθήκευσης κλειδιών"
 
 [admin.settings.security.jwt.refreshGraceMinutes]
 description = "Να επιτρέπεται ανανέωση token εντός τόσων λεπτών μετά τη λήξη (προεπιλογή: 15 λεπτά, μέγ. 3 προσπάθειες)"
 label = "Περίοδος χάριτος ανανέωσης (λεπτά)"
 
-[admin.settings.security.jwt.persistence]
-description = "Αποθήκευση κλειδιών JWT μόνιμα ώστε να επιβιώνουν επανεκκινήσεις διακομιστή"
-label = "Ενεργοποίηση μόνιμης αποθήκευσης κλειδιών"
-
 [admin.settings.security.jwt.secureCookie]
 description = "Απαιτεί HTTPS για τα cookies JWT (συνιστάται για παραγωγή)"
 label = "Ασφαλές cookie"
+
+[admin.settings.security.jwt.tokenExpiryMinutes]
+description = "Διάρκεια ζωής access token σε λεπτά για πελάτες ιστού (προεπιλογή: 1440 = 24 ώρες)"
+label = "Λήξη Web Token (λεπτά)"
 
 [admin.settings.security.loginAttemptCount]
 description = "Μέγιστος αριθμός αποτυχημένων προσπαθειών σύνδεσης πριν από το κλείδωμα λογαριασμού"
@@ -1330,6 +1332,34 @@ description = "Controls whether the application can be embedded in iframes"
 disabled = "Disabled (No X-Frame-Options header)"
 label = "X-Frame-Options"
 sameorigin = "Same Origin (Allow framing from same domain)"
+
+[admin.settings.storage]
+description = "Control server storage and sharing options."
+title = "File Storage & Sharing"
+
+[admin.settings.storage.enabled]
+description = "Allow users to store files on the server."
+label = "Enable Server File Storage"
+
+[admin.settings.storage.sharing.email]
+description = "Allow sharing with email addresses."
+label = "Enable Email Sharing"
+mailLink = "Configure Mail Settings"
+mailNote = "Requires mail configuration. "
+
+[admin.settings.storage.sharing.enabled]
+description = "Allow users to share stored files."
+label = "Enable Sharing"
+
+[admin.settings.storage.sharing.links]
+description = "Allow sharing via signed-in links."
+frontendUrlLink = "Configure in System Settings"
+frontendUrlNote = "Requires a Frontend URL. "
+label = "Enable Share Links"
+
+[admin.settings.storage.signing.enabled]
+description = "Allow users to create multi-participant document signing sessions. Requires server file storage to be enabled."
+label = "Enable Group Signing (Alpha)"
 
 [admin.settings.telegram]
 description = "Ρυθμίστε τη συνδεσιμότητα του bot Telegram, τους ελέγχους πρόσβασης και τα μηνύματα ανατροφοδότησης."
@@ -1491,6 +1521,7 @@ settings = "Μπορείτε να αλλάξετε τις ρυθμίσεις γ�
 title = "Θέλετε να κάνετε το Stirling PDF καλύτερο;"
 
 [annotation]
+annotationStyle = "Στυλ επισήμανσης"
 applyChanges = "Εφαρμογή αλλαγών"
 backgroundColor = "Χρώμα φόντου"
 borderOff = "Περίγραμμα: Ανενεργό"
@@ -1500,6 +1531,8 @@ chooseColor = "Επιλογή χρώματος"
 circle = "Κύκλος"
 clearBackground = "Αφαίρεση φόντου"
 color = "Χρώμα"
+comment = "Σχόλιο"
+comments = "Σχόλια"
 contents = "Κείμενο"
 delete = "Διαγραφή"
 desc = "Χρησιμοποιήστε επισήμανση, πένα, κείμενο και σημειώσεις. Οι αλλαγές παραμένουν ενεργές—δεν απαιτείται επίπεδωση."
@@ -1517,7 +1550,6 @@ editStampHint = "Για να αλλάξετε την εικόνα, διαγρά�
 editSwitchToSelect = "Μεταβείτε σε «Επιλογή & επεξεργασία» για να επεξεργαστείτε αυτόν τον σχολιασμό."
 editText = "Επεξεργασία πλαισίου κειμένου"
 editTextMarkup = "Επεξεργασία επισημάνσεων κειμένου"
-annotationStyle = "Στυλ επισήμανσης"
 ellipse = "Έλλειψη"
 exit = "Έξοδος από λειτουργία σχολιασμού"
 fillColor = "Χρώμα γεμίσματος"
@@ -1527,14 +1559,11 @@ freehandHighlighter = "Ελεύθερη επισήμανση"
 highlight = "Επισήμανση"
 imagePreview = "Προεπισκόπηση"
 inkHighlighter = "Ελεύθερη επισήμανση"
+insertText = "Εισαγωγή κειμένου"
 line = "Γραμμή"
 lineArrow = "Βέλος"
 noBackground = "Χωρίς φόντο"
 note = "Σημείωση"
-comment = "Σχόλιο"
-comments = "Σχόλια"
-insertText = "Εισαγωγή κειμένου"
-replaceText = "Αντικατάσταση κειμένου"
 noteIcon = "Εικονίδιο σημείωσης"
 notesStamps = "Σημειώσεις & Σφραγίδες"
 opacity = "Αδιαφάνεια"
@@ -1544,6 +1573,7 @@ polyline = "Πολυγραμμή"
 properties = "Ιδιότητες"
 rectangle = "Ορθογώνιο"
 redo = "Επανάληψη"
+replaceText = "Αντικατάσταση κειμένου"
 saveChanges = "Αποθήκευση αλλαγών"
 saveFailed = "Αδυναμία αποθήκευσης αντιγράφου"
 saveReady = "Έτοιμο για λήψη"
@@ -1597,68 +1627,6 @@ goToSettings = "Μετάβαση στις ρυθμίσεις ελέγχου"
 notAvailable = "Το σύστημα ελέγχου δεν είναι διαθέσιμο"
 notAvailableMessage = "Το σύστημα ελέγχου δεν έχει ρυθμιστεί ή δεν είναι διαθέσιμο."
 
-[audit.error]
-title = "Σφάλμα φόρτωσης συστήματος ελέγχου"
-
-[audit.export]
-clearFilters = "Εκκαθάριση"
-description = "Εξαγωγή συμβάντων ελέγχου σε μορφή CSV ή JSON. Χρησιμοποιήστε φίλτρα για να περιορίσετε τα εξαγόμενα δεδομένα."
-endDate = "Ημερομηνία λήξης"
-error = "Αποτυχία εξαγωγής δεδομένων"
-exportButton = "Εξαγωγή δεδομένων"
-fieldAuthor = "Συγγραφέας (από PDF)"
-fieldDate = "Ημερομηνία"
-fieldDocumentName = "Όνομα εγγράφου"
-fieldFileHash = "Κατακερματισμός αρχείου (SHA-256)"
-fieldIpAddress = "Διεύθυνση IP"
-fieldOperationResults = "Αποτελέσματα λειτουργίας"
-fieldOutcome = "Αποτέλεσμα (Επιτυχία/Αποτυχία)"
-fieldTool = "Εργαλείο"
-fieldUsername = "Όνομα χρήστη"
-filterByType = "Φιλτράρισμα ανά τύπο"
-filterByUser = "Φιλτράρισμα ανά χρήστη"
-filters = "Φίλτρα (Προαιρετικά)"
-format = "Μορφή εξαγωγής"
-selectFields = "Επιλογή πεδίων προς συμπερίληψη"
-startDate = "Ημερομηνία έναρξης"
-title = "Εξαγωγή δεδομένων ελέγχου"
-verboseRequired = "Απαιτεί επίπεδο ελέγχου VERBOSE"
-
-[audit.systemStatus]
-autoRefresh = "Αυτόματη ανανέωση"
-autoRefreshLabel = "Αυτόματη ανανέωση κάθε 30 δευτ."
-captureBySettings = "Ενεργοποίηση από τις ρυθμίσεις"
-capturedFields = "Καταγεγραμμένα πεδία"
-date = "Ημερομηνία"
-days = "ημέρες"
-disabled = "Ανενεργή"
-documentName = "Όνομα εγγράφου"
-enabled = "Ενεργή"
-fileHash = "Κατακερματισμός αρχείου"
-level = "Επίπεδο ελέγχου"
-pdfAuthor = "Συγγραφέας PDF"
-retention = "Περίοδος διατήρησης"
-status = "Καταγραφή ελέγχου"
-title = "Κατάσταση συστήματος"
-tool = "Εργαλείο"
-totalEvents = "Σύνολο συμβάντων"
-username = "Όνομα χρήστη"
-verboseOnly = "Μόνο VERBOSE"
-
-[audit.stats]
-activeUsers = "Ενεργοί χρήστες"
-attention = "Απαιτεί προσοχή"
-avgLatency = "Μέση καθυστέρηση"
-error = "Σφάλμα φόρτωσης στατιστικών"
-errorLoadingStats = "Αποτυχία φόρτωσης στατιστικών"
-excellent = "Άριστο"
-good = "Καλό"
-noData = "N/A"
-successRate = "Ποσοστό επιτυχίας"
-title = "Σύνοψη"
-totalEvents = "Συνολικά συμβάντα"
-vsLastPeriod = "σε σχέση με την προηγούμενη περίοδο"
-
 [audit.charts]
 byTool = "Κορυφαία χρησιμοποιούμενα εργαλεία"
 byType = "Συμβάντα ανά τύπο"
@@ -1671,6 +1639,27 @@ noData = "Δεν υπάρχουν δεδομένα για αυτήν την πε
 overTime = "Συμβάντα με την πάροδο του χρόνου"
 title = "Πίνακας ελέγχου ελέγχου"
 week = "Εβδομάδα"
+
+[audit.clearData]
+cancel = "Ακύρωση"
+codeDoesNotMatch = "Ο κωδικός δεν ταιριάζει"
+codePlaceholder = "Πληκτρολογήστε τον κωδικό εδώ"
+confirmationCode = "Κωδικός επιβεβαίωσης"
+confirmationRequired = "Διαγραφή όλων των δεδομένων ελέγχου"
+confirmMessage = "Αυτό θα αφαιρέσει μόνιμα όλα τα αρχεία καταγραφής ελέγχου. Εισαγάγετε τον κωδικό επιβεβαίωσης παρακάτω για να συνεχίσετε."
+confirmTitle = "Επιβεβαιώστε ότι θέλετε να διαγράψετε"
+deleteButton = "Διαγραφή"
+enterCode = "Κωδικός επιβεβαίωσης"
+enterCodeBelow = "Εισαγάγετε τον κωδικό ακριβώς όπως εμφανίζεται παραπάνω (διάκριση πεζών-κεφαλαίων)"
+initiateDelete = "Διαγραφή όλων των δεδομένων"
+irreversible = "ΜΗ ΑΝΑΣΤΡΕΨΙΜΟ"
+success = "Επιτυχία"
+successMessage = "Όλα τα δεδομένα ελέγχου διαγράφηκαν με επιτυχία"
+warning1 = "Αυτή η ενέργεια δεν μπορεί να αναιρεθεί"
+warning2 = "Η διαγραφή δεδομένων ελέγχου θα αφαιρέσει οριστικά όλα τα ιστορικά αρχεία καταγραφής ελέγχου, συμπεριλαμβανομένων συμβάντων ασφαλείας, δραστηριοτήτων χρηστών και λειτουργιών αρχείων από τη βάση δεδομένων."
+
+[audit.error]
+title = "Σφάλμα φόρτωσης συστήματος ελέγχου"
 
 [audit.events]
 actions = "Ενέργειες"
@@ -1698,40 +1687,81 @@ type = "Τύπος"
 user = "Χρήστης"
 viewDetails = "Προβολή λεπτομερειών"
 
+[audit.export]
+clearFilters = "Εκκαθάριση"
+description = "Εξαγωγή συμβάντων ελέγχου σε μορφή CSV ή JSON. Χρησιμοποιήστε φίλτρα για να περιορίσετε τα εξαγόμενα δεδομένα."
+endDate = "Ημερομηνία λήξης"
+error = "Αποτυχία εξαγωγής δεδομένων"
+exportButton = "Εξαγωγή δεδομένων"
+fieldAuthor = "Συγγραφέας (από PDF)"
+fieldDate = "Ημερομηνία"
+fieldDocumentName = "Όνομα εγγράφου"
+fieldFileHash = "Κατακερματισμός αρχείου (SHA-256)"
+fieldIpAddress = "Διεύθυνση IP"
+fieldOperationResults = "Αποτελέσματα λειτουργίας"
+fieldOutcome = "Αποτέλεσμα (Επιτυχία/Αποτυχία)"
+fieldTool = "Εργαλείο"
+fieldUsername = "Όνομα χρήστη"
+filterByType = "Φιλτράρισμα ανά τύπο"
+filterByUser = "Φιλτράρισμα ανά χρήστη"
+filters = "Φίλτρα (Προαιρετικά)"
+format = "Μορφή εξαγωγής"
+selectFields = "Επιλογή πεδίων προς συμπερίληψη"
+startDate = "Ημερομηνία έναρξης"
+title = "Εξαγωγή δεδομένων ελέγχου"
+verboseRequired = "Απαιτεί επίπεδο ελέγχου VERBOSE"
+
 [audit.filters]
 allOutcomes = "Όλα"
 failureOnly = "Μόνο αποτυχίες"
-last7Days = "Τελευταίες 7 ημέρες"
 last30Days = "Τελευταίες 30 ημέρες"
+last7Days = "Τελευταίες 7 ημέρες"
 outcomeFilter = "Αποτέλεσμα"
 quickPresets = "Γρήγορα φίλτρα"
 successOnly = "Μόνο επιτυχίες"
 thisMonth = "Αυτόν τον μήνα"
 today = "Σήμερα"
 
+[audit.stats]
+activeUsers = "Ενεργοί χρήστες"
+attention = "Απαιτεί προσοχή"
+avgLatency = "Μέση καθυστέρηση"
+error = "Σφάλμα φόρτωσης στατιστικών"
+errorLoadingStats = "Αποτυχία φόρτωσης στατιστικών"
+excellent = "Άριστο"
+good = "Καλό"
+noData = "N/A"
+successRate = "Ποσοστό επιτυχίας"
+title = "Σύνοψη"
+totalEvents = "Συνολικά συμβάντα"
+vsLastPeriod = "σε σχέση με την προηγούμενη περίοδο"
+
+[audit.systemStatus]
+autoRefresh = "Αυτόματη ανανέωση"
+autoRefreshLabel = "Αυτόματη ανανέωση κάθε 30 δευτ."
+captureBySettings = "Ενεργοποίηση από τις ρυθμίσεις"
+capturedFields = "Καταγεγραμμένα πεδία"
+date = "Ημερομηνία"
+days = "ημέρες"
+disabled = "Ανενεργή"
+documentName = "Όνομα εγγράφου"
+enabled = "Ενεργή"
+fileHash = "Κατακερματισμός αρχείου"
+level = "Επίπεδο ελέγχου"
+pdfAuthor = "Συγγραφέας PDF"
+retention = "Περίοδος διατήρησης"
+status = "Καταγραφή ελέγχου"
+title = "Κατάσταση συστήματος"
+tool = "Εργαλείο"
+totalEvents = "Σύνολο συμβάντων"
+username = "Όνομα χρήστη"
+verboseOnly = "Μόνο VERBOSE"
+
 [audit.tabs]
 clearData = "Καθαρισμός δεδομένων"
 dashboard = "Πίνακας ελέγχου"
 events = "Συμβάντα ελέγχου"
 export = "Εξαγωγή"
-
-[audit.clearData]
-cancel = "Ακύρωση"
-codeDoesNotMatch = "Ο κωδικός δεν ταιριάζει"
-codePlaceholder = "Πληκτρολογήστε τον κωδικό εδώ"
-confirmationCode = "Κωδικός επιβεβαίωσης"
-confirmationRequired = "Διαγραφή όλων των δεδομένων ελέγχου"
-confirmMessage = "Αυτό θα αφαιρέσει μόνιμα όλα τα αρχεία καταγραφής ελέγχου. Εισαγάγετε τον κωδικό επιβεβαίωσης παρακάτω για να συνεχίσετε."
-confirmTitle = "Επιβεβαιώστε ότι θέλετε να διαγράψετε"
-deleteButton = "Διαγραφή"
-enterCode = "Κωδικός επιβεβαίωσης"
-enterCodeBelow = "Εισαγάγετε τον κωδικό ακριβώς όπως εμφανίζεται παραπάνω (διάκριση πεζών-κεφαλαίων)"
-initiateDelete = "Διαγραφή όλων των δεδομένων"
-irreversible = "ΜΗ ΑΝΑΣΤΡΕΨΙΜΟ"
-success = "Επιτυχία"
-successMessage = "Όλα τα δεδομένα ελέγχου διαγράφηκαν με επιτυχία"
-warning1 = "Αυτή η ενέργεια δεν μπορεί να αναιρεθεί"
-warning2 = "Η διαγραφή δεδομένων ελέγχου θα αφαιρέσει οριστικά όλα τα ιστορικά αρχεία καταγραφής ελέγχου, συμπεριλαμβανομένων συμβάντων ασφαλείας, δραστηριοτήτων χρηστών και λειτουργιών αρχείων από τη βάση δεδομένων."
 
 [auth]
 accessDenied = "Απαγορεύεται η πρόσβαση"
@@ -2058,29 +2088,69 @@ keywords = "Λέξεις-κλειδιά: odd, even"
 numbers = "Αριθμοί/εύρη: 5, 10-20"
 progressions = "Πρόοδοι: 3n, 4n+1"
 
+[certificateChoice.tooltip]
+header = "Certificate Types"
+
+[certificateChoice.tooltip.organization]
+bullet1 = "Managed by system administrators"
+bullet2 = "Shared across authorized users"
+bullet3 = "Represents company identity, not individual"
+bullet4 = "Best for: Official documents, team signatures"
+description = "A shared certificate provided by your organization. Used for company-wide signing authority."
+title = "Organization Certificate"
+
+[certificateChoice.tooltip.personal]
+bullet1 = "Generated automatically on first use"
+bullet2 = "Tied to your user account"
+bullet3 = "Cannot be shared with other users"
+bullet4 = "Best for: Personal documents, individual accountability"
+description = "An auto-generated certificate unique to your user account. Suitable for individual signatures."
+title = "Personal Certificate"
+
+[certificateChoice.tooltip.upload]
+bullet1 = "Requires P12/PFX file and password"
+bullet2 = "Can be issued by external Certificate Authorities"
+bullet3 = "Higher trust level for legal documents"
+bullet4 = "Best for: Legally binding contracts, external validation"
+description = "Use your own PKCS#12 certificate file. Provides full control over certificate properties."
+title = "Upload Custom P12"
+
 [certSign]
+allSigned = "All participants have signed. Ready to finalize."
+awaitingSignatures = "Awaiting signatures"
 chooseCertificate = "Επιλέξτε αρχείο πιστοποιητικού"
 chooseJksFile = "Επιλέξτε αρχείο JKS"
 chooseP12File = "Επιλέξτε αρχείο PKCS12"
 choosePfxFile = "Επιλέξτε αρχείο PFX"
 choosePrivateKey = "Επιλέξτε αρχείο ιδιωτικού κλειδιού"
+declined = "Declined"
+fetchFailed = "Failed to load signing data"
 filenamePrefix = "υπογεγραμμένο"
+finalized = "Finalized"
 location = "Τοποθεσία"
 logoTitle = "Λογότυπο"
 name = "Όνομα"
 noLogo = "Χωρίς λογότυπο"
+notified = "Pending"
 pageNumber = "Αριθμός σελίδας"
+partialNote = "You can finalize early with current signatures. Unsigned participants will be excluded."
 password = "Εισάγετε τον κωδικό πρόσβασης του Keystore ή του ιδιωτικού κλειδιού (εάν υπάρχει):"
 passwordOptional = "Αφήστε κενό αν δεν υπάρχει κωδικός πρόσβασης"
+pending = "Pending"
+readyToFinalize = "Ready to finalize"
 reason = "Αιτία"
 serverCertMessage = "Χρήση πιστοποιητικού διακομιστή - δεν απαιτούνται αρχεία ή κωδικός πρόσβασης"
 showLogo = "Εμφάνιση λογότυπου"
+signatureProgress = "{{signedCount}}/{{totalCount}} signatures"
+signed = "Signed"
 tags = "πιστοποίηση,PEM,P12,επίσημο,κρυπτογράφηση"
 title = "Υπογραφή με πιστοποιητικό"
+viewed = "Viewed"
 
 [certSign.appearance]
 invisible = "Αόρατη"
 stepTitle = "Εμφάνιση υπογραφής"
+visibility = "Visibility"
 visible = "Ορατή"
 
 [certSign.appearance.options]
@@ -2129,8 +2199,214 @@ title = "Ποια επιλογή να χρησιμοποιήσω;"
 [certSign.certTypeStep]
 stepTitle = "Μορφή πιστοποιητικού"
 
+[certSign.collab.addParticipants]
+add = "Add {{count}} Participant(s)"
+back = "Back"
+configureSignatures = "Configure Signature Settings"
+continue = "Continue to Signature Settings"
+reasonHelp = "Pre-set a signing reason for these participants (optional, they can override when signing)"
+reasonPlaceholder = "e.g. Approval, Review..."
+selectUsers = "Select Users"
+
+[certSign.collab.finalize]
+button = "Finalize and Load Signed PDF"
+early = "Finalize with Current Signatures"
+
+[certSign.collab.sessionCreation]
+includeSummaryPage = "Include Signature Summary Page"
+includeSummaryPageHelp = "A summary page will be added at the end with all signature metadata. The digital certificate signature boxes on individual pages will be suppressed (wet signatures are unaffected)."
+
+[certSign.collab.sessionDetail]
+addButton = "Add Participants"
+addParticipants = "Add Participants"
+addParticipantsError = "Failed to add participants"
+backToList = "Back to Sessions"
+deleteConfirm = "Are you sure? This cannot be undone."
+deleted = "Session deleted"
+deleteError = "Failed to delete session"
+deleteSession = "Delete Session"
+dueDate = "Due Date"
+finalizeError = "Failed to finalize session"
+loadPdfError = "Failed to load signed PDF"
+loadSignedPdf = "Load Signed PDF into Active Files"
+messageLabel = "Message"
+noAdditionalInfo = "No additional information"
+owner = "Owner"
+participantRemoved = "Participant removed"
+participants = "Participants"
+participantsAdded = "Participants added successfully"
+removeParticipant = "Remove"
+removeParticipantError = "Failed to remove participant"
+selectUsers = "Select users..."
+sessionInfo = "Session Info"
+workbenchTitle = "Session Management"
+
+[certSign.collab.sessionList]
+active = "Active"
+finalized = "Finalized"
+
+[certSign.collab.signatureSettings]
+description = "Configure how signatures will appear for all participants"
+title = "Signature Appearance"
+
+[certSign.collab.signRequest]
+addedToFiles = "Document added to active files"
+addSignature = "Add Your Signature"
+addToFiles = "Add to Active Files"
+advancedSettings = "Advanced Settings"
+backToList = "Back to Sign Requests"
+certificateChoice = "Select a certificate to sign with"
+changeSignature = "Change signature"
+clearSignature = "Clear Signature"
+completeAndSign = "Complete & Sign"
+createNewSignature = "Create New Signature"
+decline = "Decline Request"
+declineButton = "Decline"
+deleteSelected = "Delete selected signature"
+drawSignature = "Draw your signature below"
+dueDate = "Due Date"
+fileTooLarge = "File size must be less than 5MB"
+fontFamily = "Font Family"
+fontSize = "Font Size: {{size}}px"
+fontSizePlaceholder = "Size"
+from = "From"
+invalidCertFile = "Please select a P12 or PFX certificate file"
+invalidFileType = "Please select an image file"
+location = "Location (Optional)"
+locationPlaceholder = "Where are you signing from?"
+message = "Message"
+noCertificate = "Please select a certificate file"
+noSignatures = "Please place at least one signature on the PDF"
+p12File = "P12/PFX Certificate File"
+password = "Certificate Password"
+passwordPlaceholder = "Enter password..."
+penColor = "Pen Color"
+penSize = "Pen Size: {{size}}px"
+placementActive = "Click PDF to place"
+placeSignatureButton = "Place Signature on PDF"
+reason = "Reason (Optional)"
+reasonPlaceholder = "Why are you signing?"
+removeCertFile = "Remove File"
+removeImage = "Remove Image"
+savedSignatures = "Saved Signatures"
+selectFile = "Select Image File"
+selectSignatureTitle = "Select or Create Signature"
+signatureInfo = "These settings are configured by the document owner"
+signaturePlaced = "Signature placed on page"
+signatureSettings = "Signature Settings"
+signatureText = "Signature Text"
+signatureTextPlaceholder = "Enter your name..."
+signatureTypeLabel = "Signature Type"
+signButton = "Sign Document"
+signingTitle = "Signing"
+textColor = "Text Color"
+typeSignature = "Type your name to create a signature"
+uploadCert = "Custom Certificate"
+uploadCertDesc = "Use your own P12/PFX certificate"
+uploadSignature = "Upload your signature image"
+usePersonalCert = "Personal Certificate"
+usePersonalCertDesc = "Auto-generated for your account"
+useServerCert = "Organization Certificate"
+useServerCertDesc = "Shared organization certificate"
+workbenchTitle = "Sign Request"
+
+[certSign.collab.signRequest.canvas]
+colorPickerTitle = "Choose stroke colour"
+continue = "Continue"
+
+[certSign.collab.signRequest.certModal]
+description = "You have placed {{count}} signature(s). Choose your certificate to complete signing."
+sign = "Sign Document"
+title = "Configure Certificate"
+
+[certSign.collab.signRequest.image]
+hint = "Upload a PNG or JPG image of your signature"
+
+[certSign.collab.signRequest.mode]
+move = "Move Signature"
+place = "Place Signature"
+title = "Sign or move mode"
+
+[certSign.collab.signRequest.modeTabs]
+draw = "Draw"
+image = "Upload"
+text = "Type"
+
+[certSign.collab.signRequest.placeSignature]
+message = "Click on the PDF to place your signature"
+title = "Place Signature"
+
+[certSign.collab.signRequest.preview]
+imageAlt = "Selected signature"
+missing = "No preview"
+textFallback = "Signature"
+
+[certSign.collab.signRequest.saved]
+defaultCanvasLabel = "Drawing signature"
+defaultImageLabel = "Uploaded signature"
+defaultLabel = "Signature"
+defaultTextLabel = "Typed signature"
+delete = "Delete signature"
+none = "No saved signatures"
+
+[certSign.collab.signRequest.signatureType]
+draw = "Draw"
+type = "Type"
+upload = "Upload"
+
+[certSign.collab.signRequest.steps]
+back = "Back"
+cancelPlacement = "Cancel Placement"
+certificate = "Certificate"
+clickMultipleTimes = "Click on the PDF multiple times to place signatures. Drag any signature to move or resize it."
+clickToPlace = "Click on the PDF where you would like your signature to appear."
+continue = "Continue to Certificate Selection"
+continueToPlacement = "Continue to Placement"
+continueToReview = "Continue to Review"
+createSignature = "Create Signature"
+invisible = "Invisible"
+location = "Location:"
+multipleSignatures = "{{count}} signatures will be applied to the PDF"
+oneSignature = "1 signature will be applied to the PDF"
+placeOnPdf = "Place on PDF"
+reason = "Reason:"
+reviewTitle = "Review Before Signing"
+signaturePlaced = "Signature placed on page {{page}}. You can adjust the position by clicking again or continue to review."
+visibility = "Visibility:"
+visible = "Visible"
+yourSignatures = "Your Signatures ({{count}})"
+
+[certSign.collab.signRequest.text]
+colorLabel = "Color"
+fontLabel = "Font"
+fontSizeLabel = "Size"
+fontSizePlaceholder = "16"
+label = "Signature Text"
+modalHint = "Enter your name, then click Continue to place it on the PDF."
+placeholder = "Enter your name..."
+
+[certSign.collab.userSelector]
+inviteUsers = "Add Users"
+loadError = "Failed to load users"
+noTeam = "No Team"
+noUsers = "No other users found."
+placeholder = "Select users..."
+
 [certSign.error]
 failed = "Παρουσιάστηκε σφάλμα κατά την επεξεργασία υπογραφών."
+
+[certSign.mobile]
+panelActions = "Actions"
+panelDocument = "Document"
+panelPeople = "People"
+
+[certSign.sessions]
+deleted = "Session deleted"
+fetchFailed = "Failed to load session details"
+finalized = "Session finalized"
+loaded = "Signed PDF loaded"
+pdfNotReady = "PDF Not Ready"
+pdfNotReadyDesc = "The signed PDF is being generated. Please try again in a moment."
 
 [certSign.sign]
 results = "Υπογεγραμμένο PDF"
@@ -2368,6 +2644,9 @@ title = "Αλλαγή δικαιωμάτων"
 
 [changePermissions.tooltip.warning]
 text = "Για να καταστούν αυτά τα δικαιώματα μη τροποποιήσιμα, χρησιμοποιήστε το εργαλείο Προσθήκη Κωδικού για να ορίσετε κωδικό πρόσβασης κατόχου."
+
+[cloudBadge]
+tooltip = "Αυτή η λειτουργία θα χρησιμοποιήσει τις πιστώσεις cloud σας"
 
 [colorPicker]
 title = "Επιλέξτε χρώμα"
@@ -2709,9 +2988,11 @@ blackwhite = "Μαύρο & Λευκό"
 cbrDpi = "DPI για απόδοση εικόνων"
 cbrOptions = "Επιλογές CBR"
 cbrOutputOptions = "Επιλογές PDF σε CBR"
+cbrToPdf = "CBR → PDF"
 cbzDpi = "DPI για απόδοση εικόνας"
 cbzOptions = "Επιλογές CBZ σε PDF"
 cbzOutputOptions = "Επιλογές PDF σε CBZ"
+cbzToPdf = "CBZ → PDF"
 color = "Χρώμα"
 colorType = "Τύπος χρώματος"
 combineImages = "Συνδυασμός εικόνων"
@@ -2729,13 +3010,16 @@ desc = "Μετατρέψτε αρχεία μεταξύ διαφορετικών 
 downloadConverted = "Λήψη μετατρεπόμενου αρχείου"
 downloadHtml = "Λήψη ενδιάμεσου αρχείου HTML αντί για PDF"
 dpi = "DPI"
+ebookToPdf = "eBook → PDF"
 emailOptions = "Επιλογές Email σε PDF"
+emlToPdf = "Email → PDF"
 errorConversion = "Παρουσιάστηκε σφάλμα κατά τη μετατροπή του αρχείου."
 errorNoFiles = "Επιλέξτε τουλάχιστον ένα αρχείο για μετατροπή."
 errorNoFormat = "Επιλέξτε τόσο μορφή προέλευσης όσο και προορισμού."
 errorNotSupported = "Η μετατροπή από {{from}} σε {{to}} δεν υποστηρίζεται."
 fileFormat = "Μορφή αρχείου"
 files = "Αρχεία"
+fileToPdf = "Office/Document → PDF"
 fillPage = "Γέμισμα σελίδας"
 fitDocumentToPage = "Προσαρμογή εγγράφου στη σελίδα"
 fitOption = "Επιλογή προσαρμογής"
@@ -2763,6 +3047,9 @@ pdfaFormat = "Μορφή PDF/A"
 pdfaNote = "Το PDF/A-1b είναι πιο συμβατό, το PDF/A-2b υποστηρίζει περισσότερες δυνατότητες."
 pdfaOptions = "Επιλογές PDF/A"
 pdfOptions = "Επιλογές PDF"
+pdfToCbr = "PDF → CBR"
+pdfToCbz = "PDF → CBZ"
+pdfToEpub = "PDF → EPUB"
 pdfxDescription = "Το PDF/X είναι ένα υποσύνολο PDF προτύπου ISO για αξιόπιστη εκτύπωση και ανταλλαγή γραφικών."
 pdfxDigitalSignatureWarning = "Το PDF περιέχει ψηφιακή υπογραφή. Αυτή θα αφαιρεθεί στο επόμενο βήμα."
 pptExt = "PowerPoint (.pptx)"
@@ -2777,6 +3064,7 @@ sourceFormatPlaceholder = "Μορφή προέλευσης"
 strictMode = "Strict Mode"
 strictModeDesc = "Error if conversion is not perfect (uses VeraPDF verification)"
 svgPdfOptions = "SVG to PDF Options"
+svgToPdf = "SVG → PDF"
 svgVectorNote = "SVG files are rendered as vector graphics for crisp output at any resolution. Dimensions from the SVG determine the PDF page size."
 targetFormatPlaceholder = "Μορφή προορισμού"
 textRtf = "Κείμενο/RTF"
@@ -2786,15 +3074,6 @@ webOptions = "Επιλογές Web σε PDF"
 wordDoc = "Έγγραφο Word"
 wordDocExt = "Έγγραφο Word (.docx)"
 zoomLevel = "Επίπεδο ζουμ"
-cbrToPdf = "CBR → PDF"
-cbzToPdf = "CBZ → PDF"
-ebookToPdf = "eBook → PDF"
-emlToPdf = "Email → PDF"
-fileToPdf = "Office/Document → PDF"
-pdfToCbr = "PDF → CBR"
-pdfToCbz = "PDF → CBZ"
-pdfToEpub = "PDF → EPUB"
-svgToPdf = "SVG → PDF"
 
 [convert.ebookOptions]
 ebookOptions = "Επιλογές eBook σε PDF"
@@ -2858,6 +3137,77 @@ description = "These cookies are essential for the website to function properly.
 [cookieBanner.services]
 posthog = "PostHog Analytics"
 scarf = "Scarf Pixel"
+
+[credits]
+enableOverageBilling = "Ενεργοποίηση χρέωσης υπέρβασης"
+maybeLater = "Ίσως αργότερα"
+upgrade = "Αναβάθμιση"
+
+[credits.insufficient]
+brief = "Μη επαρκείς πιστώσεις. Χρειάζεστε {{required}} πιστώσεις αλλά έχετε {{current}}."
+freeTier = "Αναβαθμίστε σε Team για 10x περισσότερες πιστώσεις και απεριόριστη χρέωση υπέρβασης."
+managedMember = "Επικοινωνήστε με τον επικεφαλής της ομάδας σας για βοήθεια."
+message = "Δεν έχετε αρκετές πιστώσεις για να εκτελέσετε το {{tool}}. Αυτή τη στιγμή έχετε {{current}} πιστώσεις."
+messageWithAmount = "Χρειάζεστε {{required}} πιστώσεις για να εκτελέσετε το {{tool}}, αλλά έχετε μόνο {{current}}."
+teamMember = "Ενεργοποιήστε τη χρέωση υπέρβασης ώστε να μην ξεμείνετε ποτέ από πιστώσεις."
+title = "Μη επαρκείς πιστώσεις"
+
+[credits.modal]
+advancedMonitoring = "Προηγμένη παρακολούθηση"
+allInOneWorkspace = "Ενιαίος χώρος εργασίας PDF (προβολέας, εργαλεία & agent)"
+apiSandbox = "API sandbox"
+contactSales = "Επικοινωνία με Πωλήσεις"
+creditsRemaining = "Απομένουν {{current}} από {{total}}"
+creditsThisMonth = "Μηνιαίες πιστώσεις"
+current = "Τρέχον πλάνο"
+customPricing = "Προσαρμοσμένη"
+customSmartFolders = "Προσαρμοσμένοι Έξυπνοι Φάκελοι"
+dedicatedSupportSlas = "Αφοσιωμένη υποστήριξη & SLA"
+enterpriseSubscription = "Enterprise"
+everythingInCredits = "Ό,τι στο Credits, συν:"
+everythingInFree = "Ό,τι στο Free, συν:"
+fasterThroughput = "10x ταχύτερος ρυθμός επεξεργασίας"
+forRegularWork = "Για τακτική εργασία με PDF:"
+freeTier = "Free Tier"
+fullyPrivateFiles = "Πλήρως ιδιωτικά αρχεία"
+largeFileProcessing = "Επεξεργασία μεγάλων αρχείων"
+managedMemberMessage = "Έχετε απεριόριστη πρόσβαση σε πιστώσεις μέσω της ομάδας σας. Αν χρειάζεστε βοήθεια, επικοινωνήστε με τον επικεφαλής της ομάδας σας."
+managedMemberTitle = "Απεριόριστες πιστώσεις"
+meteringBillingNote = "Οι πιστώσεις υπέρβασης χρεώνονται μηνιαίως μαζί με τη συνδρομή Team. Παρακολουθήστε τη χρήση σας οποιαδήποτε στιγμή στις ρυθμίσεις λογαριασμού."
+meteringExplanation = "Το πλάνο Team περιλαμβάνει {{credits}} πιστώσεις τον μήνα. Όταν εξαντληθούν, η χρέωση υπέρβασης παρέχει αυτόματα επιπλέον πιστώσεις ώστε να μη χρειαστεί ποτέ να σταματήσετε να εργάζεστε."
+meteringIncluded = "{{credits}} πιστώσεις/μήνα περιλαμβάνονται με το Team"
+meteringNeverRunOut = "Μην ξεμείνετε ποτέ από πιστώσεις"
+meteringNoCommitment = "Χωρίς δέσμευση, ακυρώνετε οποτεδήποτε"
+meteringPayAsYouGo = "Πληρώνετε μόνο ό,τι χρησιμοποιείτε"
+meteringPrice = "Επιπλέον πιστώσεις με {{price}}/πίστωση"
+meteringTitle = "Χρέωση υπέρβασης ανά χρήση"
+monthlyCredits = "μηνιαίες πιστώσεις"
+orgWideAccess = "Έλεγχοι πρόσβασης σε όλο τον οργανισμό"
+overage = "υπέρβαση"
+perMonth = "/μήνα"
+popular = "Δημοφιλές"
+premiumAiModels = "Premium μοντέλα AI"
+prioritySupport = "Υποστήριξη προτεραιότητας"
+privateDocCloud = "Ιδιωτικό Document Cloud"
+ragFineTuning = "RAG + fine-tuning"
+secureApiAccess = "Ασφαλής πρόσβαση API"
+selfHostLink = "Δείτε την τεκμηρίωση και τα πλάνα"
+selfHostPrompt = "Θέλετε να το φιλοξενήσετε μόνοι σας;"
+standardThroughput = "Τυπικός ρυθμός επεξεργασίας"
+subtitle = "Αναβαθμίστε σε Team για 10x τις πιστώσεις και ταχύτερη επεξεργασία."
+subtitlePro = "Ενεργοποιήστε αυτόματη χρέωση υπέρβασης ώστε να μην ξεμείνετε ποτέ από πιστώσεις."
+teamLeaderOnly = "Μόνο οι επικεφαλής ομάδας μπορούν να ενεργοποιήσουν τη χρέωση υπέρβασης"
+teamSubscription = "Team"
+titleExhausted = "Έχετε χρησιμοποιήσει τις δωρεάν πιστώσεις σας"
+titleExhaustedPro = "Έχετε εξαντλήσει τις πιστώσεις σας"
+unlimitedApiAccess = "Απεριόριστη πρόσβαση API"
+unlimitedMonthlyCredits = "Site License"
+unlimitedSeats = "Απεριόριστες θέσεις"
+
+[credits.modal.features]
+everythingInCredits = "Ό,τι στο Credits, συν:"
+everythingInFree = "Ό,τι στο Free, συν:"
+forRegularWork = "Για τακτική εργασία με PDF:"
 
 [crop]
 autoCrop = "Αυτόματη περικοπή κενού"
@@ -3175,10 +3525,14 @@ addFiles = "Προσθήκη αρχείων"
 [fileManager]
 active = "Ενεργό"
 addToUpload = "Προσθήκη στη μεταφόρτωση"
+changesNotUploaded = "Changes not uploaded"
 clearAll = "Καθαρισμός όλων"
 clearSelection = "Καθαρισμός επιλογής"
 clickToUpload = "Κάντε κλικ για μεταφόρτωση αρχείων"
 closeFile = "Κλείσιμο αρχείου"
+cloudFile = "Cloud file"
+copyCreated = "Copy saved to this device."
+copyFailed = "Could not create a copy."
 delete = "Διαγραφή"
 deleteAll = "Διαγραφή όλων"
 deleteSelected = "Διαγραφή επιλεγμένων"
@@ -3197,14 +3551,24 @@ fileSize = "Μέγεθος"
 filesSelected = "επιλεγμένα αρχεία"
 filesStored = "αποθηκευμένα αρχεία"
 fileVersion = "Έκδοση"
+filterAll = "All"
+filterLocal = "Local"
+filterSharedByMe = "Shared by me"
+filterSharedWithMe = "Shared with me"
 googleDrive = "Google Drive"
 googleDriveNotAvailable = "Η ενσωμάτωση με το Google Drive δεν είναι διαθέσιμη"
 googleDriveShort = "Drive"
 hideHistory = "Απόκρυψη ιστορικού"
 lastModified = "Τελευταία τροποποίηση"
+lastSynced = "Last synced"
+leaveShare = "Remove from my list"
+leaveShareFailed = "Could not remove the shared file."
+leaveShareSuccess = "Removed from your shared list."
 loadingFiles = "Φόρτωση αρχείων..."
 loadingHistory = "Φόρτωση ιστορικού..."
 localFiles = "Τοπικά αρχεία"
+localOnly = "Local only"
+makeCopy = "Make a copy"
 mobileShort = "Κινητό"
 mobileUpload = "Μεταφόρτωση από κινητό"
 mobileUploadNotAvailable = "Η μεταφόρτωση από κινητό δεν είναι ενεργή"
@@ -3217,14 +3581,35 @@ openFile = "Άνοιγμα αρχείου"
 openFiles = "Άνοιγμα αρχείων"
 openInFileEditor = "Άνοιγμα στον επεξεργαστή αρχείων"
 openInPageEditor = "Άνοιγμα στον επεξεργαστή σελίδων"
+owner = "Owner"
+ownerUnknown = "Unknown"
 recent = "Πρόσφατα"
 reloadFiles = "Επαναφόρτωση αρχείων"
+removeBoth = "Remove from both"
+removeFilePrompt = "This file is saved on this device and on your server. Where would you like to remove it from?"
+removeFileTitle = "Remove file"
+removeLocalOnly = "This device only"
+removeServerFailed = "Could not remove the file from the server."
+removeServerOnly = "Server only"
+removeServerOnlyPrompt = "This file is stored only on your server. Would you like to remove it from the server?"
+removeServerSuccess = "Removed from server."
+removeSharedPrompt = "This file is shared with you. You can remove it from this device or your shared list."
+removeSharedServerOnlyBlockedPrompt = "This file is shared with you and stored only on the server."
+removeSharedServerOnlyPrompt = "This file is shared with you and stored only on the server. Remove it from your list?"
 restore = "Επαναφορά"
 saveSelected = "Αποθήκευση επιλεγμένων"
 searchFiles = "Αναζήτηση αρχείων..."
 selectAll = "Επιλογή όλων"
 selectedCount = "{{count}} επιλεγμένα"
 selectedFiles = "Επιλεγμένα αρχεία"
+share = "Share"
+sharedByYou = "Shared by you"
+sharedEditNoticeBody = "You do not have edit rights to the server version of this file. Any edits you make will be saved as a local copy."
+sharedEditNoticeConfirm = "Got it"
+sharedEditNoticeTitle = "Read-only server copy"
+sharedWithYou = "Shared with you"
+shareSelected = "Share Selected"
+sharing = "Sharing"
 showAll = "Προβολή όλων"
 showHistory = "Εμφάνιση ιστορικού"
 sortByDate = "Ταξινόμηση κατά ημερομηνία"
@@ -3234,14 +3619,19 @@ storage = "Αποθήκευση"
 storageCleared = "Το πρόγραμμα περιήγησης εκκαθάρισε την αποθήκευση. Τα αρχεία αφαιρέθηκαν. Παρακαλώ μεταφορτώστε τα ξανά."
 storageError = "Παρουσιάστηκε σφάλμα αποθήκευσης"
 storageLow = "Η αποθήκευση εξαντλείται. Εξετάστε την αφαίρεση παλιών αρχείων."
+storageState = "Storage"
 subtitle = "Προσθέστε αρχεία στην αποθήκευσή σας για εύκολη πρόσβαση σε όλα τα εργαλεία"
 supportMessage = "Υποστηρίζεται από αποθήκευση βάσης δεδομένων του προγράμματος περιήγησης για απεριόριστη χωρητικότητα"
+synced = "Synced"
 title = "Μεταφόρτωση αρχείων PDF"
 toolChain = "Εργαλεία που εφαρμόστηκαν"
 totalSelected = "Σύνολο επιλεγμένων"
 unsupported = "Μη υποστηριζόμενο"
 unzip = "Αποσυμπίεση"
+updateOnServer = "Update on Server"
 uploadError = "Αποτυχία μεταφόρτωσης ορισμένων αρχείων."
+uploadSelected = "Upload Selected"
+uploadToServer = "Upload to Server"
 
 [files]
 addFiles = "Προσθήκη αρχείων"
@@ -3473,6 +3863,77 @@ javaScript = "JavaScript"
 layers = "Επίπεδα"
 multimedia = "Πολυμέσα"
 
+[groupSigning.steps]
+back = "Back"
+completed = "Completed"
+current = "Current"
+stepLabel = "Step {{number}}"
+
+[groupSigning.steps.configureDefaults]
+continue = "Continue to Review"
+invisible = "Signatures will be invisible (metadata only)"
+locationLabel = "Location:"
+preview = "Preview"
+reasonLabel = "Reason:"
+title = "Configure Signature Settings"
+visible = "Signatures will be visible on page {{page}}"
+
+[groupSigning.steps.review]
+document = "Document"
+dueDate = "Due Date (Optional)"
+dueDatePlaceholder = "Select due date..."
+invisible = "Invisible (metadata only)"
+location = "Location:"
+logo = "Logo:"
+logoHidden = "No logo"
+logoShown = "Stirling PDF logo shown"
+participantCount = "{{count}} participant(s) will sign in order"
+participants = "Participants"
+reason = "Reason:"
+send = "Send Signing Requests"
+signatureSettings = "Signature Settings"
+title = "Review Session Details"
+titleShort = "Review & Send"
+visibility = "Visibility:"
+visible = "Visible on page {{page}}"
+
+[groupSigning.steps.selectDocument]
+continue = "Continue to Participant Selection"
+noFile = "Please select a single PDF file from your active files to create a signing session."
+selectedFile = "Selected document"
+title = "Select Document"
+
+[groupSigning.steps.selectParticipants]
+continue = "Continue to Signature Settings"
+count = "{{count}} participant(s) selected"
+label = "Select participants"
+placeholder = "Choose participants to sign..."
+title = "Choose Participants"
+
+[groupSigning.tooltip]
+header = "About Group Signing"
+
+[groupSigning.tooltip.finalization]
+bullet1 = "All signatures are applied in the participant order you specified"
+bullet2 = "You can finalize with partial signatures if needed"
+bullet3 = "Once finalized, the session cannot be modified"
+description = "Once all participants have signed (or you choose to finalize early), you can generate the final signed PDF."
+title = "Finalization Process"
+
+[groupSigning.tooltip.roles]
+bullet1 = "Owner (you): Creates session, configures signature defaults, finalizes document"
+bullet2 = "Participants: Create their signature, choose certificate, place on PDF"
+bullet3 = "Participants cannot modify signature visibility, reason, or location settings"
+description = "You control the signature appearance settings for all participants."
+title = "Participant Roles"
+
+[groupSigning.tooltip.sequential]
+bullet1 = "First participant must sign before the second can access the document"
+bullet2 = "Ensures proper signing order for legal compliance"
+bullet3 = "You can reorder participants by dragging them in the list"
+description = "Participants sign documents in the order you specify. Each signer receives a notification when it is their turn."
+title = "Sequential Signing"
+
 [guestBanner]
 dismiss = "Απόκρυψη banner"
 message = "Δημιουργήστε έναν δωρεάν λογαριασμό για να αποθηκεύετε τη δουλειά σας, να έχετε πρόσβαση σε περισσότερες λειτουργίες και να υποστηρίξετε το έργο."
@@ -3535,10 +3996,6 @@ title = "Σχολιασμός"
 desc = "Δημιουργήστε ροές πολλών βημάτων συνδέοντας ενέργειες PDF. Ιδανικό για επαναλαμβανόμενες εργασίες."
 tags = "ροή εργασιών,ακολουθία,αυτοματοποίηση"
 title = "Αυτοματοποίηση"
-
-[home.formFill]
-desc = "Συμπληρώστε πεδία φόρμας PDF διαδραστικά με έναν οπτικό επεξεργαστή"
-title = "Συμπλήρωση φόρμας"
 
 [home.autoRename]
 desc = "Μετονομάζει αυτόματα ένα αρχείο PDF βάσει της ανιχνευμένης κεφαλίδας του"
@@ -3634,6 +4091,10 @@ title = "Εξαγωγή σελίδων"
 desc = "Αφαίρεση όλων των διαδραστικών στοιχείων και φορμών από ένα PDF"
 tags = "απλοποίηση,αφαίρεση,διαδραστικό"
 title = "Ισοπέδωση"
+
+[home.formFill]
+desc = "Συμπληρώστε πεδία φόρμας PDF διαδραστικά με έναν οπτικό επεξεργαστή"
+title = "Συμπλήρωση φόρμας"
 
 [home.getPdfInfo]
 desc = "Λήψη όλων των δυνατών πληροφοριών για τα PDF"
@@ -3785,11 +4246,6 @@ desc = "Προσθήκη υπογραφής σε PDF με σχεδίαση, κε
 tags = "υπογραφή,αυτόγραφο"
 title = "Υπογραφή"
 
-[home.timestampPdf]
-desc = "Προσθέστε χρονική σήμανση εγγράφου RFC 3161 για να αποδείξετε πότε υπήρξε το PDF σας"
-tags = "χρονική σήμανση,RFC 3161,TSA,αρχή χρονικής σήμανσης,χρονική σήμανση εγγράφου,απόδειξη ύπαρξης,διακριτικό χρονικής σήμανσης,αξιόπιστη χρονική σήμανση,υπογραφή χρονικής σήμανσης,συμβολαιογράφηση"
-title = "Χρονική σήμανση PDF"
-
 [home.split]
 desc = "Διαχωρισμός PDF σε πολλαπλά έγγραφα"
 tags = "διαίρεση,διαχωρισμός,σπάσιμο"
@@ -3809,6 +4265,11 @@ title = "Διαχωρισμός PDF ανά Ενότητες"
 desc = "Προβολή τεκμηρίωσης API και δοκιμή τελικών σημείων"
 tags = "API,τεκμηρίωση,δοκιμή"
 title = "Τεκμηρίωση API"
+
+[home.timestampPdf]
+desc = "Προσθέστε χρονική σήμανση εγγράφου RFC 3161 για να αποδείξετε πότε υπήρξε το PDF σας"
+tags = "χρονική σήμανση,RFC 3161,TSA,αρχή χρονικής σήμανσης,χρονική σήμανση εγγράφου,απόδειξη ύπαρξης,διακριτικό χρονικής σήμανσης,αξιόπιστη χρονική σήμανση,υπογραφή χρονικής σήμανσης,συμβολαιογράφηση"
+title = "Χρονική σήμανση PDF"
 
 [home.unlockPDFForms]
 desc = "Αφαίρεση της ιδιότητας μόνο για ανάγνωση των πεδίων φόρμας σε έγγραφο PDF."
@@ -3922,6 +4383,18 @@ nav = "Άδειες"
 title = "Άδειες τρίτων"
 version = "Έκδοση"
 
+[localMode]
+toolUnavailable = "Αυτό το εργαλείο απαιτεί λογαριασμό. Συνδεθείτε στο Stirling Cloud ή συνδεθείτε σε αυτο-φιλοξενούμενο διακομιστή για να το χρησιμοποιήσετε."
+
+[localMode.banner]
+message = "Συνδεθείτε για να ξεκλειδώσετε όλα τα εργαλεία."
+signIn = "Σύνδεση"
+title = "Εκτέλεση τοπικά"
+
+[localMode.toolPicker]
+message = "Συνδεθείτε για να ξεκλειδώσετε όλα τα εργαλεία."
+signIn = "Σύνδεση"
+
 [login]
 accountCreatedSuccess = "Ο λογαριασμός δημιουργήθηκε με επιτυχία! Μπορείτε τώρα να συνδεθείτε."
 alreadyLoggedIn = "Είστε ήδη συνδεδεμένοι σε"
@@ -3982,12 +4455,12 @@ sendResetLink = "Αποστολή συνδέσμου επαναφοράς"
 sessionExpired = "Η συνεδρία σας έληξε. Συνδεθείτε ξανά."
 signin = "Σύνδεση"
 signInAnonymously = "Εγγραφή ως επισκέπτης"
-subtitle = "Συνδεθείτε ξανά στο Stirling PDF"
 signingIn = "Γίνεται σύνδεση..."
 signinTitle = "Παρακαλώ συνδεθείτε"
 signInWith = "Σύνδεση με"
 signOut = "Αποσύνδεση"
 ssoSignIn = "Σύνδεση μέσω Single Sign-on"
+subtitle = "Συνδεθείτε ξανά στο Stirling PDF"
 title = "Σύνδεση"
 toManySessions = "Έχετε πάρα πολλές ενεργές συνεδρίες"
 unexpectedError = "Απρόσμενο σφάλμα: {{message}}"
@@ -4301,15 +4774,6 @@ viewSwitcher = "Χρησιμοποιήστε αυτά τα χειριστήρι�
 workbench = "Αυτή είναι η <strong>Επιφάνεια εργασίας</strong> - ο κεντρικός χώρος όπου βλέπετε και επεξεργάζεστε τα PDF σας."
 wrapUp = "Είστε έτοιμοι! Μάθατε για τις κύριες περιοχές της εφαρμογής και πώς να τις χρησιμοποιείτε. Κάντε κλικ στο κουμπί <strong>Βοήθεια</strong> οποτεδήποτε για να δείτε ξανά αυτή την περιήγηση."
 
-[onboarding.freeTrial]
-afterTrialWithoutPayment = "Μετά τη λήξη της δοκιμής, θα συνεχίσετε με το δωρεάν επίπεδο. Προσθέστε τρόπο πληρωμής για να διατηρήσετε την πρόσβαση Pro."
-afterTrialWithPayment = "Η συνδρομή Pro θα ξεκινήσει αυτόματα όταν λήξει η δοκιμή."
-body = "Έχετε πλήρη πρόσβαση στις δυνατότητες Stirling PDF Pro κατά τη διάρκεια της δοκιμής. Απολαύστε απεριόριστες μετατροπές, μεγαλύτερα μεγέθη αρχείων και προτεραιότητα στην επεξεργασία."
-daysRemaining = "Απομένουν {{days}} ημέρες"
-daysRemainingSingular = "Απομένει {{days}} ημέρα"
-title = "Η 30ήμερη δοκιμή Pro σας"
-trialEnds = "Η δοκιμή λήγει {{date}}"
-
 [onboarding.buttons]
 back = "Πίσω"
 download = "Λήψη →"
@@ -4322,6 +4786,15 @@ skipTheTour = "Παράλειψη ξενάγησης"
 body = "Το Stirling λειτουργεί καλύτερα ως εφαρμογή για υπολογιστή. Μπορείτε να το χρησιμοποιείτε offline, να έχετε ταχύτερη πρόσβαση στα έγγραφα και να κάνετε επεξεργασίες τοπικά στον υπολογιστή σας."
 title = "Λήψη"
 titleWithOs = "Λήψη για {{osLabel}}"
+
+[onboarding.freeTrial]
+afterTrialWithoutPayment = "Μετά τη λήξη της δοκιμής, θα συνεχίσετε με το δωρεάν επίπεδο. Προσθέστε τρόπο πληρωμής για να διατηρήσετε την πρόσβαση Pro."
+afterTrialWithPayment = "Η συνδρομή Pro θα ξεκινήσει αυτόματα όταν λήξει η δοκιμή."
+body = "Έχετε πλήρη πρόσβαση στις δυνατότητες Stirling PDF Pro κατά τη διάρκεια της δοκιμής. Απολαύστε απεριόριστες μετατροπές, μεγαλύτερα μεγέθη αρχείων και προτεραιότητα στην επεξεργασία."
+daysRemaining = "Απομένουν {{days}} ημέρες"
+daysRemainingSingular = "Απομένει {{days}} ημέρα"
+title = "Η 30ήμερη δοκιμή Pro σας"
+trialEnds = "Η δοκιμή λήγει {{date}}"
 
 [onboarding.planOverview]
 adminBodyLoginDisabled = "Μόλις ενεργοποιήσετε τη λειτουργία σύνδεσης, μπορείτε να διαχειρίζεστε χρήστες, να ρυθμίζετε επιλογές και να παρακολουθείτε την υγεία του διακομιστή. Τα πρώτα <strong>{{freeTierLimit}}</strong> άτομα στον διακομιστή σας χρησιμοποιούν το Stirling δωρεάν."
@@ -4458,106 +4931,6 @@ title = "Επεξεργαστής σελίδων"
 zoomIn = "Μεγέθυνση"
 zoomOut = "Σμίκρυνση"
 
-[viewer]
-cannotPreviewFile = "Δεν είναι δυνατή η προεπισκόπηση του αρχείου"
-dualPageView = "Προβολή διπλής σελίδας"
-firstPage = "Πρώτη σελίδα"
-lastPage = "Τελευταία σελίδα"
-nextPage = "Επόμενη σελίδα"
-onlyPdfSupported = "Ο προβολέας υποστηρίζει μόνο αρχεία PDF. Αυτό το αρχείο φαίνεται να είναι διαφορετικής μορφής."
-previousPage = "Προηγούμενη σελίδα"
-singlePageView = "Προβολή μίας σελίδας"
-unknownFile = "Άγνωστο αρχείο"
-zoomIn = "Μεγέθυνση"
-zoomOut = "Σμίκρυνση"
-
-[viewer.attachments]
-title = "Συνημμένα"
-searchPlaceholder = "Αναζήτηση συνημμένων"
-noSupport = "Η υποστήριξη συνημμένων δεν είναι διαθέσιμη σε αυτόν τον προβολέα."
-noDocument = "Ανοίξτε ένα PDF για να δείτε τα συνημμένα του."
-loading = "Φόρτωση συνημμένων..."
-empty = "Δεν υπάρχουν συνημμένα σε αυτό το έγγραφο"
-noMatch = "Κανένα συνημμένο δεν ταιριάζει με την αναζήτησή σας"
-
-[viewer.comments]
-title = "Σχόλια"
-hint = "Τοποθετήστε σχόλια με τα εργαλεία Σχόλιο, Εισαγωγή κειμένου ή Αντικατάσταση κειμένου. Θα εμφανίζονται εδώ ανά σελίδα."
-placeholder = "Πληκτρολογήστε το σχόλιό σας..."
-pageLabel = "Σελίδα {{page}}"
-oneComment = "1 σχόλιο"
-nComments = "{{count}} σχόλια"
-addCommentPlaceholder = "Προσθήκη σχολίου..."
-addLink = "Προσθήκη συνδέσμου"
-goToLink = "Μετάβαση στον σύνδεσμο"
-addComment = "Προσθήκη σχολίου"
-viewComment = "Προβολή σχολίου"
-addReplyPlaceholder = "Προσθήκη απάντησης..."
-saveReply = "Αποθήκευση απάντησης"
-send = "Αποστολή"
-moreActions = "Περισσότερες ενέργειες"
-typeComment = "Σχόλιο"
-typeInsertText = "Εισαγωγή κειμένου"
-typeReplaceText = "Αντικατάσταση κειμένου"
-locateAnnotation = "Εντοπισμός στο έγγραφο"
-deleteTitle = "Κατάργηση επισήμανσης από τα σχόλια;"
-deleteDescription = "Αυτή η επισήμανση έχει συνημμένο σχόλιο. Μπορείτε να καταργήσετε μόνο το σχόλιο από την πλευρική γραμμή διατηρώντας την επισήμανση ή να διαγράψετε τα πάντα."
-removeCommentOnly = "Κατάργηση μόνο του σχολίου"
-deleteAnnotationAndComment = "Διαγραφή επισήμανσης και σχολίου"
-
-[viewer.formBar]
-title = "Πεδία φόρμας"
-unsavedBadge = "Μη αποθηκευμένο"
-unsavedDesc = "Έχετε μη αποθηκευμένες αλλαγές"
-hasFieldsDesc = "Αυτό το PDF περιέχει πεδία προς συμπλήρωση"
-dismiss = "Απόρριψη"
-apply = "Εφαρμογή αλλαγών"
-download = "Λήψη PDF"
-
-[rightRail]
-closeSelected = "Κλείσιμο επιλεγμένων αρχείων"
-selectAll = "Επιλογή όλων"
-deselectAll = "Αποεπιλογή όλων"
-selectByNumber = "Επιλογή με αριθμούς σελίδων"
-deleteSelected = "Διαγραφή επιλεγμένων σελίδων"
-closePdf = "Κλείσιμο PDF"
-exportAll = "Εξαγωγή PDF"
-downloadSelected = "Λήψη επιλεγμένων αρχείων"
-annotations = "Σχολιασμοί"
-exportSelected = "Εξαγωγή επιλεγμένων σελίδων"
-formFill = "Συμπλήρωση φόρμας"
-saveChanges = "Αποθήκευση αλλαγών"
-toggleAttachments = "Εναλλαγή συνημμένων"
-toggleTheme = "Εναλλαγή θέματος"
-language = "Γλώσσα"
-toggleAnnotations = "Εναλλαγή ορατότητας σχολιασμών"
-search = "Αναζήτηση PDF"
-panMode = "Λειτουργία μετακίνησης"
-applyRedactionsFirst = "Εφαρμόστε πρώτα τις αποκρύψεις"
-rotateLeft = "Περιστροφή αριστερά"
-rotateRight = "Περιστροφή δεξιά"
-toggleSidebar = "Εναλλαγή πλευρικής γραμμής"
-toggleBookmarks = "Εναλλαγή σελιδοδεικτών"
-toggleComments = "Σχόλια"
-print = "Εκτύπωση PDF"
-ruler = "Χάρακας / Μέτρηση"
-readAloud = "Ανάγνωση φωναχτά"
-readAloudSpeed = "Ταχύτητα"
-readAloudLanguage = "Γλώσσα"
-selectLanguage = "Επιλέξτε γλώσσα"
-draw = "Σχεδίαση"
-redact = "Απόκρυψη"
-exitRedaction = "Έξοδος από λειτουργία απόκρυψης"
-save = "Αποθήκευση"
-downloadAll = "Λήψη όλων"
-saveAll = "Αποθήκευση όλων"
-saveAs = "Αποθήκευση ως"
-
-[textAlign]
-left = "Αριστερά"
-center = "Κέντρο"
-right = "Δεξιά"
-
 [pageExtracter]
 header = "Εξαγωγή σελίδων"
 placeholder = "(π.χ. 1,2,8 ή 4,7,12-16 ή 2n-1)"
@@ -4580,10 +4953,24 @@ tags = "συγχώνευση,σύνθεση,ενιαία-προβολή,οργά
 title = "Διάταξη πολλαπλών σελίδων"
 top = "Άνω περιθώριο"
 
-[pageLayout.mode]
-default = "Προεπιλογή"
-custom = "Προσαρμοσμένο"
-label = "Λειτουργία:"
+[pageLayout.advanced.tooltip.arrangement]
+bullet1 = "Κατά γραμμές: Γεμίστε πρώτα κάθε γραμμή."
+bullet2 = "Κατά στήλες: Γεμίστε πρώτα κάθε στήλη."
+text = "Ελέγχει αν οι σελίδες γεμίζουν το πλέγμα ανά γραμμή ή ανά στήλη."
+title = "Διάταξη σελίδας"
+
+[pageLayout.advanced.tooltip.header]
+title = "Προχωρημένες επιλογές διάταξης"
+
+[pageLayout.advanced.tooltip.orientation]
+text = "Επιλέξτε τον τελικό προσανατολισμό φύλλου. Ο κατακόρυφος ταιριάζει καλύτερα σε κάθετο περιεχόμενο, ενώ ο οριζόντιος σε φαρδιές διατάξεις."
+title = "Προσανατολισμός"
+
+[pageLayout.advanced.tooltip.readingDirection]
+bullet1 = "LTR: Σειρά από αριστερά προς τα δεξιά."
+bullet2 = "RTL: Σειρά από δεξιά προς τα αριστερά."
+text = "Ορίζει την οριζόντια σειρά στο πλέγμα, χρήσιμο για συμβάσεις εγγράφων αριστερά-προς-δεξιά και δεξιά-προς-αριστερά."
+title = "Κατεύθυνση ανάγνωσης"
 
 [pageLayout.arrangement]
 byColumns = "Κατά στήλες"
@@ -4598,100 +4985,86 @@ label = "Διάταξη σελίδων:"
 
 [pageLayout.error]
 failed = "Παρουσιάστηκε σφάλμα κατά τη δημιουργία διάταξης πολλαπλών σελίδων."
-outerVerticalMarginsTooLarge = "Τα άνω/κάτω περιθώρια είναι πολύ μεγάλα για αυτό το μέγεθος σελίδας."
-outerHorizontalMarginsTooLarge = "Τα αριστερά/δεξιά περιθώρια είναι πολύ μεγάλα για αυτό το μέγεθος σελίδας."
 innerMarginTooLarge = "Το εσωτερικό περιθώριο είναι πολύ μεγάλο για την επιλεγμένη διάταξη."
+outerHorizontalMarginsTooLarge = "Τα αριστερά/δεξιά περιθώρια είναι πολύ μεγάλα για αυτό το μέγεθος σελίδας."
+outerVerticalMarginsTooLarge = "Τα άνω/κάτω περιθώρια είναι πολύ μεγάλα για αυτό το μέγεθος σελίδας."
 
-[pageLayout.orientation]
-landscape = "Οριζόντιος"
-portrait = "Κατακόρυφος"
-label = "Προσανατολισμός:"
-
-[pageLayout.readingDirection]
-ltr = "Από αριστερά προς τα δεξιά"
-rtl = "Από δεξιά προς τα αριστερά"
-label = "Κατεύθυνση ανάγνωσης:"
-
-[pageLayout.tooltip.header]
-title = "Οδηγός διάταξης σελίδας"
-
-[pageLayout.tooltip.overview]
-title = "Τι είναι η διάταξη σελίδας;"
-text = "Τοποθετήστε πολλές σελίδες σε ένα μόνο φύλλο για διανομές ή για εξοικονόμηση χαρτιού."
-
-[pageLayout.tooltip.mode]
-title = "Λειτουργία"
-text = "Επιλέξτε πώς διαμορφώνεται το πλέγμα:"
-bullet1 = "Προεπιλογή: Επιλέξτε ένα προκαθορισμένο και το πλέγμα υπολογίζεται αυτόματα."
-bullet2 = "Προσαρμοσμένο: Ορίστε χειροκίνητα γραμμές και στήλες."
-
-[pageLayout.tooltip.pagesPerSheet]
-title = "Σελίδες ανά φύλλο (Λειτουργία προεπιλογής)"
-text = "Επιλέξτε πόσες σελίδες ανά φύλλο (π.χ. 4 → 2×2, 9 → 3×3)."
-
-[pageLayout.tooltip.rowsCols]
-title = "Γραμμές & Στήλες (Προσαρμοσμένη λειτουργία)"
-text = "Ορίστε ακριβείς διαστάσεις πλέγματος. Συνολικές σελίδες ανά φύλλο = γραμμές × στήλες."
-
-[pageLayout.tooltip.orientation]
-title = "Προσανατολισμός"
-text = "Ορίζει τον προσανατολισμό του φύλλου εξόδου:"
-bullet1 = "Κατακόρυφος: Ψηλότερο από πλάτος."
-bullet2 = "Οριζόντιος: Πλατύτερο από ύψος."
-
-[pageLayout.tooltip.arrangement]
-title = "Διάταξη σελίδας"
-text = "Ελέγχει τη σειρά με την οποία οι σελίδες γεμίζουν το πλέγμα:"
-bullet1 = "Κατά γραμμές: Γέμισμα ανά γραμμή (από αριστερά προς τα δεξιά ή από δεξιά προς τα αριστερά)."
-bullet2 = "Κατά στήλες: Γέμισμα από πάνω προς τα κάτω, στήλη προς στήλη."
-
-[pageLayout.tooltip.readingDirection]
-title = "Κατεύθυνση ανάγνωσης"
-text = "Ελέγχει την οριζόντια σειρά των σελίδων:"
-bullet1 = "LTR: Από αριστερά προς τα δεξιά."
-bullet2 = "RTL: Από δεξιά προς τα αριστερά."
-
-[pageLayout.tooltip.addBorder]
+[pageLayout.marginsBorders.tooltip.borders]
+text = "Ενεργοποιήστε τα περιγράμματα για να σχεδιάζονται γραμμές γύρω από κάθε τοποθετημένη σελίδα. Βοηθά στον οπτικό διαχωρισμό ή το κόψιμο."
 title = "Προσθήκη περιγραμμάτων"
-text = "Σχεδιάζει γραμμές περιγράμματος γύρω από κάθε κελί σελίδας για οδηγούς κοπής ή οπτικό διαχωρισμό."
+
+[pageLayout.marginsBorders.tooltip.borderWidth]
+text = "Το πάχος περιγράμματος εφαρμόζεται μόνο όταν τα περιγράμματα είναι ενεργά. Μεγαλύτερες τιμές παράγουν παχύτερες γραμμές."
+title = "Πάχος περιγράμματος"
 
 [pageLayout.marginsBorders.tooltip.header]
 title = "Περιθώρια και περιγράμματα"
 
-[pageLayout.marginsBorders.tooltip.margins]
-title = "Περιθώρια"
-text = "Χρησιμοποιήστε άνω, κάτω, αριστερά και δεξιά περιθώρια για να ελέγχετε τα κενά γύρω από το πλήρες φύλλο εξόδου."
-
 [pageLayout.marginsBorders.tooltip.innerMargin]
-title = "Εσωτερικό περιθώριο"
 text = "Το εσωτερικό περιθώριο προσθέτει κενά μεταξύ των κελιών στο πλέγμα σελίδας για καλύτερο διαχωρισμό και αναγνωσιμότητα."
+title = "Εσωτερικό περιθώριο"
 
-[pageLayout.marginsBorders.tooltip.borders]
+[pageLayout.marginsBorders.tooltip.margins]
+text = "Χρησιμοποιήστε άνω, κάτω, αριστερά και δεξιά περιθώρια για να ελέγχετε τα κενά γύρω από το πλήρες φύλλο εξόδου."
+title = "Περιθώρια"
+
+[pageLayout.mode]
+custom = "Προσαρμοσμένο"
+default = "Προεπιλογή"
+label = "Λειτουργία:"
+
+[pageLayout.orientation]
+label = "Προσανατολισμός:"
+landscape = "Οριζόντιος"
+portrait = "Κατακόρυφος"
+
+[pageLayout.readingDirection]
+label = "Κατεύθυνση ανάγνωσης:"
+ltr = "Από αριστερά προς τα δεξιά"
+rtl = "Από δεξιά προς τα αριστερά"
+
+[pageLayout.tooltip.addBorder]
+text = "Σχεδιάζει γραμμές περιγράμματος γύρω από κάθε κελί σελίδας για οδηγούς κοπής ή οπτικό διαχωρισμό."
 title = "Προσθήκη περιγραμμάτων"
-text = "Ενεργοποιήστε τα περιγράμματα για να σχεδιάζονται γραμμές γύρω από κάθε τοποθετημένη σελίδα. Βοηθά στον οπτικό διαχωρισμό ή το κόψιμο."
 
-[pageLayout.marginsBorders.tooltip.borderWidth]
-title = "Πάχος περιγράμματος"
-text = "Το πάχος περιγράμματος εφαρμόζεται μόνο όταν τα περιγράμματα είναι ενεργά. Μεγαλύτερες τιμές παράγουν παχύτερες γραμμές."
-
-[pageLayout.advanced.tooltip.header]
-title = "Προχωρημένες επιλογές διάταξης"
-
-[pageLayout.advanced.tooltip.orientation]
-title = "Προσανατολισμός"
-text = "Επιλέξτε τον τελικό προσανατολισμό φύλλου. Ο κατακόρυφος ταιριάζει καλύτερα σε κάθετο περιεχόμενο, ενώ ο οριζόντιος σε φαρδιές διατάξεις."
-
-[pageLayout.advanced.tooltip.arrangement]
+[pageLayout.tooltip.arrangement]
+bullet1 = "Κατά γραμμές: Γέμισμα ανά γραμμή (από αριστερά προς τα δεξιά ή από δεξιά προς τα αριστερά)."
+bullet2 = "Κατά στήλες: Γέμισμα από πάνω προς τα κάτω, στήλη προς στήλη."
+text = "Ελέγχει τη σειρά με την οποία οι σελίδες γεμίζουν το πλέγμα:"
 title = "Διάταξη σελίδας"
-text = "Ελέγχει αν οι σελίδες γεμίζουν το πλέγμα ανά γραμμή ή ανά στήλη."
-bullet1 = "Κατά γραμμές: Γεμίστε πρώτα κάθε γραμμή."
-bullet2 = "Κατά στήλες: Γεμίστε πρώτα κάθε στήλη."
 
-[pageLayout.advanced.tooltip.readingDirection]
+[pageLayout.tooltip.header]
+title = "Οδηγός διάταξης σελίδας"
+
+[pageLayout.tooltip.mode]
+bullet1 = "Προεπιλογή: Επιλέξτε ένα προκαθορισμένο και το πλέγμα υπολογίζεται αυτόματα."
+bullet2 = "Προσαρμοσμένο: Ορίστε χειροκίνητα γραμμές και στήλες."
+text = "Επιλέξτε πώς διαμορφώνεται το πλέγμα:"
+title = "Λειτουργία"
+
+[pageLayout.tooltip.orientation]
+bullet1 = "Κατακόρυφος: Ψηλότερο από πλάτος."
+bullet2 = "Οριζόντιος: Πλατύτερο από ύψος."
+text = "Ορίζει τον προσανατολισμό του φύλλου εξόδου:"
+title = "Προσανατολισμός"
+
+[pageLayout.tooltip.overview]
+text = "Τοποθετήστε πολλές σελίδες σε ένα μόνο φύλλο για διανομές ή για εξοικονόμηση χαρτιού."
+title = "Τι είναι η διάταξη σελίδας;"
+
+[pageLayout.tooltip.pagesPerSheet]
+text = "Επιλέξτε πόσες σελίδες ανά φύλλο (π.χ. 4 → 2×2, 9 → 3×3)."
+title = "Σελίδες ανά φύλλο (Λειτουργία προεπιλογής)"
+
+[pageLayout.tooltip.readingDirection]
+bullet1 = "LTR: Από αριστερά προς τα δεξιά."
+bullet2 = "RTL: Από δεξιά προς τα αριστερά."
+text = "Ελέγχει την οριζόντια σειρά των σελίδων:"
 title = "Κατεύθυνση ανάγνωσης"
-text = "Ορίζει την οριζόντια σειρά στο πλέγμα, χρήσιμο για συμβάσεις εγγράφων αριστερά-προς-δεξιά και δεξιά-προς-αριστερά."
-bullet1 = "LTR: Σειρά από αριστερά προς τα δεξιά."
-bullet2 = "RTL: Σειρά από δεξιά προς τα αριστερά."
+
+[pageLayout.tooltip.rowsCols]
+text = "Ορίστε ακριβείς διαστάσεις πλέγματος. Συνολικές σελίδες ανά φύλλο = γραμμές × στήλες."
+title = "Γραμμές & Στήλες (Προσαρμοσμένη λειτουργία)"
 
 [pageRemover]
 header = "Αφαίρεση σελίδων PDF"
@@ -4777,6 +5150,9 @@ title = "Συμβουλές"
 autoClose = "Αυτό το παράθυρο θα κλείσει αυτόματα..."
 billingPeriod = "Περίοδος χρέωσης"
 canCloseWindow = "Μπορείτε τώρα να κλείσετε αυτό το παράθυρο."
+checkoutInstructions = "Ολοκληρώστε την αγορά σας στο παράθυρο περιηγητή που μόλις άνοιξε. Μετά την ολοκλήρωση της πληρωμής, επιστρέψτε εδώ και κάντε κλικ στο παρακάτω κουμπί για να ανανεώσετε τις πληροφορίες χρέωσης."
+checkoutOpened = "Το ταμείο άνοιξε στον περιηγητή"
+closeLater = "Θα το κάνω αργότερα"
 emailInvalid = "Εισαγάγετε έγκυρη διεύθυνση email"
 enterpriseNote = "Οι θέσεις ρυθμίζονται στο checkout (1-1000)."
 error = "Σφάλμα πληρωμής"
@@ -4798,6 +5174,7 @@ perMonth = "/μήνα"
 perYear = "/έτος"
 preparing = "Προετοιμασία ολοκλήρωσης αγοράς..."
 redirecting = "Γίνεται ανακατεύθυνση στο ασφαλές checkout..."
+refreshBilling = "Ολοκλήρωσα την πληρωμή - Ανανέωση χρέωσης"
 stripeNotConfigured = "Η Stripe δεν έχει ρυθμιστεί"
 stripeNotConfiguredMessage = "Η ενσωμάτωση πληρωμών Stripe δεν έχει ρυθμιστεί. Επικοινωνήστε με τον διαχειριστή σας."
 success = "Επιτυχής πληρωμή!"
@@ -4809,10 +5186,6 @@ upgradeCompleteMessage = "Η συνδρομή σας αναβαθμίστηκε 
 upgradeSuccess = "Πληρωμή επιτυχής! Η συνδρομή σας αναβαθμίστηκε. Η άδεια ενημερώθηκε στον διακομιστή σας. Θα λάβετε σύντομα email επιβεβαίωσης."
 upgradeTitle = "Αναβάθμιση σε {{planName}}"
 yearly = "Ετήσια"
-checkoutOpened = "Το ταμείο άνοιξε στον περιηγητή"
-checkoutInstructions = "Ολοκληρώστε την αγορά σας στο παράθυρο περιηγητή που μόλις άνοιξε. Μετά την ολοκλήρωση της πληρωμής, επιστρέψτε εδώ και κάντε κλικ στο παρακάτω κουμπί για να ανανεώσετε τις πληροφορίες χρέωσης."
-refreshBilling = "Ολοκλήρωσα την πληρωμή - Ανανέωση χρέωσης"
-closeLater = "Θα το κάνω αργότερα"
 
 [payment.emailStage]
 continue = "Συνέχεια"
@@ -5036,13 +5409,6 @@ prompt = "Επιλέξτε σελίδα για εξαγωγή πίνακα"
 submit = "Εξαγωγή"
 title = "PDF σε CSV"
 
-[PDFToXLSX]
-header = "PDF σε Excel"
-prompt = "Επιλέξτε σελίδες για εξαγωγή πινάκων"
-submit = "Μετατροπή"
-title = "PDF σε Excel (XLSX)"
-tags = "υπολογιστικό φύλλο,excel,xlsx,πίνακας,εξαγωγή,μετατροπή"
-
 [PDFToHTML]
 credit = "Αυτή η υπηρεσία χρησιμοποιεί το pdftohtml για μετατροπή αρχείων."
 header = "PDF σε HTML"
@@ -5141,6 +5507,13 @@ title = "PDF σε Word"
 [PDFToWord.selectText]
 1 = "Μορφή αρχείου εξόδου"
 
+[PDFToXLSX]
+header = "PDF σε Excel"
+prompt = "Επιλέξτε σελίδες για εξαγωγή πινάκων"
+submit = "Μετατροπή"
+tags = "υπολογιστικό φύλλο,excel,xlsx,πίνακας,εξαγωγή,μετατροπή"
+title = "PDF σε Excel (XLSX)"
+
 [PDFToXML]
 credit = "Αυτή η υπηρεσία χρησιμοποιεί το LibreOffice για μετατροπή αρχείων."
 header = "PDF σε XML"
@@ -5206,10 +5579,10 @@ manage = "Διαχείριση"
 perMonth = "/μήνα"
 perSeat = "/θέση"
 popular = "Δημοφιλές"
-selectPlan = "Επιλογή πλάνου"
-selectCredits = "Επιλογή ποσότητας μονάδων"
-showComparison = "Σύγκριση όλων των λειτουργιών"
 purchase = "Αγορά"
+selectCredits = "Επιλογή ποσότητας μονάδων"
+selectPlan = "Επιλογή πλάνου"
+showComparison = "Σύγκριση όλων των λειτουργιών"
 totalCost = "Συνολικό κόστος"
 upgrade = "Αναβάθμιση"
 withServer = "+ Πλάνο Server"
@@ -5218,19 +5591,29 @@ withServer = "+ Πλάνο Server"
 subtitle = "Οι τρέχουσες λεπτομέρειες συνδρομής σας"
 title = "Ενεργό πλάνο"
 
+[plan.api]
+large = "5.000 μονάδες"
+medium = "1.000 μονάδες"
+small = "500 μονάδες"
+xsmall = "100 μονάδες"
+
+[plan.apiPackages]
+subtitle = "Αγοράστε μονάδες API για τις εφαρμογές σας"
+title = "Πακέτα μονάδων API"
+
 [plan.availablePlans]
-subtitle = "Επιλέξτε το πλάνο που ταιριάζει στις ανάγκες σας"
 loadError = "Δεν ήταν δυνατή η φόρτωση τιμών πλάνων. Χρήση προεπιλεγμένων τιμών."
+subtitle = "Επιλέξτε το πλάνο που ταιριάζει στις ανάγκες σας"
 title = "Διαθέσιμα πλάνα"
 
 [plan.enterprise]
-siteLicense = "Site License"
 highlight1 = "Προσαρμοσμένη τιμολόγηση"
 highlight2 = "Αποκλειστική υποστήριξη"
 highlight3 = "Τελευταίες λειτουργίες"
 name = "Enterprise"
 requiresServer = "Απαιτεί Server"
 requiresServerMessage = "Παρακαλούμε αναβαθμίστε πρώτα στο πλάνο Server πριν αναβαθμίσετε σε Enterprise."
+siteLicense = "Site License"
 
 [plan.feature]
 api = "Πρόσβαση API"
@@ -5302,16 +5685,6 @@ successMessage = "Η άδειά σας ενεργοποιήθηκε με επι�
 name = "Team"
 siteLicense = "Site License"
 
-[plan.api]
-large = "5.000 μονάδες"
-medium = "1.000 μονάδες"
-small = "500 μονάδες"
-xsmall = "100 μονάδες"
-
-[plan.apiPackages]
-subtitle = "Αγοράστε μονάδες API για τις εφαρμογές σας"
-title = "Πακέτα μονάδων API"
-
 [plan.trial]
 badge = "Δοκιμή"
 continueWithFree = "Συνέχιση με Δωρεάν"
@@ -5326,77 +5699,6 @@ subscribeToPro = "Εγγραφή στο Pro"
 subscriptionScheduled = "Η συνδρομή έχει προγραμματιστεί - ξεκινά {{date}}"
 title = "Δωρεάν δοκιμή ενεργή"
 
-[credits]
-enableOverageBilling = "Ενεργοποίηση χρέωσης υπέρβασης"
-maybeLater = "Ίσως αργότερα"
-upgrade = "Αναβάθμιση"
-
-[credits.modal]
-advancedMonitoring = "Προηγμένη παρακολούθηση"
-allInOneWorkspace = "Ενιαίος χώρος εργασίας PDF (προβολέας, εργαλεία & agent)"
-apiSandbox = "API sandbox"
-contactSales = "Επικοινωνία με Πωλήσεις"
-creditsRemaining = "Απομένουν {{current}} από {{total}}"
-creditsThisMonth = "Μηνιαίες πιστώσεις"
-current = "Τρέχον πλάνο"
-customPricing = "Προσαρμοσμένη"
-customSmartFolders = "Προσαρμοσμένοι Έξυπνοι Φάκελοι"
-dedicatedSupportSlas = "Αφοσιωμένη υποστήριξη & SLA"
-enterpriseSubscription = "Enterprise"
-everythingInCredits = "Ό,τι στο Credits, συν:"
-everythingInFree = "Ό,τι στο Free, συν:"
-fasterThroughput = "10x ταχύτερος ρυθμός επεξεργασίας"
-forRegularWork = "Για τακτική εργασία με PDF:"
-freeTier = "Free Tier"
-fullyPrivateFiles = "Πλήρως ιδιωτικά αρχεία"
-largeFileProcessing = "Επεξεργασία μεγάλων αρχείων"
-managedMemberMessage = "Έχετε απεριόριστη πρόσβαση σε πιστώσεις μέσω της ομάδας σας. Αν χρειάζεστε βοήθεια, επικοινωνήστε με τον επικεφαλής της ομάδας σας."
-managedMemberTitle = "Απεριόριστες πιστώσεις"
-meteringBillingNote = "Οι πιστώσεις υπέρβασης χρεώνονται μηνιαίως μαζί με τη συνδρομή Team. Παρακολουθήστε τη χρήση σας οποιαδήποτε στιγμή στις ρυθμίσεις λογαριασμού."
-meteringExplanation = "Το πλάνο Team περιλαμβάνει {{credits}} πιστώσεις τον μήνα. Όταν εξαντληθούν, η χρέωση υπέρβασης παρέχει αυτόματα επιπλέον πιστώσεις ώστε να μη χρειαστεί ποτέ να σταματήσετε να εργάζεστε."
-meteringIncluded = "{{credits}} πιστώσεις/μήνα περιλαμβάνονται με το Team"
-meteringNoCommitment = "Χωρίς δέσμευση, ακυρώνετε οποτεδήποτε"
-meteringNeverRunOut = "Μην ξεμείνετε ποτέ από πιστώσεις"
-meteringPayAsYouGo = "Πληρώνετε μόνο ό,τι χρησιμοποιείτε"
-meteringPrice = "Επιπλέον πιστώσεις με {{price}}/πίστωση"
-meteringTitle = "Χρέωση υπέρβασης ανά χρήση"
-monthlyCredits = "μηνιαίες πιστώσεις"
-orgWideAccess = "Έλεγχοι πρόσβασης σε όλο τον οργανισμό"
-overage = "υπέρβαση"
-perMonth = "/μήνα"
-popular = "Δημοφιλές"
-premiumAiModels = "Premium μοντέλα AI"
-prioritySupport = "Υποστήριξη προτεραιότητας"
-privateDocCloud = "Ιδιωτικό Document Cloud"
-ragFineTuning = "RAG + fine-tuning"
-secureApiAccess = "Ασφαλής πρόσβαση API"
-selfHostLink = "Δείτε την τεκμηρίωση και τα πλάνα"
-selfHostPrompt = "Θέλετε να το φιλοξενήσετε μόνοι σας;"
-standardThroughput = "Τυπικός ρυθμός επεξεργασίας"
-subtitle = "Αναβαθμίστε σε Team για 10x τις πιστώσεις και ταχύτερη επεξεργασία."
-subtitlePro = "Ενεργοποιήστε αυτόματη χρέωση υπέρβασης ώστε να μην ξεμείνετε ποτέ από πιστώσεις."
-teamLeaderOnly = "Μόνο οι επικεφαλής ομάδας μπορούν να ενεργοποιήσουν τη χρέωση υπέρβασης"
-teamSubscription = "Team"
-titleExhausted = "Έχετε χρησιμοποιήσει τις δωρεάν πιστώσεις σας"
-titleExhaustedPro = "Έχετε εξαντλήσει τις πιστώσεις σας"
-unlimitedApiAccess = "Απεριόριστη πρόσβαση API"
-unlimitedMonthlyCredits = "Site License"
-unlimitedSeats = "Απεριόριστες θέσεις"
-
-[credits.modal.features]
-everythingInCredits = "Ό,τι στο Credits, συν:"
-everythingInFree = "Ό,τι στο Free, συν:"
-forRegularWork = "Για τακτική εργασία με PDF:"
-
-[credits.insufficient]
-brief = "Μη επαρκείς πιστώσεις. Χρειάζεστε {{required}} πιστώσεις αλλά έχετε {{current}}."
-freeTier = "Αναβαθμίστε σε Team για 10x περισσότερες πιστώσεις και απεριόριστη χρέωση υπέρβασης."
-managedMember = "Επικοινωνήστε με τον επικεφαλής της ομάδας σας για βοήθεια."
-message = "Δεν έχετε αρκετές πιστώσεις για να εκτελέσετε το {{tool}}. Αυτή τη στιγμή έχετε {{current}} πιστώσεις."
-messageWithAmount = "Χρειάζεστε {{required}} πιστώσεις για να εκτελέσετε το {{tool}}, αλλά έχετε μόνο {{current}}."
-teamMember = "Ενεργοποιήστε τη χρέωση υπέρβασης ώστε να μην ξεμείνετε ποτέ από πιστώσεις."
-title = "Μη επαρκείς πιστώσεις"
-
 [printFile]
 header = "Εκτύπωση αρχείου σε εκτυπωτή"
 submit = "Εκτύπωση"
@@ -5406,21 +5708,274 @@ title = "Εκτύπωση αρχείου"
 1 = "Επιλέξτε αρχείο προς εκτύπωση"
 2 = "Εισάγετε όνομα εκτυπωτή"
 
+[provider.googledrive]
+name = "Google Drive"
+scope = "Εισαγωγή αρχείων"
+
+[provider.googledrive.apiKey]
+description = "Google API Key για το Google Picker API από το Google Cloud Console"
+label = "API Key"
+
+[provider.googledrive.appId]
+description = "Google Drive App ID από το Google Cloud Console"
+label = "App ID"
+
+[provider.googledrive.clientId]
+description = "Google OAuth 2.0 Client ID από το Google Cloud Console"
+label = "Client ID"
+
+[provider.googledrive.enabled]
+description = "Επιτρέψτε στους χρήστες να εισάγουν αρχεία απευθείας από το Google Drive"
+label = "Ενεργοποίηση επιλογέα αρχείων Google Drive"
+
+[provider.oauth2.generic]
+name = "Generic OAuth2"
+scope = "SSO"
+
+[provider.oauth2.generic.autoCreateUser]
+description = "Αυτόματη δημιουργία λογαριασμών χρηστών στην πρώτη σύνδεση μέσω OAuth2"
+label = "Αυτόματη δημιουργία χρηστών"
+
+[provider.oauth2.generic.blockRegistration]
+description = "Αποτροπή νέων εγγραφών χρηστών μέσω OAuth2"
+label = "Αποκλεισμός εγγραφών"
+
+[provider.oauth2.generic.clientId]
+description = "Το OAuth2 client ID από τον πάροχό σας"
+label = "Client ID"
+
+[provider.oauth2.generic.clientSecret]
+description = "Το OAuth2 client secret από τον πάροχό σας"
+label = "Client Secret"
+
+[provider.oauth2.generic.enabled]
+description = "Ενεργοποίηση ελέγχου ταυτότητας με προσαρμοσμένο πάροχο OAuth2"
+label = "Ενεργοποίηση Generic OAuth2"
+
+[provider.oauth2.generic.issuer]
+description = "Πάροχος που υποστηρίζει OpenID Connect Discovery (/.well-known/openid-configuration)"
+label = "Issuer URL"
+
+[provider.oauth2.generic.provider]
+description = "Το όνομα του παρόχου OAuth2 (π.χ., Azure AD, Okta)"
+label = "Όνομα παρόχου"
+
+[provider.oauth2.generic.scopes]
+description = "Πεδία πρόσβασης OAuth2 χωρισμένα με κόμμα"
+label = "Πεδία πρόσβασης"
+
+[provider.oauth2.generic.useAsUsername]
+description = "Πεδίο προς χρήση ως όνομα χρήστη"
+label = "Χρήση ως όνομα χρήστη"
+
+[provider.oauth2.github]
+scope = "Έλεγχος ταυτότητας σύνδεσης"
+
+[provider.oauth2.github.clientId]
+description = "Το OAuth2 client ID από το GitHub Developer Settings"
+label = "Client ID"
+
+[provider.oauth2.github.clientSecret]
+description = "Το OAuth2 client secret από το GitHub Developer Settings"
+label = "Client Secret"
+
+[provider.oauth2.github.scopes]
+description = "Πεδία πρόσβασης OAuth2 χωρισμένα με κόμμα"
+label = "Πεδία πρόσβασης"
+
+[provider.oauth2.github.useAsUsername]
+description = "Πεδίο προς χρήση ως όνομα χρήστη (email, login, name)"
+label = "Χρήση ως όνομα χρήστη"
+
+[provider.oauth2.google]
+scope = "Έλεγχος ταυτότητας σύνδεσης"
+
+[provider.oauth2.google.clientId]
+description = "Το OAuth2 client ID από το Google Cloud Console"
+label = "Client ID"
+
+[provider.oauth2.google.clientSecret]
+description = "Το OAuth2 client secret από το Google Cloud Console"
+label = "Client Secret"
+
+[provider.oauth2.google.scopes]
+description = "Πεδία πρόσβασης OAuth2 χωρισμένα με κόμμα"
+label = "Πεδία πρόσβασης"
+
+[provider.oauth2.google.useAsUsername]
+description = "Πεδίο προς χρήση ως όνομα χρήστη (email, name, given_name, family_name)"
+label = "Χρήση ως όνομα χρήστη"
+
+[provider.oauth2.keycloak]
+scope = "SSO"
+
+[provider.oauth2.keycloak.clientId]
+description = "Το OAuth2 client ID από το Keycloak"
+label = "Client ID"
+
+[provider.oauth2.keycloak.clientSecret]
+description = "Το OAuth2 client secret από το Keycloak"
+label = "Client Secret"
+
+[provider.oauth2.keycloak.issuer]
+description = "URL του OpenID Connect Discovery endpoint του realm του Keycloak"
+label = "Issuer URL"
+
+[provider.oauth2.keycloak.scopes]
+description = "Πεδία πρόσβασης OAuth2 χωρισμένα με κόμμα"
+label = "Πεδία πρόσβασης"
+
+[provider.oauth2.keycloak.useAsUsername]
+description = "Πεδίο προς χρήση ως όνομα χρήστη (email, name, given_name, family_name, preferred_username)"
+label = "Χρήση ως όνομα χρήστη"
+
+[provider.saml2]
+name = "SAML2"
+scope = "SSO (SAML)"
+
+[provider.saml2.autoCreateUser]
+description = "Αυτόματη δημιουργία λογαριασμών χρηστών στην πρώτη σύνδεση SAML2"
+label = "Αυτόματη δημιουργία χρηστών"
+
+[provider.saml2.blockRegistration]
+description = "Αποτροπή νέων εγγραφών χρηστών μέσω SAML2"
+label = "Αποκλεισμός εγγραφών"
+
+[provider.saml2.enabled]
+description = "Ενεργοποίηση ελέγχου ταυτότητας SAML2 (μόνο Enterprise)"
+label = "Ενεργοποίηση SAML2"
+
+[provider.saml2.idpCert]
+description = "Η διαδρομή πιστοποιητικού (π.χ., classpath:okta.cert)"
+label = "IDP Certificate"
+
+[provider.saml2.idpIssuer]
+description = "Το ID του παρόχου σας"
+label = "IDP Issuer"
+
+[provider.saml2.idpMetadataUri]
+description = "Το URI για τα μεταδεδομένα του παρόχου σας"
+label = "IDP Metadata URI"
+
+[provider.saml2.idpSingleLoginUrl]
+description = "Το URL για εκκίνηση SSO"
+label = "IDP Single Login URL"
+
+[provider.saml2.idpSingleLogoutUrl]
+description = "Το URL για εκκίνηση SLO"
+label = "IDP Single Logout URL"
+
+[provider.saml2.privateKey]
+description = "Η διαδρομή του ιδιωτικού σας κλειδιού"
+label = "Ιδιωτικό κλειδί"
+
+[provider.saml2.provider]
+description = "Το όνομα του παρόχου SAML2"
+label = "Όνομα παρόχου"
+
+[provider.saml2.registrationId]
+description = "Το όνομα της εφαρμογής του Service Provider (SP)"
+label = "Αναγνωριστικό εγγραφής"
+
+[provider.saml2.spCert]
+description = "Η διαδρομή του πιστοποιητικού υπογραφής σας"
+label = "Πιστοποιητικό SP"
+
+[provider.smtp]
+name = "SMTP Mail"
+scope = "Ειδοποιήσεις email"
+
+[provider.smtp.enabled]
+description = "Ενεργοποίηση ειδοποιήσεων email και λειτουργίας SMTP"
+label = "Ενεργοποίηση email"
+
+[provider.smtp.from]
+description = "Η διεύθυνση email που θα χρησιμοποιείται ως αποστολέας"
+label = "Διεύθυνση αποστολέα"
+
+[provider.smtp.host]
+description = "Το όνομα κεντρικού υπολογιστή ή η διεύθυνση IP του διακομιστή SMTP"
+label = "Διακομιστής SMTP"
+
+[provider.smtp.password]
+description = "Κωδικός πρόσβασης για έλεγχο ταυτότητας SMTP"
+label = "Κωδικός πρόσβασης SMTP"
+
+[provider.smtp.port]
+description = "Ο αριθμός θύρας για σύνδεση SMTP (συνήθως 25, 465 ή 587)"
+label = "Θύρα SMTP"
+
+[provider.smtp.username]
+description = "Όνομα χρήστη για έλεγχο ταυτότητας SMTP"
+label = "Όνομα χρήστη SMTP"
+
 [quickAccess]
+access = "Access"
+accessAddPerson = "Add another person"
+accessBack = "Back"
+accessCopyLink = "Copy link"
+accessEmail = "Email Address"
+accessEmailPlaceholder = "name@company.com"
+accessFileLabel = "File"
+accessGeneral = "General Access"
+accessInviteTitle = "Invite People"
+accessOwner = "Owner"
+accessPanel = "Document access"
+accessPeople = "People with access"
+accessRemove = "Remove"
+accessRestricted = "Restricted"
+accessRestrictedHint = "Only people with access can open"
+accessRole = "Role"
+accessRoleCommenter = "Commenter"
+accessRoleEditor = "Editor"
+accessRoleViewer = "Viewer"
+accessSelectedFile = "Selected file"
+accessSendInvite = "Send Invite"
+accessTitle = "Document Access"
+accessYou = "You"
 account = "Προφίλ"
+activeSessions = "Active Sessions"
+activeTab = "Active"
 activity = "Ιστορικό"
 adminSettings = "Ρυθμ. διαχ."
+allSessions = "All Sessions"
 allTools = "All Tools"
 automate = "Αυτόματα"
+back = "Back"
+certSign = "Certificate Sign"
+completedSessions = "Completed Sessions"
+completedTab = "Completed"
 config = "Ρύθμιση"
+createNew = "Create New Request"
+createSession = "Create Signing Request"
+dueDate = "Due date (optional)"
 files = "Αρχεία"
+filterDeclined = "Declined"
+filterMine = "Mine"
+filterOverdue = "Overdue"
+filterSigned = "Signed"
 help = "Βοήθεια"
+newRequest = "New Request"
+noActiveSessions = "No pending sign requests or active sessions"
+noCompletedSessions = "No completed sessions"
+noFile = "No file selected"
 read = "Ανάγνωση"
 reader = "Ανάγνωση"
+refresh = "Refresh"
+requestSignatures = "Request Signatures"
+searchDocuments = "Search documents…"
+selectedFile = "Selected file"
+selectSingleFileToRequest = "Select a single PDF file to request signatures"
+selectUsers = "Select users to sign"
+selectUsersPlaceholder = "Choose participants..."
+sendingRequest = "Sending..."
 settings = "Ρυθμ."
 showMeAround = "Ξενάγηση"
 sign = "Υπογραφή"
+signatureRequests = "Signature Requests"
+signYourself = "Sign Yourself"
 tours = "Ξεναγήσεις"
+wetSign = "Add Signature"
 
 [quickAccess.helpMenu]
 adminTour = "Ξενάγηση διαχειριστή"
@@ -5461,15 +6016,15 @@ title = "Λέξεις προς απόκρυψη"
 failed = "Παρουσιάστηκε σφάλμα κατά την απόκρυψη στο PDF."
 
 [redact.manual]
+activate = "Ενεργοποίηση εργαλείου απόκρυψης"
+active = "Λειτουργία απόκρυψης ενεργή"
 apply = "Εφαρμογή"
 applyChanges = "Εφαρμογή αλλαγών"
 applyRedactions = "Apply Redactions"
 applyWarning = "⚠️ Μόνιμη εφαρμογή, δεν μπορεί να αναιρεθεί και τα υποκείμενα δεδομένα θα διαγραφούν"
 boxRedaction = "Απόκρυψη με σχεδίαση πλαισίου"
-colourPicker = "Επιλογέας χρώματος"
 colorLabel = "Χρώμα απόκρυψης"
-active = "Λειτουργία απόκρυψης ενεργή"
-activate = "Ενεργοποίηση εργαλείου απόκρυψης"
+colourPicker = "Επιλογέας χρώματος"
 controlsTitle = "Χειροκίνητα χειριστήρια απόκρυψης"
 convertPDFToImageLabel = "Μετατροπή PDF σε PDF-Image (Χρησιμοποιείται για την αφαίρεση κειμένου πίσω από το πλαίσιο)"
 export = "Εξαγωγή"
@@ -5865,6 +6420,45 @@ title = "Υψηλή αντίθεση"
 text = "Αντιστρέψτε πλήρως όλα τα χρώματα στο PDF, δημιουργώντας ένα αποτέλεσμα παρόμοιο με αρνητικό. Χρήσιμο για δημιουργία εκδόσεων σκοτεινού θέματος ή μείωση κόπωσης ματιών σε χαμηλό φωτισμό."
 title = "Αντιστροφή όλων των χρωμάτων"
 
+[rightRail]
+annotations = "Σχολιασμοί"
+applyRedactionsFirst = "Εφαρμόστε πρώτα τις αποκρύψεις"
+closePdf = "Κλείσιμο PDF"
+closeSelected = "Κλείσιμο επιλεγμένων αρχείων"
+deleteSelected = "Διαγραφή επιλεγμένων σελίδων"
+deselectAll = "Αποεπιλογή όλων"
+downloadAll = "Λήψη όλων"
+downloadSelected = "Λήψη επιλεγμένων αρχείων"
+draw = "Σχεδίαση"
+exitRedaction = "Έξοδος από λειτουργία απόκρυψης"
+exportAll = "Εξαγωγή PDF"
+exportSelected = "Εξαγωγή επιλεγμένων σελίδων"
+formFill = "Συμπλήρωση φόρμας"
+language = "Γλώσσα"
+panMode = "Λειτουργία μετακίνησης"
+print = "Εκτύπωση PDF"
+readAloud = "Ανάγνωση φωναχτά"
+readAloudLanguage = "Γλώσσα"
+readAloudSpeed = "Ταχύτητα"
+redact = "Απόκρυψη"
+rotateLeft = "Περιστροφή αριστερά"
+rotateRight = "Περιστροφή δεξιά"
+ruler = "Χάρακας / Μέτρηση"
+save = "Αποθήκευση"
+saveAll = "Αποθήκευση όλων"
+saveAs = "Αποθήκευση ως"
+saveChanges = "Αποθήκευση αλλαγών"
+search = "Αναζήτηση PDF"
+selectAll = "Επιλογή όλων"
+selectByNumber = "Επιλογή με αριθμούς σελίδων"
+selectLanguage = "Επιλέξτε γλώσσα"
+toggleAnnotations = "Εναλλαγή ορατότητας σχολιασμών"
+toggleAttachments = "Εναλλαγή συνημμένων"
+toggleBookmarks = "Εναλλαγή σελιδοδεικτών"
+toggleComments = "Σχόλια"
+toggleSidebar = "Εναλλαγή πλευρικής γραμμής"
+toggleTheme = "Εναλλαγή θέματος"
+
 [rotate]
 rotateLeft = "Περιστροφή αριστερόστροφα"
 rotateRight = "Περιστροφή δεξιόστροφα"
@@ -5887,32 +6481,6 @@ text = "Περιστρέψτε τις σελίδες του PDF σας δεξι�
 
 [rotate.tooltip.header]
 title = "Επισκόπηση ρυθμίσεων περιστροφής"
-
-[timestampPdf]
-completed = "Η χρονική σήμανση του PDF ολοκληρώθηκε με επιτυχία"
-desc = "Προσθέστε χρονική σήμανση εγγράφου RFC 3161 στο PDF σας χρησιμοποιώντας έναν αξιόπιστο διακομιστή Time Stamp Authority (TSA)."
-filenamePrefix = "timestamped"
-results = "Αποτελέσματα χρονικής σήμανσης"
-submit = "Εφαρμογή χρονικής σήμανσης"
-title = "Χρονική σήμανση PDF"
-
-[timestampPdf.error]
-failed = "Παρουσιάστηκε σφάλμα κατά τη χρονική σήμανση του PDF."
-generic = "Αποτυχία χρονικής σήμανσης"
-
-[timestampPdf.files]
-placeholder = "Επιλέξτε ένα αρχείο PDF στην κύρια προβολή για να ξεκινήσετε"
-
-[timestampPdf.options]
-note = "Μόνο ένα αποτύπωμα SHA-256 του εγγράφου σας αποστέλλεται στον διακομιστή TSA· το ίδιο το αρχείο PDF δεν αποστέλλεται ποτέ στον διακομιστή TSA."
-title = "Διακομιστής χρονικής σήμανσης (TSA)"
-
-[timestampPdf.options.tsaUrl]
-desc = "Επιλέξτε μια αξιόπιστη Αρχή Χρονικής Σήμανσης"
-label = "Επιλέξτε διακομιστή TSA"
-
-[timestampPdf.steps]
-settings = "Ρυθμίσεις"
 
 [sanitize]
 completed = "Ο καθαρισμός ολοκληρώθηκε με επιτυχία"
@@ -6050,11 +6618,44 @@ toolNotAvailableLocally = "Ο διακομιστής σας Stirling-PDF είν�
 expired = "Η συνεδρία σας έληξε. Παρακαλώ ανανεώστε τη σελίδα και προσπαθήστε ξανά."
 refreshPage = "Ανανέωση σελίδας"
 
+[sessionManagement.tooltip]
+header = "Managing Signing Sessions"
+
+[sessionManagement.tooltip.addParticipants]
+bullet1 = "New participants added to the end of signing order"
+bullet2 = "Cannot add participants after session is finalized"
+bullet3 = "Each participant receives a notification when it's their turn"
+description = "You can add more participants to an active session at any time before finalization."
+title = "Adding Participants"
+
+[sessionManagement.tooltip.finalization]
+bullet1 = "<b>Full finalization</b>: All participants have signed"
+bullet2 = "<b>Partial finalization</b>: Some participants haven't signed yet"
+bullet3 = "Unsigned participants will be excluded from the final document"
+bullet4 = "Once finalized, you can load the signed PDF into active files"
+description = "Finalization combines all signatures into a single signed PDF. This action cannot be undone."
+title = "Session Finalization"
+
+[sessionManagement.tooltip.participantRemoval]
+bullet1 = "Cannot remove participants who have already signed"
+bullet2 = "Removed participants no longer receive notifications"
+bullet3 = "Signing order adjusts automatically"
+description = "Participants can be removed from sessions before they sign."
+title = "Removing Participants"
+
+[sessionManagement.tooltip.signatureOrder]
+bullet1 = "Each signature is applied sequentially to the PDF"
+bullet2 = "Later signers can see earlier signatures"
+bullet3 = "Critical for approval workflows and legal chains of custody"
+description = "The order you specify when creating the session determines who signs first."
+title = "Signature Order"
+
 [settings.configuration]
 advanced = "Προχωρημένα"
 database = "Βάση δεδομένων"
 endpoints = "Endpoints"
 features = "Δυνατότητες"
+storageSharing = "File Storage & Sharing"
 systemSettings = "Ρυθμίσεις συστήματος"
 title = "Διαμόρφωση"
 
@@ -6070,70 +6671,6 @@ user = "Συνδεθήκατε ως"
 local = "Μόνο τοπικά"
 saas = "Stirling Cloud"
 selfhosted = "Self-Hosted"
-
-[settings.planBilling]
-currentPlan = "Τρέχον πλάνο"
-loading = "Φόρτωση πληροφοριών χρέωσης..."
-notAvailable = "Το Plan & Billing είναι διαθέσιμο μόνο όταν υπάρχει σύνδεση με το Stirling Cloud (λειτουργία SaaS)."
-title = "Πλάνο & Χρέωση"
-
-[settings.planBilling.billing]
-manageBilling = "Διαχείριση χρέωσης"
-nextBillingDate = "Επόμενη ημερομηνία χρέωσης"
-overageCost = "Τρέχον κόστος υπέρβασης: {{amount}} ({{credits}} πιστώσεις)"
-
-[settings.planBilling.credits]
-estimatedCost = "Εκτιμώμενο κόστος: {{amount}}"
-freeTierInfo = "Το δωρεάν πλάνο περιλαμβάνει {{freeCredits}} πιστώσεις ανά μήνα. Αναβαθμίστε σε Team για {{teamCredits}} πιστώσεις/μήνα και χρέωση υπέρβασης ανά χρήση."
-included = "{{count}} πιστώσεις/μήνα (περιλαμβάνονται)"
-noOverage = "Καμία χρέωση υπέρβασης αυτόν τον μήνα. Χρησιμοποιείτε τις {{count}} πιστώσεις που περιλαμβάνονται."
-overage = "+ {{count}} υπέρβαση"
-overageInfo = "Οι πιστώσεις υπέρβασης χρεώνονται με {{price}} ανά πίστωση. Θα πληρώσετε μόνο για ό,τι χρησιμοποιείτε πέρα από το μηνιαίο σας όριο."
-title = "Χρήση πιστώσεων"
-
-[settings.planBilling.errors]
-fetchFailed = "Δεν ήταν δυνατή η ανάκτηση δεδομένων χρέωσης"
-retry = "Προσπάθεια ξανά"
-
-[settings.planBilling.status]
-active = "Ενεργό"
-canceled = "Ακυρωμένο"
-pastDue = "Ληξιπρόθεσμο"
-trial = "Δοκιμή"
-
-[settings.planBilling.tier]
-enterprise = "Enterprise"
-enterpriseDescription = "Προσαρμοσμένες δυνατότητες και υποστήριξη για επιχειρήσεις"
-free = "Free"
-freeDescription = "50 πιστώσεις ανά μήνα"
-team = "Team"
-teamBadge = "Team"
-teamDescription = "500 πιστώσεις/μήνα περιλαμβάνονται, αυτόματη χρέωση υπέρβασης για αδιάλειπτη υπηρεσία"
-teamTooltipCredits = "Το πλάνο Team περιλαμβάνει {{credits}} πιστώσεις/μήνα."
-teamTooltipFineprint = "Πληρώνετε μόνο για ό,τι χρησιμοποιείτε πέρα από τις περιλαμβανόμενες πιστώσεις."
-teamTooltipOverage = "Αυτόματη χρέωση υπέρβασης με {{price}}/πίστωση εξασφαλίζει αδιάλειπτη υπηρεσία."
-
-[settings.planBilling.team]
-managedByTeam = "Διαχειρίζεται από την ομάδα"
-memberCount = "{{count}} μέλη ομάδας"
-
-[settings.planBilling.trial]
-daysRemaining = "Απομένουν {{days}} ημέρες"
-daysRemainingFull = "Η δοκιμή σας λήγει σε {{days}} ημέρες"
-endDate = "Λήγει: {{date}}"
-endsOn = "Λήξη δοκιμής"
-title = "Ενεργή δωρεάν δοκιμή"
-
-[settings.planBilling.upgrade]
-cta = "Αναβάθμιση σε Team"
-featureApi = "Πρόσβαση API για αυτοματοποίηση"
-featureCredits = "{{teamCredits}} πιστώσεις ανά μήνα (σε σύγκριση με {{freeCredits}} στο Free)"
-featureMembers = "Απεριόριστα μέλη ομάδας"
-featureSupport = "Υποστήριξη προτεραιότητας"
-featureThroughput = "Ταχύτερος ρυθμός επεξεργασίας"
-opensInBrowser = "Ανοίγει στον περιηγητή για ολοκλήρωση της αναβάθμισης"
-subtitle = "Αναβαθμίστε σε Team για:"
-title = "Αναβαθμίστε το πλάνο σας"
 
 [settings.developer]
 apiKeys = "API Keys"
@@ -6217,6 +6754,70 @@ plan = "Πλάνο"
 title = "Άδειες & Αναλύσεις"
 usageAnalytics = "Αναλύσεις χρήσης"
 
+[settings.planBilling]
+currentPlan = "Τρέχον πλάνο"
+loading = "Φόρτωση πληροφοριών χρέωσης..."
+notAvailable = "Το Plan & Billing είναι διαθέσιμο μόνο όταν υπάρχει σύνδεση με το Stirling Cloud (λειτουργία SaaS)."
+title = "Πλάνο & Χρέωση"
+
+[settings.planBilling.billing]
+manageBilling = "Διαχείριση χρέωσης"
+nextBillingDate = "Επόμενη ημερομηνία χρέωσης"
+overageCost = "Τρέχον κόστος υπέρβασης: {{amount}} ({{credits}} πιστώσεις)"
+
+[settings.planBilling.credits]
+estimatedCost = "Εκτιμώμενο κόστος: {{amount}}"
+freeTierInfo = "Το δωρεάν πλάνο περιλαμβάνει {{freeCredits}} πιστώσεις ανά μήνα. Αναβαθμίστε σε Team για {{teamCredits}} πιστώσεις/μήνα και χρέωση υπέρβασης ανά χρήση."
+included = "{{count}} πιστώσεις/μήνα (περιλαμβάνονται)"
+noOverage = "Καμία χρέωση υπέρβασης αυτόν τον μήνα. Χρησιμοποιείτε τις {{count}} πιστώσεις που περιλαμβάνονται."
+overage = "+ {{count}} υπέρβαση"
+overageInfo = "Οι πιστώσεις υπέρβασης χρεώνονται με {{price}} ανά πίστωση. Θα πληρώσετε μόνο για ό,τι χρησιμοποιείτε πέρα από το μηνιαίο σας όριο."
+title = "Χρήση πιστώσεων"
+
+[settings.planBilling.errors]
+fetchFailed = "Δεν ήταν δυνατή η ανάκτηση δεδομένων χρέωσης"
+retry = "Προσπάθεια ξανά"
+
+[settings.planBilling.status]
+active = "Ενεργό"
+canceled = "Ακυρωμένο"
+pastDue = "Ληξιπρόθεσμο"
+trial = "Δοκιμή"
+
+[settings.planBilling.team]
+managedByTeam = "Διαχειρίζεται από την ομάδα"
+memberCount = "{{count}} μέλη ομάδας"
+
+[settings.planBilling.tier]
+enterprise = "Enterprise"
+enterpriseDescription = "Προσαρμοσμένες δυνατότητες και υποστήριξη για επιχειρήσεις"
+free = "Free"
+freeDescription = "50 πιστώσεις ανά μήνα"
+team = "Team"
+teamBadge = "Team"
+teamDescription = "500 πιστώσεις/μήνα περιλαμβάνονται, αυτόματη χρέωση υπέρβασης για αδιάλειπτη υπηρεσία"
+teamTooltipCredits = "Το πλάνο Team περιλαμβάνει {{credits}} πιστώσεις/μήνα."
+teamTooltipFineprint = "Πληρώνετε μόνο για ό,τι χρησιμοποιείτε πέρα από τις περιλαμβανόμενες πιστώσεις."
+teamTooltipOverage = "Αυτόματη χρέωση υπέρβασης με {{price}}/πίστωση εξασφαλίζει αδιάλειπτη υπηρεσία."
+
+[settings.planBilling.trial]
+daysRemaining = "Απομένουν {{days}} ημέρες"
+daysRemainingFull = "Η δοκιμή σας λήγει σε {{days}} ημέρες"
+endDate = "Λήγει: {{date}}"
+endsOn = "Λήξη δοκιμής"
+title = "Ενεργή δωρεάν δοκιμή"
+
+[settings.planBilling.upgrade]
+cta = "Αναβάθμιση σε Team"
+featureApi = "Πρόσβαση API για αυτοματοποίηση"
+featureCredits = "{{teamCredits}} πιστώσεις ανά μήνα (σε σύγκριση με {{freeCredits}} στο Free)"
+featureMembers = "Απεριόριστα μέλη ομάδας"
+featureSupport = "Υποστήριξη προτεραιότητας"
+featureThroughput = "Ταχύτερος ρυθμός επεξεργασίας"
+opensInBrowser = "Ανοίγει στον περιηγητή για ολοκλήρωση της αναβάθμισης"
+subtitle = "Αναβαθμίστε σε Team για:"
+title = "Αναβαθμίστε το πλάνο σας"
+
 [settings.policiesPrivacy]
 legal = "Νομικά"
 privacy = "Απόρρητο"
@@ -6253,6 +6854,9 @@ security = "Ασφάλεια"
 telegram = "Telegram"
 title = "Ασφάλεια & Αυθεντικοποίηση"
 
+[settings.team]
+title = "Ομάδα"
+
 [settings.tooltips]
 enableLoginFirst = "Ενεργοποιήστε πρώτα τη λειτουργία σύνδεσης"
 requiresEnterprise = "Απαιτεί άδεια Enterprise"
@@ -6262,21 +6866,6 @@ people = "Άτομα"
 teams = "Ομάδες"
 title = "Χώρος εργασίας"
 
-[settings.team]
-title = "Ομάδα"
-
-[localMode]
-toolUnavailable = "Αυτό το εργαλείο απαιτεί λογαριασμό. Συνδεθείτε στο Stirling Cloud ή συνδεθείτε σε αυτο-φιλοξενούμενο διακομιστή για να το χρησιμοποιήσετε."
-
-[localMode.banner]
-message = "Συνδεθείτε για να ξεκλειδώσετε όλα τα εργαλεία."
-signIn = "Σύνδεση"
-title = "Εκτέλεση τοπικά"
-
-[localMode.toolPicker]
-message = "Συνδεθείτε για να ξεκλειδώσετε όλα τα εργαλεία."
-signIn = "Σύνδεση"
-
 [setup]
 description = "Ξεκινήστε επιλέγοντας πώς θέλετε να χρησιμοποιείτε το Stirling PDF"
 welcome = "Καλώς ήρθατε στο Stirling PDF"
@@ -6284,7 +6873,6 @@ welcome = "Καλώς ήρθατε στο Stirling PDF"
 [setup.login]
 connectingTo = "Σύνδεση με:"
 hideInstructions = "Απόκρυψη οδηγιών"
-skipSignIn = "Συνεχίστε χωρίς σύνδεση"
 instructions = "Για να ενεργοποιήσετε τη σύνδεση στον διακομιστή Stirling PDF:"
 instructionsEnvVar = "Ορίστε τη μεταβλητή περιβάλλοντος:"
 instructionsOrYml = "Ή στο settings.yml:"
@@ -6294,6 +6882,7 @@ orContinueWith = "Ή συνεχίστε με email"
 serverRequirement = "Σημείωση: Ο διακομιστής πρέπει να έχει ενεργοποιημένη τη σύνδεση."
 showInstructions = "Πώς ενεργοποιείται;"
 signInWith = "Σύνδεση με"
+skipSignIn = "Συνεχίστε χωρίς σύνδεση"
 sso = "Ενιαία σύνδεση"
 submit = "Σύνδεση"
 subtitle = "Εισαγάγετε τα διαπιστευτήριά σας για να συνεχίσετε"
@@ -6529,6 +7118,46 @@ saved = "Αποθηκευμένες"
 text = "Κείμενο"
 title = "Τύπος υπογραφής"
 
+[signatureSettings.tooltip]
+header = "Signature Appearance Settings"
+
+[signatureSettings.tooltip.location]
+bullet1 = "Examples: \"New York, USA\", \"London Office\", \"Remote\""
+bullet2 = "Not the same as page position"
+bullet3 = "May be required for certain legal jurisdictions"
+description = "Optional geographic location where the signature was applied. Stored in certificate metadata."
+title = "Signature Location"
+
+[signatureSettings.tooltip.logo]
+bullet1 = "Displayed alongside signature and text"
+bullet2 = "Supports PNG, JPG formats"
+bullet3 = "Enhances professional appearance"
+description = "Add a company logo to visible signatures for branding and authenticity."
+title = "Company Logo"
+
+[signatureSettings.tooltip.reason]
+bullet1 = "Examples: \"Approval\", \"Contract Agreement\", \"Review Complete\""
+bullet2 = "Visible in PDF signature properties"
+bullet3 = "Useful for audit trails and compliance"
+description = "Optional text explaining why the document is being signed. Stored in certificate metadata."
+title = "Signature Reason"
+
+[signatureSettings.tooltip.visibility]
+bullet1 = "<b>Visible</b>: Signature appears on PDF with custom appearance"
+bullet2 = "<b>Invisible</b>: Certificate embedded without visual mark"
+bullet3 = "Invisible signatures still provide cryptographic validation"
+description = "Controls whether the signature is visible on the document or embedded invisibly."
+title = "Signature Visibility"
+
+[signRequest]
+declined = "Sign request declined"
+fetchFailed = "Failed to load sign request"
+signed = "Document signed successfully"
+
+[signSession]
+created = "Signing request sent"
+createFailed = "Failed to create signing request"
+
 [signup]
 accountCreatedSuccessfully = "Ο λογαριασμός δημιουργήθηκε με επιτυχία! Μπορείτε τώρα να συνδεθείτε."
 alreadyHaveAccount = "Έχετε ήδη λογαριασμό; Συνδεθείτε"
@@ -6608,15 +7237,15 @@ desc = "Αυτόματος διαχωρισμός με φύλλα διαχωρι
 name = "Διαχωριστικό σελίδας"
 tooltip = "Χρησιμοποιήστε φύλλα διαχωρισμού με QR μεταξύ εγγράφων κατά τη σάρωση"
 
-[split.methods.byPoster]
-name = "Εκτυπώσιμα τμήματα"
-desc = "Διαίρεση μεγάλων σελίδων σε εκτυπώσιμα μεγέθη"
-tooltip = "Διαίρεση υπερμεγεθών σελίδων σε μικρότερα τμήματα κατάλληλα για εκτύπωση σε τυπικό χαρτί (A4, Letter, κ.λπ.)"
-
 [split.methods.byPages]
 desc = "Εξαγωγή συγκεκριμένων σελίδων (1,3,5-10)"
 name = "Αριθμοί σελίδων"
 tooltip = "Εισαγάγετε αριθμούς σελίδων χωρισμένους με κόμματα ή εύρη με παύλες"
+
+[split.methods.byPoster]
+desc = "Διαίρεση μεγάλων σελίδων σε εκτυπώσιμα μεγέθη"
+name = "Εκτυπώσιμα τμήματα"
+tooltip = "Διαίρεση υπερμεγεθών σελίδων σε μικρότερα τμήματα κατάλληλα για εκτύπωση σε τυπικό χαρτί (A4, Letter, κ.λπ.)"
 
 [split.methods.bySections]
 desc = "Διαίρεση σελίδων σε τμήματα πλέγματος"
@@ -6644,27 +7273,27 @@ title = "Επιλέξτε τη μέθοδο διαχωρισμού σας"
 text = "Επιλέξτε πώς θέλετε να διαχωρίσετε το έγγραφο PDF σας. Κάθε μέθοδος είναι βελτιστοποιημένη για διαφορετικές περιπτώσεις και τύπους εγγράφων."
 title = "Επιλογή μεθόδου διαχωρισμού"
 
+[split.poster]
+rightToLeft = "Διαίρεση από δεξιά προς αριστερά"
+
+[split.poster.pageSize]
+description = "Μέγεθος σελίδων εξόδου για εκτύπωση"
+label = "Στοχευμένο μέγεθος σελίδας"
+
+[split.poster.xFactor]
+description = "Αριθμός στηλών στις οποίες θα διαιρεθεί κάθε σελίδα"
+label = "Οριζόντιες διαιρέσεις"
+
+[split.poster.yFactor]
+description = "Αριθμός γραμμών στις οποίες θα διαιρεθεί κάθε σελίδα"
+label = "Κάθετες διαιρέσεις"
+
 [split.settings]
 selectMethodFirst = "Παρακαλώ επιλέξτε πρώτα μια μέθοδο διαχωρισμού"
 
 [split.steps]
 chooseMethod = "Επιλογή μεθόδου"
 settings = "Ρυθμίσεις"
-
-[split.poster]
-rightToLeft = "Διαίρεση από δεξιά προς αριστερά"
-
-[split.poster.pageSize]
-label = "Στοχευμένο μέγεθος σελίδας"
-description = "Μέγεθος σελίδων εξόδου για εκτύπωση"
-
-[split.poster.xFactor]
-label = "Οριζόντιες διαιρέσεις"
-description = "Αριθμός στηλών στις οποίες θα διαιρεθεί κάθε σελίδα"
-
-[split.poster.yFactor]
-label = "Κάθετες διαιρέσεις"
-description = "Αριθμός γραμμών στις οποίες θα διαιρεθεί κάθε σελίδα"
 
 [split.tooltip.byChapters]
 bullet1 = "Επίπεδο σελιδοδείκτη: Σε ποιο επίπεδο θα γίνει ο διαχωρισμός (1=ανώτατο επίπεδο)"
@@ -6703,6 +7332,13 @@ bullet5 = "Ενεργοποιήστε τη λειτουργία διπλής ό�
 text = "Διαχωρίστε αυτόματα σκαναρισμένα έγγραφα χρησιμοποιώντας φυσικά φύλλα διαχωρισμού με QR. Ιδανικό για επεξεργασία πολλών εγγράφων που σαρώθηκαν μαζί."
 title = "Διαχωρισμός με διαχωριστικό σελίδας"
 
+[split.tooltip.byPages]
+bullet1 = "Μεμονωμένα σημεία διαχωρισμού: 3,7 (διαχωρίζει μετά τις σελίδες 3 και 7)"
+bullet2 = "Σημεία διαχωρισμού εύρους: 3-8 (διαχωρίζει πριν από τη σελίδα 3 και μετά τη σελίδα 8)"
+bullet3 = "Μικτό: 2,5-10,15 (διαχωρίζει μετά τη σελίδα 2, πριν από τη σελίδα 5, μετά τη σελίδα 10 και μετά τη σελίδα 15)"
+text = "Διαχωρίστε το PDF σας σε συγκεκριμένους αριθμούς σελίδων. Η χρήση του 'n' χωρίζει μετά τη σελίδα n. Η χρήση του 'n-m' χωρίζει πριν από τη σελίδα n και μετά τη σελίδα m."
+title = "Διαχωρισμός σε αριθμούς σελίδων"
+
 [split.tooltip.byPoster]
 bullet1 = "Στοχευμένο μέγεθος σελίδας: Επιλέξτε μέγεθος χαρτιού εξόδου (A4, Letter, κ.λπ.)"
 bullet2 = "Οριζόντιες/Κάθετες διαιρέσεις: Μέγεθος πλέγματος για διαίρεση"
@@ -6710,13 +7346,6 @@ bullet3 = "Δεξιά προς αριστερά: Αντιστροφή σειρά
 bullet4 = "Εκτυπώστε και συναρμολογήστε τα κομμάτια για να δημιουργήσετε την αφίσα σας"
 text = "Διαιρέστε μεγάλες σελίδες PDF σε μικρότερα εκτυπώσιμα τμήματα κατάλληλα για τυπικά μεγέθη χαρτιού. Ιδανικό για δημιουργία αφίσας από υπερμεγέθεις σελίδες."
 title = "Διαίρεση για εκτύπωση αφίσας"
-
-[split.tooltip.byPages]
-bullet1 = "Μεμονωμένα σημεία διαχωρισμού: 3,7 (διαχωρίζει μετά τις σελίδες 3 και 7)"
-bullet2 = "Σημεία διαχωρισμού εύρους: 3-8 (διαχωρίζει πριν από τη σελίδα 3 και μετά τη σελίδα 8)"
-bullet3 = "Μικτό: 2,5-10,15 (διαχωρίζει μετά τη σελίδα 2, πριν από τη σελίδα 5, μετά τη σελίδα 10 και μετά τη σελίδα 15)"
-text = "Διαχωρίστε το PDF σας σε συγκεκριμένους αριθμούς σελίδων. Η χρήση του 'n' χωρίζει μετά τη σελίδα n. Η χρήση του 'n-m' χωρίζει πριν από τη σελίδα n και μετά τη σελίδα m."
-title = "Διαχωρισμός σε αριθμούς σελίδων"
 
 [split.tooltip.bySections]
 bullet1 = "Οριζόντια: Αριθμός σειρών που θα δημιουργηθούν"
@@ -6816,6 +7445,106 @@ storageQuotaExceeded = "Υπέρβαση ορίου αποθήκευσης. Πα
 storageUsed = "Χρησιμοποιημένη προσωρινή αποθήκευση"
 temporaryNotice = "Τα αρχεία αποθηκεύονται προσωρινά στο πρόγραμμα περιήγησής σας και ενδέχεται να εκκαθαριστούν αυτόματα"
 
+[storageShare]
+accessDenied = "You do not have access to this shared file. Ask the owner to share it with you."
+accessDeniedBody = "You do not have access to this file. Ask the owner to share it with you."
+accessDeniedTitle = "No access"
+accessed = "Accessed"
+accessFailed = "Unable to load activity."
+accessLimitedCommenter = "Comment access is coming soon. Ask the owner for editor access if you need to download."
+accessLimitedTitle = "Limited access"
+accessLimitedViewer = "This link is view-only. Ask the owner for editor access if you need to download."
+addUser = "Add"
+bulkDescription = "Create one link to share all selected files with signed-in users."
+bulkTitle = "Share selected files"
+commenterHint = "Commenting is coming soon."
+copied = "Link copied to clipboard"
+copy = "Copy"
+copyFailed = "Copy failed"
+copyLink = "Copy share link"
+createdAt = "Created"
+description = "Create a share link for this file. Signed-in users with the link can access it."
+download = "Download"
+downloaded = "Downloaded"
+downloadFailed = "Unable to download this file."
+downloadsCount = "Downloads: {{count}}"
+emailWarningBody = "This looks like an email address. If this person is not already a Stirling PDF user, they will not be able to access the file."
+emailWarningConfirm = "Share anyway"
+emailWarningTitle = "Email address"
+errorTitle = "Share failed"
+expiredBody = "This share link is invalid or has expired."
+expiredTitle = "Link expired"
+failure = "Unable to generate a share link. Please try again."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+generate = "Generate Link"
+generated = "Share link generated"
+goToLogin = "Go to login"
+hideActivity = "Hide activity"
+invalidUsername = "Enter a valid username or email address."
+lastAccessed = "Last accessed"
+linkAccessTitle = "Share link access"
+linkLabel = "Share link"
+linksDisabled = "Share links are disabled."
+linksDisabledBody = "Share links are disabled by your server settings."
+loadFailed = "Unable to open shared file."
+loading = "Loading share link..."
+loginPrompt = "Sign in to access this shared file."
+loginRequired = "Login required"
+manage = "Manage sharing"
+manageDescription = "Create and manage links to share this file."
+manageLoadFailed = "Unable to load share links."
+manageTitle = "Manage Sharing"
+noActivity = "No activity yet."
+noLinks = "No active share links yet."
+noSharedUsers = "No users have access yet."
+openInApp = "Open in Stirling PDF"
+ownerLabel = "Owner"
+ownerOnly = "Only the owner can manage sharing."
+ownerUnknown = "Unknown"
+removeLink = "Remove link"
+removeUser = "Remove"
+requiresLogin = "This shared file requires login."
+revoked = "Share link removed"
+revokeFailed = "Unable to remove the share link."
+roleCommenter = "Commenter"
+roleEditor = "Editor"
+roleLabel = "Role"
+roleViewer = "Viewer"
+selectSingleFile = "Select a single file to manage sharing."
+sharedUsersTitle = "Shared users"
+shareHeading = "Shared file"
+sharingDisabled = "Sharing is disabled."
+sharingDisabledBody = "Sharing has been disabled by your server settings."
+title = "Share File"
+titleDefault = "Shared file"
+tryAgain = "Please try again later."
+unknownUser = "Unknown user"
+userAdded = "User added to shared list."
+userAddFailed = "Unable to share with that user."
+usernameLabel = "Username or email"
+usernamePlaceholder = "Enter a username or email"
+userRemoved = "User removed from shared list."
+userRemoveFailed = "Unable to remove that user."
+viewActivity = "View activity"
+viewed = "Viewed"
+viewsCount = "Views: {{count}}"
+
+[storageUpload]
+bulkDescription = "This uploads the selected files to your server storage."
+bulkTitle = "Upload selected files"
+description = "This uploads the current file to server storage for your own access."
+errorTitle = "Upload failed"
+failure = "Upload failed. Please check your login and storage settings."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+hint = "Public links and access modes are controlled by your server settings."
+more = " +{{count}} more"
+success = "Uploaded to server"
+title = "Upload to Server"
+updateButton = "Update on Server"
+uploadButton = "Upload to Server"
+
 [subscription]
 cancelsOn = "Ακυρώνεται στις {{date}}"
 renewsOn = "Ανανεώνεται στις {{date}}"
@@ -6859,8 +7588,116 @@ title = "Τεκμηρίωση API"
 [tableExtraxt]
 tags = "CSV,εξαγωγή πίνακα,εξαγωγή,μετατροπή"
 
+[team]
+cancelInviteError = "Αποτυχία ακύρωσης πρόσκλησης"
+confirmCancelInvite = "Είστε βέβαιοι ότι θέλετε να ακυρώσετε αυτήν την πρόσκληση;"
+confirmLeave = "Είστε βέβαιοι ότι θέλετε να αποχωρήσετε από αυτήν την ομάδα;"
+confirmLeaveLeader = "Ως επικεφαλής ομάδας, αν αποχωρήσετε θα αφαιρεθείτε από την ομάδα. Είστε βέβαιοι;"
+confirmRemove = "Είστε βέβαιοι ότι θέλετε να αφαιρέσετε αυτό το μέλος;"
+editName = "Επεξεργασία ονόματος ομάδας"
+inviteCancelled = "Η πρόσκληση ακυρώθηκε"
+inviteError = "Αποτυχία αποστολής πρόσκλησης"
+inviteSent = "Η πρόσκληση εστάλη με επιτυχία"
+leader = "Επικεφαλής"
+leaveButton = "Αποχώρηση από την ομάδα"
+leaveError = "Αποτυχία αποχώρησης από την ομάδα"
+leaveSuccess = "Αποχωρήσατε με επιτυχία από την ομάδα"
+loading = "Φόρτωση πληροφοριών ομάδας..."
+memberCount = "{{count}} μέλη"
+memberRemoved = "Το μέλος αφαιρέθηκε με επιτυχία"
+namePlaceholder = "Εισαγάγετε όνομα ομάδας"
+personal = "Προσωπικό"
+removeError = "Αποτυχία αφαίρεσης μέλους"
+renameError = "Αποτυχία μετονομασίας ομάδας"
+renameSuccess = "Η ομάδα μετονομάστηκε με επιτυχία"
+
+[team.features]
+badge = "Δυνατότητες Team"
+subtitle = "Συνεργαστείτε με την ομάδα σας"
+title = "Συνεργασία ομάδας"
+viewPlans = "Προβολή πλάνων"
+
+[team.features.billing]
+description = "Διαχείριση χρέωσης και συνδρομών"
+title = "Διαχείριση χρέωσης"
+
+[team.features.credits]
+description = "Κοινόχρηστη δεξαμενή πιστώσεων για όλα τα μέλη"
+title = "Κοινόχρηστες πιστώσεις"
+
+[team.features.dashboard]
+description = "Προβολή δραστηριότητας και χρήσης ομάδας"
+title = "Πίνακας ελέγχου ομάδας"
+
+[team.features.invite]
+description = "Προσθέστε μέλη στην ομάδα σας"
+title = "Πρόσκληση μελών"
+
+[team.invitationBanner]
+acceptButton = "Αποδοχή"
+message = "σας προσκάλεσε να συμμετάσχετε"
+rejectButton = "Άρνηση"
+
+[team.invite]
+cancelLabel = "Ακύρωση"
+invalidEmail = "Μη έγκυρη διεύθυνση email"
+placeholder = "Εισαγάγετε διεύθυνση email"
+sendButton = "Αποστολή πρόσκλησης"
+title = "Πρόσκληση μέλους ομάδας"
+
+[team.members]
+emailColumn = "Email"
+empty = "Δεν υπάρχουν ακόμη μέλη ομάδας"
+nameColumn = "Όνομα"
+pending = "Σε εκκρεμότητα"
+remove = "Αφαίρεση"
+roleColumn = "Ρόλος"
+title = "Μέλη ομάδας"
+
+[team.upgrade]
+button = "Αναβάθμιση σε Team"
+description = "Ξεκλειδώστε δυνατότητες συνεργασίας ομάδας"
+title = "Αναβάθμιση σε πλάνο Team"
+
+[textAlign]
+center = "Κέντρο"
+left = "Αριστερά"
+right = "Δεξιά"
+
 [theme]
 toggle = "Εναλλαγή θέματος"
+
+[timestampPdf]
+completed = "Η χρονική σήμανση του PDF ολοκληρώθηκε με επιτυχία"
+desc = "Προσθέστε χρονική σήμανση εγγράφου RFC 3161 στο PDF σας χρησιμοποιώντας έναν αξιόπιστο διακομιστή Time Stamp Authority (TSA)."
+filenamePrefix = "timestamped"
+results = "Αποτελέσματα χρονικής σήμανσης"
+submit = "Εφαρμογή χρονικής σήμανσης"
+title = "Χρονική σήμανση PDF"
+
+[timestampPdf.error]
+failed = "Παρουσιάστηκε σφάλμα κατά τη χρονική σήμανση του PDF."
+generic = "Αποτυχία χρονικής σήμανσης"
+
+[timestampPdf.files]
+placeholder = "Επιλέξτε ένα αρχείο PDF στην κύρια προβολή για να ξεκινήσετε"
+
+[timestampPdf.options]
+note = "Μόνο ένα αποτύπωμα SHA-256 του εγγράφου σας αποστέλλεται στον διακομιστή TSA· το ίδιο το αρχείο PDF δεν αποστέλλεται ποτέ στον διακομιστή TSA."
+title = "Διακομιστής χρονικής σήμανσης (TSA)"
+
+[timestampPdf.options.tsaUrl]
+desc = "Επιλέξτε μια αξιόπιστη Αρχή Χρονικής Σήμανσης"
+label = "Επιλέξτε διακομιστή TSA"
+
+[timestampPdf.steps]
+settings = "Ρυθμίσεις"
+
+[tool]
+endpointUnavailable = "Αυτό το εργαλείο δεν είναι διαθέσιμο στον διακομιστή σας."
+endpointUnavailableClickable = "Μη διαθέσιμο σε αυτήν τη λειτουργία. Κάντε κλικ για να συνδεθείτε."
+invalidParams = "Συμπληρώστε τις απαιτούμενες ρυθμίσεις."
+noFiles = "Προσθέστε ένα αρχείο για να ξεκινήσετε."
 
 [toolPanel]
 alpha = "Άλφα"
@@ -6920,12 +7757,6 @@ pageFormatting = "Μορφοποίηση σελίδας"
 removal = "Αφαίρεση"
 signing = "Υπογραφή"
 verification = "Επαλήθευση"
-
-[tool]
-endpointUnavailable = "Αυτό το εργαλείο δεν είναι διαθέσιμο στον διακομιστή σας."
-endpointUnavailableClickable = "Μη διαθέσιμο σε αυτήν τη λειτουργία. Κάντε κλικ για να συνδεθείτε."
-invalidParams = "Συμπληρώστε τις απαιτούμενες ρυθμίσεις."
-noFiles = "Προσθέστε ένα αρχείο για να ξεκινήσετε."
 
 [tools]
 noSearchResults = "Δεν βρέθηκαν εργαλεία"
@@ -7145,6 +7976,66 @@ fileManager = "Διαχειριστής αρχείων"
 pageEditor = "Επεξεργαστής σελίδων"
 viewer = "Προβολέας"
 
+[viewer]
+cannotPreviewFile = "Δεν είναι δυνατή η προεπισκόπηση του αρχείου"
+disableColorFilter = "Disable Colour Filter"
+dualPageView = "Προβολή διπλής σελίδας"
+enableDarkFilter = "Enable Dark Filter"
+enableSepiaFilter = "Enable Sepia Filter"
+firstPage = "Πρώτη σελίδα"
+lastPage = "Τελευταία σελίδα"
+nextPage = "Επόμενη σελίδα"
+onlyPdfSupported = "Ο προβολέας υποστηρίζει μόνο αρχεία PDF. Αυτό το αρχείο φαίνεται να είναι διαφορετικής μορφής."
+previousPage = "Προηγούμενη σελίδα"
+resetZoom = "Reset zoom"
+singlePageView = "Προβολή μίας σελίδας"
+unknownFile = "Άγνωστο αρχείο"
+zoomIn = "Μεγέθυνση"
+zoomOut = "Σμίκρυνση"
+
+[viewer.attachments]
+empty = "Δεν υπάρχουν συνημμένα σε αυτό το έγγραφο"
+loading = "Φόρτωση συνημμένων..."
+noDocument = "Ανοίξτε ένα PDF για να δείτε τα συνημμένα του."
+noMatch = "Κανένα συνημμένο δεν ταιριάζει με την αναζήτησή σας"
+noSupport = "Η υποστήριξη συνημμένων δεν είναι διαθέσιμη σε αυτόν τον προβολέα."
+searchPlaceholder = "Αναζήτηση συνημμένων"
+title = "Συνημμένα"
+
+[viewer.comments]
+addComment = "Προσθήκη σχολίου"
+addCommentPlaceholder = "Προσθήκη σχολίου..."
+addLink = "Προσθήκη συνδέσμου"
+addReplyPlaceholder = "Προσθήκη απάντησης..."
+deleteAnnotationAndComment = "Διαγραφή επισήμανσης και σχολίου"
+deleteDescription = "Αυτή η επισήμανση έχει συνημμένο σχόλιο. Μπορείτε να καταργήσετε μόνο το σχόλιο από την πλευρική γραμμή διατηρώντας την επισήμανση ή να διαγράψετε τα πάντα."
+deleteTitle = "Κατάργηση επισήμανσης από τα σχόλια;"
+goToLink = "Μετάβαση στον σύνδεσμο"
+hint = "Τοποθετήστε σχόλια με τα εργαλεία Σχόλιο, Εισαγωγή κειμένου ή Αντικατάσταση κειμένου. Θα εμφανίζονται εδώ ανά σελίδα."
+locateAnnotation = "Εντοπισμός στο έγγραφο"
+moreActions = "Περισσότερες ενέργειες"
+nComments = "{{count}} σχόλια"
+oneComment = "1 σχόλιο"
+pageLabel = "Σελίδα {{page}}"
+placeholder = "Πληκτρολογήστε το σχόλιό σας..."
+removeCommentOnly = "Κατάργηση μόνο του σχολίου"
+saveReply = "Αποθήκευση απάντησης"
+send = "Αποστολή"
+title = "Σχόλια"
+typeComment = "Σχόλιο"
+typeInsertText = "Εισαγωγή κειμένου"
+typeReplaceText = "Αντικατάσταση κειμένου"
+viewComment = "Προβολή σχολίου"
+
+[viewer.formBar]
+apply = "Εφαρμογή αλλαγών"
+dismiss = "Απόρριψη"
+download = "Λήψη PDF"
+hasFieldsDesc = "Αυτό το PDF περιέχει πεδία προς συμπλήρωση"
+title = "Πεδία φόρμας"
+unsavedBadge = "Μη αποθηκευμένο"
+unsavedDesc = "Έχετε μη αποθηκευμένες αλλαγές"
+
 [viewPdf]
 header = "Προβολή PDF"
 tags = "προβολή,ανάγνωση,σχολιασμός,κείμενο,εικόνα"
@@ -7323,6 +8214,30 @@ title = "Κείμενο υδατογραφήματος"
 [watermark.watermarkType]
 image = "Εικόνα"
 text = "Κείμενο"
+
+[wetSignature.tooltip]
+header = "Signature Creation Methods"
+
+[wetSignature.tooltip.draw]
+bullet1 = "Customize pen color and thickness"
+bullet2 = "Clear and redraw until satisfied"
+bullet3 = "Works on touch devices (tablets, phones)"
+description = "Create a handwritten signature using your mouse or touchscreen. Best for personal, authentic signatures."
+title = "Draw Signature"
+
+[wetSignature.tooltip.type]
+bullet1 = "Choose from multiple fonts"
+bullet2 = "Customize text size and color"
+bullet3 = "Perfect for standardized signatures"
+description = "Generate a signature from typed text. Fast and consistent, suitable for business documents."
+title = "Type Signature"
+
+[wetSignature.tooltip.upload]
+bullet1 = "Supports PNG, JPG, and other image formats"
+bullet2 = "Transparent backgrounds recommended for best results"
+bullet3 = "Image will be resized to fit signature area"
+description = "Upload a pre-created signature image. Ideal if you have a scanned signature or company logo."
+title = "Upload Signature Image"
 
 [workspace]
 title = "Χώρος εργασίας"
@@ -7584,278 +8499,3 @@ cancel = "Άκυρο"
 confirm = "Αποσυμπίεση"
 message = "Αυτό το ZIP περιέχει {{count}} αρχεία. Να γίνει αποσυμπίεση ούτως ή άλλως;"
 title = "Μεγάλο αρχείο ZIP"
-
-[cloudBadge]
-tooltip = "Αυτή η λειτουργία θα χρησιμοποιήσει τις πιστώσεις cloud σας"
-
-[team]
-cancelInviteError = "Αποτυχία ακύρωσης πρόσκλησης"
-confirmCancelInvite = "Είστε βέβαιοι ότι θέλετε να ακυρώσετε αυτήν την πρόσκληση;"
-confirmLeave = "Είστε βέβαιοι ότι θέλετε να αποχωρήσετε από αυτήν την ομάδα;"
-confirmLeaveLeader = "Ως επικεφαλής ομάδας, αν αποχωρήσετε θα αφαιρεθείτε από την ομάδα. Είστε βέβαιοι;"
-confirmRemove = "Είστε βέβαιοι ότι θέλετε να αφαιρέσετε αυτό το μέλος;"
-editName = "Επεξεργασία ονόματος ομάδας"
-inviteCancelled = "Η πρόσκληση ακυρώθηκε"
-inviteError = "Αποτυχία αποστολής πρόσκλησης"
-inviteSent = "Η πρόσκληση εστάλη με επιτυχία"
-leader = "Επικεφαλής"
-leaveButton = "Αποχώρηση από την ομάδα"
-leaveError = "Αποτυχία αποχώρησης από την ομάδα"
-leaveSuccess = "Αποχωρήσατε με επιτυχία από την ομάδα"
-loading = "Φόρτωση πληροφοριών ομάδας..."
-memberCount = "{{count}} μέλη"
-memberRemoved = "Το μέλος αφαιρέθηκε με επιτυχία"
-namePlaceholder = "Εισαγάγετε όνομα ομάδας"
-personal = "Προσωπικό"
-removeError = "Αποτυχία αφαίρεσης μέλους"
-renameError = "Αποτυχία μετονομασίας ομάδας"
-renameSuccess = "Η ομάδα μετονομάστηκε με επιτυχία"
-
-[team.invitationBanner]
-message = "σας προσκάλεσε να συμμετάσχετε"
-acceptButton = "Αποδοχή"
-rejectButton = "Άρνηση"
-
-[team.features]
-badge = "Δυνατότητες Team"
-subtitle = "Συνεργαστείτε με την ομάδα σας"
-title = "Συνεργασία ομάδας"
-viewPlans = "Προβολή πλάνων"
-
-[team.features.billing]
-description = "Διαχείριση χρέωσης και συνδρομών"
-title = "Διαχείριση χρέωσης"
-
-[team.features.credits]
-description = "Κοινόχρηστη δεξαμενή πιστώσεων για όλα τα μέλη"
-title = "Κοινόχρηστες πιστώσεις"
-
-[team.features.dashboard]
-description = "Προβολή δραστηριότητας και χρήσης ομάδας"
-title = "Πίνακας ελέγχου ομάδας"
-
-[team.features.invite]
-description = "Προσθέστε μέλη στην ομάδα σας"
-title = "Πρόσκληση μελών"
-
-[team.invite]
-cancelLabel = "Ακύρωση"
-invalidEmail = "Μη έγκυρη διεύθυνση email"
-placeholder = "Εισαγάγετε διεύθυνση email"
-sendButton = "Αποστολή πρόσκλησης"
-title = "Πρόσκληση μέλους ομάδας"
-
-[team.members]
-emailColumn = "Email"
-empty = "Δεν υπάρχουν ακόμη μέλη ομάδας"
-nameColumn = "Όνομα"
-pending = "Σε εκκρεμότητα"
-remove = "Αφαίρεση"
-roleColumn = "Ρόλος"
-title = "Μέλη ομάδας"
-
-[team.upgrade]
-button = "Αναβάθμιση σε Team"
-description = "Ξεκλειδώστε δυνατότητες συνεργασίας ομάδας"
-title = "Αναβάθμιση σε πλάνο Team"
-
-[provider.oauth2.google]
-scope = "Έλεγχος ταυτότητας σύνδεσης"
-
-[provider.oauth2.google.clientId]
-label = "Client ID"
-description = "Το OAuth2 client ID από το Google Cloud Console"
-
-[provider.oauth2.google.clientSecret]
-label = "Client Secret"
-description = "Το OAuth2 client secret από το Google Cloud Console"
-
-[provider.oauth2.google.scopes]
-label = "Πεδία πρόσβασης"
-description = "Πεδία πρόσβασης OAuth2 χωρισμένα με κόμμα"
-
-[provider.oauth2.google.useAsUsername]
-label = "Χρήση ως όνομα χρήστη"
-description = "Πεδίο προς χρήση ως όνομα χρήστη (email, name, given_name, family_name)"
-
-[provider.oauth2.github]
-scope = "Έλεγχος ταυτότητας σύνδεσης"
-
-[provider.oauth2.github.clientId]
-label = "Client ID"
-description = "Το OAuth2 client ID από το GitHub Developer Settings"
-
-[provider.oauth2.github.clientSecret]
-label = "Client Secret"
-description = "Το OAuth2 client secret από το GitHub Developer Settings"
-
-[provider.oauth2.github.scopes]
-label = "Πεδία πρόσβασης"
-description = "Πεδία πρόσβασης OAuth2 χωρισμένα με κόμμα"
-
-[provider.oauth2.github.useAsUsername]
-label = "Χρήση ως όνομα χρήστη"
-description = "Πεδίο προς χρήση ως όνομα χρήστη (email, login, name)"
-
-[provider.oauth2.keycloak]
-scope = "SSO"
-
-[provider.oauth2.keycloak.issuer]
-label = "Issuer URL"
-description = "URL του OpenID Connect Discovery endpoint του realm του Keycloak"
-
-[provider.oauth2.keycloak.clientId]
-label = "Client ID"
-description = "Το OAuth2 client ID από το Keycloak"
-
-[provider.oauth2.keycloak.clientSecret]
-label = "Client Secret"
-description = "Το OAuth2 client secret από το Keycloak"
-
-[provider.oauth2.keycloak.scopes]
-label = "Πεδία πρόσβασης"
-description = "Πεδία πρόσβασης OAuth2 χωρισμένα με κόμμα"
-
-[provider.oauth2.keycloak.useAsUsername]
-label = "Χρήση ως όνομα χρήστη"
-description = "Πεδίο προς χρήση ως όνομα χρήστη (email, name, given_name, family_name, preferred_username)"
-
-[provider.oauth2.generic]
-name = "Generic OAuth2"
-scope = "SSO"
-
-[provider.oauth2.generic.enabled]
-label = "Ενεργοποίηση Generic OAuth2"
-description = "Ενεργοποίηση ελέγχου ταυτότητας με προσαρμοσμένο πάροχο OAuth2"
-
-[provider.oauth2.generic.provider]
-label = "Όνομα παρόχου"
-description = "Το όνομα του παρόχου OAuth2 (π.χ., Azure AD, Okta)"
-
-[provider.oauth2.generic.issuer]
-label = "Issuer URL"
-description = "Πάροχος που υποστηρίζει OpenID Connect Discovery (/.well-known/openid-configuration)"
-
-[provider.oauth2.generic.clientId]
-label = "Client ID"
-description = "Το OAuth2 client ID από τον πάροχό σας"
-
-[provider.oauth2.generic.clientSecret]
-label = "Client Secret"
-description = "Το OAuth2 client secret από τον πάροχό σας"
-
-[provider.oauth2.generic.scopes]
-label = "Πεδία πρόσβασης"
-description = "Πεδία πρόσβασης OAuth2 χωρισμένα με κόμμα"
-
-[provider.oauth2.generic.useAsUsername]
-label = "Χρήση ως όνομα χρήστη"
-description = "Πεδίο προς χρήση ως όνομα χρήστη"
-
-[provider.oauth2.generic.autoCreateUser]
-label = "Αυτόματη δημιουργία χρηστών"
-description = "Αυτόματη δημιουργία λογαριασμών χρηστών στην πρώτη σύνδεση μέσω OAuth2"
-
-[provider.oauth2.generic.blockRegistration]
-label = "Αποκλεισμός εγγραφών"
-description = "Αποτροπή νέων εγγραφών χρηστών μέσω OAuth2"
-
-[provider.smtp]
-name = "SMTP Mail"
-scope = "Ειδοποιήσεις email"
-
-[provider.smtp.enabled]
-label = "Ενεργοποίηση email"
-description = "Ενεργοποίηση ειδοποιήσεων email και λειτουργίας SMTP"
-
-[provider.smtp.host]
-label = "Διακομιστής SMTP"
-description = "Το όνομα κεντρικού υπολογιστή ή η διεύθυνση IP του διακομιστή SMTP"
-
-[provider.smtp.port]
-label = "Θύρα SMTP"
-description = "Ο αριθμός θύρας για σύνδεση SMTP (συνήθως 25, 465 ή 587)"
-
-[provider.smtp.username]
-label = "Όνομα χρήστη SMTP"
-description = "Όνομα χρήστη για έλεγχο ταυτότητας SMTP"
-
-[provider.smtp.password]
-label = "Κωδικός πρόσβασης SMTP"
-description = "Κωδικός πρόσβασης για έλεγχο ταυτότητας SMTP"
-
-[provider.smtp.from]
-label = "Διεύθυνση αποστολέα"
-description = "Η διεύθυνση email που θα χρησιμοποιείται ως αποστολέας"
-
-[provider.saml2]
-name = "SAML2"
-scope = "SSO (SAML)"
-
-[provider.saml2.enabled]
-label = "Ενεργοποίηση SAML2"
-description = "Ενεργοποίηση ελέγχου ταυτότητας SAML2 (μόνο Enterprise)"
-
-[provider.saml2.provider]
-label = "Όνομα παρόχου"
-description = "Το όνομα του παρόχου SAML2"
-
-[provider.saml2.registrationId]
-label = "Αναγνωριστικό εγγραφής"
-description = "Το όνομα της εφαρμογής του Service Provider (SP)"
-
-[provider.saml2.idpMetadataUri]
-label = "IDP Metadata URI"
-description = "Το URI για τα μεταδεδομένα του παρόχου σας"
-
-[provider.saml2.idpSingleLoginUrl]
-label = "IDP Single Login URL"
-description = "Το URL για εκκίνηση SSO"
-
-[provider.saml2.idpSingleLogoutUrl]
-label = "IDP Single Logout URL"
-description = "Το URL για εκκίνηση SLO"
-
-[provider.saml2.idpIssuer]
-label = "IDP Issuer"
-description = "Το ID του παρόχου σας"
-
-[provider.saml2.idpCert]
-label = "IDP Certificate"
-description = "Η διαδρομή πιστοποιητικού (π.χ., classpath:okta.cert)"
-
-[provider.saml2.privateKey]
-label = "Ιδιωτικό κλειδί"
-description = "Η διαδρομή του ιδιωτικού σας κλειδιού"
-
-[provider.saml2.spCert]
-label = "Πιστοποιητικό SP"
-description = "Η διαδρομή του πιστοποιητικού υπογραφής σας"
-
-[provider.saml2.autoCreateUser]
-label = "Αυτόματη δημιουργία χρηστών"
-description = "Αυτόματη δημιουργία λογαριασμών χρηστών στην πρώτη σύνδεση SAML2"
-
-[provider.saml2.blockRegistration]
-label = "Αποκλεισμός εγγραφών"
-description = "Αποτροπή νέων εγγραφών χρηστών μέσω SAML2"
-
-[provider.googledrive]
-name = "Google Drive"
-scope = "Εισαγωγή αρχείων"
-
-[provider.googledrive.enabled]
-label = "Ενεργοποίηση επιλογέα αρχείων Google Drive"
-description = "Επιτρέψτε στους χρήστες να εισάγουν αρχεία απευθείας από το Google Drive"
-
-[provider.googledrive.clientId]
-label = "Client ID"
-description = "Google OAuth 2.0 Client ID από το Google Cloud Console"
-
-[provider.googledrive.apiKey]
-label = "API Key"
-description = "Google API Key για το Google Picker API από το Google Cloud Console"
-
-[provider.googledrive.appId]
-label = "App ID"
-description = "Google Drive App ID από το Google Cloud Console"

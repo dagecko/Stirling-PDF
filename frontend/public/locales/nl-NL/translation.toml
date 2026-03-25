@@ -1,3 +1,4 @@
+accessInvite = "Invite"
 addToDoc = "Toevoegen aan document"
 alphabet = "Alfabet"
 apply = "Toepassen"
@@ -13,16 +14,17 @@ chooseFile = "Bestand kiezen"
 close = "Sluiten"
 color = "Kleur"
 comingSoon = "Binnenkort"
+confirm = "Confirm"
 confirmClose = "Sluiten bevestigen"
 confirmCloseCancel = "Annuleren"
 confirmCloseConfirm = "Bestand sluiten"
-confirmCloseMessage = "Weet u zeker dat u dit bestand wilt sluiten?"
 confirmCloseDiscard = "Wijzigingen verwerpen en sluiten"
+confirmCloseMessage = "Weet u zeker dat u dit bestand wilt sluiten?"
 confirmCloseSave = "Opslaan en sluiten"
+confirmCloseSaveFailed = "Opgeslagen met fouten. {{count}} bestand{{plural}} kon niet worden opgeslagen."
+confirmCloseSaveFailedTitle = "Opslaan mislukt"
 confirmCloseUnsaved = "Dit bestand heeft niet-opgeslagen wijzigingen."
 confirmCloseUnsavedList = "U heeft {{count}} bestand{{plural}} met niet-opgeslagen wijzigingen.\n\n{{fileList}}"
-confirmCloseSaveFailedTitle = "Opslaan mislukt"
-confirmCloseSaveFailed = "Opgeslagen met fouten. {{count}} bestand{{plural}} kon niet worden opgeslagen."
 confirmPasswordErrorMessage = "Nieuw wachtwoord en bevestig wachtwoord moeten overeenkomen."
 custom = "Aangepast..."
 customPosition = "Aangepaste positie"
@@ -42,11 +44,12 @@ downloadComplete = "Download klaar"
 downloadPdf = "PDF downloaden"
 downloadUnavailable = "Download niet beschikbaar voor dit item"
 edit = "Bewerken"
+editSecret = "Bewerk deze waarde"
 editYourNewFiles = "Uw nieuwe bestand(en) bewerken"
 exportAndContinue = "Exporteren en doorgaan"
 false = "Onwaar"
-fileSavedToDisk = "Bestand opgeslagen op schijf"
 fileNotSavedToDisk = "Niet op schijf opgeslagen"
+fileSavedToDisk = "Bestand opgeslagen op schijf"
 fileSelected = "Geselecteerd: {{filename}}"
 filesSelected = "Bestanden geselecteerd"
 font = "Lettertype"
@@ -60,12 +63,15 @@ help = "Hulp"
 imgPrompt = "Selecteer afbeelding(en)"
 incorrectPasswordMessage = "Huidige wachtwoord is onjuist."
 info = "Informatie"
+insufficientCredits = "Onvoldoende credits. Vereist: {{requiredCredits}}, Beschikbaar: {{currentBalance}}, Tekort: {{shortfall}}"
 invalidPasswordMessage = "Het wachtwoord mag geen spaties ten beginne of einde bevatten en mag niet leeg zijn."
 invalidUndoData = "Kan niet ongedaan maken: ongeldige bewerkingsgegevens"
 invalidUsernameMessage = "Ongeldige gebruikersnaam, gebruikersnaam kan alleen letters, nummers en de volgende speciale tekens @._+- bevatten of moet een geldig emailadres zijn."
 joinDiscord = "Word lid van onze Discord-server"
 keepWorking = "Doorgaan met werken"
 loading = "Laden..."
+loadingCredits = "Credits controleren..."
+loadingProStatus = "Abonnementsstatus controleren..."
 logOut = "Uitloggen"
 marginTooltip = "Afstand tussen het paginanummer en de rand van de pagina."
 moreOptions = "Meer opties"
@@ -79,6 +85,7 @@ noFilesToUndo = "Kan niet ongedaan maken: er zijn geen bestanden verwerkt in de 
 noOperationToUndo = "Geen bewerking om ongedaan te maken"
 notAuthenticatedMessage = "Gebruiker niet ingelogd."
 nothingToUndo = "Niets om ongedaan te maken"
+noticeTopUpOrPlan = "Onvoldoende credits, vul aan of upgrade naar een abonnement"
 noValidFiles = "Geen geldige bestanden om te verwerken"
 oops = "Oeps!"
 openInViewer = "Openen in Viewer"
@@ -95,9 +102,9 @@ pendingRedactionsTitle = "Unapplied Redactions"
 pin = "Bestand vastzetten (actief houden na tooluitvoering)"
 poweredBy = "Mogelijk gemaakt door"
 pro = "Pro"
-processTimeWarning = "Waarschuwing: Dit proces kan tot een minuut duren afhankelijk van de bestandsgrootte"
 processingComplete = "Je bestand is klaar."
 processingCompleteMultiple = "{{count}} bestanden zijn klaar."
+processTimeWarning = "Waarschuwing: Dit proces kan tot een minuut duren afhankelijk van de bestandsgrootte"
 property = "Eigenschap"
 quickPosition = "Snelle positie"
 red = "Rood"
@@ -107,7 +114,6 @@ save = "Opslaan"
 saveToBrowser = "Opslaan in browser"
 saveUnavailable = "Opslaan niet beschikbaar voor dit item"
 seeDockerHub = "Zie Docker Hub"
-editSecret = "Bewerk deze waarde"
 selectFillter = "-- Selecteren --"
 size = "Grootte"
 sponsor = "Sponsor"
@@ -142,10 +148,6 @@ welcome = "Welkom"
 white = "Wit"
 WorkInProgess = "Werk in uitvoering. Werkt mogelijk niet of bevat fouten. Meld eventuele problemen!"
 yes = "Ja"
-insufficientCredits = "Onvoldoende credits. Vereist: {{requiredCredits}}, Beschikbaar: {{currentBalance}}, Tekort: {{shortfall}}"
-loadingCredits = "Credits controleren..."
-loadingProStatus = "Abonnementsstatus controleren..."
-noticeTopUpOrPlan = "Onvoldoende credits, vul aan of upgrade naar een abonnement"
 
 [account]
 accountSettings = "Account instellingen"
@@ -849,6 +851,14 @@ title = "API-endpoints"
 userDefaults = "Standaardinstellingen voor gebruikersvoorkeuren"
 userDefaultsDescription = "Stel standaardwaarden in voor gebruikersvoorkeuren. Gebruikers kunnen deze overschrijven in hun persoonlijke instellingen."
 
+[admin.settings.endpoints.defaultHideUnavailableConversions]
+description = "Uitgeschakelde conversieopties verbergen in plaats van ze grijs weer te geven"
+label = "Onbeschikbare conversies standaard verbergen"
+
+[admin.settings.endpoints.defaultHideUnavailableTools]
+description = "Uitgeschakelde tools verbergen in plaats van ze grijs weer te geven"
+label = "Onbeschikbare tools standaard verbergen"
+
 [admin.settings.endpoints.groupsToRemove]
 description = "Selecteer endpointgroepen om uit te schakelen"
 label = "Uitgeschakelde endpointgroepen"
@@ -856,14 +866,6 @@ label = "Uitgeschakelde endpointgroepen"
 [admin.settings.endpoints.toRemove]
 description = "Selecteer afzonderlijke endpoints om uit te schakelen"
 label = "Uitgeschakelde endpoints"
-
-[admin.settings.endpoints.defaultHideUnavailableTools]
-description = "Uitgeschakelde tools verbergen in plaats van ze grijs weer te geven"
-label = "Onbeschikbare tools standaard verbergen"
-
-[admin.settings.endpoints.defaultHideUnavailableConversions]
-description = "Uitgeschakelde conversieopties verbergen in plaats van ze grijs weer te geven"
-label = "Onbeschikbare conversies standaard verbergen"
 
 [admin.settings.enterpriseRequired]
 message = "Voor toegang tot {{featureName}} is een Enterprise-licentie vereist. U bekijkt demogegevens ter referentie."
@@ -972,6 +974,10 @@ label = "Standaardlocale"
 description = "Maximale bestandsgrootte voor uploaden (bijv. 100MB, 1GB)"
 label = "Uploadlimiet"
 
+[admin.settings.general.frontendUrl]
+description = "Base URL for frontend (e.g., https://pdf.example.com). Used for email invite links and mobile QR code uploads. Leave empty to use backend URL."
+label = "Frontend URL"
+
 [admin.settings.general.hideDisabledTools]
 description = "Uitgeschakelde tools in de interface verbergen"
 label = "Uitgeschakelde tools verbergen"
@@ -983,10 +989,6 @@ label = "Google Drive verbergen"
 [admin.settings.general.hideDisabledTools.mobileScanner]
 description = "Mobiele QR-scannerknop verbergen als niet ingeschakeld"
 label = "Mobiele scanner verbergen"
-
-[admin.settings.general.frontendUrl]
-description = "Base URL for frontend (e.g., https://pdf.example.com). Used for email invite links and mobile QR code uploads. Leave empty to use backend URL."
-label = "Frontend URL"
 
 [admin.settings.general.homeDescription]
 description = "De beschrijvingstekst die op de startpagina wordt getoond"
@@ -1167,9 +1169,25 @@ description = "Configureer authenticatie, inloggedrag en beveiligingsbeleid."
 title = "Beveiliging"
 
 [admin.settings.security.audit]
+hideDetails = "Auditniveau-details verbergen"
 label = "Auditlogboek"
 showDetails = "Auditniveau-details weergeven"
-hideDetails = "Auditniveau-details verbergen"
+
+[admin.settings.security.audit.advancedOptions]
+description = "De volgende opties vergroten verwerkingstijd en geheugengebruik. Schakel alleen in als het echt nodig is."
+title = "Geavanceerde opties"
+
+[admin.settings.security.audit.captureFileHash]
+description = "Extraheer SHA-256-hash van geüploade PDF-bestanden voor integriteitscontrole. Onafhankelijk van auditniveau."
+label = "Bestandshash vastleggen (SHA-256)"
+
+[admin.settings.security.audit.captureOperationResults]
+description = "Retourwaarden van methoden vastleggen. Niet aanbevolen: verhoogt logvolume en schijfgebruik aanzienlijk."
+label = "Resultaten van bewerkingen vastleggen"
+
+[admin.settings.security.audit.capturePdfAuthor]
+description = "Extraheer auteursveld uit PDF-documenten tijdens verwerking. Vereist PDF-parsing, verhoogt latentie. Onafhankelijk van auditniveau."
+label = "PDF-auteursmetadata vastleggen"
 
 [admin.settings.security.audit.enabled]
 description = "Gebruikersacties en systeemgebeurtenissen bijhouden voor compliance en beveiligingsmonitoring"
@@ -1180,30 +1198,14 @@ description = "0=UIT, 1=BASIS, 2=STANDAARD, 3=UITGEBREID"
 label = "Auditniveau"
 
 [admin.settings.security.audit.levelDetails]
-off = "Geen auditlogging (behalve kritieke beveiligingsgebeurtenissen)"
 basic = "PDF-bestandsbewerkingen (comprimeren, splitsen, samenvoegen, enz.) en instellingenwijzigingen. Legt vast: status van bewerking (succes/mislukt), methodeparameters, timing. Minimaal logvolume."
+off = "Geen auditlogging (behalve kritieke beveiligingsgebeurtenissen)"
 standard = "BASIC-gebeurtenissen plus: inloggen/uitloggen, accountwijzigingen, algemene GET-verzoeken. Sluit continue polling-aanroepen (/auth/me, /app-config, /health, enz.) uit om logruis te verminderen. Ideaal voor de meeste implementaties."
 verbose = "STANDARD-gebeurtenissen plus: continue polling-aanroepen, alle GET-verzoeken, gedetailleerde timing. Waarschuwing: hoog logvolume en prestatie-impact."
 
 [admin.settings.security.audit.retentionDays]
 description = "Aantal dagen dat auditlogs bewaard blijven"
 label = "Bewaartermijn audit (dagen)"
-
-[admin.settings.security.audit.advancedOptions]
-title = "Geavanceerde opties"
-description = "De volgende opties vergroten verwerkingstijd en geheugengebruik. Schakel alleen in als het echt nodig is."
-
-[admin.settings.security.audit.captureFileHash]
-description = "Extraheer SHA-256-hash van geüploade PDF-bestanden voor integriteitscontrole. Onafhankelijk van auditniveau."
-label = "Bestandshash vastleggen (SHA-256)"
-
-[admin.settings.security.audit.capturePdfAuthor]
-description = "Extraheer auteursveld uit PDF-documenten tijdens verwerking. Vereist PDF-parsing, verhoogt latentie. Onafhankelijk van auditniveau."
-label = "PDF-auteursmetadata vastleggen"
-
-[admin.settings.security.audit.captureOperationResults]
-description = "Retourwaarden van methoden vastleggen. Niet aanbevolen: verhoogt logvolume en schijfgebruik aanzienlijk."
-label = "Resultaten van bewerkingen vastleggen"
 
 [admin.settings.security.csrfDisabled]
 description = "Cross-Site Request Forgery-bescherming uitschakelen (niet aanbevolen)"
@@ -1272,6 +1274,14 @@ label = "Initiële gebruikersnaam"
 [admin.settings.security.jwt]
 label = "JWT-configuratie"
 
+[admin.settings.security.jwt.allowedClockSkewSeconds]
+description = "Tolerantie voor tijdsafwijking tussen client en server tijdens tokenvalidatie (standaard: 60 seconden)"
+label = "Tolerantie voor klokafwijking (seconden)"
+
+[admin.settings.security.jwt.desktopTokenExpiryMinutes]
+description = "Levensduur van toegangstoken in minuten voor desktopclients. Desktop-apps worden automatisch gedetecteerd via de User-Agent en krijgen langere sessies voor betere UX (standaard: 43200 = 30 dagen)"
+label = "Vervaltijd desktoptoken (minuten)"
+
 [admin.settings.security.jwt.enableKeyCleanup]
 description = "Automatisch verlopen JWT-sleutels verwijderen"
 label = "Opschonen van sleutels inschakelen"
@@ -1280,29 +1290,21 @@ label = "Opschonen van sleutels inschakelen"
 description = "JWT-ondertekeningssleutels automatisch periodiek roteren"
 label = "Sleutelrotatie inschakelen"
 
-[admin.settings.security.jwt.tokenExpiryMinutes]
-description = "Levensduur van toegangstoken in minuten voor webclients (standaard: 1440 = 24 uur)"
-label = "Vervaltijd webtoken (minuten)"
-
-[admin.settings.security.jwt.desktopTokenExpiryMinutes]
-description = "Levensduur van toegangstoken in minuten voor desktopclients. Desktop-apps worden automatisch gedetecteerd via de User-Agent en krijgen langere sessies voor betere UX (standaard: 43200 = 30 dagen)"
-label = "Vervaltijd desktoptoken (minuten)"
-
-[admin.settings.security.jwt.allowedClockSkewSeconds]
-description = "Tolerantie voor tijdsafwijking tussen client en server tijdens tokenvalidatie (standaard: 60 seconden)"
-label = "Tolerantie voor klokafwijking (seconden)"
+[admin.settings.security.jwt.persistence]
+description = "JWT-sleutels persistent opslaan om serverherstarts te overleven"
+label = "Sleutelpersistentie inschakelen"
 
 [admin.settings.security.jwt.refreshGraceMinutes]
 description = "Sta tokenvernieuwing toe binnen dit aantal minuten na het verlopen (standaard: 15 minuten, maximaal 3 pogingen)"
 label = "Respijtperiode voor vernieuwen (minuten)"
 
-[admin.settings.security.jwt.persistence]
-description = "JWT-sleutels persistent opslaan om serverherstarts te overleven"
-label = "Sleutelpersistentie inschakelen"
-
 [admin.settings.security.jwt.secureCookie]
 description = "HTTPS vereisen voor JWT-cookies (aanbevolen voor productie)"
 label = "Beveiligde cookie"
+
+[admin.settings.security.jwt.tokenExpiryMinutes]
+description = "Levensduur van toegangstoken in minuten voor webclients (standaard: 1440 = 24 uur)"
+label = "Vervaltijd webtoken (minuten)"
 
 [admin.settings.security.loginAttemptCount]
 description = "Maximaal aantal mislukte inlogpogingen voordat het account wordt vergrendeld"
@@ -1330,6 +1332,34 @@ description = "Controls whether the application can be embedded in iframes"
 disabled = "Disabled (No X-Frame-Options header)"
 label = "X-Frame-Options"
 sameorigin = "Same Origin (Allow framing from same domain)"
+
+[admin.settings.storage]
+description = "Control server storage and sharing options."
+title = "File Storage & Sharing"
+
+[admin.settings.storage.enabled]
+description = "Allow users to store files on the server."
+label = "Enable Server File Storage"
+
+[admin.settings.storage.sharing.email]
+description = "Allow sharing with email addresses."
+label = "Enable Email Sharing"
+mailLink = "Configure Mail Settings"
+mailNote = "Requires mail configuration. "
+
+[admin.settings.storage.sharing.enabled]
+description = "Allow users to share stored files."
+label = "Enable Sharing"
+
+[admin.settings.storage.sharing.links]
+description = "Allow sharing via signed-in links."
+frontendUrlLink = "Configure in System Settings"
+frontendUrlNote = "Requires a Frontend URL. "
+label = "Enable Share Links"
+
+[admin.settings.storage.signing.enabled]
+description = "Allow users to create multi-participant document signing sessions. Requires server file storage to be enabled."
+label = "Enable Group Signing (Alpha)"
 
 [admin.settings.telegram]
 description = "Configure Telegram bot connectivity, access controls, and feedback behavior."
@@ -1491,6 +1521,7 @@ settings = "U kunt de instellingen voor analyses wijzigen in het bestand config/
 title = "Wilt u Stirling PDF beter maken?"
 
 [annotation]
+annotationStyle = "Annotatiestijl"
 applyChanges = "Wijzigingen toepassen"
 backgroundColor = "Achtergrondkleur"
 borderOff = "Rand: Uit"
@@ -1500,6 +1531,8 @@ chooseColor = "Kies een kleur"
 circle = "Cirkel"
 clearBackground = "Achtergrond verwijderen"
 color = "Kleur"
+comment = "Opmerking"
+comments = "Opmerkingen"
 contents = "Tekst"
 delete = "Verwijderen"
 desc = "Markering, pen, tekst en notities toevoegen. Wijzigingen blijven actief—geen afvlakking nodig."
@@ -1517,7 +1550,6 @@ editStampHint = "Om de afbeelding te wijzigen; verwijder deze stempel en voeg ee
 editSwitchToSelect = "Schakel over op Selecten & Bewerken om deze annotatie te bewerken."
 editText = "Tekstkader bewerken"
 editTextMarkup = "Tekstannotatie bewerken"
-annotationStyle = "Annotatiestijl"
 ellipse = "Ellips"
 exit = "Annotatiemodus sluiten"
 fillColor = "Vulkleur"
@@ -1527,14 +1559,11 @@ freehandHighlighter = "Vrije hand marker"
 highlight = "Markeren"
 imagePreview = "Voorbeeld"
 inkHighlighter = "Vrije hand marker"
+insertText = "Tekst invoegen"
 line = "Lijn"
 lineArrow = "Pijl"
 noBackground = "Geen achtergrond"
 note = "Notitie"
-comment = "Opmerking"
-comments = "Opmerkingen"
-insertText = "Tekst invoegen"
-replaceText = "Tekst vervangen"
 noteIcon = "Notitiepictogram"
 notesStamps = "Notities & Stempels"
 opacity = "Dekking"
@@ -1544,6 +1573,7 @@ polyline = "Polylijn"
 properties = "Eigenschappen"
 rectangle = "Rechthoek"
 redo = "Opnieuw uitvoeren"
+replaceText = "Tekst vervangen"
 saveChanges = "Save Changes"
 saveFailed = "Kan kopie niet opslaan"
 saveReady = "Download gereed"
@@ -1597,68 +1627,6 @@ goToSettings = "Ga naar auditinstellingen"
 notAvailable = "Auditsysteem niet beschikbaar"
 notAvailableMessage = "Het auditsysteem is niet geconfigureerd of niet beschikbaar."
 
-[audit.error]
-title = "Fout bij laden van auditsysteem"
-
-[audit.export]
-clearFilters = "Wissen"
-description = "Exporteer auditgebeurtenissen naar CSV- of JSON-formaat. Gebruik filters om de geëxporteerde gegevens te beperken."
-endDate = "Einddatum"
-error = "Gegevens exporteren mislukt"
-exportButton = "Gegevens exporteren"
-fieldAuthor = "Auteur (uit PDF)"
-fieldDate = "Datum"
-fieldDocumentName = "Documentnaam"
-fieldFileHash = "Bestandshash (SHA-256)"
-fieldIpAddress = "IP-adres"
-fieldOperationResults = "Bewerkingsresultaten"
-fieldOutcome = "Uitkomst (Succes/Mislukt)"
-fieldTool = "Tool"
-fieldUsername = "Gebruikersnaam"
-filterByType = "Filteren op type"
-filterByUser = "Filteren op gebruiker"
-filters = "Filters (optioneel)"
-format = "Exportformaat"
-selectFields = "Velden selecteren om op te nemen"
-startDate = "Startdatum"
-title = "Auditgegevens exporteren"
-verboseRequired = "Vereist VERBOSE auditniveau"
-
-[audit.systemStatus]
-autoRefresh = "Automatisch vernieuwen"
-autoRefreshLabel = "Automatisch elke 30s vernieuwen"
-captureBySettings = "Inschakelen in instellingen"
-capturedFields = "Vastgelegde velden"
-date = "Datum"
-days = "dagen"
-disabled = "Uitgeschakeld"
-documentName = "Documentnaam"
-enabled = "Ingeschakeld"
-fileHash = "Bestandshash"
-level = "Auditniveau"
-pdfAuthor = "PDF-auteur"
-retention = "Bewaartermijn"
-status = "Auditlogging"
-title = "Systeemstatus"
-tool = "Tool"
-totalEvents = "Totaal aantal gebeurtenissen"
-username = "Gebruikersnaam"
-verboseOnly = "Alleen VERBOSE"
-
-[audit.stats]
-activeUsers = "Actieve gebruikers"
-attention = "Aandacht vereist"
-avgLatency = "Gem. latentie"
-error = "Fout bij laden van statistieken"
-errorLoadingStats = "Statistieken laden mislukt"
-excellent = "Uitstekend"
-good = "Goed"
-noData = "N.v.t."
-successRate = "Succesratio"
-title = "Samenvatting"
-totalEvents = "Totaal aantal gebeurtenissen"
-vsLastPeriod = "t.o.v. vorige periode"
-
 [audit.charts]
 byTool = "Meest gebruikte tools"
 byType = "Gebeurtenissen per type"
@@ -1671,6 +1639,27 @@ noData = "Geen gegevens voor deze periode"
 overTime = "Gebeurtenissen in de tijd"
 title = "Auditdashboard"
 week = "Week"
+
+[audit.clearData]
+cancel = "Annuleren"
+codeDoesNotMatch = "Code komt niet overeen"
+codePlaceholder = "Typ de code hier"
+confirmationCode = "Bevestigingscode"
+confirmationRequired = "Alle auditgegevens verwijderen"
+confirmMessage = "Dit verwijdert permanent alle auditlogs. Voer hieronder de bevestigingscode in om door te gaan."
+confirmTitle = "Bevestig dat je wilt verwijderen"
+deleteButton = "Verwijderen"
+enterCode = "Bevestigingscode"
+enterCodeBelow = "Voer de code exact in zoals hierboven weergegeven (hoofdlettergevoelig)"
+initiateDelete = "Alle gegevens verwijderen"
+irreversible = "ONOMKEERBAAR"
+success = "Succes"
+successMessage = "Alle auditgegevens zijn succesvol gewist"
+warning1 = "Deze actie kan niet ongedaan worden gemaakt"
+warning2 = "Het verwijderen van auditgegevens verwijdert permanent alle historische auditlogs, inclusief beveiligingsgebeurtenissen, gebruikersactiviteiten en bestandsbewerkingen uit de database."
+
+[audit.error]
+title = "Fout bij laden van auditsysteem"
 
 [audit.events]
 actions = "Acties"
@@ -1698,40 +1687,81 @@ type = "Type"
 user = "Gebruiker"
 viewDetails = "Details bekijken"
 
+[audit.export]
+clearFilters = "Wissen"
+description = "Exporteer auditgebeurtenissen naar CSV- of JSON-formaat. Gebruik filters om de geëxporteerde gegevens te beperken."
+endDate = "Einddatum"
+error = "Gegevens exporteren mislukt"
+exportButton = "Gegevens exporteren"
+fieldAuthor = "Auteur (uit PDF)"
+fieldDate = "Datum"
+fieldDocumentName = "Documentnaam"
+fieldFileHash = "Bestandshash (SHA-256)"
+fieldIpAddress = "IP-adres"
+fieldOperationResults = "Bewerkingsresultaten"
+fieldOutcome = "Uitkomst (Succes/Mislukt)"
+fieldTool = "Tool"
+fieldUsername = "Gebruikersnaam"
+filterByType = "Filteren op type"
+filterByUser = "Filteren op gebruiker"
+filters = "Filters (optioneel)"
+format = "Exportformaat"
+selectFields = "Velden selecteren om op te nemen"
+startDate = "Startdatum"
+title = "Auditgegevens exporteren"
+verboseRequired = "Vereist VERBOSE auditniveau"
+
 [audit.filters]
 allOutcomes = "Alles"
 failureOnly = "Alleen mislukkingen"
-last7Days = "Afgelopen 7 dagen"
 last30Days = "Afgelopen 30 dagen"
+last7Days = "Afgelopen 7 dagen"
 outcomeFilter = "Uitkomst"
 quickPresets = "Snelle filters"
 successOnly = "Alleen successen"
 thisMonth = "Deze maand"
 today = "Vandaag"
 
+[audit.stats]
+activeUsers = "Actieve gebruikers"
+attention = "Aandacht vereist"
+avgLatency = "Gem. latentie"
+error = "Fout bij laden van statistieken"
+errorLoadingStats = "Statistieken laden mislukt"
+excellent = "Uitstekend"
+good = "Goed"
+noData = "N.v.t."
+successRate = "Succesratio"
+title = "Samenvatting"
+totalEvents = "Totaal aantal gebeurtenissen"
+vsLastPeriod = "t.o.v. vorige periode"
+
+[audit.systemStatus]
+autoRefresh = "Automatisch vernieuwen"
+autoRefreshLabel = "Automatisch elke 30s vernieuwen"
+captureBySettings = "Inschakelen in instellingen"
+capturedFields = "Vastgelegde velden"
+date = "Datum"
+days = "dagen"
+disabled = "Uitgeschakeld"
+documentName = "Documentnaam"
+enabled = "Ingeschakeld"
+fileHash = "Bestandshash"
+level = "Auditniveau"
+pdfAuthor = "PDF-auteur"
+retention = "Bewaartermijn"
+status = "Auditlogging"
+title = "Systeemstatus"
+tool = "Tool"
+totalEvents = "Totaal aantal gebeurtenissen"
+username = "Gebruikersnaam"
+verboseOnly = "Alleen VERBOSE"
+
 [audit.tabs]
 clearData = "Gegevens wissen"
 dashboard = "Dashboard"
 events = "Auditgebeurtenissen"
 export = "Exporteren"
-
-[audit.clearData]
-cancel = "Annuleren"
-codeDoesNotMatch = "Code komt niet overeen"
-codePlaceholder = "Typ de code hier"
-confirmationCode = "Bevestigingscode"
-confirmationRequired = "Alle auditgegevens verwijderen"
-confirmMessage = "Dit verwijdert permanent alle auditlogs. Voer hieronder de bevestigingscode in om door te gaan."
-confirmTitle = "Bevestig dat je wilt verwijderen"
-deleteButton = "Verwijderen"
-enterCode = "Bevestigingscode"
-enterCodeBelow = "Voer de code exact in zoals hierboven weergegeven (hoofdlettergevoelig)"
-initiateDelete = "Alle gegevens verwijderen"
-irreversible = "ONOMKEERBAAR"
-success = "Succes"
-successMessage = "Alle auditgegevens zijn succesvol gewist"
-warning1 = "Deze actie kan niet ongedaan worden gemaakt"
-warning2 = "Het verwijderen van auditgegevens verwijdert permanent alle historische auditlogs, inclusief beveiligingsgebeurtenissen, gebruikersactiviteiten en bestandsbewerkingen uit de database."
 
 [auth]
 accessDenied = "Toegang geweigerd"
@@ -2058,29 +2088,69 @@ keywords = "Sleutelwoorden: odd, even"
 numbers = "Cijfers/reeksen: 5, 10-20"
 progressions = "Voortgangen: 3n, 4n+1"
 
+[certificateChoice.tooltip]
+header = "Certificate Types"
+
+[certificateChoice.tooltip.organization]
+bullet1 = "Managed by system administrators"
+bullet2 = "Shared across authorized users"
+bullet3 = "Represents company identity, not individual"
+bullet4 = "Best for: Official documents, team signatures"
+description = "A shared certificate provided by your organization. Used for company-wide signing authority."
+title = "Organization Certificate"
+
+[certificateChoice.tooltip.personal]
+bullet1 = "Generated automatically on first use"
+bullet2 = "Tied to your user account"
+bullet3 = "Cannot be shared with other users"
+bullet4 = "Best for: Personal documents, individual accountability"
+description = "An auto-generated certificate unique to your user account. Suitable for individual signatures."
+title = "Personal Certificate"
+
+[certificateChoice.tooltip.upload]
+bullet1 = "Requires P12/PFX file and password"
+bullet2 = "Can be issued by external Certificate Authorities"
+bullet3 = "Higher trust level for legal documents"
+bullet4 = "Best for: Legally binding contracts, external validation"
+description = "Use your own PKCS#12 certificate file. Provides full control over certificate properties."
+title = "Upload Custom P12"
+
 [certSign]
+allSigned = "All participants have signed. Ready to finalize."
+awaitingSignatures = "Awaiting signatures"
 chooseCertificate = "Certificaatbestand kiezen"
 chooseJksFile = "JKS-bestand kiezen"
 chooseP12File = "PKCS12-bestand kiezen"
 choosePfxFile = "PFX-bestand kiezen"
 choosePrivateKey = "Privésleutelbestand kiezen"
+declined = "Declined"
+fetchFailed = "Failed to load signing data"
 filenamePrefix = "ondertekend"
+finalized = "Finalized"
 location = "Locatie"
 logoTitle = "Logo"
 name = "Naam"
 noLogo = "Geen logo"
+notified = "Pending"
 pageNumber = "Paginanummer"
+partialNote = "You can finalize early with current signatures. Unsigned participants will be excluded."
 password = "Wachtwoord van het certificaat"
 passwordOptional = "Leeg laten als er geen wachtwoord is"
+pending = "Pending"
+readyToFinalize = "Ready to finalize"
 reason = "Reden"
 serverCertMessage = "Servercertificaat gebruiken - geen bestanden of wachtwoord nodig"
 showLogo = "Logo tonen"
+signatureProgress = "{{signedCount}}/{{totalCount}} signatures"
+signed = "Signed"
 tags = "authenticeren,PEM,P12,officieel,versleutelen"
 title = "Certificaat ondertekening"
+viewed = "Viewed"
 
 [certSign.appearance]
 invisible = "Onzichtbaar"
 stepTitle = "Weergave van handtekening"
+visibility = "Visibility"
 visible = "Zichtbaar"
 
 [certSign.appearance.options]
@@ -2129,8 +2199,214 @@ title = "Welke optie moet ik gebruiken?"
 [certSign.certTypeStep]
 stepTitle = "Certificaatindeling"
 
+[certSign.collab.addParticipants]
+add = "Add {{count}} Participant(s)"
+back = "Back"
+configureSignatures = "Configure Signature Settings"
+continue = "Continue to Signature Settings"
+reasonHelp = "Pre-set a signing reason for these participants (optional, they can override when signing)"
+reasonPlaceholder = "e.g. Approval, Review..."
+selectUsers = "Select Users"
+
+[certSign.collab.finalize]
+button = "Finalize and Load Signed PDF"
+early = "Finalize with Current Signatures"
+
+[certSign.collab.sessionCreation]
+includeSummaryPage = "Include Signature Summary Page"
+includeSummaryPageHelp = "A summary page will be added at the end with all signature metadata. The digital certificate signature boxes on individual pages will be suppressed (wet signatures are unaffected)."
+
+[certSign.collab.sessionDetail]
+addButton = "Add Participants"
+addParticipants = "Add Participants"
+addParticipantsError = "Failed to add participants"
+backToList = "Back to Sessions"
+deleteConfirm = "Are you sure? This cannot be undone."
+deleted = "Session deleted"
+deleteError = "Failed to delete session"
+deleteSession = "Delete Session"
+dueDate = "Due Date"
+finalizeError = "Failed to finalize session"
+loadPdfError = "Failed to load signed PDF"
+loadSignedPdf = "Load Signed PDF into Active Files"
+messageLabel = "Message"
+noAdditionalInfo = "No additional information"
+owner = "Owner"
+participantRemoved = "Participant removed"
+participants = "Participants"
+participantsAdded = "Participants added successfully"
+removeParticipant = "Remove"
+removeParticipantError = "Failed to remove participant"
+selectUsers = "Select users..."
+sessionInfo = "Session Info"
+workbenchTitle = "Session Management"
+
+[certSign.collab.sessionList]
+active = "Active"
+finalized = "Finalized"
+
+[certSign.collab.signatureSettings]
+description = "Configure how signatures will appear for all participants"
+title = "Signature Appearance"
+
+[certSign.collab.signRequest]
+addedToFiles = "Document added to active files"
+addSignature = "Add Your Signature"
+addToFiles = "Add to Active Files"
+advancedSettings = "Advanced Settings"
+backToList = "Back to Sign Requests"
+certificateChoice = "Select a certificate to sign with"
+changeSignature = "Change signature"
+clearSignature = "Clear Signature"
+completeAndSign = "Complete & Sign"
+createNewSignature = "Create New Signature"
+decline = "Decline Request"
+declineButton = "Decline"
+deleteSelected = "Delete selected signature"
+drawSignature = "Draw your signature below"
+dueDate = "Due Date"
+fileTooLarge = "File size must be less than 5MB"
+fontFamily = "Font Family"
+fontSize = "Font Size: {{size}}px"
+fontSizePlaceholder = "Size"
+from = "From"
+invalidCertFile = "Please select a P12 or PFX certificate file"
+invalidFileType = "Please select an image file"
+location = "Location (Optional)"
+locationPlaceholder = "Where are you signing from?"
+message = "Message"
+noCertificate = "Please select a certificate file"
+noSignatures = "Please place at least one signature on the PDF"
+p12File = "P12/PFX Certificate File"
+password = "Certificate Password"
+passwordPlaceholder = "Enter password..."
+penColor = "Pen Color"
+penSize = "Pen Size: {{size}}px"
+placementActive = "Click PDF to place"
+placeSignatureButton = "Place Signature on PDF"
+reason = "Reason (Optional)"
+reasonPlaceholder = "Why are you signing?"
+removeCertFile = "Remove File"
+removeImage = "Remove Image"
+savedSignatures = "Saved Signatures"
+selectFile = "Select Image File"
+selectSignatureTitle = "Select or Create Signature"
+signatureInfo = "These settings are configured by the document owner"
+signaturePlaced = "Signature placed on page"
+signatureSettings = "Signature Settings"
+signatureText = "Signature Text"
+signatureTextPlaceholder = "Enter your name..."
+signatureTypeLabel = "Signature Type"
+signButton = "Sign Document"
+signingTitle = "Signing"
+textColor = "Text Color"
+typeSignature = "Type your name to create a signature"
+uploadCert = "Custom Certificate"
+uploadCertDesc = "Use your own P12/PFX certificate"
+uploadSignature = "Upload your signature image"
+usePersonalCert = "Personal Certificate"
+usePersonalCertDesc = "Auto-generated for your account"
+useServerCert = "Organization Certificate"
+useServerCertDesc = "Shared organization certificate"
+workbenchTitle = "Sign Request"
+
+[certSign.collab.signRequest.canvas]
+colorPickerTitle = "Choose stroke colour"
+continue = "Continue"
+
+[certSign.collab.signRequest.certModal]
+description = "You have placed {{count}} signature(s). Choose your certificate to complete signing."
+sign = "Sign Document"
+title = "Configure Certificate"
+
+[certSign.collab.signRequest.image]
+hint = "Upload a PNG or JPG image of your signature"
+
+[certSign.collab.signRequest.mode]
+move = "Move Signature"
+place = "Place Signature"
+title = "Sign or move mode"
+
+[certSign.collab.signRequest.modeTabs]
+draw = "Draw"
+image = "Upload"
+text = "Type"
+
+[certSign.collab.signRequest.placeSignature]
+message = "Click on the PDF to place your signature"
+title = "Place Signature"
+
+[certSign.collab.signRequest.preview]
+imageAlt = "Selected signature"
+missing = "No preview"
+textFallback = "Signature"
+
+[certSign.collab.signRequest.saved]
+defaultCanvasLabel = "Drawing signature"
+defaultImageLabel = "Uploaded signature"
+defaultLabel = "Signature"
+defaultTextLabel = "Typed signature"
+delete = "Delete signature"
+none = "No saved signatures"
+
+[certSign.collab.signRequest.signatureType]
+draw = "Draw"
+type = "Type"
+upload = "Upload"
+
+[certSign.collab.signRequest.steps]
+back = "Back"
+cancelPlacement = "Cancel Placement"
+certificate = "Certificate"
+clickMultipleTimes = "Click on the PDF multiple times to place signatures. Drag any signature to move or resize it."
+clickToPlace = "Click on the PDF where you would like your signature to appear."
+continue = "Continue to Certificate Selection"
+continueToPlacement = "Continue to Placement"
+continueToReview = "Continue to Review"
+createSignature = "Create Signature"
+invisible = "Invisible"
+location = "Location:"
+multipleSignatures = "{{count}} signatures will be applied to the PDF"
+oneSignature = "1 signature will be applied to the PDF"
+placeOnPdf = "Place on PDF"
+reason = "Reason:"
+reviewTitle = "Review Before Signing"
+signaturePlaced = "Signature placed on page {{page}}. You can adjust the position by clicking again or continue to review."
+visibility = "Visibility:"
+visible = "Visible"
+yourSignatures = "Your Signatures ({{count}})"
+
+[certSign.collab.signRequest.text]
+colorLabel = "Color"
+fontLabel = "Font"
+fontSizeLabel = "Size"
+fontSizePlaceholder = "16"
+label = "Signature Text"
+modalHint = "Enter your name, then click Continue to place it on the PDF."
+placeholder = "Enter your name..."
+
+[certSign.collab.userSelector]
+inviteUsers = "Add Users"
+loadError = "Failed to load users"
+noTeam = "No Team"
+noUsers = "No other users found."
+placeholder = "Select users..."
+
 [certSign.error]
 failed = "Er is een fout opgetreden bij het verwerken van handtekeningen."
+
+[certSign.mobile]
+panelActions = "Actions"
+panelDocument = "Document"
+panelPeople = "People"
+
+[certSign.sessions]
+deleted = "Session deleted"
+fetchFailed = "Failed to load session details"
+finalized = "Session finalized"
+loaded = "Signed PDF loaded"
+pdfNotReady = "PDF Not Ready"
+pdfNotReadyDesc = "The signed PDF is being generated. Please try again in a moment."
 
 [certSign.sign]
 results = "Ondertekende PDF"
@@ -2368,6 +2644,9 @@ title = "Rechten wijzigen"
 
 [changePermissions.tooltip.warning]
 text = "Om deze machtigingen niet wijzigbaar te maken, gebruik de tool Wachtwoord toevoegen om een eigenaarwachtwoord in te stellen."
+
+[cloudBadge]
+tooltip = "Deze bewerking gebruikt je cloud-credits"
 
 [colorPicker]
 title = "Kies kleur"
@@ -2709,9 +2988,11 @@ blackwhite = "Zwart-wit"
 cbrDpi = "DPI voor weergave van afbeeldingen"
 cbrOptions = "CBR-opties"
 cbrOutputOptions = "PDF-naar-CBR-opties"
+cbrToPdf = "CBR → PDF"
 cbzDpi = "DPI voor weergave van afbeeldingen"
 cbzOptions = "CBZ-naar-PDF-opties"
 cbzOutputOptions = "PDF-naar-CBZ-opties"
+cbzToPdf = "CBZ → PDF"
 color = "Kleur"
 colorType = "Kleurtype"
 combineImages = "Afbeeldingen combineren"
@@ -2729,13 +3010,16 @@ desc = "Bestanden tussen verschillende formaten converteren"
 downloadConverted = "Geconverteerd bestand downloaden"
 downloadHtml = "HTML-tussenbestand downloaden in plaats van PDF"
 dpi = "DPI"
+ebookToPdf = "eBook → PDF"
 emailOptions = "E-mail-naar-PDF-opties"
+emlToPdf = "E-mail → PDF"
 errorConversion = "Er is een fout opgetreden bij het converteren van het bestand."
 errorNoFiles = "Selecteer minimaal één bestand om te converteren."
 errorNoFormat = "Selecteer zowel bron- als doelformaat."
 errorNotSupported = "Conversie van {{from}} naar {{to}} wordt niet ondersteund."
 fileFormat = "Bestandsformaat"
 files = "Bestanden"
+fileToPdf = "Office/Document → PDF"
 fillPage = "Pagina vullen"
 fitDocumentToPage = "Document aan pagina aanpassen"
 fitOption = "Passingsoptie"
@@ -2763,6 +3047,9 @@ pdfaFormat = "PDF/A-formaat"
 pdfaNote = "PDF/A-1b is compatibeler, PDF/A-2b ondersteunt meer functies."
 pdfaOptions = "PDF/A-opties"
 pdfOptions = "PDF-opties"
+pdfToCbr = "PDF → CBR"
+pdfToCbz = "PDF → CBZ"
+pdfToEpub = "PDF → EPUB"
 pdfxDescription = "PDF/X is een ISO-standaard PDF-subset voor betrouwbaar afdrukken en grafische uitwisseling."
 pdfxDigitalSignatureWarning = "Het PDF-bestand bevat een digitale handtekening. Deze wordt in de volgende stap verwijderd."
 pptExt = "PowerPoint (.pptx)"
@@ -2777,6 +3064,7 @@ sourceFormatPlaceholder = "Brontype"
 strictMode = "Strict Mode"
 strictModeDesc = "Error if conversion is not perfect (uses VeraPDF verification)"
 svgPdfOptions = "SVG to PDF Options"
+svgToPdf = "SVG → PDF"
 svgVectorNote = "SVG files are rendered as vector graphics for crisp output at any resolution. Dimensions from the SVG determine the PDF page size."
 targetFormatPlaceholder = "Doeltype"
 textRtf = "Tekst/RTF"
@@ -2786,15 +3074,6 @@ webOptions = "Web-naar-PDF-opties"
 wordDoc = "Word-document"
 wordDocExt = "Word-document (.docx)"
 zoomLevel = "Zoomniveau"
-cbrToPdf = "CBR → PDF"
-cbzToPdf = "CBZ → PDF"
-ebookToPdf = "eBook → PDF"
-emlToPdf = "E-mail → PDF"
-fileToPdf = "Office/Document → PDF"
-pdfToCbr = "PDF → CBR"
-pdfToCbz = "PDF → CBZ"
-pdfToEpub = "PDF → EPUB"
-svgToPdf = "SVG → PDF"
 
 [convert.ebookOptions]
 ebookOptions = "eBook-naar-PDF-opties"
@@ -2858,6 +3137,77 @@ description = "These cookies are essential for the website to function properly.
 [cookieBanner.services]
 posthog = "PostHog Analytics"
 scarf = "Scarf Pixel"
+
+[credits]
+enableOverageBilling = "Overschrijdingsfacturering inschakelen"
+maybeLater = "Misschien later"
+upgrade = "Upgraden"
+
+[credits.insufficient]
+brief = "Onvoldoende credits. Je hebt {{required}} credits nodig maar hebt er {{current}}."
+freeTier = "Upgrade naar Team voor 10x meer credits en onbeperkte overschrijdingsfacturering."
+managedMember = "Neem contact op met je teamleider voor hulp."
+message = "Je hebt niet genoeg credits om {{tool}} uit te voeren. Je hebt momenteel {{current}} credits."
+messageWithAmount = "Je hebt {{required}} credits nodig om {{tool}} uit te voeren, maar je hebt er slechts {{current}}."
+teamMember = "Schakel overschrijdingsfacturering in zodat je nooit zonder credits komt te zitten."
+title = "Onvoldoende credits"
+
+[credits.modal]
+advancedMonitoring = "Geavanceerde monitoring"
+allInOneWorkspace = "Alles-in-één PDF-werkruimte (viewer, tools & agent)"
+apiSandbox = "API-sandbox"
+contactSales = "Neem contact op met Sales"
+creditsRemaining = "{{current}} van {{total}} resterend"
+creditsThisMonth = "Maandelijkse credits"
+current = "Huidig abonnement"
+customPricing = "Aangepast"
+customSmartFolders = "Aangepaste Smart Folders"
+dedicatedSupportSlas = "Toegewijde support & SLA's"
+enterpriseSubscription = "Enterprise"
+everythingInCredits = "Alles in Credits, plus:"
+everythingInFree = "Alles in Free, plus:"
+fasterThroughput = "10x snellere doorvoer"
+forRegularWork = "Voor regulier PDF-werk:"
+freeTier = "Gratis niveau"
+fullyPrivateFiles = "Volledige bestandsprivacy"
+largeFileProcessing = "Verwerking van grote bestanden"
+managedMemberMessage = "Je hebt onbeperkte toegang tot credits via je team. Neem contact op met je teamleider als je hulp nodig hebt."
+managedMemberTitle = "Onbeperkte credits"
+meteringBillingNote = "Overschrijdingscredits worden maandelijks gefactureerd samen met je Team-abonnement. Volg je gebruik op elk moment in je accountinstellingen."
+meteringExplanation = "Je Team-abonnement bevat {{credits}} credits per maand. Wanneer ze op zijn, levert overschrijdingsfacturering automatisch extra credits zodat je nooit hoeft te stoppen met werken."
+meteringIncluded = "{{credits}} credits/maand inbegrepen bij Team"
+meteringNeverRunOut = "Nooit zonder credits"
+meteringNoCommitment = "Geen verplichting, op elk moment opzegbaar"
+meteringPayAsYouGo = "Alleen betalen voor wat je gebruikt"
+meteringPrice = "Extra credits voor {{price}}/credit"
+meteringTitle = "Betaal-naar-gebruik overschrijdingsfacturering"
+monthlyCredits = "maandelijkse credits"
+orgWideAccess = "Organisatiebrede toegangscontrole"
+overage = "overschrijding"
+perMonth = "/maand"
+popular = "Populair"
+premiumAiModels = "Premium AI-modellen"
+prioritySupport = "Prioritaire support"
+privateDocCloud = "Privé Document Cloud"
+ragFineTuning = "RAG + fine-tuning"
+secureApiAccess = "Beveiligde API-toegang"
+selfHostLink = "Bekijk de documentatie en plannen"
+selfHostPrompt = "Wil je zelf hosten?"
+standardThroughput = "Standaard doorvoer"
+subtitle = "Upgrade naar Team voor 10x de credits en snellere verwerking."
+subtitlePro = "Schakel automatische overschrijdingsfacturering in zodat je nooit zonder credits zit."
+teamLeaderOnly = "Alleen teamleiders kunnen overschrijdingsfacturering inschakelen"
+teamSubscription = "Team"
+titleExhausted = "Je hebt je gratis credits gebruikt"
+titleExhaustedPro = "Je hebt geen credits meer"
+unlimitedApiAccess = "Onbeperkte API-toegang"
+unlimitedMonthlyCredits = "Site-licentie"
+unlimitedSeats = "Onbeperkte seats"
+
+[credits.modal.features]
+everythingInCredits = "Alles in Credits, plus:"
+everythingInFree = "Alles in Free, plus:"
+forRegularWork = "Voor regulier PDF-werk:"
 
 [crop]
 autoCrop = "Witruimte autom. bijsnijden"
@@ -3175,10 +3525,14 @@ addFiles = "Bestanden toevoegen"
 [fileManager]
 active = "Actief"
 addToUpload = "Aan upload toevoegen"
+changesNotUploaded = "Changes not uploaded"
 clearAll = "Alles wissen"
 clearSelection = "Selectie wissen"
 clickToUpload = "Klik om bestanden te uploaden"
 closeFile = "Bestand sluiten"
+cloudFile = "Cloud file"
+copyCreated = "Copy saved to this device."
+copyFailed = "Could not create a copy."
 delete = "Verwijderen"
 deleteAll = "Alles verwijderen"
 deleteSelected = "Geselecteerde verwijderen"
@@ -3197,14 +3551,24 @@ fileSize = "Grootte"
 filesSelected = "bestanden geselecteerd"
 filesStored = "bestanden opgeslagen"
 fileVersion = "Versie"
+filterAll = "All"
+filterLocal = "Local"
+filterSharedByMe = "Shared by me"
+filterSharedWithMe = "Shared with me"
 googleDrive = "Google Drive"
 googleDriveNotAvailable = "Google Drive-integratie niet beschikbaar"
 googleDriveShort = "Drive"
 hideHistory = "Geschiedenis verbergen"
 lastModified = "Laatst gewijzigd"
+lastSynced = "Last synced"
+leaveShare = "Remove from my list"
+leaveShareFailed = "Could not remove the shared file."
+leaveShareSuccess = "Removed from your shared list."
 loadingFiles = "Bestanden laden..."
 loadingHistory = "Geschiedenis laden..."
 localFiles = "Lokale bestanden"
+localOnly = "Local only"
+makeCopy = "Make a copy"
 mobileShort = "Mobile"
 mobileUpload = "Mobile Upload"
 mobileUploadNotAvailable = "Mobile upload not enabled"
@@ -3217,14 +3581,35 @@ openFile = "Bestand openen"
 openFiles = "Bestanden openen"
 openInFileEditor = "Openen in bestandseditor"
 openInPageEditor = "Openen in Pagina-editor"
+owner = "Owner"
+ownerUnknown = "Unknown"
 recent = "Recent"
 reloadFiles = "Bestanden opnieuw laden"
+removeBoth = "Remove from both"
+removeFilePrompt = "This file is saved on this device and on your server. Where would you like to remove it from?"
+removeFileTitle = "Remove file"
+removeLocalOnly = "This device only"
+removeServerFailed = "Could not remove the file from the server."
+removeServerOnly = "Server only"
+removeServerOnlyPrompt = "This file is stored only on your server. Would you like to remove it from the server?"
+removeServerSuccess = "Removed from server."
+removeSharedPrompt = "This file is shared with you. You can remove it from this device or your shared list."
+removeSharedServerOnlyBlockedPrompt = "This file is shared with you and stored only on the server."
+removeSharedServerOnlyPrompt = "This file is shared with you and stored only on the server. Remove it from your list?"
 restore = "Herstellen"
 saveSelected = "Selectie opslaan"
 searchFiles = "Bestanden zoeken..."
 selectAll = "Alles selecteren"
 selectedCount = "{{count}} geselecteerd"
 selectedFiles = "Geselecteerde bestanden"
+share = "Share"
+sharedByYou = "Shared by you"
+sharedEditNoticeBody = "You do not have edit rights to the server version of this file. Any edits you make will be saved as a local copy."
+sharedEditNoticeConfirm = "Got it"
+sharedEditNoticeTitle = "Read-only server copy"
+sharedWithYou = "Shared with you"
+shareSelected = "Share Selected"
+sharing = "Sharing"
 showAll = "Alles weergeven"
 showHistory = "Geschiedenis weergeven"
 sortByDate = "Sorteren op datum"
@@ -3234,14 +3619,19 @@ storage = "Opslag"
 storageCleared = "Browser heeft opslag gewist. Bestanden zijn verwijderd. Upload ze opnieuw."
 storageError = "Er is een opslagfout opgetreden"
 storageLow = "Opslag raakt vol. Overweeg oude bestanden te verwijderen."
+storageState = "Storage"
 subtitle = "Voeg bestanden toe aan uw opslag voor gemakkelijke toegang in alle tools"
 supportMessage = "Aangedreven door databaseopslag van de browser voor onbeperkte capaciteit"
+synced = "Synced"
 title = "PDF-bestanden uploaden"
 toolChain = "Toegepaste tools"
 totalSelected = "Totaal geselecteerd"
 unsupported = "Niet ondersteund"
 unzip = "Uitpakken"
+updateOnServer = "Update on Server"
 uploadError = "Uploaden van sommige bestanden is mislukt."
+uploadSelected = "Upload Selected"
+uploadToServer = "Upload to Server"
 
 [files]
 addFiles = "Bestanden toevoegen"
@@ -3473,6 +3863,77 @@ javaScript = "JavaScript"
 layers = "Lagen"
 multimedia = "Multimedia"
 
+[groupSigning.steps]
+back = "Back"
+completed = "Completed"
+current = "Current"
+stepLabel = "Step {{number}}"
+
+[groupSigning.steps.configureDefaults]
+continue = "Continue to Review"
+invisible = "Signatures will be invisible (metadata only)"
+locationLabel = "Location:"
+preview = "Preview"
+reasonLabel = "Reason:"
+title = "Configure Signature Settings"
+visible = "Signatures will be visible on page {{page}}"
+
+[groupSigning.steps.review]
+document = "Document"
+dueDate = "Due Date (Optional)"
+dueDatePlaceholder = "Select due date..."
+invisible = "Invisible (metadata only)"
+location = "Location:"
+logo = "Logo:"
+logoHidden = "No logo"
+logoShown = "Stirling PDF logo shown"
+participantCount = "{{count}} participant(s) will sign in order"
+participants = "Participants"
+reason = "Reason:"
+send = "Send Signing Requests"
+signatureSettings = "Signature Settings"
+title = "Review Session Details"
+titleShort = "Review & Send"
+visibility = "Visibility:"
+visible = "Visible on page {{page}}"
+
+[groupSigning.steps.selectDocument]
+continue = "Continue to Participant Selection"
+noFile = "Please select a single PDF file from your active files to create a signing session."
+selectedFile = "Selected document"
+title = "Select Document"
+
+[groupSigning.steps.selectParticipants]
+continue = "Continue to Signature Settings"
+count = "{{count}} participant(s) selected"
+label = "Select participants"
+placeholder = "Choose participants to sign..."
+title = "Choose Participants"
+
+[groupSigning.tooltip]
+header = "About Group Signing"
+
+[groupSigning.tooltip.finalization]
+bullet1 = "All signatures are applied in the participant order you specified"
+bullet2 = "You can finalize with partial signatures if needed"
+bullet3 = "Once finalized, the session cannot be modified"
+description = "Once all participants have signed (or you choose to finalize early), you can generate the final signed PDF."
+title = "Finalization Process"
+
+[groupSigning.tooltip.roles]
+bullet1 = "Owner (you): Creates session, configures signature defaults, finalizes document"
+bullet2 = "Participants: Create their signature, choose certificate, place on PDF"
+bullet3 = "Participants cannot modify signature visibility, reason, or location settings"
+description = "You control the signature appearance settings for all participants."
+title = "Participant Roles"
+
+[groupSigning.tooltip.sequential]
+bullet1 = "First participant must sign before the second can access the document"
+bullet2 = "Ensures proper signing order for legal compliance"
+bullet3 = "You can reorder participants by dragging them in the list"
+description = "Participants sign documents in the order you specify. Each signer receives a notification when it is their turn."
+title = "Sequential Signing"
+
 [guestBanner]
 dismiss = "Banner sluiten"
 message = "Maak een gratis account aan om uw werk op te slaan, meer functies te gebruiken en het project te steunen."
@@ -3535,10 +3996,6 @@ title = "Annoteren"
 desc = "Bouw workflows met meerdere stappen door PDF-acties te koppelen. Ideaal voor terugkerende taken."
 tags = "workflow,volgorde,automatisering"
 title = "Automatiseren"
-
-[home.formFill]
-desc = "Vul PDF-formuliervelden interactief in met een visuele editor"
-title = "Formulier invullen"
 
 [home.autoRename]
 desc = "Hernoemt een PDF-bestand automatisch op basis van de gedetecteerde kop"
@@ -3634,6 +4091,10 @@ title = "Pagina's extraheren"
 desc = "Verwijder alle interactieve elementen en formulieren uit een PDF"
 tags = "vereenvoudigen,verwijderen,interactief"
 title = "Afvlakken"
+
+[home.formFill]
+desc = "Vul PDF-formuliervelden interactief in met een visuele editor"
+title = "Formulier invullen"
 
 [home.getPdfInfo]
 desc = "Haalt alle mogelijke informatie op van PDF's"
@@ -3785,11 +4246,6 @@ desc = "Voegt handtekening toe aan PDF via tekenen, tekst of afbeelding"
 tags = "handtekening,ondertekenen"
 title = "Ondertekenen"
 
-[home.timestampPdf]
-desc = "Voeg een RFC 3161-documenttijdstempel toe om te bewijzen wanneer je PDF bestond"
-tags = "tijdstempel,RFC 3161,TSA,time stamp authority,documenttijdstempel,bestaansbewijs,tijdstempeltoken,vertrouwde tijdstempel,tijdstempel ondertekenen,notariseren"
-title = "PDF tijdstempelen"
-
 [home.split]
 desc = "Splits PDF's in meerdere documenten"
 tags = "splitsen,scheiden,opdelen"
@@ -3809,6 +4265,11 @@ title = "PDF splitsen in secties"
 desc = "API-documentatie bekijken en endpoints testen"
 tags = "API,documentatie,test"
 title = "API-documentatie"
+
+[home.timestampPdf]
+desc = "Voeg een RFC 3161-documenttijdstempel toe om te bewijzen wanneer je PDF bestond"
+tags = "tijdstempel,RFC 3161,TSA,time stamp authority,documenttijdstempel,bestaansbewijs,tijdstempeltoken,vertrouwde tijdstempel,tijdstempel ondertekenen,notariseren"
+title = "PDF tijdstempelen"
 
 [home.unlockPDFForms]
 desc = "Eigenschap alleen-lezen van formuliervelden in een PDF-document verwijderen."
@@ -3922,6 +4383,18 @@ nav = "Licenties"
 title = "Licenties van derden"
 version = "Versie"
 
+[localMode]
+toolUnavailable = "Deze tool vereist een account. Log in bij Stirling Cloud of verbind met een zelfgehoste server om deze te gebruiken."
+
+[localMode.banner]
+message = "Log in om alle tools te ontgrendelen."
+signIn = "Inloggen"
+title = "Lokaal actief"
+
+[localMode.toolPicker]
+message = "Log in om alle tools te ontgrendelen."
+signIn = "Inloggen"
+
 [login]
 accountCreatedSuccess = "Account succesvol aangemaakt! U kunt nu inloggen."
 alreadyLoggedIn = "U zit reeds ingelogd bij"
@@ -3982,12 +4455,12 @@ sendResetLink = "Resetlink verzenden"
 sessionExpired = "Uw sessie is verlopen. Log alstublieft opnieuw in."
 signin = "Inloggen"
 signInAnonymously = "Als gast aanmelden"
-subtitle = "Log opnieuw in bij Stirling PDF"
 signingIn = "Inloggen..."
 signinTitle = "Gelieve in te loggen"
 signInWith = "Inloggen met"
 signOut = "Uitloggen"
 ssoSignIn = "Inloggen via Single Sign-on"
+subtitle = "Log opnieuw in bij Stirling PDF"
 title = "Inloggen"
 toManySessions = "U heeft te veel actieve sessies"
 unexpectedError = "Onverwachte fout: {{message}}"
@@ -4301,15 +4774,6 @@ viewSwitcher = "Gebruik deze bedieningselementen om te kiezen hoe u uw PDF's wil
 workbench = "Dit is de <strong>Werkbank</strong> - het hoofdgebied waar u uw PDF's bekijkt en bewerkt."
 wrapUp = "U bent er klaar voor! U kent de belangrijkste onderdelen van de app en hoe u ze gebruikt. Klik wanneer u wilt op de knop <strong>Help</strong> om deze rondleiding opnieuw te zien."
 
-[onboarding.freeTrial]
-afterTrialWithoutPayment = "Na afloop van je proefperiode ga je door met ons gratis niveau. Voeg een betaalmethode toe om Pro-toegang te behouden."
-afterTrialWithPayment = "Je Pro-abonnement start automatisch wanneer de proefperiode eindigt."
-body = "Je hebt tijdens je proefperiode volledige toegang tot de Pro-functies van Stirling PDF. Geniet van onbeperkte conversies, grotere bestandsgroottes en prioriteitsverwerking."
-daysRemaining = "Nog {{days}} dagen resterend"
-daysRemainingSingular = "Nog {{days}} dag resterend"
-title = "Je 30-daagse Pro-proefperiode"
-trialEnds = "Proefperiode eindigt op {{date}}"
-
 [onboarding.buttons]
 back = "Terug"
 download = "Downloaden →"
@@ -4322,6 +4786,15 @@ skipTheTour = "Rondleiding overslaan"
 body = "Stirling werkt het best als desktopapp. U kunt het offline gebruiken, sneller documenten openen en lokaal op uw computer bewerken."
 title = "Downloaden"
 titleWithOs = "Downloaden voor {{osLabel}}"
+
+[onboarding.freeTrial]
+afterTrialWithoutPayment = "Na afloop van je proefperiode ga je door met ons gratis niveau. Voeg een betaalmethode toe om Pro-toegang te behouden."
+afterTrialWithPayment = "Je Pro-abonnement start automatisch wanneer de proefperiode eindigt."
+body = "Je hebt tijdens je proefperiode volledige toegang tot de Pro-functies van Stirling PDF. Geniet van onbeperkte conversies, grotere bestandsgroottes en prioriteitsverwerking."
+daysRemaining = "Nog {{days}} dagen resterend"
+daysRemainingSingular = "Nog {{days}} dag resterend"
+title = "Je 30-daagse Pro-proefperiode"
+trialEnds = "Proefperiode eindigt op {{date}}"
 
 [onboarding.planOverview]
 adminBodyLoginDisabled = "Zodra u de loginmodus inschakelt, kunt u gebruikers beheren, instellingen configureren en de servergezondheid monitoren. De eerste <strong>{{freeTierLimit}}</strong> personen op uw server gebruiken Stirling gratis."
@@ -4458,106 +4931,6 @@ title = "Pagina-editor"
 zoomIn = "Inzoomen"
 zoomOut = "Uitzoomen"
 
-[viewer]
-cannotPreviewFile = "Kan voorbeeld van bestand niet weergeven"
-dualPageView = "Dubbele paginaweergave"
-firstPage = "Eerste pagina"
-lastPage = "Laatste pagina"
-nextPage = "Volgende pagina"
-onlyPdfSupported = "De viewer ondersteunt alleen PDF-bestanden. Dit bestand lijkt een ander formaat te hebben."
-previousPage = "Vorige pagina"
-singlePageView = "Enkele paginaweergave"
-unknownFile = "Onbekend bestand"
-zoomIn = "Inzoomen"
-zoomOut = "Uitzoomen"
-
-[viewer.attachments]
-title = "Bijlagen"
-searchPlaceholder = "Bijlagen zoeken"
-noSupport = "Ondersteuning voor bijlagen is niet beschikbaar voor deze viewer."
-noDocument = "Open een PDF om de bijlagen te bekijken."
-loading = "Bijlagen laden..."
-empty = "Geen bijlagen in dit document"
-noMatch = "Geen bijlagen komen overeen met uw zoekopdracht"
-
-[viewer.comments]
-title = "Opmerkingen"
-hint = "Plaats opmerkingen met de tools Opmerking, Tekst invoegen of Tekst vervangen. Ze verschijnen hier per pagina."
-placeholder = "Typ je opmerking..."
-pageLabel = "Pagina {{page}}"
-oneComment = "1 opmerking"
-nComments = "{{count}} opmerkingen"
-addCommentPlaceholder = "Opmerking toevoegen..."
-addLink = "Link toevoegen"
-goToLink = "Naar link gaan"
-addComment = "Opmerking toevoegen"
-viewComment = "Opmerking bekijken"
-addReplyPlaceholder = "Antwoord toevoegen..."
-saveReply = "Antwoord opslaan"
-send = "Verzenden"
-moreActions = "Meer acties"
-typeComment = "Opmerking"
-typeInsertText = "Tekst invoegen"
-typeReplaceText = "Tekst vervangen"
-locateAnnotation = "Zoeken in document"
-deleteTitle = "Annotatie uit opmerkingen verwijderen?"
-deleteDescription = "Deze annotatie heeft een opmerking gekoppeld. Je kunt alleen de opmerking uit de zijbalk verwijderen en de annotatie behouden, of alles verwijderen."
-removeCommentOnly = "Alleen opmerking verwijderen"
-deleteAnnotationAndComment = "Annotatie en opmerking verwijderen"
-
-[viewer.formBar]
-title = "Formuliervelden"
-unsavedBadge = "Niet opgeslagen"
-unsavedDesc = "U heeft niet-opgeslagen wijzigingen"
-hasFieldsDesc = "Deze PDF bevat invulbare velden"
-dismiss = "Sluiten"
-apply = "Wijzigingen toepassen"
-download = "PDF downloaden"
-
-[rightRail]
-closeSelected = "Geselecteerde bestanden sluiten"
-selectAll = "Alles selecteren"
-deselectAll = "Alles deselecteren"
-selectByNumber = "Selecteren op paginanummers"
-deleteSelected = "Geselecteerde pagina's verwijderen"
-closePdf = "PDF sluiten"
-exportAll = "PDF exporteren"
-downloadSelected = "Geselecteerde bestanden downloaden"
-annotations = "Annotaties"
-exportSelected = "Geselecteerde pagina's exporteren"
-formFill = "Formulier invullen"
-saveChanges = "Wijzigingen opslaan"
-toggleAttachments = "Bijlagen tonen/verbergen"
-toggleTheme = "Thema wisselen"
-language = "Taal"
-toggleAnnotations = "Annotaties tonen/verbergen"
-search = "PDF doorzoeken"
-panMode = "Pan-modus"
-applyRedactionsFirst = "Apply redactions first"
-rotateLeft = "Linksom draaien"
-rotateRight = "Rechtsom draaien"
-toggleSidebar = "Zijbalk tonen/verbergen"
-toggleBookmarks = "Bladwijzers tonen/verbergen"
-toggleComments = "Opmerkingen"
-print = "PDF afdrukken"
-ruler = "Liniaal / Meten"
-readAloud = "Voorlezen"
-readAloudSpeed = "Snelheid"
-readAloudLanguage = "Taal"
-selectLanguage = "Selecteer taal"
-draw = "Draw"
-redact = "Redact"
-exitRedaction = "Exit Redaction Mode"
-save = "Save"
-downloadAll = "Alles downloaden"
-saveAll = "Alles opslaan"
-saveAs = "Opslaan als"
-
-[textAlign]
-left = "Links"
-center = "Gecentreerd"
-right = "Rechts"
-
 [pageExtracter]
 header = "Pagina's extraheren"
 placeholder = "(bijv. 1,2,8 of 4,7,12-16 of 2n-1)"
@@ -4580,10 +4953,24 @@ tags = "samenvoegen,composiet,enkel-zicht,organiseren"
 title = "Meerdere pagina indeling"
 top = "Bovenmarge"
 
-[pageLayout.mode]
-default = "Standaard"
-custom = "Aangepast"
-label = "Modus:"
+[pageLayout.advanced.tooltip.arrangement]
+bullet1 = "Op rijen: Elke rij eerst vullen."
+bullet2 = "Op kolommen: Elke kolom eerst vullen."
+text = "Bepaalt of pagina's het raster rij-voor-rij of kolom-voor-kolom vullen."
+title = "Paginavolgorde"
+
+[pageLayout.advanced.tooltip.header]
+title = "Geavanceerde indelingsopties"
+
+[pageLayout.advanced.tooltip.orientation]
+text = "Kies de richting van het uiteindelijke vel. Staand werkt beter voor hoge inhoud, terwijl liggend breder opgezette lay-outs beter past."
+title = "Oriëntatie"
+
+[pageLayout.advanced.tooltip.readingDirection]
+bullet1 = "LTR: Links-naar-rechts volgorde."
+bullet2 = "RTL: Rechts-naar-links volgorde."
+text = "Stelt de horizontale volgorde in het raster in, handig voor links-naar-rechts en rechts-naar-links documentconventies."
+title = "Leesrichting"
 
 [pageLayout.arrangement]
 byColumns = "Op kolommen"
@@ -4598,100 +4985,86 @@ label = "Paginavolgorde:"
 
 [pageLayout.error]
 failed = "Er is een fout opgetreden bij het maken van de multi-pagina-indeling."
-outerVerticalMarginsTooLarge = "Boven-/ondermarges zijn te groot voor dit paginaformaat."
-outerHorizontalMarginsTooLarge = "Links-/rechtermarges zijn te groot voor dit paginaformaat."
 innerMarginTooLarge = "Binnenmarge is te groot voor de geselecteerde lay-out."
+outerHorizontalMarginsTooLarge = "Links-/rechtermarges zijn te groot voor dit paginaformaat."
+outerVerticalMarginsTooLarge = "Boven-/ondermarges zijn te groot voor dit paginaformaat."
 
-[pageLayout.orientation]
-landscape = "Liggend"
-portrait = "Staand"
-label = "Oriëntatie:"
-
-[pageLayout.readingDirection]
-ltr = "Links naar rechts"
-rtl = "Rechts naar links"
-label = "Leesrichting:"
-
-[pageLayout.tooltip.header]
-title = "Handleiding pagina-indeling"
-
-[pageLayout.tooltip.overview]
-title = "Wat is pagina-indeling?"
-text = "Plaats meerdere pagina's op één vel voor hand-outs of om papier te besparen."
-
-[pageLayout.tooltip.mode]
-title = "Modus"
-text = "Kies hoe het raster wordt geconfigureerd:"
-bullet1 = "Standaard: Kies een voorinstelling en het raster wordt automatisch berekend."
-bullet2 = "Aangepast: Stel rijen en kolommen handmatig in."
-
-[pageLayout.tooltip.pagesPerSheet]
-title = "Pagina's per vel (standaardmodus)"
-text = "Kies hoeveel pagina's per vel (bijv. 4 → 2×2, 9 → 3×3)."
-
-[pageLayout.tooltip.rowsCols]
-title = "Rijen en kolommen (aangepaste modus)"
-text = "Stel de exacte rasterafmetingen in. Totaal pagina's per vel = rijen × kolommen."
-
-[pageLayout.tooltip.orientation]
-title = "Oriëntatie"
-text = "Stelt de oriëntatie van het uitvoervel in:"
-bullet1 = "Staand: Hoger dan breed."
-bullet2 = "Liggend: Breder dan hoog."
-
-[pageLayout.tooltip.arrangement]
-title = "Paginavolgorde"
-text = "Bepaalt in welke volgorde pagina's het raster vullen:"
-bullet1 = "Op rijen: Vul rij voor rij (links-naar-rechts of rechts-naar-links)."
-bullet2 = "Op kolommen: Vul van boven naar beneden, kolom per kolom."
-
-[pageLayout.tooltip.readingDirection]
-title = "Leesrichting"
-text = "Bepaalt de horizontale volgorde van pagina's:"
-bullet1 = "LTR: Links naar rechts."
-bullet2 = "RTL: Rechts naar links."
-
-[pageLayout.tooltip.addBorder]
+[pageLayout.marginsBorders.tooltip.borders]
+text = "Schakel randen in om lijnen rond elke geplaatste pagina te tekenen. Dit kan helpen bij visuele scheiding of bij het afsnijden."
 title = "Randen toevoegen"
-text = "Tekent randlijnen rond elke paginacel voor snijhulplijnen of visuele scheiding."
+
+[pageLayout.marginsBorders.tooltip.borderWidth]
+text = "Randdikte wordt alleen toegepast wanneer randen zijn ingeschakeld. Hogere waarden geven dikkere lijnen."
+title = "Randdikte"
 
 [pageLayout.marginsBorders.tooltip.header]
 title = "Marges en randen"
 
-[pageLayout.marginsBorders.tooltip.margins]
-title = "Marges"
-text = "Gebruik boven-, onder-, linker- en rechtermarges om de ruimte rond het volledige uitvoervel te bepalen."
-
 [pageLayout.marginsBorders.tooltip.innerMargin]
-title = "Binnenmarge"
 text = "Binnenmarge voegt ruimte toe tussen cellen in het paginaraster voor betere scheiding en leesbaarheid."
+title = "Binnenmarge"
 
-[pageLayout.marginsBorders.tooltip.borders]
+[pageLayout.marginsBorders.tooltip.margins]
+text = "Gebruik boven-, onder-, linker- en rechtermarges om de ruimte rond het volledige uitvoervel te bepalen."
+title = "Marges"
+
+[pageLayout.mode]
+custom = "Aangepast"
+default = "Standaard"
+label = "Modus:"
+
+[pageLayout.orientation]
+label = "Oriëntatie:"
+landscape = "Liggend"
+portrait = "Staand"
+
+[pageLayout.readingDirection]
+label = "Leesrichting:"
+ltr = "Links naar rechts"
+rtl = "Rechts naar links"
+
+[pageLayout.tooltip.addBorder]
+text = "Tekent randlijnen rond elke paginacel voor snijhulplijnen of visuele scheiding."
 title = "Randen toevoegen"
-text = "Schakel randen in om lijnen rond elke geplaatste pagina te tekenen. Dit kan helpen bij visuele scheiding of bij het afsnijden."
 
-[pageLayout.marginsBorders.tooltip.borderWidth]
-title = "Randdikte"
-text = "Randdikte wordt alleen toegepast wanneer randen zijn ingeschakeld. Hogere waarden geven dikkere lijnen."
-
-[pageLayout.advanced.tooltip.header]
-title = "Geavanceerde indelingsopties"
-
-[pageLayout.advanced.tooltip.orientation]
-title = "Oriëntatie"
-text = "Kies de richting van het uiteindelijke vel. Staand werkt beter voor hoge inhoud, terwijl liggend breder opgezette lay-outs beter past."
-
-[pageLayout.advanced.tooltip.arrangement]
+[pageLayout.tooltip.arrangement]
+bullet1 = "Op rijen: Vul rij voor rij (links-naar-rechts of rechts-naar-links)."
+bullet2 = "Op kolommen: Vul van boven naar beneden, kolom per kolom."
+text = "Bepaalt in welke volgorde pagina's het raster vullen:"
 title = "Paginavolgorde"
-text = "Bepaalt of pagina's het raster rij-voor-rij of kolom-voor-kolom vullen."
-bullet1 = "Op rijen: Elke rij eerst vullen."
-bullet2 = "Op kolommen: Elke kolom eerst vullen."
 
-[pageLayout.advanced.tooltip.readingDirection]
+[pageLayout.tooltip.header]
+title = "Handleiding pagina-indeling"
+
+[pageLayout.tooltip.mode]
+bullet1 = "Standaard: Kies een voorinstelling en het raster wordt automatisch berekend."
+bullet2 = "Aangepast: Stel rijen en kolommen handmatig in."
+text = "Kies hoe het raster wordt geconfigureerd:"
+title = "Modus"
+
+[pageLayout.tooltip.orientation]
+bullet1 = "Staand: Hoger dan breed."
+bullet2 = "Liggend: Breder dan hoog."
+text = "Stelt de oriëntatie van het uitvoervel in:"
+title = "Oriëntatie"
+
+[pageLayout.tooltip.overview]
+text = "Plaats meerdere pagina's op één vel voor hand-outs of om papier te besparen."
+title = "Wat is pagina-indeling?"
+
+[pageLayout.tooltip.pagesPerSheet]
+text = "Kies hoeveel pagina's per vel (bijv. 4 → 2×2, 9 → 3×3)."
+title = "Pagina's per vel (standaardmodus)"
+
+[pageLayout.tooltip.readingDirection]
+bullet1 = "LTR: Links naar rechts."
+bullet2 = "RTL: Rechts naar links."
+text = "Bepaalt de horizontale volgorde van pagina's:"
 title = "Leesrichting"
-text = "Stelt de horizontale volgorde in het raster in, handig voor links-naar-rechts en rechts-naar-links documentconventies."
-bullet1 = "LTR: Links-naar-rechts volgorde."
-bullet2 = "RTL: Rechts-naar-links volgorde."
+
+[pageLayout.tooltip.rowsCols]
+text = "Stel de exacte rasterafmetingen in. Totaal pagina's per vel = rijen × kolommen."
+title = "Rijen en kolommen (aangepaste modus)"
 
 [pageRemover]
 header = "PDF pagina verwijderaar"
@@ -4777,6 +5150,9 @@ title = "Tips"
 autoClose = "Dit venster wordt automatisch gesloten..."
 billingPeriod = "Facturatieperiode"
 canCloseWindow = "U kunt dit venster nu sluiten."
+checkoutInstructions = "Rond je aankoop af in het browservenster dat zojuist is geopend. Ga na de betaling hier terug en klik op de knop hieronder om je factureringsinformatie te vernieuwen."
+checkoutOpened = "Afrekenen geopend in browser"
+closeLater = "Ik doe dit later"
 emailInvalid = "Voer een geldig e-mailadres in"
 enterpriseNote = "Plaatsen kunnen worden aangepast bij het afrekenen (1-1000)."
 error = "Betalingsfout"
@@ -4798,6 +5174,7 @@ perMonth = "/maand"
 perYear = "/jaar"
 preparing = "Afrekenproces voorbereiden..."
 redirecting = "Doorsturen naar beveiligde checkout..."
+refreshBilling = "Ik heb betaald - Facturering vernieuwen"
 stripeNotConfigured = "Stripe niet geconfigureerd"
 stripeNotConfiguredMessage = "Stripe-betalintegratie is niet geconfigureerd. Neem contact op met uw beheerder."
 success = "Betaling geslaagd!"
@@ -4809,10 +5186,6 @@ upgradeCompleteMessage = "Uw abonnement is succesvol geüpgraded. Uw bestaande l
 upgradeSuccess = "Betaling geslaagd! Uw abonnement is geüpgraded. De licentie is op uw server bijgewerkt. U ontvangt binnenkort een bevestigingsmail."
 upgradeTitle = "Upgraden naar {{planName}}"
 yearly = "Jaarlijks"
-checkoutOpened = "Afrekenen geopend in browser"
-checkoutInstructions = "Rond je aankoop af in het browservenster dat zojuist is geopend. Ga na de betaling hier terug en klik op de knop hieronder om je factureringsinformatie te vernieuwen."
-refreshBilling = "Ik heb betaald - Facturering vernieuwen"
-closeLater = "Ik doe dit later"
 
 [payment.emailStage]
 continue = "Doorgaan"
@@ -5036,13 +5409,6 @@ prompt = "Kies pagina om tabel te extraheren"
 submit = "Extraheren"
 title = "PDF naar CSV"
 
-[PDFToXLSX]
-header = "PDF naar Excel"
-prompt = "Kies pagina's om tabellen te extraheren"
-submit = "Converteren"
-title = "PDF naar Excel (XLSX)"
-tags = "spreadsheet,excel,xlsx,tabel,extraheren,converteren"
-
 [PDFToHTML]
 credit = "Deze service gebruikt pdftohtml voor bestandsconversie."
 header = "PDF naar HTML"
@@ -5141,6 +5507,13 @@ title = "PDF naar Word"
 [PDFToWord.selectText]
 1 = "Uitvoerbestandsformaat"
 
+[PDFToXLSX]
+header = "PDF naar Excel"
+prompt = "Kies pagina's om tabellen te extraheren"
+submit = "Converteren"
+tags = "spreadsheet,excel,xlsx,tabel,extraheren,converteren"
+title = "PDF naar Excel (XLSX)"
+
 [PDFToXML]
 credit = "Deze service gebruikt LibreOffice voor bestandsconversie."
 header = "PDF naar XML"
@@ -5206,10 +5579,10 @@ manage = "Beheren"
 perMonth = "/maand"
 perSeat = "/plaats"
 popular = "Populair"
-selectPlan = "Abonnement selecteren"
-selectCredits = "Selecteer het aantal credits"
-showComparison = "Alle functies vergelijken"
 purchase = "Kopen"
+selectCredits = "Selecteer het aantal credits"
+selectPlan = "Abonnement selecteren"
+showComparison = "Alle functies vergelijken"
 totalCost = "Totale kosten"
 upgrade = "Upgraden"
 withServer = "+ Server-abonnement"
@@ -5218,19 +5591,29 @@ withServer = "+ Server-abonnement"
 subtitle = "Details van uw huidige abonnement"
 title = "Actief abonnement"
 
+[plan.api]
+large = "5,000 Credits"
+medium = "1,000 Credits"
+small = "500 Credits"
+xsmall = "100 Credits"
+
+[plan.apiPackages]
+subtitle = "Koop API-credits voor je applicaties"
+title = "API-creditpakketten"
+
 [plan.availablePlans]
-subtitle = "Kies het abonnement dat bij uw behoeften past"
 loadError = "Kan planprijzen niet laden. Standaardwaarden worden gebruikt."
+subtitle = "Kies het abonnement dat bij uw behoeften past"
 title = "Beschikbare abonnementen"
 
 [plan.enterprise]
-siteLicense = "Site-licentie"
 highlight1 = "Aangepaste prijzen"
 highlight2 = "Toegewijde ondersteuning"
 highlight3 = "Nieuwste functies"
 name = "Enterprise"
 requiresServer = "Server vereist"
 requiresServerMessage = "Upgrade eerst naar het Server-abonnement voordat u naar Enterprise opwaardeert."
+siteLicense = "Site-licentie"
 
 [plan.feature]
 api = "API-toegang"
@@ -5302,16 +5685,6 @@ successMessage = "Uw licentie is met succes geactiveerd. U kunt dit venster nu s
 name = "Team"
 siteLicense = "Site-licentie"
 
-[plan.api]
-large = "5,000 Credits"
-medium = "1,000 Credits"
-small = "500 Credits"
-xsmall = "100 Credits"
-
-[plan.apiPackages]
-subtitle = "Koop API-credits voor je applicaties"
-title = "API-creditpakketten"
-
 [plan.trial]
 badge = "Proef"
 continueWithFree = "Doorgaan met gratis niveau"
@@ -5326,77 +5699,6 @@ subscribeToPro = "Abonneer je op Pro"
 subscriptionScheduled = "Abonnement gepland - start op {{date}}"
 title = "Gratis proefperiode actief"
 
-[credits]
-enableOverageBilling = "Overschrijdingsfacturering inschakelen"
-maybeLater = "Misschien later"
-upgrade = "Upgraden"
-
-[credits.modal]
-advancedMonitoring = "Geavanceerde monitoring"
-allInOneWorkspace = "Alles-in-één PDF-werkruimte (viewer, tools & agent)"
-apiSandbox = "API-sandbox"
-contactSales = "Neem contact op met Sales"
-creditsRemaining = "{{current}} van {{total}} resterend"
-creditsThisMonth = "Maandelijkse credits"
-current = "Huidig abonnement"
-customPricing = "Aangepast"
-customSmartFolders = "Aangepaste Smart Folders"
-dedicatedSupportSlas = "Toegewijde support & SLA's"
-enterpriseSubscription = "Enterprise"
-everythingInCredits = "Alles in Credits, plus:"
-everythingInFree = "Alles in Free, plus:"
-fasterThroughput = "10x snellere doorvoer"
-forRegularWork = "Voor regulier PDF-werk:"
-freeTier = "Gratis niveau"
-fullyPrivateFiles = "Volledige bestandsprivacy"
-largeFileProcessing = "Verwerking van grote bestanden"
-managedMemberMessage = "Je hebt onbeperkte toegang tot credits via je team. Neem contact op met je teamleider als je hulp nodig hebt."
-managedMemberTitle = "Onbeperkte credits"
-meteringBillingNote = "Overschrijdingscredits worden maandelijks gefactureerd samen met je Team-abonnement. Volg je gebruik op elk moment in je accountinstellingen."
-meteringExplanation = "Je Team-abonnement bevat {{credits}} credits per maand. Wanneer ze op zijn, levert overschrijdingsfacturering automatisch extra credits zodat je nooit hoeft te stoppen met werken."
-meteringIncluded = "{{credits}} credits/maand inbegrepen bij Team"
-meteringNoCommitment = "Geen verplichting, op elk moment opzegbaar"
-meteringNeverRunOut = "Nooit zonder credits"
-meteringPayAsYouGo = "Alleen betalen voor wat je gebruikt"
-meteringPrice = "Extra credits voor {{price}}/credit"
-meteringTitle = "Betaal-naar-gebruik overschrijdingsfacturering"
-monthlyCredits = "maandelijkse credits"
-orgWideAccess = "Organisatiebrede toegangscontrole"
-overage = "overschrijding"
-perMonth = "/maand"
-popular = "Populair"
-premiumAiModels = "Premium AI-modellen"
-prioritySupport = "Prioritaire support"
-privateDocCloud = "Privé Document Cloud"
-ragFineTuning = "RAG + fine-tuning"
-secureApiAccess = "Beveiligde API-toegang"
-selfHostLink = "Bekijk de documentatie en plannen"
-selfHostPrompt = "Wil je zelf hosten?"
-standardThroughput = "Standaard doorvoer"
-subtitle = "Upgrade naar Team voor 10x de credits en snellere verwerking."
-subtitlePro = "Schakel automatische overschrijdingsfacturering in zodat je nooit zonder credits zit."
-teamLeaderOnly = "Alleen teamleiders kunnen overschrijdingsfacturering inschakelen"
-teamSubscription = "Team"
-titleExhausted = "Je hebt je gratis credits gebruikt"
-titleExhaustedPro = "Je hebt geen credits meer"
-unlimitedApiAccess = "Onbeperkte API-toegang"
-unlimitedMonthlyCredits = "Site-licentie"
-unlimitedSeats = "Onbeperkte seats"
-
-[credits.modal.features]
-everythingInCredits = "Alles in Credits, plus:"
-everythingInFree = "Alles in Free, plus:"
-forRegularWork = "Voor regulier PDF-werk:"
-
-[credits.insufficient]
-brief = "Onvoldoende credits. Je hebt {{required}} credits nodig maar hebt er {{current}}."
-freeTier = "Upgrade naar Team voor 10x meer credits en onbeperkte overschrijdingsfacturering."
-managedMember = "Neem contact op met je teamleider voor hulp."
-message = "Je hebt niet genoeg credits om {{tool}} uit te voeren. Je hebt momenteel {{current}} credits."
-messageWithAmount = "Je hebt {{required}} credits nodig om {{tool}} uit te voeren, maar je hebt er slechts {{current}}."
-teamMember = "Schakel overschrijdingsfacturering in zodat je nooit zonder credits komt te zitten."
-title = "Onvoldoende credits"
-
 [printFile]
 header = "Print bestand naar printer"
 submit = "Afdrukken"
@@ -5406,21 +5708,274 @@ title = "Print bestand"
 1 = "Selecteer bestand om te printen"
 2 = "Voer printernaam in"
 
+[provider.googledrive]
+name = "Google Drive"
+scope = "Bestandsimport"
+
+[provider.googledrive.apiKey]
+description = "Google API-sleutel voor Google Picker API van Google Cloud Console"
+label = "API-sleutel"
+
+[provider.googledrive.appId]
+description = "Google Drive App-ID van Google Cloud Console"
+label = "App-ID"
+
+[provider.googledrive.clientId]
+description = "Google OAuth 2.0 Client-ID van Google Cloud Console"
+label = "Client-ID"
+
+[provider.googledrive.enabled]
+description = "Sta gebruikers toe om bestanden rechtstreeks vanaf Google Drive te importeren"
+label = "Google Drive-bestandskiezer inschakelen"
+
+[provider.oauth2.generic]
+name = "Generieke OAuth2"
+scope = "SSO"
+
+[provider.oauth2.generic.autoCreateUser]
+description = "Automatisch gebruikersaccounts aanmaken bij de eerste OAuth2-aanmelding"
+label = "Gebruikers automatisch aanmaken"
+
+[provider.oauth2.generic.blockRegistration]
+description = "Nieuwe gebruikersregistratie via OAuth2 voorkomen"
+label = "Registratie blokkeren"
+
+[provider.oauth2.generic.clientId]
+description = "De OAuth2 client-ID van je provider"
+label = "Client-ID"
+
+[provider.oauth2.generic.clientSecret]
+description = "Het OAuth2 clientgeheim van je provider"
+label = "Clientgeheim"
+
+[provider.oauth2.generic.enabled]
+description = "Authenticatie inschakelen via een aangepaste OAuth2-provider"
+label = "Generieke OAuth2 inschakelen"
+
+[provider.oauth2.generic.issuer]
+description = "Provider die OpenID Connect Discovery ondersteunt (/.well-known/openid-configuration)"
+label = "Issuer-URL"
+
+[provider.oauth2.generic.provider]
+description = "De naam van je OAuth2-provider (bijv. Azure AD, Okta)"
+label = "Naam provider"
+
+[provider.oauth2.generic.scopes]
+description = "Komma-gescheiden OAuth2-scopes"
+label = "Scopes"
+
+[provider.oauth2.generic.useAsUsername]
+description = "Veld om als gebruikersnaam te gebruiken"
+label = "Gebruiken als gebruikersnaam"
+
+[provider.oauth2.github]
+scope = "Aanmeldingsauthenticatie"
+
+[provider.oauth2.github.clientId]
+description = "De OAuth2 client-ID van GitHub Developer Settings"
+label = "Client-ID"
+
+[provider.oauth2.github.clientSecret]
+description = "Het OAuth2 clientgeheim van GitHub Developer Settings"
+label = "Clientgeheim"
+
+[provider.oauth2.github.scopes]
+description = "Komma-gescheiden OAuth2-scopes"
+label = "Scopes"
+
+[provider.oauth2.github.useAsUsername]
+description = "Veld om als gebruikersnaam te gebruiken (email, login, name)"
+label = "Gebruiken als gebruikersnaam"
+
+[provider.oauth2.google]
+scope = "Aanmeldingsauthenticatie"
+
+[provider.oauth2.google.clientId]
+description = "De OAuth2 client-ID van Google Cloud Console"
+label = "Client-ID"
+
+[provider.oauth2.google.clientSecret]
+description = "Het OAuth2 clientgeheim van Google Cloud Console"
+label = "Clientgeheim"
+
+[provider.oauth2.google.scopes]
+description = "Komma-gescheiden OAuth2-scopes"
+label = "Scopes"
+
+[provider.oauth2.google.useAsUsername]
+description = "Veld om als gebruikersnaam te gebruiken (email, name, given_name, family_name)"
+label = "Gebruiken als gebruikersnaam"
+
+[provider.oauth2.keycloak]
+scope = "SSO"
+
+[provider.oauth2.keycloak.clientId]
+description = "De OAuth2 client-ID van Keycloak"
+label = "Client-ID"
+
+[provider.oauth2.keycloak.clientSecret]
+description = "Het OAuth2 clientgeheim van Keycloak"
+label = "Clientgeheim"
+
+[provider.oauth2.keycloak.issuer]
+description = "URL van het OpenID Connect Discovery-eindpunt van de Keycloak-realm"
+label = "Issuer-URL"
+
+[provider.oauth2.keycloak.scopes]
+description = "Komma-gescheiden OAuth2-scopes"
+label = "Scopes"
+
+[provider.oauth2.keycloak.useAsUsername]
+description = "Veld om als gebruikersnaam te gebruiken (email, name, given_name, family_name, preferred_username)"
+label = "Gebruiken als gebruikersnaam"
+
+[provider.saml2]
+name = "SAML2"
+scope = "SSO (SAML)"
+
+[provider.saml2.autoCreateUser]
+description = "Automatisch gebruikersaccounts aanmaken bij de eerste SAML2-aanmelding"
+label = "Gebruikers automatisch aanmaken"
+
+[provider.saml2.blockRegistration]
+description = "Nieuwe gebruikersregistratie via SAML2 voorkomen"
+label = "Registratie blokkeren"
+
+[provider.saml2.enabled]
+description = "SAML2-authenticatie inschakelen (alleen Enterprise)"
+label = "SAML2 inschakelen"
+
+[provider.saml2.idpCert]
+description = "Het certificaatpad (bijv. classpath:okta.cert)"
+label = "IDP-certificaat"
+
+[provider.saml2.idpIssuer]
+description = "De ID van je provider"
+label = "IDP-issuer"
+
+[provider.saml2.idpMetadataUri]
+description = "De URI voor de metadata van je provider"
+label = "IDP-metadata-URI"
+
+[provider.saml2.idpSingleLoginUrl]
+description = "De URL voor het initiëren van SSO"
+label = "IDP Single Login-URL"
+
+[provider.saml2.idpSingleLogoutUrl]
+description = "De URL voor het initiëren van SLO"
+label = "IDP Single Logout-URL"
+
+[provider.saml2.privateKey]
+description = "Het pad naar je privésleutel"
+label = "Privésleutel"
+
+[provider.saml2.provider]
+description = "De naam van je SAML2-provider"
+label = "Naam provider"
+
+[provider.saml2.registrationId]
+description = "De naam van je Service Provider (SP)-appnaam"
+label = "Registratie-ID"
+
+[provider.saml2.spCert]
+description = "Het pad naar je ondertekeningscertificaat"
+label = "SP-certificaat"
+
+[provider.smtp]
+name = "SMTP-mail"
+scope = "E-mailmeldingen"
+
+[provider.smtp.enabled]
+description = "E-mailmeldingen en SMTP-functionaliteit inschakelen"
+label = "Mail inschakelen"
+
+[provider.smtp.from]
+description = "Het e-mailadres dat als afzender wordt gebruikt"
+label = "Van-adres"
+
+[provider.smtp.host]
+description = "De hostnaam of het IP-adres van je SMTP-server"
+label = "SMTP-host"
+
+[provider.smtp.password]
+description = "Wachtwoord voor SMTP-authenticatie"
+label = "SMTP-wachtwoord"
+
+[provider.smtp.port]
+description = "Het poortnummer voor de SMTP-verbinding (meestal 25, 465 of 587)"
+label = "SMTP-poort"
+
+[provider.smtp.username]
+description = "Gebruikersnaam voor SMTP-authenticatie"
+label = "SMTP-gebruikersnaam"
+
 [quickAccess]
+access = "Access"
+accessAddPerson = "Add another person"
+accessBack = "Back"
+accessCopyLink = "Copy link"
+accessEmail = "Email Address"
+accessEmailPlaceholder = "name@company.com"
+accessFileLabel = "File"
+accessGeneral = "General Access"
+accessInviteTitle = "Invite People"
+accessOwner = "Owner"
+accessPanel = "Document access"
+accessPeople = "People with access"
+accessRemove = "Remove"
+accessRestricted = "Restricted"
+accessRestrictedHint = "Only people with access can open"
+accessRole = "Role"
+accessRoleCommenter = "Commenter"
+accessRoleEditor = "Editor"
+accessRoleViewer = "Viewer"
+accessSelectedFile = "Selected file"
+accessSendInvite = "Send Invite"
+accessTitle = "Document Access"
+accessYou = "You"
 account = "Account"
+activeSessions = "Active Sessions"
+activeTab = "Active"
 activity = "Logboek"
 adminSettings = "Beheer"
+allSessions = "All Sessions"
 allTools = "Tools"
 automate = "Automatiseren"
+back = "Back"
+certSign = "Certificate Sign"
+completedSessions = "Completed Sessions"
+completedTab = "Completed"
 config = "Configuratie"
+createNew = "Create New Request"
+createSession = "Create Signing Request"
+dueDate = "Due date (optional)"
 files = "Bestand"
+filterDeclined = "Declined"
+filterMine = "Mine"
+filterOverdue = "Overdue"
+filterSigned = "Signed"
 help = "Hulp"
+newRequest = "New Request"
+noActiveSessions = "No pending sign requests or active sessions"
+noCompletedSessions = "No completed sessions"
+noFile = "No file selected"
 read = "Lezen"
 reader = "Lezer"
+refresh = "Refresh"
+requestSignatures = "Request Signatures"
+searchDocuments = "Search documents…"
+selectedFile = "Selected file"
+selectSingleFileToRequest = "Select a single PDF file to request signatures"
+selectUsers = "Select users to sign"
+selectUsersPlaceholder = "Choose participants..."
+sendingRequest = "Sending..."
 settings = "Opties"
 showMeAround = "Leid me rond"
 sign = "Teken"
+signatureRequests = "Signature Requests"
+signYourself = "Sign Yourself"
 tours = "Rondleidingen"
+wetSign = "Add Signature"
 
 [quickAccess.helpMenu]
 adminTour = "Rondleiding voor beheer"
@@ -5461,15 +6016,15 @@ title = "Woorden om te zwartlakken"
 failed = "Er is een fout opgetreden bij het zwartlakken van de PDF."
 
 [redact.manual]
+activate = "Hulpmiddel voor anonimiseren activeren"
+active = "Anonimiseermodus actief"
 apply = "Apply"
 applyChanges = "Wijzigingen toepassen"
 applyRedactions = "Apply Redactions"
 applyWarning = "⚠️ Permanent application, cannot be undone and the data underneath will be deleted"
 boxRedaction = "Vak tekenen voor zwartlakken"
-colourPicker = "Kleurenkiezer"
 colorLabel = "Kleur voor anonimiseren"
-active = "Anonimiseermodus actief"
-activate = "Hulpmiddel voor anonimiseren activeren"
+colourPicker = "Kleurenkiezer"
 controlsTitle = "Manual Redaction Controls"
 convertPDFToImageLabel = "PDF converteren naar PDF-afbeelding (gebruikt om tekst achter het vak te verwijderen)"
 export = "Exporteren"
@@ -5865,6 +6420,45 @@ title = "Hoog contrast"
 text = "Keer alle kleuren in de PDF volledig om, waardoor een negatief-achtig effect ontstaat. Nuttig om donkere modus-versies van documenten te maken of om oogvermoeidheid bij weinig licht te verminderen."
 title = "Alle kleuren inverteren"
 
+[rightRail]
+annotations = "Annotaties"
+applyRedactionsFirst = "Apply redactions first"
+closePdf = "PDF sluiten"
+closeSelected = "Geselecteerde bestanden sluiten"
+deleteSelected = "Geselecteerde pagina's verwijderen"
+deselectAll = "Alles deselecteren"
+downloadAll = "Alles downloaden"
+downloadSelected = "Geselecteerde bestanden downloaden"
+draw = "Draw"
+exitRedaction = "Exit Redaction Mode"
+exportAll = "PDF exporteren"
+exportSelected = "Geselecteerde pagina's exporteren"
+formFill = "Formulier invullen"
+language = "Taal"
+panMode = "Pan-modus"
+print = "PDF afdrukken"
+readAloud = "Voorlezen"
+readAloudLanguage = "Taal"
+readAloudSpeed = "Snelheid"
+redact = "Redact"
+rotateLeft = "Linksom draaien"
+rotateRight = "Rechtsom draaien"
+ruler = "Liniaal / Meten"
+save = "Save"
+saveAll = "Alles opslaan"
+saveAs = "Opslaan als"
+saveChanges = "Wijzigingen opslaan"
+search = "PDF doorzoeken"
+selectAll = "Alles selecteren"
+selectByNumber = "Selecteren op paginanummers"
+selectLanguage = "Selecteer taal"
+toggleAnnotations = "Annotaties tonen/verbergen"
+toggleAttachments = "Bijlagen tonen/verbergen"
+toggleBookmarks = "Bladwijzers tonen/verbergen"
+toggleComments = "Opmerkingen"
+toggleSidebar = "Zijbalk tonen/verbergen"
+toggleTheme = "Thema wisselen"
+
 [rotate]
 rotateLeft = "Tegen de klok in draaien"
 rotateRight = "Met de klok mee draaien"
@@ -5887,32 +6481,6 @@ text = "Draai uw PDF-pagina's met de klok mee of tegen de klok in in stappen van
 
 [rotate.tooltip.header]
 title = "Overzicht rotatie-instellingen"
-
-[timestampPdf]
-completed = "PDF succesvol van tijdstempel voorzien"
-desc = "Voeg een RFC 3161-documenttijdstempel toe aan je PDF met een vertrouwde Time Stamp Authority (TSA)-server."
-filenamePrefix = "tijdgestempeld"
-results = "Tijdstempelresultaten"
-submit = "Tijdstempel toepassen"
-title = "PDF tijdstempelen"
-
-[timestampPdf.error]
-failed = "Er is een fout opgetreden bij het tijdstempelen van de PDF."
-generic = "Tijdstempelen mislukt"
-
-[timestampPdf.files]
-placeholder = "Selecteer een PDF-bestand in de hoofdweergave om te beginnen"
-
-[timestampPdf.options]
-note = "Alleen een SHA-256-hash van je document wordt naar de TSA-server gestuurd; het PDF-bestand zelf wordt nooit naar de TSA-server verzonden."
-title = "Tijdstempelserver (TSA)"
-
-[timestampPdf.options.tsaUrl]
-desc = "Kies een vertrouwde Time Stamp Authority"
-label = "Selecteer een TSA-server"
-
-[timestampPdf.steps]
-settings = "Instellingen"
 
 [sanitize]
 completed = "Opschonen succesvol voltooid"
@@ -6050,11 +6618,44 @@ toolNotAvailableLocally = "Je Stirling-PDF-server is offline en \"{{endpoint}}\"
 expired = "Uw sessie is verlopen. Voer de pagina opnieuw in en probeer het opnieuw."
 refreshPage = "Pagina vernieuwen"
 
+[sessionManagement.tooltip]
+header = "Managing Signing Sessions"
+
+[sessionManagement.tooltip.addParticipants]
+bullet1 = "New participants added to the end of signing order"
+bullet2 = "Cannot add participants after session is finalized"
+bullet3 = "Each participant receives a notification when it's their turn"
+description = "You can add more participants to an active session at any time before finalization."
+title = "Adding Participants"
+
+[sessionManagement.tooltip.finalization]
+bullet1 = "<b>Full finalization</b>: All participants have signed"
+bullet2 = "<b>Partial finalization</b>: Some participants haven't signed yet"
+bullet3 = "Unsigned participants will be excluded from the final document"
+bullet4 = "Once finalized, you can load the signed PDF into active files"
+description = "Finalization combines all signatures into a single signed PDF. This action cannot be undone."
+title = "Session Finalization"
+
+[sessionManagement.tooltip.participantRemoval]
+bullet1 = "Cannot remove participants who have already signed"
+bullet2 = "Removed participants no longer receive notifications"
+bullet3 = "Signing order adjusts automatically"
+description = "Participants can be removed from sessions before they sign."
+title = "Removing Participants"
+
+[sessionManagement.tooltip.signatureOrder]
+bullet1 = "Each signature is applied sequentially to the PDF"
+bullet2 = "Later signers can see earlier signatures"
+bullet3 = "Critical for approval workflows and legal chains of custody"
+description = "The order you specify when creating the session determines who signs first."
+title = "Signature Order"
+
 [settings.configuration]
 advanced = "Geavanceerd"
 database = "Database"
 endpoints = "Eindpunten"
 features = "Functies"
+storageSharing = "File Storage & Sharing"
 systemSettings = "Systeeminstellingen"
 title = "Configuratie"
 
@@ -6070,70 +6671,6 @@ user = "Ingelogd als"
 local = "Alleen lokaal"
 saas = "Stirling Cloud"
 selfhosted = "Self-hosted"
-
-[settings.planBilling]
-currentPlan = "Huidig abonnement"
-loading = "Factureringsinformatie laden..."
-notAvailable = "Abonnement & facturering is alleen beschikbaar wanneer verbonden met Stirling Cloud (SaaS-modus)."
-title = "Abonnement & facturering"
-
-[settings.planBilling.billing]
-manageBilling = "Facturering beheren"
-nextBillingDate = "Volgende facturatiedatum"
-overageCost = "Huidige overschrijdingskosten: {{amount}} ({{credits}} credits)"
-
-[settings.planBilling.credits]
-estimatedCost = "Geschatte kosten: {{amount}}"
-freeTierInfo = "Gratis abonnement bevat {{freeCredits}} credits per maand. Upgrade naar Team voor {{teamCredits}} credits/maand en betaal-naar-gebruik overschrijdingsfacturering."
-included = "{{count}} credits/maand (inbegrepen)"
-noOverage = "Geen overschrijdingskosten deze maand. Je gebruikt je inbegrepen {{count}} credits."
-overage = "+ {{count}} overschrijding"
-overageInfo = "Overschrijdingscredits worden gefactureerd tegen {{price}} per credit. Je betaalt alleen voor wat je gebruikt boven je maandelijkse tegoed."
-title = "Creditgebruik"
-
-[settings.planBilling.errors]
-fetchFailed = "Kan factureringsgegevens niet ophalen"
-retry = "Opnieuw proberen"
-
-[settings.planBilling.status]
-active = "Actief"
-canceled = "Geannuleerd"
-pastDue = "Achterstallig"
-trial = "Proef"
-
-[settings.planBilling.tier]
-enterprise = "Enterprise"
-enterpriseDescription = "Aangepaste enterprise-functies en support"
-free = "Gratis"
-freeDescription = "50 credits per maand"
-team = "Team"
-teamBadge = "Team"
-teamDescription = "500 credits/maand inbegrepen, automatische overschrijdingsfacturering voor ononderbroken service"
-teamTooltipCredits = "Team-abonnement bevat {{credits}} credits/maand."
-teamTooltipFineprint = "Je betaalt alleen voor wat je gebruikt boven de inbegrepen credits."
-teamTooltipOverage = "Automatische overschrijdingsfacturering tegen {{price}}/credit zorgt voor ononderbroken service."
-
-[settings.planBilling.team]
-managedByTeam = "Beheerd door team"
-memberCount = "{{count}} teamleden"
-
-[settings.planBilling.trial]
-daysRemaining = "{{days}} dagen resterend"
-daysRemainingFull = "Je proefperiode eindigt over {{days}} dagen"
-endDate = "Verloopt: {{date}}"
-endsOn = "Proef eindigt"
-title = "Gratis proef actief"
-
-[settings.planBilling.upgrade]
-cta = "Upgrade naar Team"
-featureApi = "API-toegang voor automatisering"
-featureCredits = "{{teamCredits}} credits per maand (vs {{freeCredits}} op Free)"
-featureMembers = "Onbeperkt aantal teamleden"
-featureSupport = "Prioritaire support"
-featureThroughput = "Snellere verwerkingsdoorvoer"
-opensInBrowser = "Opent in browser om upgrade te voltooien"
-subtitle = "Upgrade naar Team voor:"
-title = "Upgrade je abonnement"
 
 [settings.developer]
 apiKeys = "API-sleutels"
@@ -6217,6 +6754,70 @@ plan = "Abonnement"
 title = "Licenties & Analyse"
 usageAnalytics = "Gebruiksstatistieken"
 
+[settings.planBilling]
+currentPlan = "Huidig abonnement"
+loading = "Factureringsinformatie laden..."
+notAvailable = "Abonnement & facturering is alleen beschikbaar wanneer verbonden met Stirling Cloud (SaaS-modus)."
+title = "Abonnement & facturering"
+
+[settings.planBilling.billing]
+manageBilling = "Facturering beheren"
+nextBillingDate = "Volgende facturatiedatum"
+overageCost = "Huidige overschrijdingskosten: {{amount}} ({{credits}} credits)"
+
+[settings.planBilling.credits]
+estimatedCost = "Geschatte kosten: {{amount}}"
+freeTierInfo = "Gratis abonnement bevat {{freeCredits}} credits per maand. Upgrade naar Team voor {{teamCredits}} credits/maand en betaal-naar-gebruik overschrijdingsfacturering."
+included = "{{count}} credits/maand (inbegrepen)"
+noOverage = "Geen overschrijdingskosten deze maand. Je gebruikt je inbegrepen {{count}} credits."
+overage = "+ {{count}} overschrijding"
+overageInfo = "Overschrijdingscredits worden gefactureerd tegen {{price}} per credit. Je betaalt alleen voor wat je gebruikt boven je maandelijkse tegoed."
+title = "Creditgebruik"
+
+[settings.planBilling.errors]
+fetchFailed = "Kan factureringsgegevens niet ophalen"
+retry = "Opnieuw proberen"
+
+[settings.planBilling.status]
+active = "Actief"
+canceled = "Geannuleerd"
+pastDue = "Achterstallig"
+trial = "Proef"
+
+[settings.planBilling.team]
+managedByTeam = "Beheerd door team"
+memberCount = "{{count}} teamleden"
+
+[settings.planBilling.tier]
+enterprise = "Enterprise"
+enterpriseDescription = "Aangepaste enterprise-functies en support"
+free = "Gratis"
+freeDescription = "50 credits per maand"
+team = "Team"
+teamBadge = "Team"
+teamDescription = "500 credits/maand inbegrepen, automatische overschrijdingsfacturering voor ononderbroken service"
+teamTooltipCredits = "Team-abonnement bevat {{credits}} credits/maand."
+teamTooltipFineprint = "Je betaalt alleen voor wat je gebruikt boven de inbegrepen credits."
+teamTooltipOverage = "Automatische overschrijdingsfacturering tegen {{price}}/credit zorgt voor ononderbroken service."
+
+[settings.planBilling.trial]
+daysRemaining = "{{days}} dagen resterend"
+daysRemainingFull = "Je proefperiode eindigt over {{days}} dagen"
+endDate = "Verloopt: {{date}}"
+endsOn = "Proef eindigt"
+title = "Gratis proef actief"
+
+[settings.planBilling.upgrade]
+cta = "Upgrade naar Team"
+featureApi = "API-toegang voor automatisering"
+featureCredits = "{{teamCredits}} credits per maand (vs {{freeCredits}} op Free)"
+featureMembers = "Onbeperkt aantal teamleden"
+featureSupport = "Prioritaire support"
+featureThroughput = "Snellere verwerkingsdoorvoer"
+opensInBrowser = "Opent in browser om upgrade te voltooien"
+subtitle = "Upgrade naar Team voor:"
+title = "Upgrade je abonnement"
+
 [settings.policiesPrivacy]
 legal = "Juridisch"
 privacy = "Privacy"
@@ -6253,6 +6854,9 @@ security = "Beveiliging"
 telegram = "Telegram"
 title = "Beveiliging & Authenticatie"
 
+[settings.team]
+title = "Team"
+
 [settings.tooltips]
 enableLoginFirst = "Schakel eerst de loginmodus in"
 requiresEnterprise = "Enterprise-licentie vereist"
@@ -6262,21 +6866,6 @@ people = "Personen"
 teams = "Teams"
 title = "Werkruimte"
 
-[settings.team]
-title = "Team"
-
-[localMode]
-toolUnavailable = "Deze tool vereist een account. Log in bij Stirling Cloud of verbind met een zelfgehoste server om deze te gebruiken."
-
-[localMode.banner]
-message = "Log in om alle tools te ontgrendelen."
-signIn = "Inloggen"
-title = "Lokaal actief"
-
-[localMode.toolPicker]
-message = "Log in om alle tools te ontgrendelen."
-signIn = "Inloggen"
-
 [setup]
 description = "Begin door te kiezen hoe u Stirling PDF wilt gebruiken"
 welcome = "Welkom bij Stirling PDF"
@@ -6284,7 +6873,6 @@ welcome = "Welkom bij Stirling PDF"
 [setup.login]
 connectingTo = "Verbinden met:"
 hideInstructions = "Instructies verbergen"
-skipSignIn = "Doorgaan zonder in te loggen"
 instructions = "Om inloggen op uw Stirling PDF-server in te schakelen:"
 instructionsEnvVar = "Stel de omgevingsvariabele in:"
 instructionsOrYml = "Of in settings.yml:"
@@ -6294,6 +6882,7 @@ orContinueWith = "Of ga verder met e-mail"
 serverRequirement = "Let op: op de server moet inloggen zijn ingeschakeld."
 showInstructions = "Hoe inschakelen?"
 signInWith = "Inloggen met"
+skipSignIn = "Doorgaan zonder in te loggen"
 sso = "Single Sign-On"
 submit = "Inloggen"
 subtitle = "Vul uw gegevens in om door te gaan"
@@ -6529,6 +7118,46 @@ saved = "Opgeslagen"
 text = "Tekst"
 title = "Type handtekening"
 
+[signatureSettings.tooltip]
+header = "Signature Appearance Settings"
+
+[signatureSettings.tooltip.location]
+bullet1 = "Examples: \"New York, USA\", \"London Office\", \"Remote\""
+bullet2 = "Not the same as page position"
+bullet3 = "May be required for certain legal jurisdictions"
+description = "Optional geographic location where the signature was applied. Stored in certificate metadata."
+title = "Signature Location"
+
+[signatureSettings.tooltip.logo]
+bullet1 = "Displayed alongside signature and text"
+bullet2 = "Supports PNG, JPG formats"
+bullet3 = "Enhances professional appearance"
+description = "Add a company logo to visible signatures for branding and authenticity."
+title = "Company Logo"
+
+[signatureSettings.tooltip.reason]
+bullet1 = "Examples: \"Approval\", \"Contract Agreement\", \"Review Complete\""
+bullet2 = "Visible in PDF signature properties"
+bullet3 = "Useful for audit trails and compliance"
+description = "Optional text explaining why the document is being signed. Stored in certificate metadata."
+title = "Signature Reason"
+
+[signatureSettings.tooltip.visibility]
+bullet1 = "<b>Visible</b>: Signature appears on PDF with custom appearance"
+bullet2 = "<b>Invisible</b>: Certificate embedded without visual mark"
+bullet3 = "Invisible signatures still provide cryptographic validation"
+description = "Controls whether the signature is visible on the document or embedded invisibly."
+title = "Signature Visibility"
+
+[signRequest]
+declined = "Sign request declined"
+fetchFailed = "Failed to load sign request"
+signed = "Document signed successfully"
+
+[signSession]
+created = "Signing request sent"
+createFailed = "Failed to create signing request"
+
 [signup]
 accountCreatedSuccessfully = "Account succesvol aangemaakt! U kunt nu inloggen."
 alreadyHaveAccount = "Heeft u al een account? Log dan in"
@@ -6608,15 +7237,15 @@ desc = "Automatisch splitsen met scheidingsvellen"
 name = "Paginascheider"
 tooltip = "Gebruik QR-code scheidingsvellen tussen documenten tijdens het scannen"
 
-[split.methods.byPoster]
-name = "Afdrukbare delen"
-desc = "Grote pagina's splitsen in afdrukbare formaten"
-tooltip = "Groot formaat pagina's opdelen in kleinere delen geschikt voor afdrukken op standaardpapier (A4, Letter, enz.)"
-
 [split.methods.byPages]
 desc = "Specifieke pagina's extraheren (1,3,5-10)"
 name = "Paginanummers"
 tooltip = "Voer paginanummers in, gescheiden door komma's, of reeksen met koppeltekens"
+
+[split.methods.byPoster]
+desc = "Grote pagina's splitsen in afdrukbare formaten"
+name = "Afdrukbare delen"
+tooltip = "Groot formaat pagina's opdelen in kleinere delen geschikt voor afdrukken op standaardpapier (A4, Letter, enz.)"
 
 [split.methods.bySections]
 desc = "Pagina's verdelen in rastersecties"
@@ -6644,27 +7273,27 @@ title = "Kies de splitsmethode"
 text = "Kies hoe u het PDF-document wilt splitsen. Elke methode is geoptimaliseerd voor verschillende use-cases en documenttypen."
 title = "Selectie splitsmethode"
 
+[split.poster]
+rightToLeft = "Rechts-naar-links splitsen"
+
+[split.poster.pageSize]
+description = "Formaat van uitvoerpagina's voor afdrukken"
+label = "Doelpaginaformaat"
+
+[split.poster.xFactor]
+description = "Aantal kolommen waarin elke pagina wordt gesplitst"
+label = "Horizontale verdelingen"
+
+[split.poster.yFactor]
+description = "Aantal rijen waarin elke pagina wordt gesplitst"
+label = "Verticale verdelingen"
+
 [split.settings]
 selectMethodFirst = "Selecteer eerst een splitsmethode"
 
 [split.steps]
 chooseMethod = "Methode kiezen"
 settings = "Instellingen"
-
-[split.poster]
-rightToLeft = "Rechts-naar-links splitsen"
-
-[split.poster.pageSize]
-label = "Doelpaginaformaat"
-description = "Formaat van uitvoerpagina's voor afdrukken"
-
-[split.poster.xFactor]
-label = "Horizontale verdelingen"
-description = "Aantal kolommen waarin elke pagina wordt gesplitst"
-
-[split.poster.yFactor]
-label = "Verticale verdelingen"
-description = "Aantal rijen waarin elke pagina wordt gesplitst"
 
 [split.tooltip.byChapters]
 bullet1 = "Bladwijzerniveau: welk niveau om op te splitsen (1=bovenste niveau)"
@@ -6703,6 +7332,13 @@ bullet5 = "Schakel Duplex-modus in als u beide zijden van scheidingsvellen scant
 text = "Scans automatisch splitsen met fysieke scheidingsvellen met QR-codes. Perfect voor meerdere documenten die samen zijn gescand."
 title = "Splitsen met paginascheider"
 
+[split.tooltip.byPages]
+bullet1 = "Enkele splitspunten: 3,7 (splitst na pagina's 3 en 7)"
+bullet2 = "Reeks-splitspunten: 3-8 (splitst vóór pagina 3 en na pagina 8)"
+bullet3 = "Gemengd: 2,5-10,15 (splitst na pagina 2, vóór pagina 5, na pagina 10 en na pagina 15)"
+text = "Splits de PDF op specifieke paginanummers. Met 'n' wordt gesplitst na pagina n. Met 'n-m' wordt gesplitst vóór pagina n en na pagina m."
+title = "Splitsen op paginanummers"
+
 [split.tooltip.byPoster]
 bullet1 = "Doelpaginaformaat: Kies uitvoerpapierformaat (A4, Letter, enz.)"
 bullet2 = "Horizontale/Verticale verdelingen: Rastergrootte voor splitsen"
@@ -6710,13 +7346,6 @@ bullet3 = "Rechts-naar-links: Keer kolomvolgorde om voor RTL-indelingen"
 bullet4 = "Print en zet de stukken in elkaar om je poster te maken"
 text = "Splits grote PDF-pagina's in kleinere, afdrukbare delen die geschikt zijn voor standaardpapierformaten. Perfect voor posterprints van oversized pagina's."
 title = "Splitsen voor posterafdruk"
-
-[split.tooltip.byPages]
-bullet1 = "Enkele splitspunten: 3,7 (splitst na pagina's 3 en 7)"
-bullet2 = "Reeks-splitspunten: 3-8 (splitst vóór pagina 3 en na pagina 8)"
-bullet3 = "Gemengd: 2,5-10,15 (splitst na pagina 2, vóór pagina 5, na pagina 10 en na pagina 15)"
-text = "Splits de PDF op specifieke paginanummers. Met 'n' wordt gesplitst na pagina n. Met 'n-m' wordt gesplitst vóór pagina n en na pagina m."
-title = "Splitsen op paginanummers"
 
 [split.tooltip.bySections]
 bullet1 = "Horizontaal: aantal rijen om te maken"
@@ -6816,6 +7445,106 @@ storageQuotaExceeded = "Opslagquotum overschreden. Verwijder enkele bestanden vo
 storageUsed = "Tijdelijke opslag gebruikt"
 temporaryNotice = "Bestanden worden tijdelijk opgeslagen in uw browser en kunnen automatisch worden gewist"
 
+[storageShare]
+accessDenied = "You do not have access to this shared file. Ask the owner to share it with you."
+accessDeniedBody = "You do not have access to this file. Ask the owner to share it with you."
+accessDeniedTitle = "No access"
+accessed = "Accessed"
+accessFailed = "Unable to load activity."
+accessLimitedCommenter = "Comment access is coming soon. Ask the owner for editor access if you need to download."
+accessLimitedTitle = "Limited access"
+accessLimitedViewer = "This link is view-only. Ask the owner for editor access if you need to download."
+addUser = "Add"
+bulkDescription = "Create one link to share all selected files with signed-in users."
+bulkTitle = "Share selected files"
+commenterHint = "Commenting is coming soon."
+copied = "Link copied to clipboard"
+copy = "Copy"
+copyFailed = "Copy failed"
+copyLink = "Copy share link"
+createdAt = "Created"
+description = "Create a share link for this file. Signed-in users with the link can access it."
+download = "Download"
+downloaded = "Downloaded"
+downloadFailed = "Unable to download this file."
+downloadsCount = "Downloads: {{count}}"
+emailWarningBody = "This looks like an email address. If this person is not already a Stirling PDF user, they will not be able to access the file."
+emailWarningConfirm = "Share anyway"
+emailWarningTitle = "Email address"
+errorTitle = "Share failed"
+expiredBody = "This share link is invalid or has expired."
+expiredTitle = "Link expired"
+failure = "Unable to generate a share link. Please try again."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+generate = "Generate Link"
+generated = "Share link generated"
+goToLogin = "Go to login"
+hideActivity = "Hide activity"
+invalidUsername = "Enter a valid username or email address."
+lastAccessed = "Last accessed"
+linkAccessTitle = "Share link access"
+linkLabel = "Share link"
+linksDisabled = "Share links are disabled."
+linksDisabledBody = "Share links are disabled by your server settings."
+loadFailed = "Unable to open shared file."
+loading = "Loading share link..."
+loginPrompt = "Sign in to access this shared file."
+loginRequired = "Login required"
+manage = "Manage sharing"
+manageDescription = "Create and manage links to share this file."
+manageLoadFailed = "Unable to load share links."
+manageTitle = "Manage Sharing"
+noActivity = "No activity yet."
+noLinks = "No active share links yet."
+noSharedUsers = "No users have access yet."
+openInApp = "Open in Stirling PDF"
+ownerLabel = "Owner"
+ownerOnly = "Only the owner can manage sharing."
+ownerUnknown = "Unknown"
+removeLink = "Remove link"
+removeUser = "Remove"
+requiresLogin = "This shared file requires login."
+revoked = "Share link removed"
+revokeFailed = "Unable to remove the share link."
+roleCommenter = "Commenter"
+roleEditor = "Editor"
+roleLabel = "Role"
+roleViewer = "Viewer"
+selectSingleFile = "Select a single file to manage sharing."
+sharedUsersTitle = "Shared users"
+shareHeading = "Shared file"
+sharingDisabled = "Sharing is disabled."
+sharingDisabledBody = "Sharing has been disabled by your server settings."
+title = "Share File"
+titleDefault = "Shared file"
+tryAgain = "Please try again later."
+unknownUser = "Unknown user"
+userAdded = "User added to shared list."
+userAddFailed = "Unable to share with that user."
+usernameLabel = "Username or email"
+usernamePlaceholder = "Enter a username or email"
+userRemoved = "User removed from shared list."
+userRemoveFailed = "Unable to remove that user."
+viewActivity = "View activity"
+viewed = "Viewed"
+viewsCount = "Views: {{count}}"
+
+[storageUpload]
+bulkDescription = "This uploads the selected files to your server storage."
+bulkTitle = "Upload selected files"
+description = "This uploads the current file to server storage for your own access."
+errorTitle = "Upload failed"
+failure = "Upload failed. Please check your login and storage settings."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+hint = "Public links and access modes are controlled by your server settings."
+more = " +{{count}} more"
+success = "Uploaded to server"
+title = "Upload to Server"
+updateButton = "Update on Server"
+uploadButton = "Upload to Server"
+
 [subscription]
 cancelsOn = "Wordt geannuleerd op {{date}}"
 renewsOn = "Wordt verlengd op {{date}}"
@@ -6859,8 +7588,116 @@ title = "API-documentatie"
 [tableExtraxt]
 tags = "CSV,tabel extractie,extractie,converteren"
 
+[team]
+cancelInviteError = "Uitnodiging annuleren mislukt"
+confirmCancelInvite = "Weet je zeker dat je deze uitnodiging wilt annuleren?"
+confirmLeave = "Weet je zeker dat je dit team wilt verlaten?"
+confirmLeaveLeader = "Als teamleider word je door te vertrekken uit het team verwijderd. Weet je het zeker?"
+confirmRemove = "Weet je zeker dat je dit lid wilt verwijderen?"
+editName = "Teamnaam bewerken"
+inviteCancelled = "Uitnodiging geannuleerd"
+inviteError = "Uitnodiging verzenden mislukt"
+inviteSent = "Uitnodiging succesvol verzonden"
+leader = "Teamleider"
+leaveButton = "Team verlaten"
+leaveError = "Team verlaten mislukt"
+leaveSuccess = "Team succesvol verlaten"
+loading = "Teamgegevens laden..."
+memberCount = "{{count}} leden"
+memberRemoved = "Lid succesvol verwijderd"
+namePlaceholder = "Voer teamnaam in"
+personal = "Persoonlijk"
+removeError = "Lid verwijderen mislukt"
+renameError = "Team hernoemen mislukt"
+renameSuccess = "Team succesvol hernoemd"
+
+[team.features]
+badge = "Teamfuncties"
+subtitle = "Werk samen met je team"
+title = "Teamsamenwerking"
+viewPlans = "Plannen bekijken"
+
+[team.features.billing]
+description = "Facturering en abonnementen beheren"
+title = "Beheer van facturering"
+
+[team.features.credits]
+description = "Gedeelde creditpool voor alle leden"
+title = "Gedeelde credits"
+
+[team.features.dashboard]
+description = "Teamactiviteit en gebruik bekijken"
+title = "Teamdashboard"
+
+[team.features.invite]
+description = "Voeg leden toe aan je team"
+title = "Leden uitnodigen"
+
+[team.invitationBanner]
+acceptButton = "Accepteren"
+message = "heeft je uitgenodigd om lid te worden van"
+rejectButton = "Weigeren"
+
+[team.invite]
+cancelLabel = "Annuleren"
+invalidEmail = "Ongeldig e-mailadres"
+placeholder = "Voer e-mailadres in"
+sendButton = "Uitnodiging verzenden"
+title = "Teamlid uitnodigen"
+
+[team.members]
+emailColumn = "E-mail"
+empty = "Nog geen teamleden"
+nameColumn = "Naam"
+pending = "In afwachting"
+remove = "Verwijderen"
+roleColumn = "Rol"
+title = "Teamleden"
+
+[team.upgrade]
+button = "Upgrade naar Team"
+description = "Ontgrendel teamsamenwerkingsfuncties"
+title = "Upgrade naar Team-abonnement"
+
+[textAlign]
+center = "Gecentreerd"
+left = "Links"
+right = "Rechts"
+
 [theme]
 toggle = "Thema wisselen"
+
+[timestampPdf]
+completed = "PDF succesvol van tijdstempel voorzien"
+desc = "Voeg een RFC 3161-documenttijdstempel toe aan je PDF met een vertrouwde Time Stamp Authority (TSA)-server."
+filenamePrefix = "tijdgestempeld"
+results = "Tijdstempelresultaten"
+submit = "Tijdstempel toepassen"
+title = "PDF tijdstempelen"
+
+[timestampPdf.error]
+failed = "Er is een fout opgetreden bij het tijdstempelen van de PDF."
+generic = "Tijdstempelen mislukt"
+
+[timestampPdf.files]
+placeholder = "Selecteer een PDF-bestand in de hoofdweergave om te beginnen"
+
+[timestampPdf.options]
+note = "Alleen een SHA-256-hash van je document wordt naar de TSA-server gestuurd; het PDF-bestand zelf wordt nooit naar de TSA-server verzonden."
+title = "Tijdstempelserver (TSA)"
+
+[timestampPdf.options.tsaUrl]
+desc = "Kies een vertrouwde Time Stamp Authority"
+label = "Selecteer een TSA-server"
+
+[timestampPdf.steps]
+settings = "Instellingen"
+
+[tool]
+endpointUnavailable = "Deze tool is niet beschikbaar op je server."
+endpointUnavailableClickable = "Niet beschikbaar in deze modus. Klik om in te loggen."
+invalidParams = "Vul de vereiste instellingen in."
+noFiles = "Voeg een bestand toe om te beginnen."
 
 [toolPanel]
 alpha = "Alfa"
@@ -6920,12 +7757,6 @@ pageFormatting = "Pagina-opmaak"
 removal = "Verwijdering"
 signing = "Ondertekenen"
 verification = "Verificatie"
-
-[tool]
-endpointUnavailable = "Deze tool is niet beschikbaar op je server."
-endpointUnavailableClickable = "Niet beschikbaar in deze modus. Klik om in te loggen."
-invalidParams = "Vul de vereiste instellingen in."
-noFiles = "Voeg een bestand toe om te beginnen."
 
 [tools]
 noSearchResults = "Geen tools gevonden"
@@ -7145,6 +7976,66 @@ fileManager = "Bestandsbeheer"
 pageEditor = "Pagina-editor"
 viewer = "Viewer"
 
+[viewer]
+cannotPreviewFile = "Kan voorbeeld van bestand niet weergeven"
+disableColorFilter = "Disable Colour Filter"
+dualPageView = "Dubbele paginaweergave"
+enableDarkFilter = "Enable Dark Filter"
+enableSepiaFilter = "Enable Sepia Filter"
+firstPage = "Eerste pagina"
+lastPage = "Laatste pagina"
+nextPage = "Volgende pagina"
+onlyPdfSupported = "De viewer ondersteunt alleen PDF-bestanden. Dit bestand lijkt een ander formaat te hebben."
+previousPage = "Vorige pagina"
+resetZoom = "Reset zoom"
+singlePageView = "Enkele paginaweergave"
+unknownFile = "Onbekend bestand"
+zoomIn = "Inzoomen"
+zoomOut = "Uitzoomen"
+
+[viewer.attachments]
+empty = "Geen bijlagen in dit document"
+loading = "Bijlagen laden..."
+noDocument = "Open een PDF om de bijlagen te bekijken."
+noMatch = "Geen bijlagen komen overeen met uw zoekopdracht"
+noSupport = "Ondersteuning voor bijlagen is niet beschikbaar voor deze viewer."
+searchPlaceholder = "Bijlagen zoeken"
+title = "Bijlagen"
+
+[viewer.comments]
+addComment = "Opmerking toevoegen"
+addCommentPlaceholder = "Opmerking toevoegen..."
+addLink = "Link toevoegen"
+addReplyPlaceholder = "Antwoord toevoegen..."
+deleteAnnotationAndComment = "Annotatie en opmerking verwijderen"
+deleteDescription = "Deze annotatie heeft een opmerking gekoppeld. Je kunt alleen de opmerking uit de zijbalk verwijderen en de annotatie behouden, of alles verwijderen."
+deleteTitle = "Annotatie uit opmerkingen verwijderen?"
+goToLink = "Naar link gaan"
+hint = "Plaats opmerkingen met de tools Opmerking, Tekst invoegen of Tekst vervangen. Ze verschijnen hier per pagina."
+locateAnnotation = "Zoeken in document"
+moreActions = "Meer acties"
+nComments = "{{count}} opmerkingen"
+oneComment = "1 opmerking"
+pageLabel = "Pagina {{page}}"
+placeholder = "Typ je opmerking..."
+removeCommentOnly = "Alleen opmerking verwijderen"
+saveReply = "Antwoord opslaan"
+send = "Verzenden"
+title = "Opmerkingen"
+typeComment = "Opmerking"
+typeInsertText = "Tekst invoegen"
+typeReplaceText = "Tekst vervangen"
+viewComment = "Opmerking bekijken"
+
+[viewer.formBar]
+apply = "Wijzigingen toepassen"
+dismiss = "Sluiten"
+download = "PDF downloaden"
+hasFieldsDesc = "Deze PDF bevat invulbare velden"
+title = "Formuliervelden"
+unsavedBadge = "Niet opgeslagen"
+unsavedDesc = "U heeft niet-opgeslagen wijzigingen"
+
 [viewPdf]
 header = "PDF bekijken"
 tags = "bekijken,lezen,annoteren,tekst,afbeelding"
@@ -7323,6 +8214,30 @@ title = "Watermerktekst"
 [watermark.watermarkType]
 image = "Afbeelding"
 text = "Tekst"
+
+[wetSignature.tooltip]
+header = "Signature Creation Methods"
+
+[wetSignature.tooltip.draw]
+bullet1 = "Customize pen color and thickness"
+bullet2 = "Clear and redraw until satisfied"
+bullet3 = "Works on touch devices (tablets, phones)"
+description = "Create a handwritten signature using your mouse or touchscreen. Best for personal, authentic signatures."
+title = "Draw Signature"
+
+[wetSignature.tooltip.type]
+bullet1 = "Choose from multiple fonts"
+bullet2 = "Customize text size and color"
+bullet3 = "Perfect for standardized signatures"
+description = "Generate a signature from typed text. Fast and consistent, suitable for business documents."
+title = "Type Signature"
+
+[wetSignature.tooltip.upload]
+bullet1 = "Supports PNG, JPG, and other image formats"
+bullet2 = "Transparent backgrounds recommended for best results"
+bullet3 = "Image will be resized to fit signature area"
+description = "Upload a pre-created signature image. Ideal if you have a scanned signature or company logo."
+title = "Upload Signature Image"
 
 [workspace]
 title = "Werkruimte"
@@ -7584,278 +8499,3 @@ cancel = "Annuleren"
 confirm = "Uitpakken"
 message = "Dit ZIP-bestand bevat {{count}} bestanden. Toch uitpakken?"
 title = "Groot ZIP-bestand"
-
-[cloudBadge]
-tooltip = "Deze bewerking gebruikt je cloud-credits"
-
-[team]
-cancelInviteError = "Uitnodiging annuleren mislukt"
-confirmCancelInvite = "Weet je zeker dat je deze uitnodiging wilt annuleren?"
-confirmLeave = "Weet je zeker dat je dit team wilt verlaten?"
-confirmLeaveLeader = "Als teamleider word je door te vertrekken uit het team verwijderd. Weet je het zeker?"
-confirmRemove = "Weet je zeker dat je dit lid wilt verwijderen?"
-editName = "Teamnaam bewerken"
-inviteCancelled = "Uitnodiging geannuleerd"
-inviteError = "Uitnodiging verzenden mislukt"
-inviteSent = "Uitnodiging succesvol verzonden"
-leader = "Teamleider"
-leaveButton = "Team verlaten"
-leaveError = "Team verlaten mislukt"
-leaveSuccess = "Team succesvol verlaten"
-loading = "Teamgegevens laden..."
-memberCount = "{{count}} leden"
-memberRemoved = "Lid succesvol verwijderd"
-namePlaceholder = "Voer teamnaam in"
-personal = "Persoonlijk"
-removeError = "Lid verwijderen mislukt"
-renameError = "Team hernoemen mislukt"
-renameSuccess = "Team succesvol hernoemd"
-
-[team.invitationBanner]
-message = "heeft je uitgenodigd om lid te worden van"
-acceptButton = "Accepteren"
-rejectButton = "Weigeren"
-
-[team.features]
-badge = "Teamfuncties"
-subtitle = "Werk samen met je team"
-title = "Teamsamenwerking"
-viewPlans = "Plannen bekijken"
-
-[team.features.billing]
-description = "Facturering en abonnementen beheren"
-title = "Beheer van facturering"
-
-[team.features.credits]
-description = "Gedeelde creditpool voor alle leden"
-title = "Gedeelde credits"
-
-[team.features.dashboard]
-description = "Teamactiviteit en gebruik bekijken"
-title = "Teamdashboard"
-
-[team.features.invite]
-description = "Voeg leden toe aan je team"
-title = "Leden uitnodigen"
-
-[team.invite]
-cancelLabel = "Annuleren"
-invalidEmail = "Ongeldig e-mailadres"
-placeholder = "Voer e-mailadres in"
-sendButton = "Uitnodiging verzenden"
-title = "Teamlid uitnodigen"
-
-[team.members]
-emailColumn = "E-mail"
-empty = "Nog geen teamleden"
-nameColumn = "Naam"
-pending = "In afwachting"
-remove = "Verwijderen"
-roleColumn = "Rol"
-title = "Teamleden"
-
-[team.upgrade]
-button = "Upgrade naar Team"
-description = "Ontgrendel teamsamenwerkingsfuncties"
-title = "Upgrade naar Team-abonnement"
-
-[provider.oauth2.google]
-scope = "Aanmeldingsauthenticatie"
-
-[provider.oauth2.google.clientId]
-label = "Client-ID"
-description = "De OAuth2 client-ID van Google Cloud Console"
-
-[provider.oauth2.google.clientSecret]
-label = "Clientgeheim"
-description = "Het OAuth2 clientgeheim van Google Cloud Console"
-
-[provider.oauth2.google.scopes]
-label = "Scopes"
-description = "Komma-gescheiden OAuth2-scopes"
-
-[provider.oauth2.google.useAsUsername]
-label = "Gebruiken als gebruikersnaam"
-description = "Veld om als gebruikersnaam te gebruiken (email, name, given_name, family_name)"
-
-[provider.oauth2.github]
-scope = "Aanmeldingsauthenticatie"
-
-[provider.oauth2.github.clientId]
-label = "Client-ID"
-description = "De OAuth2 client-ID van GitHub Developer Settings"
-
-[provider.oauth2.github.clientSecret]
-label = "Clientgeheim"
-description = "Het OAuth2 clientgeheim van GitHub Developer Settings"
-
-[provider.oauth2.github.scopes]
-label = "Scopes"
-description = "Komma-gescheiden OAuth2-scopes"
-
-[provider.oauth2.github.useAsUsername]
-label = "Gebruiken als gebruikersnaam"
-description = "Veld om als gebruikersnaam te gebruiken (email, login, name)"
-
-[provider.oauth2.keycloak]
-scope = "SSO"
-
-[provider.oauth2.keycloak.issuer]
-label = "Issuer-URL"
-description = "URL van het OpenID Connect Discovery-eindpunt van de Keycloak-realm"
-
-[provider.oauth2.keycloak.clientId]
-label = "Client-ID"
-description = "De OAuth2 client-ID van Keycloak"
-
-[provider.oauth2.keycloak.clientSecret]
-label = "Clientgeheim"
-description = "Het OAuth2 clientgeheim van Keycloak"
-
-[provider.oauth2.keycloak.scopes]
-label = "Scopes"
-description = "Komma-gescheiden OAuth2-scopes"
-
-[provider.oauth2.keycloak.useAsUsername]
-label = "Gebruiken als gebruikersnaam"
-description = "Veld om als gebruikersnaam te gebruiken (email, name, given_name, family_name, preferred_username)"
-
-[provider.oauth2.generic]
-name = "Generieke OAuth2"
-scope = "SSO"
-
-[provider.oauth2.generic.enabled]
-label = "Generieke OAuth2 inschakelen"
-description = "Authenticatie inschakelen via een aangepaste OAuth2-provider"
-
-[provider.oauth2.generic.provider]
-label = "Naam provider"
-description = "De naam van je OAuth2-provider (bijv. Azure AD, Okta)"
-
-[provider.oauth2.generic.issuer]
-label = "Issuer-URL"
-description = "Provider die OpenID Connect Discovery ondersteunt (/.well-known/openid-configuration)"
-
-[provider.oauth2.generic.clientId]
-label = "Client-ID"
-description = "De OAuth2 client-ID van je provider"
-
-[provider.oauth2.generic.clientSecret]
-label = "Clientgeheim"
-description = "Het OAuth2 clientgeheim van je provider"
-
-[provider.oauth2.generic.scopes]
-label = "Scopes"
-description = "Komma-gescheiden OAuth2-scopes"
-
-[provider.oauth2.generic.useAsUsername]
-label = "Gebruiken als gebruikersnaam"
-description = "Veld om als gebruikersnaam te gebruiken"
-
-[provider.oauth2.generic.autoCreateUser]
-label = "Gebruikers automatisch aanmaken"
-description = "Automatisch gebruikersaccounts aanmaken bij de eerste OAuth2-aanmelding"
-
-[provider.oauth2.generic.blockRegistration]
-label = "Registratie blokkeren"
-description = "Nieuwe gebruikersregistratie via OAuth2 voorkomen"
-
-[provider.smtp]
-name = "SMTP-mail"
-scope = "E-mailmeldingen"
-
-[provider.smtp.enabled]
-label = "Mail inschakelen"
-description = "E-mailmeldingen en SMTP-functionaliteit inschakelen"
-
-[provider.smtp.host]
-label = "SMTP-host"
-description = "De hostnaam of het IP-adres van je SMTP-server"
-
-[provider.smtp.port]
-label = "SMTP-poort"
-description = "Het poortnummer voor de SMTP-verbinding (meestal 25, 465 of 587)"
-
-[provider.smtp.username]
-label = "SMTP-gebruikersnaam"
-description = "Gebruikersnaam voor SMTP-authenticatie"
-
-[provider.smtp.password]
-label = "SMTP-wachtwoord"
-description = "Wachtwoord voor SMTP-authenticatie"
-
-[provider.smtp.from]
-label = "Van-adres"
-description = "Het e-mailadres dat als afzender wordt gebruikt"
-
-[provider.saml2]
-name = "SAML2"
-scope = "SSO (SAML)"
-
-[provider.saml2.enabled]
-label = "SAML2 inschakelen"
-description = "SAML2-authenticatie inschakelen (alleen Enterprise)"
-
-[provider.saml2.provider]
-label = "Naam provider"
-description = "De naam van je SAML2-provider"
-
-[provider.saml2.registrationId]
-label = "Registratie-ID"
-description = "De naam van je Service Provider (SP)-appnaam"
-
-[provider.saml2.idpMetadataUri]
-label = "IDP-metadata-URI"
-description = "De URI voor de metadata van je provider"
-
-[provider.saml2.idpSingleLoginUrl]
-label = "IDP Single Login-URL"
-description = "De URL voor het initiëren van SSO"
-
-[provider.saml2.idpSingleLogoutUrl]
-label = "IDP Single Logout-URL"
-description = "De URL voor het initiëren van SLO"
-
-[provider.saml2.idpIssuer]
-label = "IDP-issuer"
-description = "De ID van je provider"
-
-[provider.saml2.idpCert]
-label = "IDP-certificaat"
-description = "Het certificaatpad (bijv. classpath:okta.cert)"
-
-[provider.saml2.privateKey]
-label = "Privésleutel"
-description = "Het pad naar je privésleutel"
-
-[provider.saml2.spCert]
-label = "SP-certificaat"
-description = "Het pad naar je ondertekeningscertificaat"
-
-[provider.saml2.autoCreateUser]
-label = "Gebruikers automatisch aanmaken"
-description = "Automatisch gebruikersaccounts aanmaken bij de eerste SAML2-aanmelding"
-
-[provider.saml2.blockRegistration]
-label = "Registratie blokkeren"
-description = "Nieuwe gebruikersregistratie via SAML2 voorkomen"
-
-[provider.googledrive]
-name = "Google Drive"
-scope = "Bestandsimport"
-
-[provider.googledrive.enabled]
-label = "Google Drive-bestandskiezer inschakelen"
-description = "Sta gebruikers toe om bestanden rechtstreeks vanaf Google Drive te importeren"
-
-[provider.googledrive.clientId]
-label = "Client-ID"
-description = "Google OAuth 2.0 Client-ID van Google Cloud Console"
-
-[provider.googledrive.apiKey]
-label = "API-sleutel"
-description = "Google API-sleutel voor Google Picker API van Google Cloud Console"
-
-[provider.googledrive.appId]
-label = "App-ID"
-description = "Google Drive App-ID van Google Cloud Console"

@@ -1,3 +1,4 @@
+accessInvite = "Invite"
 addToDoc = "Přidat do dokumentu"
 alphabet = "Abeceda"
 apply = "Použít"
@@ -13,16 +14,17 @@ chooseFile = "Vybrat soubor"
 close = "Zavřít"
 color = "Barva"
 comingSoon = "Již brzy"
+confirm = "Confirm"
 confirmClose = "Potvrdit zavření"
 confirmCloseCancel = "Zrušit"
 confirmCloseConfirm = "Zavřít soubor"
-confirmCloseMessage = "Opravdu chcete tento soubor zavřít?"
 confirmCloseDiscard = "Zahodit změny a zavřít"
+confirmCloseMessage = "Opravdu chcete tento soubor zavřít?"
 confirmCloseSave = "Uložit a zavřít"
+confirmCloseSaveFailed = "Uloženo s chybami. {{count}} soubor{{plural}} se nepodařilo uložit."
+confirmCloseSaveFailedTitle = "Uložení se nezdařilo"
 confirmCloseUnsaved = "Tento soubor má neuložené změny."
 confirmCloseUnsavedList = "Máte {{count}} soubor{{plural}} s neuloženými změnami.\n\n{{fileList}}"
-confirmCloseSaveFailedTitle = "Uložení se nezdařilo"
-confirmCloseSaveFailed = "Uloženo s chybami. {{count}} soubor{{plural}} se nepodařilo uložit."
 confirmPasswordErrorMessage = "Nové heslo a potvrzení nového hesla se musí shodovat."
 custom = "Vlastní..."
 customPosition = "Vlastní umístění"
@@ -42,11 +44,12 @@ downloadComplete = "Stahování dokončeno"
 downloadPdf = "Stáhnout PDF"
 downloadUnavailable = "Stažení pro tuto položku není k dispozici"
 edit = "Upravit"
+editSecret = "Upravit tuto hodnotu"
 editYourNewFiles = "Upravit nové soubory"
 exportAndContinue = "Exportovat a pokračovat"
 false = "Ne"
-fileSavedToDisk = "Soubor uložen na disk"
 fileNotSavedToDisk = "Neuloženo na disk"
+fileSavedToDisk = "Soubor uložen na disk"
 fileSelected = "Vybráno: {{filename}}"
 filesSelected = "vybraných souborů"
 font = "Písmo"
@@ -60,12 +63,15 @@ help = "Nápověda"
 imgPrompt = "Vyberte obrázek(y)"
 incorrectPasswordMessage = "Současné heslo není správné."
 info = "Informace"
+insufficientCredits = "Nedostatek kreditů. Požadováno: {{requiredCredits}}, Dostupné: {{currentBalance}}, Chybí: {{shortfall}}"
 invalidPasswordMessage = "Heslo nesmí být prázdné a nesmí obsahovat mezery na začátku nebo konci."
 invalidUndoData = "Nelze vrátit: neplatná data operace"
 invalidUsernameMessage = "Neplatné uživatelské jméno, může obsahovat pouze písmena, číslice a následující speciální znaky @._+- nebo musí být platná e-mailová adresa."
 joinDiscord = "Připojte se k našemu Discord serveru"
 keepWorking = "Pokračovat v práci"
 loading = "Načítání..."
+loadingCredits = "Kontrola kreditů..."
+loadingProStatus = "Kontrola stavu předplatného..."
 logOut = "Odhlásit se"
 marginTooltip = "Vzdálenost mezi číslem stránky a okrajem stránky."
 moreOptions = "Další možnosti"
@@ -79,6 +85,7 @@ noFilesToUndo = "Nelze vrátit: v poslední operaci nebyly zpracovány žádné 
 noOperationToUndo = "Žádná operace k vrácení"
 notAuthenticatedMessage = "Uživatel není přihlášen."
 nothingToUndo = "Nelze vrátit žádnou akci"
+noticeTopUpOrPlan = "Není dostatek kreditů, dobijte je nebo přejděte na tarif"
 noValidFiles = "Žádné platné soubory ke zpracování"
 oops = "Jejda!"
 openInViewer = "Otevřít v prohlížeči"
@@ -95,9 +102,9 @@ pendingRedactionsTitle = "Neaplikovaná začernění"
 pin = "Připnout soubor (ponechat aktivní po spuštění nástroje)"
 poweredBy = "Využívá"
 pro = "Pro"
-processTimeWarning = "Upozornění: Tento proces může trvat až minutu v závislosti na velikosti souboru"
 processingComplete = "Váš soubor je připraven."
 processingCompleteMultiple = "{{count}} souborů je připraveno."
+processTimeWarning = "Upozornění: Tento proces může trvat až minutu v závislosti na velikosti souboru"
 property = "Vlastnost"
 quickPosition = "Rychlé umístění"
 red = "Červená"
@@ -107,7 +114,6 @@ save = "Uložit"
 saveToBrowser = "Uložit do prohlížeče"
 saveUnavailable = "Uložení pro tuto položku není k dispozici"
 seeDockerHub = "Prohlédněte si Docker Hub"
-editSecret = "Upravit tuto hodnotu"
 selectFillter = "-- Vybrat --"
 size = "Velikost"
 sponsor = "Sponzor"
@@ -142,10 +148,6 @@ welcome = "Vítejte"
 white = "Bílá"
 WorkInProgess = "Práce probíhá, nemusí fungovat nebo může obsahovat chyby. Prosím, nahlaste případné problémy!"
 yes = "Ano"
-insufficientCredits = "Nedostatek kreditů. Požadováno: {{requiredCredits}}, Dostupné: {{currentBalance}}, Chybí: {{shortfall}}"
-loadingCredits = "Kontrola kreditů..."
-loadingProStatus = "Kontrola stavu předplatného..."
-noticeTopUpOrPlan = "Není dostatek kreditů, dobijte je nebo přejděte na tarif"
 
 [account]
 accountSettings = "Nastavení účtu"
@@ -849,6 +851,14 @@ title = "API koncové body"
 userDefaults = "Výchozí předvolby uživatelů"
 userDefaultsDescription = "Nastavte výchozí hodnoty uživatelských předvoleb. Uživatelé je mohou přepsat ve svém osobním nastavení."
 
+[admin.settings.endpoints.defaultHideUnavailableConversions]
+description = "Odebrat zakázané možnosti konverze místo jejich zobrazení šedě"
+label = "Ve výchozím nastavení skrýt nedostupné konverze"
+
+[admin.settings.endpoints.defaultHideUnavailableTools]
+description = "Odebrat zakázané nástroje místo jejich zobrazení šedě"
+label = "Ve výchozím nastavení skrýt nedostupné nástroje"
+
 [admin.settings.endpoints.groupsToRemove]
 description = "Vyberte skupiny koncových bodů k zakázání"
 label = "Zakázané skupiny koncových bodů"
@@ -856,14 +866,6 @@ label = "Zakázané skupiny koncových bodů"
 [admin.settings.endpoints.toRemove]
 description = "Vyberte jednotlivé koncové body k zakázání"
 label = "Zakázané koncové body"
-
-[admin.settings.endpoints.defaultHideUnavailableTools]
-description = "Odebrat zakázané nástroje místo jejich zobrazení šedě"
-label = "Ve výchozím nastavení skrýt nedostupné nástroje"
-
-[admin.settings.endpoints.defaultHideUnavailableConversions]
-description = "Odebrat zakázané možnosti konverze místo jejich zobrazení šedě"
-label = "Ve výchozím nastavení skrýt nedostupné konverze"
 
 [admin.settings.enterpriseRequired]
 message = "Pro přístup k {{featureName}} je vyžadována licence Enterprise. Zobrazená data jsou pouze ukázková."
@@ -972,6 +974,10 @@ label = "Výchozí jazyk"
 description = "Maximální velikost nahrávaného souboru (např. 100MB, 1GB)"
 label = "Limit nahrávání souboru"
 
+[admin.settings.general.frontendUrl]
+description = "Základní URL pro frontend (např. https://pdf.example.com). Používá se pro odkazy v e‑mailových pozvánkách a nahrávání přes mobilní QR kód. Ponechte prázdné pro použití backend URL."
+label = "Frontend URL"
+
 [admin.settings.general.hideDisabledTools]
 description = "Skrýt v rozhraní zakázané nástroje"
 label = "Skrýt zakázané nástroje"
@@ -983,10 +989,6 @@ label = "Skrýt Google Drive"
 [admin.settings.general.hideDisabledTools.mobileScanner]
 description = "Skrýt tlačítko pro mobilní QR skener, když není povoleno"
 label = "Skrýt mobilní skener"
-
-[admin.settings.general.frontendUrl]
-description = "Základní URL pro frontend (např. https://pdf.example.com). Používá se pro odkazy v e‑mailových pozvánkách a nahrávání přes mobilní QR kód. Ponechte prázdné pro použití backend URL."
-label = "Frontend URL"
 
 [admin.settings.general.homeDescription]
 description = "Popisný text zobrazovaný na úvodní stránce"
@@ -1167,9 +1169,25 @@ description = "Nakonfigurujte autentizaci, chování přihlášení a bezpečnos
 title = "Zabezpečení"
 
 [admin.settings.security.audit]
+hideDetails = "Skrýt podrobnosti úrovní auditu"
 label = "Auditní logování"
 showDetails = "Zobrazit podrobnosti úrovní auditu"
-hideDetails = "Skrýt podrobnosti úrovní auditu"
+
+[admin.settings.security.audit.advancedOptions]
+description = "Následující volby zvyšují dobu zpracování a spotřebu paměti. Povolte je pouze v případě skutečné potřeby."
+title = "Pokročilé možnosti"
+
+[admin.settings.security.audit.captureFileHash]
+description = "Získat hash SHA-256 nahraných souborů PDF pro ověření integrity. Nezávislé na úrovni auditu."
+label = "Zachytávat hash souboru (SHA-256)"
+
+[admin.settings.security.audit.captureOperationResults]
+description = "Zachytávat návratové hodnoty metod. Nedoporučuje se: výrazně zvyšuje objem logů a využití disku."
+label = "Zachytávat výsledky operací"
+
+[admin.settings.security.audit.capturePdfAuthor]
+description = "Během zpracování vyčíst pole autora z dokumentů PDF. Vyžaduje parsování PDF, zvyšuje latenci. Nezávislé na úrovni auditu."
+label = "Zachytávat metadata autora PDF"
 
 [admin.settings.security.audit.enabled]
 description = "Sledovat akce uživatelů a systémové události pro compliance a bezpečnostní dohled"
@@ -1180,30 +1198,14 @@ description = "0=OFF, 1=BASIC, 2=STANDARD, 3=VERBOSE"
 label = "Úroveň auditu"
 
 [admin.settings.security.audit.levelDetails]
-off = "Žádné auditní protokolování (kromě kritických bezpečnostních událostí)"
 basic = "Operace se soubory PDF (komprese, rozdělení, sloučení atd.) a změny nastavení. Zachycuje: stav operace (úspěch/neúspěch), parametry metod, časování. Minimální objem logů."
+off = "Žádné auditní protokolování (kromě kritických bezpečnostních událostí)"
 standard = "Události BASIC plus: přihlášení/odhlášení uživatele, změny účtu, obecné požadavky GET. Vylučuje průběžná dotazování (/auth/me, /app-config, /health atd.) pro snížení šumu v logu. Ideální pro většinu nasazení."
 verbose = "Události STANDARD plus: průběžná dotazování, všechny požadavky GET, podrobné časování. Upozornění: vysoký objem logů a dopad na výkon."
 
 [admin.settings.security.audit.retentionDays]
 description = "Počet dní uchování auditních záznamů"
 label = "Doba uchování auditů (dny)"
-
-[admin.settings.security.audit.advancedOptions]
-title = "Pokročilé možnosti"
-description = "Následující volby zvyšují dobu zpracování a spotřebu paměti. Povolte je pouze v případě skutečné potřeby."
-
-[admin.settings.security.audit.captureFileHash]
-description = "Získat hash SHA-256 nahraných souborů PDF pro ověření integrity. Nezávislé na úrovni auditu."
-label = "Zachytávat hash souboru (SHA-256)"
-
-[admin.settings.security.audit.capturePdfAuthor]
-description = "Během zpracování vyčíst pole autora z dokumentů PDF. Vyžaduje parsování PDF, zvyšuje latenci. Nezávislé na úrovni auditu."
-label = "Zachytávat metadata autora PDF"
-
-[admin.settings.security.audit.captureOperationResults]
-description = "Zachytávat návratové hodnoty metod. Nedoporučuje se: výrazně zvyšuje objem logů a využití disku."
-label = "Zachytávat výsledky operací"
 
 [admin.settings.security.csrfDisabled]
 description = "Zakázat ochranu proti Cross-Site Request Forgery (nedoporučuje se)"
@@ -1272,6 +1274,14 @@ label = "Počáteční uživatelské jméno"
 [admin.settings.security.jwt]
 label = "Konfigurace JWT"
 
+[admin.settings.security.jwt.allowedClockSkewSeconds]
+description = "Tolerance odchylky času klient/server během ověření tokenu (výchozí: 60 sekund)"
+label = "Tolerance odchylky času (sekundy)"
+
+[admin.settings.security.jwt.desktopTokenExpiryMinutes]
+description = "Doba platnosti přístupového tokenu v minutách pro desktopové klienty. Desktopové aplikace jsou automaticky detekovány podle User-Agent a získají delší relace pro lepší UX (výchozí: 43200 = 30 dní)"
+label = "Vypršení platnosti desktopového tokenu (minuty)"
+
 [admin.settings.security.jwt.enableKeyCleanup]
 description = "Automaticky odstraňovat expirované klíče JWT"
 label = "Povolit čištění klíčů"
@@ -1280,29 +1290,21 @@ label = "Povolit čištění klíčů"
 description = "Automaticky periodicky rotovat podepisovací klíče JWT"
 label = "Povolit rotaci klíčů"
 
-[admin.settings.security.jwt.tokenExpiryMinutes]
-description = "Doba platnosti přístupového tokenu v minutách pro webové klienty (výchozí: 1440 = 24 hodin)"
-label = "Vypršení platnosti webového tokenu (minuty)"
-
-[admin.settings.security.jwt.desktopTokenExpiryMinutes]
-description = "Doba platnosti přístupového tokenu v minutách pro desktopové klienty. Desktopové aplikace jsou automaticky detekovány podle User-Agent a získají delší relace pro lepší UX (výchozí: 43200 = 30 dní)"
-label = "Vypršení platnosti desktopového tokenu (minuty)"
-
-[admin.settings.security.jwt.allowedClockSkewSeconds]
-description = "Tolerance odchylky času klient/server během ověření tokenu (výchozí: 60 sekund)"
-label = "Tolerance odchylky času (sekundy)"
+[admin.settings.security.jwt.persistence]
+description = "Ukládat klíče JWT trvale, aby přežily restarty serveru"
+label = "Povolit persistenci klíčů"
 
 [admin.settings.security.jwt.refreshGraceMinutes]
 description = "Povolit obnovení tokenu v tomto počtu minut po vypršení (výchozí: 15 minut, max. 3 pokusy)"
 label = "Lhůta pro obnovení (minuty)"
 
-[admin.settings.security.jwt.persistence]
-description = "Ukládat klíče JWT trvale, aby přežily restarty serveru"
-label = "Povolit persistenci klíčů"
-
 [admin.settings.security.jwt.secureCookie]
 description = "Vyžadovat HTTPS pro cookies JWT (doporučeno pro produkci)"
 label = "Zabezpečená cookie"
+
+[admin.settings.security.jwt.tokenExpiryMinutes]
+description = "Doba platnosti přístupového tokenu v minutách pro webové klienty (výchozí: 1440 = 24 hodin)"
+label = "Vypršení platnosti webového tokenu (minuty)"
 
 [admin.settings.security.loginAttemptCount]
 description = "Maximální počet neúspěšných pokusů o přihlášení před uzamčením účtu"
@@ -1330,6 +1332,34 @@ description = "Controls whether the application can be embedded in iframes"
 disabled = "Disabled (No X-Frame-Options header)"
 label = "X-Frame-Options"
 sameorigin = "Same Origin (Allow framing from same domain)"
+
+[admin.settings.storage]
+description = "Control server storage and sharing options."
+title = "File Storage & Sharing"
+
+[admin.settings.storage.enabled]
+description = "Allow users to store files on the server."
+label = "Enable Server File Storage"
+
+[admin.settings.storage.sharing.email]
+description = "Allow sharing with email addresses."
+label = "Enable Email Sharing"
+mailLink = "Configure Mail Settings"
+mailNote = "Requires mail configuration. "
+
+[admin.settings.storage.sharing.enabled]
+description = "Allow users to share stored files."
+label = "Enable Sharing"
+
+[admin.settings.storage.sharing.links]
+description = "Allow sharing via signed-in links."
+frontendUrlLink = "Configure in System Settings"
+frontendUrlNote = "Requires a Frontend URL. "
+label = "Enable Share Links"
+
+[admin.settings.storage.signing.enabled]
+description = "Allow users to create multi-participant document signing sessions. Requires server file storage to be enabled."
+label = "Enable Group Signing (Alpha)"
 
 [admin.settings.telegram]
 description = "Nastavte připojení Telegram bota, řízení přístupu a způsob zpětné vazby."
@@ -1491,6 +1521,7 @@ settings = "Nastavení analytiky můžete změnit v souboru config/settings.yml"
 title = "Chcete pomoci vylepšit Stirling PDF?"
 
 [annotation]
+annotationStyle = "Styl anotace"
 applyChanges = "Apply Changes"
 backgroundColor = "Background colour"
 borderOff = "Border: Off"
@@ -1500,6 +1531,8 @@ chooseColor = "Choose colour"
 circle = "Circle"
 clearBackground = "Remove background"
 color = "Colour"
+comment = "Komentář"
+comments = "Komentáře"
 contents = "Text"
 delete = "Smazat"
 desc = "Use highlight, pen, text, and notes. Changes stay live—no flattening required."
@@ -1517,7 +1550,6 @@ editStampHint = "To change the image, delete this stamp and add a new one."
 editSwitchToSelect = "Switch to Select & Edit to edit this annotation."
 editText = "Edit Text Box"
 editTextMarkup = "Edit Text Markup"
-annotationStyle = "Styl anotace"
 ellipse = "Ellipse"
 exit = "Exit annotation mode"
 fillColor = "Fill Colour"
@@ -1527,14 +1559,11 @@ freehandHighlighter = "Freehand Highlighter"
 highlight = "Highlight"
 imagePreview = "Preview"
 inkHighlighter = "Freehand Highlighter"
+insertText = "Vložit text"
 line = "Line"
 lineArrow = "Šipka"
 noBackground = "No background"
 note = "Note"
-comment = "Komentář"
-comments = "Komentáře"
-insertText = "Vložit text"
-replaceText = "Nahradit text"
 noteIcon = "Note Icon"
 notesStamps = "Notes & Stamps"
 opacity = "Opacity"
@@ -1544,6 +1573,7 @@ polyline = "Lomená čára"
 properties = "Vlastnosti"
 rectangle = "Rectangle"
 redo = "Redo"
+replaceText = "Nahradit text"
 saveChanges = "Uložit změny"
 saveFailed = "Unable to save copy"
 saveReady = "Download ready"
@@ -1597,68 +1627,6 @@ goToSettings = "Přejít na nastavení auditu"
 notAvailable = "Systém auditu není k dispozici"
 notAvailableMessage = "Systém auditu není nakonfigurován nebo není k dispozici."
 
-[audit.error]
-title = "Chyba při načítání systému auditu"
-
-[audit.export]
-clearFilters = "Vymazat"
-description = "Exportujte auditní události do formátu CSV nebo JSON. Pomocí filtrů omezte exportovaná data."
-endDate = "Datum konce"
-error = "Export dat se nezdařil"
-exportButton = "Exportovat data"
-fieldAuthor = "Autor (z PDF)"
-fieldDate = "Datum"
-fieldDocumentName = "Název dokumentu"
-fieldFileHash = "Hash souboru (SHA-256)"
-fieldIpAddress = "IP adresa"
-fieldOperationResults = "Výsledky operace"
-fieldOutcome = "Výsledek (Úspěch/Neúspěch)"
-fieldTool = "Nástroj"
-fieldUsername = "Uživatelské jméno"
-filterByType = "Filtrovat podle typu"
-filterByUser = "Filtrovat podle uživatele"
-filters = "Filtry (volitelné)"
-format = "Formát exportu"
-selectFields = "Vyberte pole k zahrnutí"
-startDate = "Datum začátku"
-title = "Export auditních dat"
-verboseRequired = "Vyžaduje úroveň auditu VERBOSE"
-
-[audit.systemStatus]
-autoRefresh = "Automatické obnovení"
-autoRefreshLabel = "Automaticky obnovovat každých 30 s"
-captureBySettings = "Povolit v nastavení"
-capturedFields = "Zachycená pole"
-date = "Datum"
-days = "dní"
-disabled = "Vypnuto"
-documentName = "Název dokumentu"
-enabled = "Zapnuto"
-fileHash = "Hash souboru"
-level = "Úroveň auditu"
-pdfAuthor = "Autor PDF"
-retention = "Doba uchování"
-status = "Záznam auditu"
-title = "Stav systému"
-tool = "Nástroj"
-totalEvents = "Celkem událostí"
-username = "Uživatelské jméno"
-verboseOnly = "Pouze VERBOSE"
-
-[audit.stats]
-activeUsers = "Aktivní uživatelé"
-attention = "Vyžaduje pozornost"
-avgLatency = "Průměrná latence"
-error = "Chyba při načítání statistik"
-errorLoadingStats = "Nepodařilo se načíst statistiky"
-excellent = "Vynikající"
-good = "Dobré"
-noData = "N/A"
-successRate = "Míra úspěšnosti"
-title = "Souhrn"
-totalEvents = "Celkem událostí"
-vsLastPeriod = "oproti minulému období"
-
 [audit.charts]
 byTool = "Nejpoužívanější nástroje"
 byType = "Události podle typu"
@@ -1671,6 +1639,27 @@ noData = "Pro toto období nejsou k dispozici data"
 overTime = "Události v čase"
 title = "Přehled auditu"
 week = "Týden"
+
+[audit.clearData]
+cancel = "Zrušit"
+codeDoesNotMatch = "Kód neodpovídá"
+codePlaceholder = "Zde zadejte kód"
+confirmationCode = "Potvrzovací kód"
+confirmationRequired = "Smazat všechna auditní data"
+confirmMessage = "Tímto trvale odstraníte všechny auditní logy. Pro pokračování níže zadejte potvrzovací kód."
+confirmTitle = "Potvrďte, že chcete smazat"
+deleteButton = "Smazat"
+enterCode = "Potvrzovací kód"
+enterCodeBelow = "Zadejte kód přesně podle zobrazení výše (rozlišuje se velikost písmen)"
+initiateDelete = "Smazat všechna data"
+irreversible = "NEVRATNÉ"
+success = "Úspěch"
+successMessage = "Všechna auditní data byla úspěšně vymazána"
+warning1 = "Tuto akci nelze vrátit zpět"
+warning2 = "Smazání auditních dat trvale odstraní všechny historické auditní logy, včetně bezpečnostních událostí, aktivit uživatelů a operací se soubory z databáze."
+
+[audit.error]
+title = "Chyba při načítání systému auditu"
 
 [audit.events]
 actions = "Akce"
@@ -1698,40 +1687,81 @@ type = "Typ"
 user = "Uživatel"
 viewDetails = "Zobrazit podrobnosti"
 
+[audit.export]
+clearFilters = "Vymazat"
+description = "Exportujte auditní události do formátu CSV nebo JSON. Pomocí filtrů omezte exportovaná data."
+endDate = "Datum konce"
+error = "Export dat se nezdařil"
+exportButton = "Exportovat data"
+fieldAuthor = "Autor (z PDF)"
+fieldDate = "Datum"
+fieldDocumentName = "Název dokumentu"
+fieldFileHash = "Hash souboru (SHA-256)"
+fieldIpAddress = "IP adresa"
+fieldOperationResults = "Výsledky operace"
+fieldOutcome = "Výsledek (Úspěch/Neúspěch)"
+fieldTool = "Nástroj"
+fieldUsername = "Uživatelské jméno"
+filterByType = "Filtrovat podle typu"
+filterByUser = "Filtrovat podle uživatele"
+filters = "Filtry (volitelné)"
+format = "Formát exportu"
+selectFields = "Vyberte pole k zahrnutí"
+startDate = "Datum začátku"
+title = "Export auditních dat"
+verboseRequired = "Vyžaduje úroveň auditu VERBOSE"
+
 [audit.filters]
 allOutcomes = "Vše"
 failureOnly = "Pouze neúspěchy"
-last7Days = "Posledních 7 dní"
 last30Days = "Posledních 30 dní"
+last7Days = "Posledních 7 dní"
 outcomeFilter = "Výsledek"
 quickPresets = "Rychlé filtry"
 successOnly = "Pouze úspěchy"
 thisMonth = "Tento měsíc"
 today = "Dnes"
 
+[audit.stats]
+activeUsers = "Aktivní uživatelé"
+attention = "Vyžaduje pozornost"
+avgLatency = "Průměrná latence"
+error = "Chyba při načítání statistik"
+errorLoadingStats = "Nepodařilo se načíst statistiky"
+excellent = "Vynikající"
+good = "Dobré"
+noData = "N/A"
+successRate = "Míra úspěšnosti"
+title = "Souhrn"
+totalEvents = "Celkem událostí"
+vsLastPeriod = "oproti minulému období"
+
+[audit.systemStatus]
+autoRefresh = "Automatické obnovení"
+autoRefreshLabel = "Automaticky obnovovat každých 30 s"
+captureBySettings = "Povolit v nastavení"
+capturedFields = "Zachycená pole"
+date = "Datum"
+days = "dní"
+disabled = "Vypnuto"
+documentName = "Název dokumentu"
+enabled = "Zapnuto"
+fileHash = "Hash souboru"
+level = "Úroveň auditu"
+pdfAuthor = "Autor PDF"
+retention = "Doba uchování"
+status = "Záznam auditu"
+title = "Stav systému"
+tool = "Nástroj"
+totalEvents = "Celkem událostí"
+username = "Uživatelské jméno"
+verboseOnly = "Pouze VERBOSE"
+
 [audit.tabs]
 clearData = "Vymazat data"
 dashboard = "Přehled"
 events = "Události auditu"
 export = "Export"
-
-[audit.clearData]
-cancel = "Zrušit"
-codeDoesNotMatch = "Kód neodpovídá"
-codePlaceholder = "Zde zadejte kód"
-confirmationCode = "Potvrzovací kód"
-confirmationRequired = "Smazat všechna auditní data"
-confirmMessage = "Tímto trvale odstraníte všechny auditní logy. Pro pokračování níže zadejte potvrzovací kód."
-confirmTitle = "Potvrďte, že chcete smazat"
-deleteButton = "Smazat"
-enterCode = "Potvrzovací kód"
-enterCodeBelow = "Zadejte kód přesně podle zobrazení výše (rozlišuje se velikost písmen)"
-initiateDelete = "Smazat všechna data"
-irreversible = "NEVRATNÉ"
-success = "Úspěch"
-successMessage = "Všechna auditní data byla úspěšně vymazána"
-warning1 = "Tuto akci nelze vrátit zpět"
-warning2 = "Smazání auditních dat trvale odstraní všechny historické auditní logy, včetně bezpečnostních událostí, aktivit uživatelů a operací se soubory z databáze."
 
 [auth]
 accessDenied = "Přístup odepřen"
@@ -2058,29 +2088,69 @@ keywords = "Klíčová slova: odd, even"
 numbers = "Čísla/rozsahy: 5, 10-20"
 progressions = "Progrese: 3n, 4n+1"
 
+[certificateChoice.tooltip]
+header = "Certificate Types"
+
+[certificateChoice.tooltip.organization]
+bullet1 = "Managed by system administrators"
+bullet2 = "Shared across authorized users"
+bullet3 = "Represents company identity, not individual"
+bullet4 = "Best for: Official documents, team signatures"
+description = "A shared certificate provided by your organization. Used for company-wide signing authority."
+title = "Organization Certificate"
+
+[certificateChoice.tooltip.personal]
+bullet1 = "Generated automatically on first use"
+bullet2 = "Tied to your user account"
+bullet3 = "Cannot be shared with other users"
+bullet4 = "Best for: Personal documents, individual accountability"
+description = "An auto-generated certificate unique to your user account. Suitable for individual signatures."
+title = "Personal Certificate"
+
+[certificateChoice.tooltip.upload]
+bullet1 = "Requires P12/PFX file and password"
+bullet2 = "Can be issued by external Certificate Authorities"
+bullet3 = "Higher trust level for legal documents"
+bullet4 = "Best for: Legally binding contracts, external validation"
+description = "Use your own PKCS#12 certificate file. Provides full control over certificate properties."
+title = "Upload Custom P12"
+
 [certSign]
+allSigned = "All participants have signed. Ready to finalize."
+awaitingSignatures = "Awaiting signatures"
 chooseCertificate = "Vyberte soubor s certifikátem"
 chooseJksFile = "Vyberte soubor JKS"
 chooseP12File = "Vyberte soubor PKCS12"
 choosePfxFile = "Vyberte soubor PFX"
 choosePrivateKey = "Vyberte soubor s privátním klíčem"
+declined = "Declined"
+fetchFailed = "Failed to load signing data"
 filenamePrefix = "podepsano"
+finalized = "Finalized"
 location = "Umístění"
 logoTitle = "Logo"
 name = "Jméno"
 noLogo = "Bez loga"
+notified = "Pending"
 pageNumber = "Číslo stránky"
+partialNote = "You can finalize early with current signatures. Unsigned participants will be excluded."
 password = "Zadejte heslo k vašemu úložišti klíčů nebo privátnímu klíči (pokud existuje):"
 passwordOptional = "Ponechte prázdné, pokud není heslo"
+pending = "Pending"
+readyToFinalize = "Ready to finalize"
 reason = "Důvod"
 serverCertMessage = "Používá se serverový certifikát – nejsou vyžadovány žádné soubory ani heslo"
 showLogo = "Zobrazit logo"
+signatureProgress = "{{signedCount}}/{{totalCount}} signatures"
+signed = "Signed"
 tags = "ověřit,PEM,P12,oficiální,šifrovat"
 title = "Podepisování certifikátem"
+viewed = "Viewed"
 
 [certSign.appearance]
 invisible = "Neviditelné"
 stepTitle = "Vzhled podpisu"
+visibility = "Visibility"
 visible = "Viditelné"
 
 [certSign.appearance.options]
@@ -2129,8 +2199,214 @@ title = "Kterou možnost mám použít?"
 [certSign.certTypeStep]
 stepTitle = "Formát certifikátu"
 
+[certSign.collab.addParticipants]
+add = "Add {{count}} Participant(s)"
+back = "Back"
+configureSignatures = "Configure Signature Settings"
+continue = "Continue to Signature Settings"
+reasonHelp = "Pre-set a signing reason for these participants (optional, they can override when signing)"
+reasonPlaceholder = "e.g. Approval, Review..."
+selectUsers = "Select Users"
+
+[certSign.collab.finalize]
+button = "Finalize and Load Signed PDF"
+early = "Finalize with Current Signatures"
+
+[certSign.collab.sessionCreation]
+includeSummaryPage = "Include Signature Summary Page"
+includeSummaryPageHelp = "A summary page will be added at the end with all signature metadata. The digital certificate signature boxes on individual pages will be suppressed (wet signatures are unaffected)."
+
+[certSign.collab.sessionDetail]
+addButton = "Add Participants"
+addParticipants = "Add Participants"
+addParticipantsError = "Failed to add participants"
+backToList = "Back to Sessions"
+deleteConfirm = "Are you sure? This cannot be undone."
+deleted = "Session deleted"
+deleteError = "Failed to delete session"
+deleteSession = "Delete Session"
+dueDate = "Due Date"
+finalizeError = "Failed to finalize session"
+loadPdfError = "Failed to load signed PDF"
+loadSignedPdf = "Load Signed PDF into Active Files"
+messageLabel = "Message"
+noAdditionalInfo = "No additional information"
+owner = "Owner"
+participantRemoved = "Participant removed"
+participants = "Participants"
+participantsAdded = "Participants added successfully"
+removeParticipant = "Remove"
+removeParticipantError = "Failed to remove participant"
+selectUsers = "Select users..."
+sessionInfo = "Session Info"
+workbenchTitle = "Session Management"
+
+[certSign.collab.sessionList]
+active = "Active"
+finalized = "Finalized"
+
+[certSign.collab.signatureSettings]
+description = "Configure how signatures will appear for all participants"
+title = "Signature Appearance"
+
+[certSign.collab.signRequest]
+addedToFiles = "Document added to active files"
+addSignature = "Add Your Signature"
+addToFiles = "Add to Active Files"
+advancedSettings = "Advanced Settings"
+backToList = "Back to Sign Requests"
+certificateChoice = "Select a certificate to sign with"
+changeSignature = "Change signature"
+clearSignature = "Clear Signature"
+completeAndSign = "Complete & Sign"
+createNewSignature = "Create New Signature"
+decline = "Decline Request"
+declineButton = "Decline"
+deleteSelected = "Delete selected signature"
+drawSignature = "Draw your signature below"
+dueDate = "Due Date"
+fileTooLarge = "File size must be less than 5MB"
+fontFamily = "Font Family"
+fontSize = "Font Size: {{size}}px"
+fontSizePlaceholder = "Size"
+from = "From"
+invalidCertFile = "Please select a P12 or PFX certificate file"
+invalidFileType = "Please select an image file"
+location = "Location (Optional)"
+locationPlaceholder = "Where are you signing from?"
+message = "Message"
+noCertificate = "Please select a certificate file"
+noSignatures = "Please place at least one signature on the PDF"
+p12File = "P12/PFX Certificate File"
+password = "Certificate Password"
+passwordPlaceholder = "Enter password..."
+penColor = "Pen Color"
+penSize = "Pen Size: {{size}}px"
+placementActive = "Click PDF to place"
+placeSignatureButton = "Place Signature on PDF"
+reason = "Reason (Optional)"
+reasonPlaceholder = "Why are you signing?"
+removeCertFile = "Remove File"
+removeImage = "Remove Image"
+savedSignatures = "Saved Signatures"
+selectFile = "Select Image File"
+selectSignatureTitle = "Select or Create Signature"
+signatureInfo = "These settings are configured by the document owner"
+signaturePlaced = "Signature placed on page"
+signatureSettings = "Signature Settings"
+signatureText = "Signature Text"
+signatureTextPlaceholder = "Enter your name..."
+signatureTypeLabel = "Signature Type"
+signButton = "Sign Document"
+signingTitle = "Signing"
+textColor = "Text Color"
+typeSignature = "Type your name to create a signature"
+uploadCert = "Custom Certificate"
+uploadCertDesc = "Use your own P12/PFX certificate"
+uploadSignature = "Upload your signature image"
+usePersonalCert = "Personal Certificate"
+usePersonalCertDesc = "Auto-generated for your account"
+useServerCert = "Organization Certificate"
+useServerCertDesc = "Shared organization certificate"
+workbenchTitle = "Sign Request"
+
+[certSign.collab.signRequest.canvas]
+colorPickerTitle = "Choose stroke colour"
+continue = "Continue"
+
+[certSign.collab.signRequest.certModal]
+description = "You have placed {{count}} signature(s). Choose your certificate to complete signing."
+sign = "Sign Document"
+title = "Configure Certificate"
+
+[certSign.collab.signRequest.image]
+hint = "Upload a PNG or JPG image of your signature"
+
+[certSign.collab.signRequest.mode]
+move = "Move Signature"
+place = "Place Signature"
+title = "Sign or move mode"
+
+[certSign.collab.signRequest.modeTabs]
+draw = "Draw"
+image = "Upload"
+text = "Type"
+
+[certSign.collab.signRequest.placeSignature]
+message = "Click on the PDF to place your signature"
+title = "Place Signature"
+
+[certSign.collab.signRequest.preview]
+imageAlt = "Selected signature"
+missing = "No preview"
+textFallback = "Signature"
+
+[certSign.collab.signRequest.saved]
+defaultCanvasLabel = "Drawing signature"
+defaultImageLabel = "Uploaded signature"
+defaultLabel = "Signature"
+defaultTextLabel = "Typed signature"
+delete = "Delete signature"
+none = "No saved signatures"
+
+[certSign.collab.signRequest.signatureType]
+draw = "Draw"
+type = "Type"
+upload = "Upload"
+
+[certSign.collab.signRequest.steps]
+back = "Back"
+cancelPlacement = "Cancel Placement"
+certificate = "Certificate"
+clickMultipleTimes = "Click on the PDF multiple times to place signatures. Drag any signature to move or resize it."
+clickToPlace = "Click on the PDF where you would like your signature to appear."
+continue = "Continue to Certificate Selection"
+continueToPlacement = "Continue to Placement"
+continueToReview = "Continue to Review"
+createSignature = "Create Signature"
+invisible = "Invisible"
+location = "Location:"
+multipleSignatures = "{{count}} signatures will be applied to the PDF"
+oneSignature = "1 signature will be applied to the PDF"
+placeOnPdf = "Place on PDF"
+reason = "Reason:"
+reviewTitle = "Review Before Signing"
+signaturePlaced = "Signature placed on page {{page}}. You can adjust the position by clicking again or continue to review."
+visibility = "Visibility:"
+visible = "Visible"
+yourSignatures = "Your Signatures ({{count}})"
+
+[certSign.collab.signRequest.text]
+colorLabel = "Color"
+fontLabel = "Font"
+fontSizeLabel = "Size"
+fontSizePlaceholder = "16"
+label = "Signature Text"
+modalHint = "Enter your name, then click Continue to place it on the PDF."
+placeholder = "Enter your name..."
+
+[certSign.collab.userSelector]
+inviteUsers = "Add Users"
+loadError = "Failed to load users"
+noTeam = "No Team"
+noUsers = "No other users found."
+placeholder = "Select users..."
+
 [certSign.error]
 failed = "Při zpracování podpisů došlo k chybě."
+
+[certSign.mobile]
+panelActions = "Actions"
+panelDocument = "Document"
+panelPeople = "People"
+
+[certSign.sessions]
+deleted = "Session deleted"
+fetchFailed = "Failed to load session details"
+finalized = "Session finalized"
+loaded = "Signed PDF loaded"
+pdfNotReady = "PDF Not Ready"
+pdfNotReadyDesc = "The signed PDF is being generated. Please try again in a moment."
 
 [certSign.sign]
 results = "Podepsané PDF"
@@ -2368,6 +2644,9 @@ title = "Změnit oprávnění"
 
 [changePermissions.tooltip.warning]
 text = "Abyste tato oprávnění učinili nezměnitelnými, použijte nástroj Přidat heslo a nastavte heslo vlastníka."
+
+[cloudBadge]
+tooltip = "Tato operace využije vaše cloudové kredity"
 
 [colorPicker]
 title = "Zvolte barvu"
@@ -2709,9 +2988,11 @@ blackwhite = "Černobílé"
 cbrDpi = "DPI for image rendering"
 cbrOptions = "CBR Options"
 cbrOutputOptions = "PDF to CBR Options"
+cbrToPdf = "CBR → PDF"
 cbzDpi = "DPI pro vykreslení obrázků"
 cbzOptions = "Možnosti CBZ → PDF"
 cbzOutputOptions = "Možnosti PDF → CBZ"
+cbzToPdf = "CBZ → PDF"
 color = "Barva"
 colorType = "Barevný režim"
 combineImages = "Sloučit obrázky"
@@ -2729,13 +3010,16 @@ desc = "Převádějte soubory mezi různými formáty"
 downloadConverted = "Stáhnout převedený soubor"
 downloadHtml = "Stáhnout HTML mezisoubor místo PDF"
 dpi = "DPI"
+ebookToPdf = "eBook → PDF"
 emailOptions = "Možnosti Email → PDF"
+emlToPdf = "E‑mail → PDF"
 errorConversion = "Při převodu souboru došlo k chybě."
 errorNoFiles = "Vyberte alespoň jeden soubor k převodu."
 errorNoFormat = "Vyberte zdrojový i cílový formát."
 errorNotSupported = "Převod z {{from}} do {{to}} není podporován."
 fileFormat = "Formát souboru"
 files = "Soubory"
+fileToPdf = "Office/dokument → PDF"
 fillPage = "Vyplnit stránku"
 fitDocumentToPage = "Přizpůsobit dokument stránce"
 fitOption = "Možnost přizpůsobení"
@@ -2763,6 +3047,9 @@ pdfaFormat = "Formát PDF/A"
 pdfaNote = "PDF/A-1b je kompatibilnější, PDF/A-2b podporuje více funkcí."
 pdfaOptions = "Možnosti PDF/A"
 pdfOptions = "Možnosti PDF"
+pdfToCbr = "PDF → CBR"
+pdfToCbz = "PDF → CBZ"
+pdfToEpub = "PDF → EPUB"
 pdfxDescription = "PDF/X je podmnožina PDF dle standardu ISO pro spolehlivý tisk a výměnu grafiky."
 pdfxDigitalSignatureWarning = "PDF obsahuje digitální podpis. Ten bude v dalším kroku odstraněn."
 pptExt = "PowerPoint (.pptx)"
@@ -2777,6 +3064,7 @@ sourceFormatPlaceholder = "Zdrojový formát"
 strictMode = "Strict Mode"
 strictModeDesc = "Error if conversion is not perfect (uses VeraPDF verification)"
 svgPdfOptions = "SVG to PDF Options"
+svgToPdf = "SVG → PDF"
 svgVectorNote = "SVG files are rendered as vector graphics for crisp output at any resolution. Dimensions from the SVG determine the PDF page size."
 targetFormatPlaceholder = "Cílový formát"
 textRtf = "Text/RTF"
@@ -2786,15 +3074,6 @@ webOptions = "Možnosti Web → PDF"
 wordDoc = "Dokument Word"
 wordDocExt = "Dokument Word (.docx)"
 zoomLevel = "Úroveň přiblížení"
-cbrToPdf = "CBR → PDF"
-cbzToPdf = "CBZ → PDF"
-ebookToPdf = "eBook → PDF"
-emlToPdf = "E‑mail → PDF"
-fileToPdf = "Office/dokument → PDF"
-pdfToCbr = "PDF → CBR"
-pdfToCbz = "PDF → CBZ"
-pdfToEpub = "PDF → EPUB"
-svgToPdf = "SVG → PDF"
 
 [convert.ebookOptions]
 ebookOptions = "eBook to PDF Options"
@@ -2858,6 +3137,77 @@ description = "These cookies are essential for the website to function properly.
 [cookieBanner.services]
 posthog = "PostHog Analytics"
 scarf = "Scarf Pixel"
+
+[credits]
+enableOverageBilling = "Povolit nadlimitní fakturaci"
+maybeLater = "Možná později"
+upgrade = "Upgradovat"
+
+[credits.insufficient]
+brief = "Nedostatek kreditů. Potřebujete {{required}} kreditů, ale máte {{current}}."
+freeTier = "Přejděte na Team pro 10× více kreditů a neomezenou nadlimitní fakturaci."
+managedMember = "Obraťte se prosím na vedoucího svého týmu."
+message = "Nemáte dostatek kreditů pro spuštění {{tool}}. Aktuálně máte {{current}} kreditů."
+messageWithAmount = "Pro spuštění {{tool}} potřebujete {{required}} kreditů, ale máte pouze {{current}}."
+teamMember = "Povolte nadlimitní fakturaci, aby vám kredity nikdy nedošly."
+title = "Nedostatek kreditů"
+
+[credits.modal]
+advancedMonitoring = "Pokročilé monitorování"
+allInOneWorkspace = "Vše v jednom: pracovní prostor pro PDF (prohlížeč, nástroje a agent)"
+apiSandbox = "API sandbox"
+contactSales = "Kontaktovat obchodní oddělení"
+creditsRemaining = "{{current}} z {{total}} zbývá"
+creditsThisMonth = "Měsíční kredity"
+current = "Aktuální tarif"
+customPricing = "Vlastní"
+customSmartFolders = "Vlastní chytré složky"
+dedicatedSupportSlas = "Vyhrazená podpora a SLA"
+enterpriseSubscription = "Enterprise"
+everythingInCredits = "Vše z Credits, navíc:"
+everythingInFree = "Vše z Free, navíc:"
+fasterThroughput = "10× rychlejší propustnost"
+forRegularWork = "Pro běžnou práci s PDF:"
+freeTier = "Bezplatný tarif"
+fullyPrivateFiles = "Plně soukromé soubory"
+largeFileProcessing = "Zpracování velkých souborů"
+managedMemberMessage = "Máte neomezený přístup ke kreditům prostřednictvím svého týmu. Pokud potřebujete pomoc, obraťte se na vedoucího týmu."
+managedMemberTitle = "Neomezené kredity"
+meteringBillingNote = "Nadlimitní kredity jsou fakturovány měsíčně spolu s vaším předplatným Team. Využití můžete kdykoli sledovat v nastavení účtu."
+meteringExplanation = "Váš plán Team zahrnuje {{credits}} kreditů měsíčně. Po jejich vyčerpání vám nadlimitní fakturace automaticky poskytne další kredity, abyste nemuseli přerušovat práci."
+meteringIncluded = "{{credits}} kreditů/měsíc v ceně u tarifu Team"
+meteringNeverRunOut = "Kredity vám nikdy nedojdou"
+meteringNoCommitment = "Bez závazků, zrušit lze kdykoli"
+meteringPayAsYouGo = "Plaťte jen za to, co využijete"
+meteringPrice = "Další kredity za {{price}}/kredit"
+meteringTitle = "Nadlimitní fakturace dle skutečného využití"
+monthlyCredits = "měsíčních kreditů"
+orgWideAccess = "Řízení přístupu napříč organizací"
+overage = "nadlimit"
+perMonth = "/měsíc"
+popular = "Oblíbené"
+premiumAiModels = "Prémiové AI modely"
+prioritySupport = "Prioritní podpora"
+privateDocCloud = "Soukromé úložiště dokumentů"
+ragFineTuning = "RAG + fine-tuning"
+secureApiAccess = "Zabezpečený přístup k API"
+selfHostLink = "Prostudovat dokumentaci a tarify"
+selfHostPrompt = "Chcete hostovat sami?"
+standardThroughput = "Standardní propustnost"
+subtitle = "Přejděte na Team pro 10× více kreditů a rychlejší zpracování."
+subtitlePro = "Povolte automatickou nadlimitní fakturaci, aby vám kredity nikdy nedošly."
+teamLeaderOnly = "Nadlimitní fakturaci může povolit pouze vedoucí týmu"
+teamSubscription = "Team"
+titleExhausted = "Vyčerpali jste bezplatné kredity"
+titleExhaustedPro = "Došly vám kredity"
+unlimitedApiAccess = "Neomezený přístup k API"
+unlimitedMonthlyCredits = "Site License"
+unlimitedSeats = "Neomezený počet uživatelů"
+
+[credits.modal.features]
+everythingInCredits = "Vše z Credits, navíc:"
+everythingInFree = "Vše z Free, navíc:"
+forRegularWork = "Pro běžnou práci s PDF:"
 
 [crop]
 autoCrop = "Auto-crop whitespace"
@@ -3175,10 +3525,14 @@ addFiles = "Přidat soubory"
 [fileManager]
 active = "Aktivní"
 addToUpload = "Přidat k nahrání"
+changesNotUploaded = "Changes not uploaded"
 clearAll = "Vymazat vše"
 clearSelection = "Zrušit výběr"
 clickToUpload = "Kliknutím nahrajete soubory"
 closeFile = "Zavřít soubor"
+cloudFile = "Cloud file"
+copyCreated = "Copy saved to this device."
+copyFailed = "Could not create a copy."
 delete = "Smazat"
 deleteAll = "Smazat vše"
 deleteSelected = "Smazat vybrané"
@@ -3197,14 +3551,24 @@ fileSize = "Velikost"
 filesSelected = "souborů vybráno"
 filesStored = "uložených souborů"
 fileVersion = "Verze"
+filterAll = "All"
+filterLocal = "Local"
+filterSharedByMe = "Shared by me"
+filterSharedWithMe = "Shared with me"
 googleDrive = "Google Drive"
 googleDriveNotAvailable = "Integrace s Google Drive není dostupná"
 googleDriveShort = "Drive"
 hideHistory = "Skrýt historii"
 lastModified = "Naposledy změněno"
+lastSynced = "Last synced"
+leaveShare = "Remove from my list"
+leaveShareFailed = "Could not remove the shared file."
+leaveShareSuccess = "Removed from your shared list."
 loadingFiles = "Načítání souborů..."
 loadingHistory = "Načítání historie..."
 localFiles = "Místní soubory"
+localOnly = "Local only"
+makeCopy = "Make a copy"
 mobileShort = "Mobil"
 mobileUpload = "Nahrávání z mobilu"
 mobileUploadNotAvailable = "Nahrávání z mobilu není povoleno"
@@ -3217,14 +3581,35 @@ openFile = "Otevřít soubor"
 openFiles = "Otevřít soubory"
 openInFileEditor = "Otevřít v editoru souborů"
 openInPageEditor = "Otevřít v editoru stránek"
+owner = "Owner"
+ownerUnknown = "Unknown"
 recent = "Nedávné"
 reloadFiles = "Znovu načíst soubory"
+removeBoth = "Remove from both"
+removeFilePrompt = "This file is saved on this device and on your server. Where would you like to remove it from?"
+removeFileTitle = "Remove file"
+removeLocalOnly = "This device only"
+removeServerFailed = "Could not remove the file from the server."
+removeServerOnly = "Server only"
+removeServerOnlyPrompt = "This file is stored only on your server. Would you like to remove it from the server?"
+removeServerSuccess = "Removed from server."
+removeSharedPrompt = "This file is shared with you. You can remove it from this device or your shared list."
+removeSharedServerOnlyBlockedPrompt = "This file is shared with you and stored only on the server."
+removeSharedServerOnlyPrompt = "This file is shared with you and stored only on the server. Remove it from your list?"
 restore = "Obnovit"
 saveSelected = "Uložit vybrané"
 searchFiles = "Hledat soubory..."
 selectAll = "Vybrat vše"
 selectedCount = "{{count}} vybráno"
 selectedFiles = "Vybrané soubory"
+share = "Share"
+sharedByYou = "Shared by you"
+sharedEditNoticeBody = "You do not have edit rights to the server version of this file. Any edits you make will be saved as a local copy."
+sharedEditNoticeConfirm = "Got it"
+sharedEditNoticeTitle = "Read-only server copy"
+sharedWithYou = "Shared with you"
+shareSelected = "Share Selected"
+sharing = "Sharing"
 showAll = "Zobrazit vše"
 showHistory = "Zobrazit historii"
 sortByDate = "Seřadit podle data"
@@ -3234,14 +3619,19 @@ storage = "Úložiště"
 storageCleared = "Prohlížeč vyčistil úložiště. Soubory byly odstraněny. Nahrajte je prosím znovu."
 storageError = "Došlo k chybě úložiště"
 storageLow = "Dochází místo v úložišti. Zvažte odstranění starých souborů."
+storageState = "Storage"
 subtitle = "Přidejte soubory do úložiště pro snadný přístup napříč nástroji"
 supportMessage = "Poháněno úložištěm databáze prohlížeče pro neomezenou kapacitu"
+synced = "Synced"
 title = "Nahrát soubory PDF"
 toolChain = "Použité nástroje"
 totalSelected = "Celkem vybráno"
 unsupported = "Nepodporováno"
 unzip = "Rozbalit"
+updateOnServer = "Update on Server"
 uploadError = "Nepodařilo se nahrát některé soubory."
+uploadSelected = "Upload Selected"
+uploadToServer = "Upload to Server"
 
 [files]
 addFiles = "Přidat soubory"
@@ -3473,6 +3863,77 @@ javaScript = "JavaScript"
 layers = "Vrstvy"
 multimedia = "Multimédia"
 
+[groupSigning.steps]
+back = "Back"
+completed = "Completed"
+current = "Current"
+stepLabel = "Step {{number}}"
+
+[groupSigning.steps.configureDefaults]
+continue = "Continue to Review"
+invisible = "Signatures will be invisible (metadata only)"
+locationLabel = "Location:"
+preview = "Preview"
+reasonLabel = "Reason:"
+title = "Configure Signature Settings"
+visible = "Signatures will be visible on page {{page}}"
+
+[groupSigning.steps.review]
+document = "Document"
+dueDate = "Due Date (Optional)"
+dueDatePlaceholder = "Select due date..."
+invisible = "Invisible (metadata only)"
+location = "Location:"
+logo = "Logo:"
+logoHidden = "No logo"
+logoShown = "Stirling PDF logo shown"
+participantCount = "{{count}} participant(s) will sign in order"
+participants = "Participants"
+reason = "Reason:"
+send = "Send Signing Requests"
+signatureSettings = "Signature Settings"
+title = "Review Session Details"
+titleShort = "Review & Send"
+visibility = "Visibility:"
+visible = "Visible on page {{page}}"
+
+[groupSigning.steps.selectDocument]
+continue = "Continue to Participant Selection"
+noFile = "Please select a single PDF file from your active files to create a signing session."
+selectedFile = "Selected document"
+title = "Select Document"
+
+[groupSigning.steps.selectParticipants]
+continue = "Continue to Signature Settings"
+count = "{{count}} participant(s) selected"
+label = "Select participants"
+placeholder = "Choose participants to sign..."
+title = "Choose Participants"
+
+[groupSigning.tooltip]
+header = "About Group Signing"
+
+[groupSigning.tooltip.finalization]
+bullet1 = "All signatures are applied in the participant order you specified"
+bullet2 = "You can finalize with partial signatures if needed"
+bullet3 = "Once finalized, the session cannot be modified"
+description = "Once all participants have signed (or you choose to finalize early), you can generate the final signed PDF."
+title = "Finalization Process"
+
+[groupSigning.tooltip.roles]
+bullet1 = "Owner (you): Creates session, configures signature defaults, finalizes document"
+bullet2 = "Participants: Create their signature, choose certificate, place on PDF"
+bullet3 = "Participants cannot modify signature visibility, reason, or location settings"
+description = "You control the signature appearance settings for all participants."
+title = "Participant Roles"
+
+[groupSigning.tooltip.sequential]
+bullet1 = "First participant must sign before the second can access the document"
+bullet2 = "Ensures proper signing order for legal compliance"
+bullet3 = "You can reorder participants by dragging them in the list"
+description = "Participants sign documents in the order you specify. Each signer receives a notification when it is their turn."
+title = "Sequential Signing"
+
 [guestBanner]
 dismiss = "Skrýt banner"
 message = "Vytvořte si bezplatný účet, ukládejte svou práci, získejte více funkcí a podpořte projekt."
@@ -3535,10 +3996,6 @@ title = "Annotate"
 desc = "Vytvářejte vícekrokové workflow řetězením akcí PDF. Ideální pro opakující se úlohy."
 tags = "pracovní postup,sekvence,automatizace"
 title = "Automatizace"
-
-[home.formFill]
-desc = "Interaktivně vyplňte pole formuláře PDF vizuálním editorem"
-title = "Vyplnit formulář"
 
 [home.autoRename]
 desc = "Automaticky přejmenuje soubor PDF podle detekovaného záhlaví"
@@ -3634,6 +4091,10 @@ title = "Extrahovat stránky"
 desc = "Odstranit všechny interaktivní prvky a formuláře z PDF"
 tags = "zjednodušit,odstranit,interaktivní"
 title = "Zploštit"
+
+[home.formFill]
+desc = "Interaktivně vyplňte pole formuláře PDF vizuálním editorem"
+title = "Vyplnit formulář"
 
 [home.getPdfInfo]
 desc = "Získá všechny možné informace o PDF"
@@ -3785,11 +4246,6 @@ desc = "Přidá podpis do PDF kreslením, textem nebo obrázkem"
 tags = "podpis,autogram"
 title = "Podepsat"
 
-[home.timestampPdf]
-desc = "Přidejte dokumentu PDF časové razítko RFC 3161 pro prokázání, kdy váš PDF existoval"
-tags = "časové razítko,RFC 3161,TSA,autorita časových razítek,časové razítko dokumentu,důkaz existence,token časového razítka,důvěryhodné časové razítko,podepsat časovým razítkem,notářsky ověřit"
-title = "Časové razítko PDF"
-
 [home.split]
 desc = "Rozdělit PDF do více dokumentů"
 tags = "rozdělit,oddělit,rozpojit"
@@ -3809,6 +4265,11 @@ title = "Rozdělit PDF podle sekcí"
 desc = "Zobrazit dokumentaci API a testovat koncové body"
 tags = "API,dokumentace,test"
 title = "Dokumentace API"
+
+[home.timestampPdf]
+desc = "Přidejte dokumentu PDF časové razítko RFC 3161 pro prokázání, kdy váš PDF existoval"
+tags = "časové razítko,RFC 3161,TSA,autorita časových razítek,časové razítko dokumentu,důkaz existence,token časového razítka,důvěryhodné časové razítko,podepsat časovým razítkem,notářsky ověřit"
+title = "Časové razítko PDF"
 
 [home.unlockPDFForms]
 desc = "Odstranit vlastnost pouze pro čtení u formulářových polí v dokumentu PDF."
@@ -3922,6 +4383,18 @@ nav = "Licence"
 title = "Licence třetích stran"
 version = "Verze"
 
+[localMode]
+toolUnavailable = "Tento nástroj vyžaduje účet. Přihlaste se ke Stirling Cloud nebo se připojte k samostatně hostovanému serveru, abyste jej mohli použít."
+
+[localMode.banner]
+message = "Přihlaste se a odemkněte všechny nástroje."
+signIn = "Přihlásit se"
+title = "Spuštěno lokálně"
+
+[localMode.toolPicker]
+message = "Přihlaste se a odemkněte všechny nástroje."
+signIn = "Přihlásit se"
+
 [login]
 accountCreatedSuccess = "Účet byl úspěšně vytvořen! Nyní se můžete přihlásit."
 alreadyLoggedIn = "Již jste přihlášeni na"
@@ -3982,12 +4455,12 @@ sendResetLink = "Odeslat odkaz pro obnovení"
 sessionExpired = "Relace vypršela. Přihlaste se prosím znovu."
 signin = "Přihlásit se"
 signInAnonymously = "Přihlásit se jako host"
-subtitle = "Znovu se přihlaste do Stirling PDF"
 signingIn = "Přihlašování..."
 signinTitle = "Prosím přihlaste se"
 signInWith = "Přihlásit se pomocí"
 signOut = "Odhlásit se"
 ssoSignIn = "Přihlásit se přes Single Sign-on"
+subtitle = "Znovu se přihlaste do Stirling PDF"
 title = "Přihlášení"
 toManySessions = "Máte příliš mnoho aktivních relací"
 unexpectedError = "Neočekávaná chyba: {{message}}"
@@ -4301,15 +4774,6 @@ viewSwitcher = "Pomocí těchto ovládacích prvků vyberete způsob zobrazení 
 workbench = "Toto je <strong>Pracovní plocha</strong> – hlavní oblast, kde prohlížíte a upravujete svá PDF."
 wrapUp = "Máte hotovo! Seznámili jste se s hlavními oblastmi aplikace a jejich použitím. Kdykoli klikněte na tlačítko <strong>Nápověda</strong> a prohlídku si zobrazíte znovu."
 
-[onboarding.freeTrial]
-afterTrialWithoutPayment = "Po skončení zkušebního období budete pokračovat v bezplatném tarifu. Přidejte platební metodu, abyste si zachovali přístup k Pro."
-afterTrialWithPayment = "Vaše předplatné Pro se automaticky spustí po skončení zkušebního období."
-body = "Během zkušebního období máte plný přístup k funkcím Stirling PDF Pro. Užijte si neomezené konverze, větší velikosti souborů a prioritní zpracování."
-daysRemaining = "Zbývá {{days}} dní"
-daysRemainingSingular = "Zbývá {{days}} den"
-title = "Vaše 30denní zkušební verze Pro"
-trialEnds = "Zkušební období končí {{date}}"
-
 [onboarding.buttons]
 back = "Zpět"
 download = "Stáhnout →"
@@ -4322,6 +4786,15 @@ skipTheTour = "Přeskočit průvodce"
 body = "Stirling nejlépe funguje jako desktopová aplikace. Můžete ji používat offline, rychleji přistupovat k dokumentům a provádět úpravy lokálně ve svém počítači."
 title = "Stáhnout"
 titleWithOs = "Stáhnout pro {{osLabel}}"
+
+[onboarding.freeTrial]
+afterTrialWithoutPayment = "Po skončení zkušebního období budete pokračovat v bezplatném tarifu. Přidejte platební metodu, abyste si zachovali přístup k Pro."
+afterTrialWithPayment = "Vaše předplatné Pro se automaticky spustí po skončení zkušebního období."
+body = "Během zkušebního období máte plný přístup k funkcím Stirling PDF Pro. Užijte si neomezené konverze, větší velikosti souborů a prioritní zpracování."
+daysRemaining = "Zbývá {{days}} dní"
+daysRemainingSingular = "Zbývá {{days}} den"
+title = "Vaše 30denní zkušební verze Pro"
+trialEnds = "Zkušební období končí {{date}}"
 
 [onboarding.planOverview]
 adminBodyLoginDisabled = "Po povolení režimu přihlášení můžete spravovat uživatele, konfigurovat nastavení a sledovat stav serveru. Prvních <strong>{{freeTierLimit}}</strong> uživatelů na vašem serveru může Stirling používat zdarma."
@@ -4458,106 +4931,6 @@ title = "Editor stránek"
 zoomIn = "Přiblížit"
 zoomOut = "Oddálit"
 
-[viewer]
-cannotPreviewFile = "Nelze zobrazit náhled souboru"
-dualPageView = "Zobrazení dvou stránek"
-firstPage = "První stránka"
-lastPage = "Poslední stránka"
-nextPage = "Další stránka"
-onlyPdfSupported = "Prohlížeč podporuje pouze soubory PDF. Tento soubor má zřejmě jiný formát."
-previousPage = "Předchozí stránka"
-singlePageView = "Zobrazení jedné stránky"
-unknownFile = "Neznámý soubor"
-zoomIn = "Přiblížit"
-zoomOut = "Oddálit"
-
-[viewer.attachments]
-title = "Přílohy"
-searchPlaceholder = "Hledat přílohy"
-noSupport = "Podpora příloh není v tomto prohlížeči k dispozici."
-noDocument = "Otevřete PDF a zobrazte jeho přílohy."
-loading = "Načítání příloh..."
-empty = "Tento dokument neobsahuje žádné přílohy"
-noMatch = "Žádné přílohy neodpovídají vašemu hledání"
-
-[viewer.comments]
-title = "Komentáře"
-hint = "Vkládejte komentáře nástroji Komentář, Vložit text nebo Nahradit text. Zobrazí se zde podle stránek."
-placeholder = "Napište svůj komentář..."
-pageLabel = "Stránka {{page}}"
-oneComment = "1 komentář"
-nComments = "{{count}} komentářů"
-addCommentPlaceholder = "Přidat komentář..."
-addLink = "Přidat odkaz"
-goToLink = "Přejít na odkaz"
-addComment = "Přidat komentář"
-viewComment = "Zobrazit komentář"
-addReplyPlaceholder = "Přidat odpověď..."
-saveReply = "Uložit odpověď"
-send = "Odeslat"
-moreActions = "Další akce"
-typeComment = "Komentář"
-typeInsertText = "Vložit text"
-typeReplaceText = "Nahradit text"
-locateAnnotation = "Najít v dokumentu"
-deleteTitle = "Odebrat anotaci z komentářů?"
-deleteDescription = "Tato anotace má připojený komentář. Můžete odebrat pouze komentář z postranního panelu a ponechat anotaci, nebo vše smazat."
-removeCommentOnly = "Odebrat pouze komentář"
-deleteAnnotationAndComment = "Smazat anotaci i komentář"
-
-[viewer.formBar]
-title = "Formulářová pole"
-unsavedBadge = "Neuloženo"
-unsavedDesc = "Máte neuložené změny"
-hasFieldsDesc = "Toto PDF obsahuje vyplnitelná pole"
-dismiss = "Skrýt"
-apply = "Použít změny"
-download = "Stáhnout PDF"
-
-[rightRail]
-closeSelected = "Zavřít vybrané soubory"
-selectAll = "Vybrat vše"
-deselectAll = "Zrušit výběr všeho"
-selectByNumber = "Vybrat podle čísel stránek"
-deleteSelected = "Smazat vybrané stránky"
-closePdf = "Zavřít PDF"
-exportAll = "Exportovat PDF"
-downloadSelected = "Stáhnout vybrané soubory"
-annotations = "Annotations"
-exportSelected = "Exportovat vybrané stránky"
-formFill = "Vyplnit formulář"
-saveChanges = "Uložit změny"
-toggleAttachments = "Přepnout zobrazení příloh"
-toggleTheme = "Přepnout motiv"
-language = "Jazyk"
-toggleAnnotations = "Přepnout viditelnost anotací"
-search = "Hledat v PDF"
-panMode = "Režim posunu"
-applyRedactionsFirst = "Nejprve použijte začernění"
-rotateLeft = "Otočit doleva"
-rotateRight = "Otočit doprava"
-toggleSidebar = "Přepnout postranní panel"
-toggleBookmarks = "Přepnout záložky"
-toggleComments = "Komentáře"
-print = "Tisk PDF"
-ruler = "Pravítko / Měření"
-readAloud = "Čtení nahlas"
-readAloudSpeed = "Rychlost"
-readAloudLanguage = "Jazyk"
-selectLanguage = "Vyberte jazyk"
-draw = "Kreslit"
-redact = "Začernit"
-exitRedaction = "Opustit režim začernění"
-save = "Uložit"
-downloadAll = "Stáhnout vše"
-saveAll = "Uložit vše"
-saveAs = "Uložit jako"
-
-[textAlign]
-left = "Left"
-center = "Center"
-right = "Right"
-
 [pageExtracter]
 header = "Extrahovat stránky"
 placeholder = "(např. 1,2,8 nebo 4,7,12-16 nebo 2n-1)"
@@ -4580,10 +4953,24 @@ tags = "sloučit,kompozitní,jedno-zobrazení,uspořádat"
 title = "Rozvržení více stránek"
 top = "Horní okraj"
 
-[pageLayout.mode]
-default = "Výchozí"
-custom = "Vlastní"
-label = "Režim:"
+[pageLayout.advanced.tooltip.arrangement]
+bullet1 = "Podle řádků: Vyplnit nejprve každý řádek."
+bullet2 = "Podle sloupců: Vyplnit nejprve každý sloupec."
+text = "Určuje, zda stránky vyplňují mřížku po řádcích nebo po sloupcích."
+title = "Uspořádání stránek"
+
+[pageLayout.advanced.tooltip.header]
+title = "Pokročilé možnosti rozložení"
+
+[pageLayout.advanced.tooltip.orientation]
+text = "Zvolte výslednou orientaci listu. Na výšku je vhodnější pro vysoký obsah, na šířku lépe sedí širšímu rozložení."
+title = "Orientace"
+
+[pageLayout.advanced.tooltip.readingDirection]
+bullet1 = "LTR: Pořadí zleva doprava."
+bullet2 = "RTL: Pořadí zprava doleva."
+text = "Nastaví vodorovné pořadí v mřížce, užitečné pro konvence dokumentů zleva doprava i zprava doleva."
+title = "Směr čtení"
 
 [pageLayout.arrangement]
 byColumns = "Podle sloupců"
@@ -4598,100 +4985,86 @@ label = "Uspořádání stránek:"
 
 [pageLayout.error]
 failed = "Při vytváření vícestránkového rozvržení došlo k chybě."
-outerVerticalMarginsTooLarge = "Horní/dolní okraje jsou pro tuto velikost stránky příliš velké."
-outerHorizontalMarginsTooLarge = "Levé/pravé okraje jsou pro tuto velikost stránky příliš velké."
 innerMarginTooLarge = "Vnitřní okraj je pro zvolené rozložení příliš velký."
+outerHorizontalMarginsTooLarge = "Levé/pravé okraje jsou pro tuto velikost stránky příliš velké."
+outerVerticalMarginsTooLarge = "Horní/dolní okraje jsou pro tuto velikost stránky příliš velké."
 
-[pageLayout.orientation]
-landscape = "Na šířku"
-portrait = "Na výšku"
-label = "Orientace:"
-
-[pageLayout.readingDirection]
-ltr = "Zleva doprava"
-rtl = "Zprava doleva"
-label = "Směr čtení:"
-
-[pageLayout.tooltip.header]
-title = "Průvodce rozložením stránky"
-
-[pageLayout.tooltip.overview]
-title = "Co je rozložení stránky?"
-text = "Umístěte více stránek na jeden list pro letáky nebo úsporu papíru."
-
-[pageLayout.tooltip.mode]
-title = "Režim"
-text = "Zvolte, jak bude mřížka nastavena:"
-bullet1 = "Výchozí: Vyberte předvolbu a mřížka se vypočítá automaticky."
-bullet2 = "Vlastní: Nastavte řádky a sloupce ručně."
-
-[pageLayout.tooltip.pagesPerSheet]
-title = "Stránek na list (výchozí režim)"
-text = "Zvolte počet stránek na list (např. 4 → 2×2, 9 → 3×3)."
-
-[pageLayout.tooltip.rowsCols]
-title = "Řádky a sloupce (vlastní režim)"
-text = "Nastavte přesné rozměry mřížky. Celkem stránek na list = řádky × sloupce."
-
-[pageLayout.tooltip.orientation]
-title = "Orientace"
-text = "Nastaví orientaci výstupního listu:"
-bullet1 = "Na výšku: Vyšší než širší."
-bullet2 = "Na šířku: Širší než vyšší."
-
-[pageLayout.tooltip.arrangement]
-title = "Uspořádání stránek"
-text = "Určuje pořadí, v jakém stránky vyplňují mřížku:"
-bullet1 = "Podle řádků: Vyplňovat řádek po řádku (zleva doprava nebo zprava doleva)."
-bullet2 = "Podle sloupců: Vyplňovat shora dolů, sloupec po sloupci."
-
-[pageLayout.tooltip.readingDirection]
-title = "Směr čtení"
-text = "Řídí vodorovné pořadí stránek:"
-bullet1 = "LTR: Zleva doprava."
-bullet2 = "RTL: Zprava doleva."
-
-[pageLayout.tooltip.addBorder]
+[pageLayout.marginsBorders.tooltip.borders]
+text = "Povolte rámečky pro kreslení čar kolem každé umístěné stránky. Může to pomoci s vizuálním oddělením nebo ořezem."
 title = "Přidat rámečky"
-text = "Kreslí čáry rámečků kolem každé buňky stránky pro vodítka k ořezu nebo vizuální oddělení."
+
+[pageLayout.marginsBorders.tooltip.borderWidth]
+text = "Tloušťka rámečku se uplatní pouze při zapnutých rámečcích. Vyšší hodnoty vytvářejí silnější čáry."
+title = "Tloušťka rámečku"
 
 [pageLayout.marginsBorders.tooltip.header]
 title = "Okraje a rámečky"
 
-[pageLayout.marginsBorders.tooltip.margins]
-title = "Okraje"
-text = "Pomocí horního, dolního, levého a pravého okraje ovládáte mezery kolem celého výsledného listu."
-
 [pageLayout.marginsBorders.tooltip.innerMargin]
-title = "Vnitřní okraj"
 text = "Vnitřní okraj přidává mezery mezi buňkami v mřížce stránky pro lepší oddělení a čitelnost."
+title = "Vnitřní okraj"
 
-[pageLayout.marginsBorders.tooltip.borders]
+[pageLayout.marginsBorders.tooltip.margins]
+text = "Pomocí horního, dolního, levého a pravého okraje ovládáte mezery kolem celého výsledného listu."
+title = "Okraje"
+
+[pageLayout.mode]
+custom = "Vlastní"
+default = "Výchozí"
+label = "Režim:"
+
+[pageLayout.orientation]
+label = "Orientace:"
+landscape = "Na šířku"
+portrait = "Na výšku"
+
+[pageLayout.readingDirection]
+label = "Směr čtení:"
+ltr = "Zleva doprava"
+rtl = "Zprava doleva"
+
+[pageLayout.tooltip.addBorder]
+text = "Kreslí čáry rámečků kolem každé buňky stránky pro vodítka k ořezu nebo vizuální oddělení."
 title = "Přidat rámečky"
-text = "Povolte rámečky pro kreslení čar kolem každé umístěné stránky. Může to pomoci s vizuálním oddělením nebo ořezem."
 
-[pageLayout.marginsBorders.tooltip.borderWidth]
-title = "Tloušťka rámečku"
-text = "Tloušťka rámečku se uplatní pouze při zapnutých rámečcích. Vyšší hodnoty vytvářejí silnější čáry."
-
-[pageLayout.advanced.tooltip.header]
-title = "Pokročilé možnosti rozložení"
-
-[pageLayout.advanced.tooltip.orientation]
-title = "Orientace"
-text = "Zvolte výslednou orientaci listu. Na výšku je vhodnější pro vysoký obsah, na šířku lépe sedí širšímu rozložení."
-
-[pageLayout.advanced.tooltip.arrangement]
+[pageLayout.tooltip.arrangement]
+bullet1 = "Podle řádků: Vyplňovat řádek po řádku (zleva doprava nebo zprava doleva)."
+bullet2 = "Podle sloupců: Vyplňovat shora dolů, sloupec po sloupci."
+text = "Určuje pořadí, v jakém stránky vyplňují mřížku:"
 title = "Uspořádání stránek"
-text = "Určuje, zda stránky vyplňují mřížku po řádcích nebo po sloupcích."
-bullet1 = "Podle řádků: Vyplnit nejprve každý řádek."
-bullet2 = "Podle sloupců: Vyplnit nejprve každý sloupec."
 
-[pageLayout.advanced.tooltip.readingDirection]
+[pageLayout.tooltip.header]
+title = "Průvodce rozložením stránky"
+
+[pageLayout.tooltip.mode]
+bullet1 = "Výchozí: Vyberte předvolbu a mřížka se vypočítá automaticky."
+bullet2 = "Vlastní: Nastavte řádky a sloupce ručně."
+text = "Zvolte, jak bude mřížka nastavena:"
+title = "Režim"
+
+[pageLayout.tooltip.orientation]
+bullet1 = "Na výšku: Vyšší než širší."
+bullet2 = "Na šířku: Širší než vyšší."
+text = "Nastaví orientaci výstupního listu:"
+title = "Orientace"
+
+[pageLayout.tooltip.overview]
+text = "Umístěte více stránek na jeden list pro letáky nebo úsporu papíru."
+title = "Co je rozložení stránky?"
+
+[pageLayout.tooltip.pagesPerSheet]
+text = "Zvolte počet stránek na list (např. 4 → 2×2, 9 → 3×3)."
+title = "Stránek na list (výchozí režim)"
+
+[pageLayout.tooltip.readingDirection]
+bullet1 = "LTR: Zleva doprava."
+bullet2 = "RTL: Zprava doleva."
+text = "Řídí vodorovné pořadí stránek:"
 title = "Směr čtení"
-text = "Nastaví vodorovné pořadí v mřížce, užitečné pro konvence dokumentů zleva doprava i zprava doleva."
-bullet1 = "LTR: Pořadí zleva doprava."
-bullet2 = "RTL: Pořadí zprava doleva."
+
+[pageLayout.tooltip.rowsCols]
+text = "Nastavte přesné rozměry mřížky. Celkem stránek na list = řádky × sloupce."
+title = "Řádky a sloupce (vlastní režim)"
 
 [pageRemover]
 header = "Odstranění stránek z PDF"
@@ -4777,6 +5150,9 @@ title = "Tipy"
 autoClose = "Toto okno se zavře automaticky..."
 billingPeriod = "Fakturační období"
 canCloseWindow = "Toto okno můžete nyní zavřít."
+checkoutInstructions = "Dokončete nákup v právě otevřeném okně prohlížeče. Po dokončení platby se sem vraťte a klikněte na tlačítko níže pro aktualizaci fakturačních informací."
+checkoutOpened = "Pokladna otevřena v prohlížeči"
+closeLater = "Udělám to později"
 emailInvalid = "Zadejte prosím platnou e-mailovou adresu"
 enterpriseNote = "Počet míst lze upravit při platbě (1–1000)."
 error = "Chyba platby"
@@ -4798,6 +5174,7 @@ perMonth = "/měsíc"
 perYear = "/rok"
 preparing = "Připravujeme vaši platbu..."
 redirecting = "Přesměrování na zabezpečenou pokladnu..."
+refreshBilling = "Dokončil(a) jsem platbu – aktualizovat fakturaci"
 stripeNotConfigured = "Stripe není nastaven"
 stripeNotConfiguredMessage = "Integrace plateb Stripe není nakonfigurována. Kontaktujte prosím svého správce."
 success = "Platba úspěšná!"
@@ -4809,10 +5186,6 @@ upgradeCompleteMessage = "Vaše předplatné bylo úspěšně upgradováno. Vá�
 upgradeSuccess = "Platba proběhla úspěšně! Vaše předplatné bylo upgradováno. Licence na vašem serveru byla aktualizována. Brzy obdržíte potvrzovací e-mail."
 upgradeTitle = "Upgradovat na {{planName}}"
 yearly = "Ročně"
-checkoutOpened = "Pokladna otevřena v prohlížeči"
-checkoutInstructions = "Dokončete nákup v právě otevřeném okně prohlížeče. Po dokončení platby se sem vraťte a klikněte na tlačítko níže pro aktualizaci fakturačních informací."
-refreshBilling = "Dokončil(a) jsem platbu – aktualizovat fakturaci"
-closeLater = "Udělám to později"
 
 [payment.emailStage]
 continue = "Pokračovat"
@@ -5036,13 +5409,6 @@ prompt = "Vyberte stránku pro extrakci tabulky"
 submit = "Extrahovat"
 title = "PDF na CSV"
 
-[PDFToXLSX]
-header = "PDF do Excelu"
-prompt = "Vyberte stránky pro extrakci tabulek"
-submit = "Převést"
-title = "PDF do Excelu (XLSX)"
-tags = "tabulkový sešit,excel,xlsx,tabulka,extrakce,převod"
-
 [PDFToHTML]
 credit = "Tato služba používá pdftohtml pro konverzi souborů."
 header = "PDF na HTML"
@@ -5141,6 +5507,13 @@ title = "PDF na Word"
 [PDFToWord.selectText]
 1 = "Formát výstupního souboru"
 
+[PDFToXLSX]
+header = "PDF do Excelu"
+prompt = "Vyberte stránky pro extrakci tabulek"
+submit = "Převést"
+tags = "tabulkový sešit,excel,xlsx,tabulka,extrakce,převod"
+title = "PDF do Excelu (XLSX)"
+
 [PDFToXML]
 credit = "Tato služba používá LibreOffice pro konverzi souborů."
 header = "PDF na XML"
@@ -5206,10 +5579,10 @@ manage = "Spravovat"
 perMonth = "/měsíc"
 perSeat = "/místo"
 popular = "Oblíbené"
-selectPlan = "Vybrat plán"
-selectCredits = "Vyberte množství kreditů"
-showComparison = "Porovnat všechny funkce"
 purchase = "Zakoupit"
+selectCredits = "Vyberte množství kreditů"
+selectPlan = "Vybrat plán"
+showComparison = "Porovnat všechny funkce"
 totalCost = "Celková cena"
 upgrade = "Upgradovat"
 withServer = "+ Serverový plán"
@@ -5218,19 +5591,29 @@ withServer = "+ Serverový plán"
 subtitle = "Podrobnosti vašeho aktuálního předplatného"
 title = "Aktivní plán"
 
+[plan.api]
+large = "5,000 kreditů"
+medium = "1,000 kreditů"
+small = "500 kreditů"
+xsmall = "100 kreditů"
+
+[plan.apiPackages]
+subtitle = "Pořiďte kredity API pro své aplikace"
+title = "Balíčky kreditů API"
+
 [plan.availablePlans]
-subtitle = "Vyberte plán, který vám vyhovuje"
 loadError = "Nelze načíst ceny tarifů. Používají se výchozí hodnoty."
+subtitle = "Vyberte plán, který vám vyhovuje"
 title = "Dostupné plány"
 
 [plan.enterprise]
-siteLicense = "Site License"
 highlight1 = "Vlastní ceny"
 highlight2 = "Vyhrazená podpora"
 highlight3 = "Nejnovější funkce"
 name = "Enterprise"
 requiresServer = "Vyžaduje Server"
 requiresServerMessage = "Nejprve prosím přejděte na plán Server a teprve poté na Enterprise."
+siteLicense = "Site License"
 
 [plan.feature]
 api = "Přístup k API"
@@ -5302,16 +5685,6 @@ successMessage = "Your license has been successfully activated. You can now clos
 name = "Team"
 siteLicense = "Site License"
 
-[plan.api]
-large = "5,000 kreditů"
-medium = "1,000 kreditů"
-small = "500 kreditů"
-xsmall = "100 kreditů"
-
-[plan.apiPackages]
-subtitle = "Pořiďte kredity API pro své aplikace"
-title = "Balíčky kreditů API"
-
 [plan.trial]
 badge = "Zkušební"
 continueWithFree = "Pokračovat s bezplatným tarifem"
@@ -5326,77 +5699,6 @@ subscribeToPro = "Předplatit Pro"
 subscriptionScheduled = "Předplatné naplánováno – začíná {{date}}"
 title = "Aktivní bezplatná zkušební verze"
 
-[credits]
-enableOverageBilling = "Povolit nadlimitní fakturaci"
-maybeLater = "Možná později"
-upgrade = "Upgradovat"
-
-[credits.modal]
-advancedMonitoring = "Pokročilé monitorování"
-allInOneWorkspace = "Vše v jednom: pracovní prostor pro PDF (prohlížeč, nástroje a agent)"
-apiSandbox = "API sandbox"
-contactSales = "Kontaktovat obchodní oddělení"
-creditsRemaining = "{{current}} z {{total}} zbývá"
-creditsThisMonth = "Měsíční kredity"
-current = "Aktuální tarif"
-customPricing = "Vlastní"
-customSmartFolders = "Vlastní chytré složky"
-dedicatedSupportSlas = "Vyhrazená podpora a SLA"
-enterpriseSubscription = "Enterprise"
-everythingInCredits = "Vše z Credits, navíc:"
-everythingInFree = "Vše z Free, navíc:"
-fasterThroughput = "10× rychlejší propustnost"
-forRegularWork = "Pro běžnou práci s PDF:"
-freeTier = "Bezplatný tarif"
-fullyPrivateFiles = "Plně soukromé soubory"
-largeFileProcessing = "Zpracování velkých souborů"
-managedMemberMessage = "Máte neomezený přístup ke kreditům prostřednictvím svého týmu. Pokud potřebujete pomoc, obraťte se na vedoucího týmu."
-managedMemberTitle = "Neomezené kredity"
-meteringBillingNote = "Nadlimitní kredity jsou fakturovány měsíčně spolu s vaším předplatným Team. Využití můžete kdykoli sledovat v nastavení účtu."
-meteringExplanation = "Váš plán Team zahrnuje {{credits}} kreditů měsíčně. Po jejich vyčerpání vám nadlimitní fakturace automaticky poskytne další kredity, abyste nemuseli přerušovat práci."
-meteringIncluded = "{{credits}} kreditů/měsíc v ceně u tarifu Team"
-meteringNoCommitment = "Bez závazků, zrušit lze kdykoli"
-meteringNeverRunOut = "Kredity vám nikdy nedojdou"
-meteringPayAsYouGo = "Plaťte jen za to, co využijete"
-meteringPrice = "Další kredity za {{price}}/kredit"
-meteringTitle = "Nadlimitní fakturace dle skutečného využití"
-monthlyCredits = "měsíčních kreditů"
-orgWideAccess = "Řízení přístupu napříč organizací"
-overage = "nadlimit"
-perMonth = "/měsíc"
-popular = "Oblíbené"
-premiumAiModels = "Prémiové AI modely"
-prioritySupport = "Prioritní podpora"
-privateDocCloud = "Soukromé úložiště dokumentů"
-ragFineTuning = "RAG + fine-tuning"
-secureApiAccess = "Zabezpečený přístup k API"
-selfHostLink = "Prostudovat dokumentaci a tarify"
-selfHostPrompt = "Chcete hostovat sami?"
-standardThroughput = "Standardní propustnost"
-subtitle = "Přejděte na Team pro 10× více kreditů a rychlejší zpracování."
-subtitlePro = "Povolte automatickou nadlimitní fakturaci, aby vám kredity nikdy nedošly."
-teamLeaderOnly = "Nadlimitní fakturaci může povolit pouze vedoucí týmu"
-teamSubscription = "Team"
-titleExhausted = "Vyčerpali jste bezplatné kredity"
-titleExhaustedPro = "Došly vám kredity"
-unlimitedApiAccess = "Neomezený přístup k API"
-unlimitedMonthlyCredits = "Site License"
-unlimitedSeats = "Neomezený počet uživatelů"
-
-[credits.modal.features]
-everythingInCredits = "Vše z Credits, navíc:"
-everythingInFree = "Vše z Free, navíc:"
-forRegularWork = "Pro běžnou práci s PDF:"
-
-[credits.insufficient]
-brief = "Nedostatek kreditů. Potřebujete {{required}} kreditů, ale máte {{current}}."
-freeTier = "Přejděte na Team pro 10× více kreditů a neomezenou nadlimitní fakturaci."
-managedMember = "Obraťte se prosím na vedoucího svého týmu."
-message = "Nemáte dostatek kreditů pro spuštění {{tool}}. Aktuálně máte {{current}} kreditů."
-messageWithAmount = "Pro spuštění {{tool}} potřebujete {{required}} kreditů, ale máte pouze {{current}}."
-teamMember = "Povolte nadlimitní fakturaci, aby vám kredity nikdy nedošly."
-title = "Nedostatek kreditů"
-
 [printFile]
 header = "Tisk souboru na tiskárně"
 submit = "Tisknout"
@@ -5406,21 +5708,274 @@ title = "Tisk souboru"
 1 = "Vyberte soubor k tisku"
 2 = "Zadejte název tiskárny"
 
+[provider.googledrive]
+name = "Google Drive"
+scope = "Import souborů"
+
+[provider.googledrive.apiKey]
+description = "Google API Key pro Google Picker API z Google Cloud Console"
+label = "API Key"
+
+[provider.googledrive.appId]
+description = "Google Drive App ID z Google Cloud Console"
+label = "App ID"
+
+[provider.googledrive.clientId]
+description = "Google OAuth 2.0 Client ID z Google Cloud Console"
+label = "Client ID"
+
+[provider.googledrive.enabled]
+description = "Umožnit uživatelům importovat soubory přímo z Google Drive"
+label = "Povolit výběr souborů z Google Drive"
+
+[provider.oauth2.generic]
+name = "Obecné OAuth2"
+scope = "SSO"
+
+[provider.oauth2.generic.autoCreateUser]
+description = "Automaticky vytvořit uživatelský účet při prvním přihlášení přes OAuth2"
+label = "Automaticky vytvářet uživatele"
+
+[provider.oauth2.generic.blockRegistration]
+description = "Zabránit registraci nových uživatelů přes OAuth2"
+label = "Blokovat registraci"
+
+[provider.oauth2.generic.clientId]
+description = "OAuth2 Client ID od vašeho poskytovatele"
+label = "Client ID"
+
+[provider.oauth2.generic.clientSecret]
+description = "OAuth2 Client Secret od vašeho poskytovatele"
+label = "Client Secret"
+
+[provider.oauth2.generic.enabled]
+description = "Povolit ověřování pomocí vlastního poskytovatele OAuth2"
+label = "Povolit Generic OAuth2"
+
+[provider.oauth2.generic.issuer]
+description = "Poskytovatel, který podporuje OpenID Connect Discovery (/.well-known/openid-configuration)"
+label = "URL vydavatele"
+
+[provider.oauth2.generic.provider]
+description = "Název vašeho poskytovatele OAuth2 (např. Azure AD, Okta)"
+label = "Název poskytovatele"
+
+[provider.oauth2.generic.scopes]
+description = "OAuth2 scopes oddělené čárkami"
+label = "Scopes"
+
+[provider.oauth2.generic.useAsUsername]
+description = "Pole použité jako uživatelské jméno"
+label = "Použít jako uživatelské jméno"
+
+[provider.oauth2.github]
+scope = "Ověřování přihlášení"
+
+[provider.oauth2.github.clientId]
+description = "OAuth2 Client ID z GitHub Developer Settings"
+label = "Client ID"
+
+[provider.oauth2.github.clientSecret]
+description = "OAuth2 Client Secret z GitHub Developer Settings"
+label = "Client Secret"
+
+[provider.oauth2.github.scopes]
+description = "OAuth2 scopes oddělené čárkami"
+label = "Scopes"
+
+[provider.oauth2.github.useAsUsername]
+description = "Pole použité jako uživatelské jméno (email, login, name)"
+label = "Použít jako uživatelské jméno"
+
+[provider.oauth2.google]
+scope = "Ověřování přihlášení"
+
+[provider.oauth2.google.clientId]
+description = "OAuth2 Client ID z Google Cloud Console"
+label = "Client ID"
+
+[provider.oauth2.google.clientSecret]
+description = "OAuth2 Client Secret z Google Cloud Console"
+label = "Client Secret"
+
+[provider.oauth2.google.scopes]
+description = "OAuth2 scopes oddělené čárkami"
+label = "Scopes"
+
+[provider.oauth2.google.useAsUsername]
+description = "Pole použité jako uživatelské jméno (email, name, given_name, family_name)"
+label = "Použít jako uživatelské jméno"
+
+[provider.oauth2.keycloak]
+scope = "SSO"
+
+[provider.oauth2.keycloak.clientId]
+description = "OAuth2 Client ID z Keycloak"
+label = "Client ID"
+
+[provider.oauth2.keycloak.clientSecret]
+description = "OAuth2 Client Secret z Keycloak"
+label = "Client Secret"
+
+[provider.oauth2.keycloak.issuer]
+description = "URL koncového bodu OpenID Connect Discovery pro realm Keycloak"
+label = "URL vydavatele"
+
+[provider.oauth2.keycloak.scopes]
+description = "OAuth2 scopes oddělené čárkami"
+label = "Scopes"
+
+[provider.oauth2.keycloak.useAsUsername]
+description = "Pole použité jako uživatelské jméno (email, name, given_name, family_name, preferred_username)"
+label = "Použít jako uživatelské jméno"
+
+[provider.saml2]
+name = "SAML2"
+scope = "SSO (SAML)"
+
+[provider.saml2.autoCreateUser]
+description = "Automaticky vytvořit uživatelský účet při prvním přihlášení přes SAML2"
+label = "Automaticky vytvářet uživatele"
+
+[provider.saml2.blockRegistration]
+description = "Zabránit registraci nových uživatelů přes SAML2"
+label = "Blokovat registraci"
+
+[provider.saml2.enabled]
+description = "Povolit ověřování pomocí SAML2 (pouze Enterprise)"
+label = "Povolit SAML2"
+
+[provider.saml2.idpCert]
+description = "Cesta k certifikátu (např. classpath:okta.cert)"
+label = "Certifikát IDP"
+
+[provider.saml2.idpIssuer]
+description = "ID vašeho poskytovatele"
+label = "Vydavatel IDP"
+
+[provider.saml2.idpMetadataUri]
+description = "URI metadat vašeho poskytovatele"
+label = "IDP Metadata URI"
+
+[provider.saml2.idpSingleLoginUrl]
+description = "URL pro zahájení SSO"
+label = "IDP Single Login URL"
+
+[provider.saml2.idpSingleLogoutUrl]
+description = "URL pro zahájení SLO"
+label = "IDP Single Logout URL"
+
+[provider.saml2.privateKey]
+description = "Cesta k vašemu soukromému klíči"
+label = "Soukromý klíč"
+
+[provider.saml2.provider]
+description = "Název vašeho poskytovatele SAML2"
+label = "Název poskytovatele"
+
+[provider.saml2.registrationId]
+description = "Název vaší aplikace poskytovatele služeb (SP)"
+label = "Registration ID"
+
+[provider.saml2.spCert]
+description = "Cesta k vašemu podepisovacímu certifikátu"
+label = "Certifikát SP"
+
+[provider.smtp]
+name = "SMTP pošta"
+scope = "E-mailová upozornění"
+
+[provider.smtp.enabled]
+description = "Povolit e-mailová upozornění a funkce SMTP"
+label = "Povolit poštu"
+
+[provider.smtp.from]
+description = "E-mailová adresa použitá jako odesílatel"
+label = "Adresa odesílatele"
+
+[provider.smtp.host]
+description = "Název hostitele nebo IP adresa vašeho SMTP serveru"
+label = "SMTP hostitel"
+
+[provider.smtp.password]
+description = "Heslo pro ověřování SMTP"
+label = "SMTP heslo"
+
+[provider.smtp.port]
+description = "Číslo portu pro připojení SMTP (obvykle 25, 465 nebo 587)"
+label = "SMTP port"
+
+[provider.smtp.username]
+description = "Uživatelské jméno pro ověřování SMTP"
+label = "SMTP uživatelské jméno"
+
 [quickAccess]
+access = "Access"
+accessAddPerson = "Add another person"
+accessBack = "Back"
+accessCopyLink = "Copy link"
+accessEmail = "Email Address"
+accessEmailPlaceholder = "name@company.com"
+accessFileLabel = "File"
+accessGeneral = "General Access"
+accessInviteTitle = "Invite People"
+accessOwner = "Owner"
+accessPanel = "Document access"
+accessPeople = "People with access"
+accessRemove = "Remove"
+accessRestricted = "Restricted"
+accessRestrictedHint = "Only people with access can open"
+accessRole = "Role"
+accessRoleCommenter = "Commenter"
+accessRoleEditor = "Editor"
+accessRoleViewer = "Viewer"
+accessSelectedFile = "Selected file"
+accessSendInvite = "Send Invite"
+accessTitle = "Document Access"
+accessYou = "You"
 account = "Účet"
+activeSessions = "Active Sessions"
+activeTab = "Active"
 activity = "Aktivita"
 adminSettings = "Admin nastav."
+allSessions = "All Sessions"
 allTools = "All Tools"
 automate = "Automat."
+back = "Back"
+certSign = "Certificate Sign"
+completedSessions = "Completed Sessions"
+completedTab = "Completed"
 config = "Konfig."
+createNew = "Create New Request"
+createSession = "Create Signing Request"
+dueDate = "Due date (optional)"
 files = "Soubory"
+filterDeclined = "Declined"
+filterMine = "Mine"
+filterOverdue = "Overdue"
+filterSigned = "Signed"
 help = "Nápověda"
+newRequest = "New Request"
+noActiveSessions = "No pending sign requests or active sessions"
+noCompletedSessions = "No completed sessions"
+noFile = "No file selected"
 read = "Číst"
 reader = "Čtečka"
+refresh = "Refresh"
+requestSignatures = "Request Signatures"
+searchDocuments = "Search documents…"
+selectedFile = "Selected file"
+selectSingleFileToRequest = "Select a single PDF file to request signatures"
+selectUsers = "Select users to sign"
+selectUsersPlaceholder = "Choose participants..."
+sendingRequest = "Sending..."
 settings = "Nastav."
 showMeAround = "Show me around"
 sign = "Podepsat"
+signatureRequests = "Signature Requests"
+signYourself = "Sign Yourself"
 tours = "Tours"
+wetSign = "Add Signature"
 
 [quickAccess.helpMenu]
 adminTour = "Prohlídka administrace"
@@ -5461,15 +6016,15 @@ title = "Slova k začernění"
 failed = "Při začerňování PDF došlo k chybě."
 
 [redact.manual]
+activate = "Aktivovat nástroj začernění"
+active = "Režim začernění aktivní"
 apply = "Použít"
 applyChanges = "Použít změny"
 applyRedactions = "Apply Redactions"
 applyWarning = "⚠️ Trvalé použití, nelze vrátit zpět a data pod začerněním budou smazána"
 boxRedaction = "Začernění tažením rámečku"
-colourPicker = "Výběr barvy"
 colorLabel = "Barva začernění"
-active = "Režim začernění aktivní"
-activate = "Aktivovat nástroj začernění"
+colourPicker = "Výběr barvy"
 controlsTitle = "Ovládání ručního začernění"
 convertPDFToImageLabel = "Převést PDF na PDF-Image (použito k odstranění textu za rámečkem)"
 export = "Exportovat"
@@ -5865,6 +6420,45 @@ title = "Vysoký kontrast"
 text = "Úplně invertuje všechny barvy v PDF a vytvoří efekt podobný negativu. Vhodné pro tvorbu tmavých verzí dokumentů nebo snížení únavy očí při slabém osvětlení."
 title = "Invertovat všechny barvy"
 
+[rightRail]
+annotations = "Annotations"
+applyRedactionsFirst = "Nejprve použijte začernění"
+closePdf = "Zavřít PDF"
+closeSelected = "Zavřít vybrané soubory"
+deleteSelected = "Smazat vybrané stránky"
+deselectAll = "Zrušit výběr všeho"
+downloadAll = "Stáhnout vše"
+downloadSelected = "Stáhnout vybrané soubory"
+draw = "Kreslit"
+exitRedaction = "Opustit režim začernění"
+exportAll = "Exportovat PDF"
+exportSelected = "Exportovat vybrané stránky"
+formFill = "Vyplnit formulář"
+language = "Jazyk"
+panMode = "Režim posunu"
+print = "Tisk PDF"
+readAloud = "Čtení nahlas"
+readAloudLanguage = "Jazyk"
+readAloudSpeed = "Rychlost"
+redact = "Začernit"
+rotateLeft = "Otočit doleva"
+rotateRight = "Otočit doprava"
+ruler = "Pravítko / Měření"
+save = "Uložit"
+saveAll = "Uložit vše"
+saveAs = "Uložit jako"
+saveChanges = "Uložit změny"
+search = "Hledat v PDF"
+selectAll = "Vybrat vše"
+selectByNumber = "Vybrat podle čísel stránek"
+selectLanguage = "Vyberte jazyk"
+toggleAnnotations = "Přepnout viditelnost anotací"
+toggleAttachments = "Přepnout zobrazení příloh"
+toggleBookmarks = "Přepnout záložky"
+toggleComments = "Komentáře"
+toggleSidebar = "Přepnout postranní panel"
+toggleTheme = "Přepnout motiv"
+
 [rotate]
 rotateLeft = "Otočit proti směru hodinových ručiček"
 rotateRight = "Otočit po směru hodinových ručiček"
@@ -5887,32 +6481,6 @@ text = "Otočte stránky PDF po nebo proti směru hodinových ručiček v krocí
 
 [rotate.tooltip.header]
 title = "Přehled nastavení otáčení"
-
-[timestampPdf]
-completed = "PDF bylo úspěšně opatřeno časovým razítkem"
-desc = "Přidejte ke svému PDF časové razítko RFC 3161 pomocí důvěryhodného serveru Time Stamp Authority (TSA)."
-filenamePrefix = "timestamped"
-results = "Výsledky časového razítka"
-submit = "Použít časové razítko"
-title = "Časové razítko PDF"
-
-[timestampPdf.error]
-failed = "Při vytváření časového razítka PDF došlo k chybě."
-generic = "Vytvoření časového razítka selhalo"
-
-[timestampPdf.files]
-placeholder = "Chcete-li začít, vyberte v hlavním zobrazení soubor PDF"
-
-[timestampPdf.options]
-note = "Na server TSA se odesílá pouze hash SHA-256 vašeho dokumentu; samotný soubor PDF se na server TSA nikdy neposílá."
-title = "Server časového razítka (TSA)"
-
-[timestampPdf.options.tsaUrl]
-desc = "Vyberte důvěryhodnou autoritu časových razítek"
-label = "Vyberte server TSA"
-
-[timestampPdf.steps]
-settings = "Nastavení"
 
 [sanitize]
 completed = "Vyčištění úspěšně dokončeno"
@@ -6050,11 +6618,44 @@ toolNotAvailableLocally = "Váš server Stirling-PDF je offline a \"{{endpoint}}
 expired = "Vaše relace vypršela. Obnovte prosím stránku a zkuste to znovu."
 refreshPage = "Obnovit stránku"
 
+[sessionManagement.tooltip]
+header = "Managing Signing Sessions"
+
+[sessionManagement.tooltip.addParticipants]
+bullet1 = "New participants added to the end of signing order"
+bullet2 = "Cannot add participants after session is finalized"
+bullet3 = "Each participant receives a notification when it's their turn"
+description = "You can add more participants to an active session at any time before finalization."
+title = "Adding Participants"
+
+[sessionManagement.tooltip.finalization]
+bullet1 = "<b>Full finalization</b>: All participants have signed"
+bullet2 = "<b>Partial finalization</b>: Some participants haven't signed yet"
+bullet3 = "Unsigned participants will be excluded from the final document"
+bullet4 = "Once finalized, you can load the signed PDF into active files"
+description = "Finalization combines all signatures into a single signed PDF. This action cannot be undone."
+title = "Session Finalization"
+
+[sessionManagement.tooltip.participantRemoval]
+bullet1 = "Cannot remove participants who have already signed"
+bullet2 = "Removed participants no longer receive notifications"
+bullet3 = "Signing order adjusts automatically"
+description = "Participants can be removed from sessions before they sign."
+title = "Removing Participants"
+
+[sessionManagement.tooltip.signatureOrder]
+bullet1 = "Each signature is applied sequentially to the PDF"
+bullet2 = "Later signers can see earlier signatures"
+bullet3 = "Critical for approval workflows and legal chains of custody"
+description = "The order you specify when creating the session determines who signs first."
+title = "Signature Order"
+
 [settings.configuration]
 advanced = "Pokročilé"
 database = "Databáze"
 endpoints = "Endpoints"
 features = "Funkce"
+storageSharing = "File Storage & Sharing"
 systemSettings = "Systémová nastavení"
 title = "Konfigurace"
 
@@ -6070,70 +6671,6 @@ user = "Přihlášen jako"
 local = "Pouze místní"
 saas = "Stirling Cloud"
 selfhosted = "Vlastní hosting"
-
-[settings.planBilling]
-currentPlan = "Aktuální tarif"
-loading = "Načítání fakturačních informací..."
-notAvailable = "Plán a fakturace jsou dostupné pouze při připojení ke Stirling Cloud (režim SaaS)."
-title = "Plán a fakturace"
-
-[settings.planBilling.billing]
-manageBilling = "Spravovat fakturaci"
-nextBillingDate = "Další datum fakturace"
-overageCost = "Aktuální cena nadlimitu: {{amount}} ({{credits}} kreditů)"
-
-[settings.planBilling.credits]
-estimatedCost = "Odhadovaná cena: {{amount}}"
-freeTierInfo = "Bezplatný plán zahrnuje {{freeCredits}} kreditů měsíčně. Přejděte na Team pro {{teamCredits}} kreditů/měsíc a nadlimitní fakturaci dle skutečného využití."
-included = "{{count}} kreditů/měsíc (v ceně)"
-noOverage = "Tento měsíc nemáte žádné nadlimitní poplatky. Využíváte zahrnutých {{count}} kreditů."
-overage = "+ {{count}} nadlimit"
-overageInfo = "Nadlimitní kredity jsou účtovány {{price}} za kredit. Zaplatíte jen za to, co využijete nad svůj měsíční limit."
-title = "Využití kreditů"
-
-[settings.planBilling.errors]
-fetchFailed = "Nelze načíst fakturační data"
-retry = "Zkusit znovu"
-
-[settings.planBilling.status]
-active = "Aktivní"
-canceled = "Zrušeno"
-pastDue = "Po splatnosti"
-trial = "Zkušební verze"
-
-[settings.planBilling.tier]
-enterprise = "Enterprise"
-enterpriseDescription = "Vlastní enterprise funkce a podpora"
-free = "Free"
-freeDescription = "50 kreditů měsíčně"
-team = "Team"
-teamBadge = "Team"
-teamDescription = "500 kreditů/měsíc v ceně, automatická nadlimitní fakturace pro nepřerušovanou službu"
-teamTooltipCredits = "Plán Team zahrnuje {{credits}} kreditů/měsíc."
-teamTooltipFineprint = "Platíte jen za to, co využijete nad zahrnuté kredity."
-teamTooltipOverage = "Automatická nadlimitní fakturace {{price}}/kredit zajišťuje nepřerušovanou službu."
-
-[settings.planBilling.team]
-managedByTeam = "Spravováno týmem"
-memberCount = "{{count}} členů týmu"
-
-[settings.planBilling.trial]
-daysRemaining = "Zbývá {{days}} dní"
-daysRemainingFull = "Vaše zkušební verze skončí za {{days}} dní"
-endDate = "Vyprší: {{date}}"
-endsOn = "Konec zkušební verze"
-title = "Aktivní zkušební verze"
-
-[settings.planBilling.upgrade]
-cta = "Přejít na Team"
-featureApi = "Přístup k API pro automatizaci"
-featureCredits = "{{teamCredits}} kreditů měsíčně (oproti {{freeCredits}} u Free)"
-featureMembers = "Neomezený počet členů týmu"
-featureSupport = "Prioritní podpora"
-featureThroughput = "Rychlejší propustnost zpracování"
-opensInBrowser = "Otevře se v prohlížeči pro dokončení upgradu"
-subtitle = "Přejděte na Team a získejte:"
-title = "Upgradujte svůj tarif"
 
 [settings.developer]
 apiKeys = "API klíče"
@@ -6217,6 +6754,70 @@ plan = "Plán"
 title = "Licencování a analytika"
 usageAnalytics = "Analytika využití"
 
+[settings.planBilling]
+currentPlan = "Aktuální tarif"
+loading = "Načítání fakturačních informací..."
+notAvailable = "Plán a fakturace jsou dostupné pouze při připojení ke Stirling Cloud (režim SaaS)."
+title = "Plán a fakturace"
+
+[settings.planBilling.billing]
+manageBilling = "Spravovat fakturaci"
+nextBillingDate = "Další datum fakturace"
+overageCost = "Aktuální cena nadlimitu: {{amount}} ({{credits}} kreditů)"
+
+[settings.planBilling.credits]
+estimatedCost = "Odhadovaná cena: {{amount}}"
+freeTierInfo = "Bezplatný plán zahrnuje {{freeCredits}} kreditů měsíčně. Přejděte na Team pro {{teamCredits}} kreditů/měsíc a nadlimitní fakturaci dle skutečného využití."
+included = "{{count}} kreditů/měsíc (v ceně)"
+noOverage = "Tento měsíc nemáte žádné nadlimitní poplatky. Využíváte zahrnutých {{count}} kreditů."
+overage = "+ {{count}} nadlimit"
+overageInfo = "Nadlimitní kredity jsou účtovány {{price}} za kredit. Zaplatíte jen za to, co využijete nad svůj měsíční limit."
+title = "Využití kreditů"
+
+[settings.planBilling.errors]
+fetchFailed = "Nelze načíst fakturační data"
+retry = "Zkusit znovu"
+
+[settings.planBilling.status]
+active = "Aktivní"
+canceled = "Zrušeno"
+pastDue = "Po splatnosti"
+trial = "Zkušební verze"
+
+[settings.planBilling.team]
+managedByTeam = "Spravováno týmem"
+memberCount = "{{count}} členů týmu"
+
+[settings.planBilling.tier]
+enterprise = "Enterprise"
+enterpriseDescription = "Vlastní enterprise funkce a podpora"
+free = "Free"
+freeDescription = "50 kreditů měsíčně"
+team = "Team"
+teamBadge = "Team"
+teamDescription = "500 kreditů/měsíc v ceně, automatická nadlimitní fakturace pro nepřerušovanou službu"
+teamTooltipCredits = "Plán Team zahrnuje {{credits}} kreditů/měsíc."
+teamTooltipFineprint = "Platíte jen za to, co využijete nad zahrnuté kredity."
+teamTooltipOverage = "Automatická nadlimitní fakturace {{price}}/kredit zajišťuje nepřerušovanou službu."
+
+[settings.planBilling.trial]
+daysRemaining = "Zbývá {{days}} dní"
+daysRemainingFull = "Vaše zkušební verze skončí za {{days}} dní"
+endDate = "Vyprší: {{date}}"
+endsOn = "Konec zkušební verze"
+title = "Aktivní zkušební verze"
+
+[settings.planBilling.upgrade]
+cta = "Přejít na Team"
+featureApi = "Přístup k API pro automatizaci"
+featureCredits = "{{teamCredits}} kreditů měsíčně (oproti {{freeCredits}} u Free)"
+featureMembers = "Neomezený počet členů týmu"
+featureSupport = "Prioritní podpora"
+featureThroughput = "Rychlejší propustnost zpracování"
+opensInBrowser = "Otevře se v prohlížeči pro dokončení upgradu"
+subtitle = "Přejděte na Team a získejte:"
+title = "Upgradujte svůj tarif"
+
 [settings.policiesPrivacy]
 legal = "Právní"
 privacy = "Soukromí"
@@ -6253,6 +6854,9 @@ security = "Zabezpečení"
 telegram = "Telegram"
 title = "Zabezpečení a ověřování"
 
+[settings.team]
+title = "Tým"
+
 [settings.tooltips]
 enableLoginFirst = "Nejprve povolte režim přihlášení"
 requiresEnterprise = "Vyžaduje licenci Enterprise"
@@ -6262,21 +6866,6 @@ people = "Lidé"
 teams = "Týmy"
 title = "Pracovní prostor"
 
-[settings.team]
-title = "Tým"
-
-[localMode]
-toolUnavailable = "Tento nástroj vyžaduje účet. Přihlaste se ke Stirling Cloud nebo se připojte k samostatně hostovanému serveru, abyste jej mohli použít."
-
-[localMode.banner]
-message = "Přihlaste se a odemkněte všechny nástroje."
-signIn = "Přihlásit se"
-title = "Spuštěno lokálně"
-
-[localMode.toolPicker]
-message = "Přihlaste se a odemkněte všechny nástroje."
-signIn = "Přihlásit se"
-
 [setup]
 description = "Začněte výběrem způsobu používání Stirling PDF"
 welcome = "Vítejte ve Stirling PDF"
@@ -6284,7 +6873,6 @@ welcome = "Vítejte ve Stirling PDF"
 [setup.login]
 connectingTo = "Připojuji se k:"
 hideInstructions = "Skrýt pokyny"
-skipSignIn = "Pokračovat bez přihlášení"
 instructions = "Chcete-li povolit přihlášení na vašem serveru Stirling PDF:"
 instructionsEnvVar = "Nastavte proměnnou prostředí:"
 instructionsOrYml = "Nebo v settings.yml:"
@@ -6294,6 +6882,7 @@ orContinueWith = "Nebo pokračovat e-mailem"
 serverRequirement = "Poznámka: Na serveru musí být povoleno přihlášení."
 showInstructions = "Jak povolit?"
 signInWith = "Přihlásit se pomocí"
+skipSignIn = "Pokračovat bez přihlášení"
 sso = "Jednotné přihlášení"
 submit = "Přihlásit se"
 subtitle = "Zadejte přihlašovací údaje pro pokračování"
@@ -6529,6 +7118,46 @@ saved = "Uložené"
 text = "Text"
 title = "Typ podpisu"
 
+[signatureSettings.tooltip]
+header = "Signature Appearance Settings"
+
+[signatureSettings.tooltip.location]
+bullet1 = "Examples: \"New York, USA\", \"London Office\", \"Remote\""
+bullet2 = "Not the same as page position"
+bullet3 = "May be required for certain legal jurisdictions"
+description = "Optional geographic location where the signature was applied. Stored in certificate metadata."
+title = "Signature Location"
+
+[signatureSettings.tooltip.logo]
+bullet1 = "Displayed alongside signature and text"
+bullet2 = "Supports PNG, JPG formats"
+bullet3 = "Enhances professional appearance"
+description = "Add a company logo to visible signatures for branding and authenticity."
+title = "Company Logo"
+
+[signatureSettings.tooltip.reason]
+bullet1 = "Examples: \"Approval\", \"Contract Agreement\", \"Review Complete\""
+bullet2 = "Visible in PDF signature properties"
+bullet3 = "Useful for audit trails and compliance"
+description = "Optional text explaining why the document is being signed. Stored in certificate metadata."
+title = "Signature Reason"
+
+[signatureSettings.tooltip.visibility]
+bullet1 = "<b>Visible</b>: Signature appears on PDF with custom appearance"
+bullet2 = "<b>Invisible</b>: Certificate embedded without visual mark"
+bullet3 = "Invisible signatures still provide cryptographic validation"
+description = "Controls whether the signature is visible on the document or embedded invisibly."
+title = "Signature Visibility"
+
+[signRequest]
+declined = "Sign request declined"
+fetchFailed = "Failed to load sign request"
+signed = "Document signed successfully"
+
+[signSession]
+created = "Signing request sent"
+createFailed = "Failed to create signing request"
+
 [signup]
 accountCreatedSuccessfully = "Účet byl úspěšně vytvořen! Nyní se můžete přihlásit."
 alreadyHaveAccount = "Už máte účet? Přihlaste se"
@@ -6608,15 +7237,15 @@ desc = "Automatické rozdělení pomocí oddělovacích listů"
 name = "Oddělovač stránek"
 tooltip = "Použijte mezi dokumenty při skenování oddělovací listy s QR kódem"
 
-[split.methods.byPoster]
-name = "Tisknutelné části"
-desc = "Rozdělit velké stránky na tisknutelné velikosti"
-tooltip = "Rozdělit nadrozměrné stránky na menší části vhodné pro tisk na standardní papír (A4, Letter atd.)"
-
 [split.methods.byPages]
 desc = "Vyjmout konkrétní stránky (1,3,5–10)"
 name = "Čísla stránek"
 tooltip = "Zadejte čísla stránek oddělená čárkami nebo rozsahy s pomlčkami"
+
+[split.methods.byPoster]
+desc = "Rozdělit velké stránky na tisknutelné velikosti"
+name = "Tisknutelné části"
+tooltip = "Rozdělit nadrozměrné stránky na menší části vhodné pro tisk na standardní papír (A4, Letter atd.)"
 
 [split.methods.bySections]
 desc = "Rozdělit stránky na mřížkové sekce"
@@ -6644,27 +7273,27 @@ title = "Zvolte svou metodu rozdělení"
 text = "Zvolte, jak chcete rozdělit svůj PDF dokument. Každá metoda je optimalizována pro jiné případy použití a typy dokumentů."
 title = "Výběr metody rozdělení"
 
+[split.poster]
+rightToLeft = "Rozdělit zprava doleva"
+
+[split.poster.pageSize]
+description = "Velikost výstupních stránek pro tisk"
+label = "Cílová velikost stránky"
+
+[split.poster.xFactor]
+description = "Počet sloupců, na které se každá stránka rozdělí"
+label = "Horizontální dělení"
+
+[split.poster.yFactor]
+description = "Počet řádků, na které se každá stránka rozdělí"
+label = "Vertikální dělení"
+
 [split.settings]
 selectMethodFirst = "Nejprve vyberte metodu rozdělení"
 
 [split.steps]
 chooseMethod = "Vybrat metodu"
 settings = "Nastavení"
-
-[split.poster]
-rightToLeft = "Rozdělit zprava doleva"
-
-[split.poster.pageSize]
-label = "Cílová velikost stránky"
-description = "Velikost výstupních stránek pro tisk"
-
-[split.poster.xFactor]
-label = "Horizontální dělení"
-description = "Počet sloupců, na které se každá stránka rozdělí"
-
-[split.poster.yFactor]
-label = "Vertikální dělení"
-description = "Počet řádků, na které se každá stránka rozdělí"
 
 [split.tooltip.byChapters]
 bullet1 = "Úroveň záložek: Na které úrovni rozdělit (1 = nejvyšší úroveň)"
@@ -6703,6 +7332,13 @@ bullet5 = "Povolte režim duplexu, pokud skenujete obě strany oddělovacích li
 text = "Automaticky rozdělí skenované dokumenty pomocí fyzických oddělovacích listů s QR kódy. Ideální pro zpracování více dokumentů skenovaných společně."
 title = "Rozdělit pomocí oddělovače stránek"
 
+[split.tooltip.byPages]
+bullet1 = "Jednotlivé body: 3,7 (rozdělí po stránkách 3 a 7)"
+bullet2 = "Rozsahové body: 3–8 (rozdělí před stránkou 3 a po stránce 8)"
+bullet3 = "Smíšené: 2,5–10,15 (rozdělí po stránce 2, před stránkou 5, po stránce 10 a po stránce 15)"
+text = "Rozdělte PDF na konkrétních číslech stránek. Použití 'n' rozdělí po stránce n. Použití 'n-m' rozdělí před stránkou n a po stránce m."
+title = "Rozdělit na číslech stránek"
+
 [split.tooltip.byPoster]
 bullet1 = "Cílová velikost stránky: Zvolte výstupní formát papíru (A4, Letter atd.)"
 bullet2 = "Horizontální/vertikální dělení: Velikost mřížky pro rozdělení"
@@ -6710,13 +7346,6 @@ bullet3 = "Zprava doleva: Obrátit pořadí sloupců pro RTL rozvržení"
 bullet4 = "Vytiskněte a složte díly pro vytvoření plakátu"
 text = "Rozdělte velké stránky PDF na menší tisknutelné části vhodné pro standardní formáty papíru. Ideální pro tvorbu plakátových tisků z nadrozměrných stránek."
 title = "Rozdělení pro tisk plakátu"
-
-[split.tooltip.byPages]
-bullet1 = "Jednotlivé body: 3,7 (rozdělí po stránkách 3 a 7)"
-bullet2 = "Rozsahové body: 3–8 (rozdělí před stránkou 3 a po stránce 8)"
-bullet3 = "Smíšené: 2,5–10,15 (rozdělí po stránce 2, před stránkou 5, po stránce 10 a po stránce 15)"
-text = "Rozdělte PDF na konkrétních číslech stránek. Použití 'n' rozdělí po stránce n. Použití 'n-m' rozdělí před stránkou n a po stránce m."
-title = "Rozdělit na číslech stránek"
 
 [split.tooltip.bySections]
 bullet1 = "Horizontálně: Počet řádků k vytvoření"
@@ -6816,6 +7445,106 @@ storageQuotaExceeded = "Kvóta úložiště byla překročena. Před nahráním 
 storageUsed = "Využito dočasného úložiště"
 temporaryNotice = "Soubory jsou dočasně uloženy ve vašem prohlížeči a mohou být automaticky vymazány"
 
+[storageShare]
+accessDenied = "You do not have access to this shared file. Ask the owner to share it with you."
+accessDeniedBody = "You do not have access to this file. Ask the owner to share it with you."
+accessDeniedTitle = "No access"
+accessed = "Accessed"
+accessFailed = "Unable to load activity."
+accessLimitedCommenter = "Comment access is coming soon. Ask the owner for editor access if you need to download."
+accessLimitedTitle = "Limited access"
+accessLimitedViewer = "This link is view-only. Ask the owner for editor access if you need to download."
+addUser = "Add"
+bulkDescription = "Create one link to share all selected files with signed-in users."
+bulkTitle = "Share selected files"
+commenterHint = "Commenting is coming soon."
+copied = "Link copied to clipboard"
+copy = "Copy"
+copyFailed = "Copy failed"
+copyLink = "Copy share link"
+createdAt = "Created"
+description = "Create a share link for this file. Signed-in users with the link can access it."
+download = "Download"
+downloaded = "Downloaded"
+downloadFailed = "Unable to download this file."
+downloadsCount = "Downloads: {{count}}"
+emailWarningBody = "This looks like an email address. If this person is not already a Stirling PDF user, they will not be able to access the file."
+emailWarningConfirm = "Share anyway"
+emailWarningTitle = "Email address"
+errorTitle = "Share failed"
+expiredBody = "This share link is invalid or has expired."
+expiredTitle = "Link expired"
+failure = "Unable to generate a share link. Please try again."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+generate = "Generate Link"
+generated = "Share link generated"
+goToLogin = "Go to login"
+hideActivity = "Hide activity"
+invalidUsername = "Enter a valid username or email address."
+lastAccessed = "Last accessed"
+linkAccessTitle = "Share link access"
+linkLabel = "Share link"
+linksDisabled = "Share links are disabled."
+linksDisabledBody = "Share links are disabled by your server settings."
+loadFailed = "Unable to open shared file."
+loading = "Loading share link..."
+loginPrompt = "Sign in to access this shared file."
+loginRequired = "Login required"
+manage = "Manage sharing"
+manageDescription = "Create and manage links to share this file."
+manageLoadFailed = "Unable to load share links."
+manageTitle = "Manage Sharing"
+noActivity = "No activity yet."
+noLinks = "No active share links yet."
+noSharedUsers = "No users have access yet."
+openInApp = "Open in Stirling PDF"
+ownerLabel = "Owner"
+ownerOnly = "Only the owner can manage sharing."
+ownerUnknown = "Unknown"
+removeLink = "Remove link"
+removeUser = "Remove"
+requiresLogin = "This shared file requires login."
+revoked = "Share link removed"
+revokeFailed = "Unable to remove the share link."
+roleCommenter = "Commenter"
+roleEditor = "Editor"
+roleLabel = "Role"
+roleViewer = "Viewer"
+selectSingleFile = "Select a single file to manage sharing."
+sharedUsersTitle = "Shared users"
+shareHeading = "Shared file"
+sharingDisabled = "Sharing is disabled."
+sharingDisabledBody = "Sharing has been disabled by your server settings."
+title = "Share File"
+titleDefault = "Shared file"
+tryAgain = "Please try again later."
+unknownUser = "Unknown user"
+userAdded = "User added to shared list."
+userAddFailed = "Unable to share with that user."
+usernameLabel = "Username or email"
+usernamePlaceholder = "Enter a username or email"
+userRemoved = "User removed from shared list."
+userRemoveFailed = "Unable to remove that user."
+viewActivity = "View activity"
+viewed = "Viewed"
+viewsCount = "Views: {{count}}"
+
+[storageUpload]
+bulkDescription = "This uploads the selected files to your server storage."
+bulkTitle = "Upload selected files"
+description = "This uploads the current file to server storage for your own access."
+errorTitle = "Upload failed"
+failure = "Upload failed. Please check your login and storage settings."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+hint = "Public links and access modes are controlled by your server settings."
+more = " +{{count}} more"
+success = "Uploaded to server"
+title = "Upload to Server"
+updateButton = "Update on Server"
+uploadButton = "Upload to Server"
+
 [subscription]
 cancelsOn = "Ruší se {{date}}"
 renewsOn = "Obnovuje se {{date}}"
@@ -6859,8 +7588,116 @@ title = "API Dokumentace"
 [tableExtraxt]
 tags = "CSV,Extrakce tabulek,extrahovat,převést"
 
+[team]
+cancelInviteError = "Zrušení pozvánky se nezdařilo"
+confirmCancelInvite = "Opravdu chcete tuto pozvánku zrušit?"
+confirmLeave = "Opravdu chcete tento tým opustit?"
+confirmLeaveLeader = "Jako vedoucí týmu budete odstraněni z týmu. Opravdu chcete odejít?"
+confirmRemove = "Opravdu chcete tohoto člena odstranit?"
+editName = "Upravit název týmu"
+inviteCancelled = "Pozvánka zrušena"
+inviteError = "Odeslání pozvánky se nezdařilo"
+inviteSent = "Pozvánka úspěšně odeslána"
+leader = "Vedoucí"
+leaveButton = "Opustit tým"
+leaveError = "Odchod z týmu se nezdařil"
+leaveSuccess = "Úspěšně jste opustili tým"
+loading = "Načítání informací o týmu..."
+memberCount = "{{count}} členů"
+memberRemoved = "Člen úspěšně odstraněn"
+namePlaceholder = "Zadejte název týmu"
+personal = "Osobní"
+removeError = "Nepodařilo se odstranit člena"
+renameError = "Přejmenování týmu se nezdařilo"
+renameSuccess = "Tým byl úspěšně přejmenován"
+
+[team.features]
+badge = "Funkce týmu"
+subtitle = "Spolupracujte se svým týmem"
+title = "Týmová spolupráce"
+viewPlans = "Zobrazit tarify"
+
+[team.features.billing]
+description = "Správa fakturace a předplatného"
+title = "Správa fakturace"
+
+[team.features.credits]
+description = "Sdílený fond kreditů pro všechny členy"
+title = "Sdílené kredity"
+
+[team.features.dashboard]
+description = "Zobrazení aktivity a využití týmu"
+title = "Týmový přehled"
+
+[team.features.invite]
+description = "Přidejte členy do svého týmu"
+title = "Pozvat členy"
+
+[team.invitationBanner]
+acceptButton = "Přijmout"
+message = "vás pozval(a), abyste se připojili"
+rejectButton = "Odmítnout"
+
+[team.invite]
+cancelLabel = "Zrušit"
+invalidEmail = "Neplatná e-mailová adresa"
+placeholder = "Zadejte e-mailovou adresu"
+sendButton = "Odeslat pozvánku"
+title = "Pozvat člena týmu"
+
+[team.members]
+emailColumn = "E-mail"
+empty = "Zatím žádní členové týmu"
+nameColumn = "Jméno"
+pending = "Čeká na vyřízení"
+remove = "Odebrat"
+roleColumn = "Role"
+title = "Členové týmu"
+
+[team.upgrade]
+button = "Přejít na Team"
+description = "Odemkněte funkce pro týmovou spolupráci"
+title = "Přejít na tarif Team"
+
+[textAlign]
+center = "Center"
+left = "Left"
+right = "Right"
+
 [theme]
 toggle = "Přepnout motiv"
+
+[timestampPdf]
+completed = "PDF bylo úspěšně opatřeno časovým razítkem"
+desc = "Přidejte ke svému PDF časové razítko RFC 3161 pomocí důvěryhodného serveru Time Stamp Authority (TSA)."
+filenamePrefix = "timestamped"
+results = "Výsledky časového razítka"
+submit = "Použít časové razítko"
+title = "Časové razítko PDF"
+
+[timestampPdf.error]
+failed = "Při vytváření časového razítka PDF došlo k chybě."
+generic = "Vytvoření časového razítka selhalo"
+
+[timestampPdf.files]
+placeholder = "Chcete-li začít, vyberte v hlavním zobrazení soubor PDF"
+
+[timestampPdf.options]
+note = "Na server TSA se odesílá pouze hash SHA-256 vašeho dokumentu; samotný soubor PDF se na server TSA nikdy neposílá."
+title = "Server časového razítka (TSA)"
+
+[timestampPdf.options.tsaUrl]
+desc = "Vyberte důvěryhodnou autoritu časových razítek"
+label = "Vyberte server TSA"
+
+[timestampPdf.steps]
+settings = "Nastavení"
+
+[tool]
+endpointUnavailable = "Tento nástroj není na vašem serveru dostupný."
+endpointUnavailableClickable = "V tomto režimu není k dispozici. Kliknutím se přihlaste."
+invalidParams = "Vyplňte požadovaná nastavení."
+noFiles = "Přidejte soubor pro začátek."
 
 [toolPanel]
 alpha = "Alfa"
@@ -6920,12 +7757,6 @@ pageFormatting = "Formátování stránek"
 removal = "Odstranění"
 signing = "Podepisování"
 verification = "Ověření"
-
-[tool]
-endpointUnavailable = "Tento nástroj není na vašem serveru dostupný."
-endpointUnavailableClickable = "V tomto režimu není k dispozici. Kliknutím se přihlaste."
-invalidParams = "Vyplňte požadovaná nastavení."
-noFiles = "Přidejte soubor pro začátek."
 
 [tools]
 noSearchResults = "Nebyly nalezeny žádné nástroje"
@@ -7145,6 +7976,66 @@ fileManager = "Správce souborů"
 pageEditor = "Editor stránek"
 viewer = "Prohlížeč"
 
+[viewer]
+cannotPreviewFile = "Nelze zobrazit náhled souboru"
+disableColorFilter = "Disable Colour Filter"
+dualPageView = "Zobrazení dvou stránek"
+enableDarkFilter = "Enable Dark Filter"
+enableSepiaFilter = "Enable Sepia Filter"
+firstPage = "První stránka"
+lastPage = "Poslední stránka"
+nextPage = "Další stránka"
+onlyPdfSupported = "Prohlížeč podporuje pouze soubory PDF. Tento soubor má zřejmě jiný formát."
+previousPage = "Předchozí stránka"
+resetZoom = "Reset zoom"
+singlePageView = "Zobrazení jedné stránky"
+unknownFile = "Neznámý soubor"
+zoomIn = "Přiblížit"
+zoomOut = "Oddálit"
+
+[viewer.attachments]
+empty = "Tento dokument neobsahuje žádné přílohy"
+loading = "Načítání příloh..."
+noDocument = "Otevřete PDF a zobrazte jeho přílohy."
+noMatch = "Žádné přílohy neodpovídají vašemu hledání"
+noSupport = "Podpora příloh není v tomto prohlížeči k dispozici."
+searchPlaceholder = "Hledat přílohy"
+title = "Přílohy"
+
+[viewer.comments]
+addComment = "Přidat komentář"
+addCommentPlaceholder = "Přidat komentář..."
+addLink = "Přidat odkaz"
+addReplyPlaceholder = "Přidat odpověď..."
+deleteAnnotationAndComment = "Smazat anotaci i komentář"
+deleteDescription = "Tato anotace má připojený komentář. Můžete odebrat pouze komentář z postranního panelu a ponechat anotaci, nebo vše smazat."
+deleteTitle = "Odebrat anotaci z komentářů?"
+goToLink = "Přejít na odkaz"
+hint = "Vkládejte komentáře nástroji Komentář, Vložit text nebo Nahradit text. Zobrazí se zde podle stránek."
+locateAnnotation = "Najít v dokumentu"
+moreActions = "Další akce"
+nComments = "{{count}} komentářů"
+oneComment = "1 komentář"
+pageLabel = "Stránka {{page}}"
+placeholder = "Napište svůj komentář..."
+removeCommentOnly = "Odebrat pouze komentář"
+saveReply = "Uložit odpověď"
+send = "Odeslat"
+title = "Komentáře"
+typeComment = "Komentář"
+typeInsertText = "Vložit text"
+typeReplaceText = "Nahradit text"
+viewComment = "Zobrazit komentář"
+
+[viewer.formBar]
+apply = "Použít změny"
+dismiss = "Skrýt"
+download = "Stáhnout PDF"
+hasFieldsDesc = "Toto PDF obsahuje vyplnitelná pole"
+title = "Formulářová pole"
+unsavedBadge = "Neuloženo"
+unsavedDesc = "Máte neuložené změny"
+
 [viewPdf]
 header = "Zobrazit PDF"
 tags = "zobrazit,číst,anotovat,text,obrázek"
@@ -7323,6 +8214,30 @@ title = "Text vodoznaku"
 [watermark.watermarkType]
 image = "Obrázek"
 text = "Text"
+
+[wetSignature.tooltip]
+header = "Signature Creation Methods"
+
+[wetSignature.tooltip.draw]
+bullet1 = "Customize pen color and thickness"
+bullet2 = "Clear and redraw until satisfied"
+bullet3 = "Works on touch devices (tablets, phones)"
+description = "Create a handwritten signature using your mouse or touchscreen. Best for personal, authentic signatures."
+title = "Draw Signature"
+
+[wetSignature.tooltip.type]
+bullet1 = "Choose from multiple fonts"
+bullet2 = "Customize text size and color"
+bullet3 = "Perfect for standardized signatures"
+description = "Generate a signature from typed text. Fast and consistent, suitable for business documents."
+title = "Type Signature"
+
+[wetSignature.tooltip.upload]
+bullet1 = "Supports PNG, JPG, and other image formats"
+bullet2 = "Transparent backgrounds recommended for best results"
+bullet3 = "Image will be resized to fit signature area"
+description = "Upload a pre-created signature image. Ideal if you have a scanned signature or company logo."
+title = "Upload Signature Image"
 
 [workspace]
 title = "Pracovní prostor"
@@ -7584,278 +8499,3 @@ cancel = "Zrušit"
 confirm = "Rozbalit"
 message = "Tento ZIP obsahuje {{count}} souborů. Přesto rozbalit?"
 title = "Velký soubor ZIP"
-
-[cloudBadge]
-tooltip = "Tato operace využije vaše cloudové kredity"
-
-[team]
-cancelInviteError = "Zrušení pozvánky se nezdařilo"
-confirmCancelInvite = "Opravdu chcete tuto pozvánku zrušit?"
-confirmLeave = "Opravdu chcete tento tým opustit?"
-confirmLeaveLeader = "Jako vedoucí týmu budete odstraněni z týmu. Opravdu chcete odejít?"
-confirmRemove = "Opravdu chcete tohoto člena odstranit?"
-editName = "Upravit název týmu"
-inviteCancelled = "Pozvánka zrušena"
-inviteError = "Odeslání pozvánky se nezdařilo"
-inviteSent = "Pozvánka úspěšně odeslána"
-leader = "Vedoucí"
-leaveButton = "Opustit tým"
-leaveError = "Odchod z týmu se nezdařil"
-leaveSuccess = "Úspěšně jste opustili tým"
-loading = "Načítání informací o týmu..."
-memberCount = "{{count}} členů"
-memberRemoved = "Člen úspěšně odstraněn"
-namePlaceholder = "Zadejte název týmu"
-personal = "Osobní"
-removeError = "Nepodařilo se odstranit člena"
-renameError = "Přejmenování týmu se nezdařilo"
-renameSuccess = "Tým byl úspěšně přejmenován"
-
-[team.invitationBanner]
-message = "vás pozval(a), abyste se připojili"
-acceptButton = "Přijmout"
-rejectButton = "Odmítnout"
-
-[team.features]
-badge = "Funkce týmu"
-subtitle = "Spolupracujte se svým týmem"
-title = "Týmová spolupráce"
-viewPlans = "Zobrazit tarify"
-
-[team.features.billing]
-description = "Správa fakturace a předplatného"
-title = "Správa fakturace"
-
-[team.features.credits]
-description = "Sdílený fond kreditů pro všechny členy"
-title = "Sdílené kredity"
-
-[team.features.dashboard]
-description = "Zobrazení aktivity a využití týmu"
-title = "Týmový přehled"
-
-[team.features.invite]
-description = "Přidejte členy do svého týmu"
-title = "Pozvat členy"
-
-[team.invite]
-cancelLabel = "Zrušit"
-invalidEmail = "Neplatná e-mailová adresa"
-placeholder = "Zadejte e-mailovou adresu"
-sendButton = "Odeslat pozvánku"
-title = "Pozvat člena týmu"
-
-[team.members]
-emailColumn = "E-mail"
-empty = "Zatím žádní členové týmu"
-nameColumn = "Jméno"
-pending = "Čeká na vyřízení"
-remove = "Odebrat"
-roleColumn = "Role"
-title = "Členové týmu"
-
-[team.upgrade]
-button = "Přejít na Team"
-description = "Odemkněte funkce pro týmovou spolupráci"
-title = "Přejít na tarif Team"
-
-[provider.oauth2.google]
-scope = "Ověřování přihlášení"
-
-[provider.oauth2.google.clientId]
-label = "Client ID"
-description = "OAuth2 Client ID z Google Cloud Console"
-
-[provider.oauth2.google.clientSecret]
-label = "Client Secret"
-description = "OAuth2 Client Secret z Google Cloud Console"
-
-[provider.oauth2.google.scopes]
-label = "Scopes"
-description = "OAuth2 scopes oddělené čárkami"
-
-[provider.oauth2.google.useAsUsername]
-label = "Použít jako uživatelské jméno"
-description = "Pole použité jako uživatelské jméno (email, name, given_name, family_name)"
-
-[provider.oauth2.github]
-scope = "Ověřování přihlášení"
-
-[provider.oauth2.github.clientId]
-label = "Client ID"
-description = "OAuth2 Client ID z GitHub Developer Settings"
-
-[provider.oauth2.github.clientSecret]
-label = "Client Secret"
-description = "OAuth2 Client Secret z GitHub Developer Settings"
-
-[provider.oauth2.github.scopes]
-label = "Scopes"
-description = "OAuth2 scopes oddělené čárkami"
-
-[provider.oauth2.github.useAsUsername]
-label = "Použít jako uživatelské jméno"
-description = "Pole použité jako uživatelské jméno (email, login, name)"
-
-[provider.oauth2.keycloak]
-scope = "SSO"
-
-[provider.oauth2.keycloak.issuer]
-label = "URL vydavatele"
-description = "URL koncového bodu OpenID Connect Discovery pro realm Keycloak"
-
-[provider.oauth2.keycloak.clientId]
-label = "Client ID"
-description = "OAuth2 Client ID z Keycloak"
-
-[provider.oauth2.keycloak.clientSecret]
-label = "Client Secret"
-description = "OAuth2 Client Secret z Keycloak"
-
-[provider.oauth2.keycloak.scopes]
-label = "Scopes"
-description = "OAuth2 scopes oddělené čárkami"
-
-[provider.oauth2.keycloak.useAsUsername]
-label = "Použít jako uživatelské jméno"
-description = "Pole použité jako uživatelské jméno (email, name, given_name, family_name, preferred_username)"
-
-[provider.oauth2.generic]
-name = "Obecné OAuth2"
-scope = "SSO"
-
-[provider.oauth2.generic.enabled]
-label = "Povolit Generic OAuth2"
-description = "Povolit ověřování pomocí vlastního poskytovatele OAuth2"
-
-[provider.oauth2.generic.provider]
-label = "Název poskytovatele"
-description = "Název vašeho poskytovatele OAuth2 (např. Azure AD, Okta)"
-
-[provider.oauth2.generic.issuer]
-label = "URL vydavatele"
-description = "Poskytovatel, který podporuje OpenID Connect Discovery (/.well-known/openid-configuration)"
-
-[provider.oauth2.generic.clientId]
-label = "Client ID"
-description = "OAuth2 Client ID od vašeho poskytovatele"
-
-[provider.oauth2.generic.clientSecret]
-label = "Client Secret"
-description = "OAuth2 Client Secret od vašeho poskytovatele"
-
-[provider.oauth2.generic.scopes]
-label = "Scopes"
-description = "OAuth2 scopes oddělené čárkami"
-
-[provider.oauth2.generic.useAsUsername]
-label = "Použít jako uživatelské jméno"
-description = "Pole použité jako uživatelské jméno"
-
-[provider.oauth2.generic.autoCreateUser]
-label = "Automaticky vytvářet uživatele"
-description = "Automaticky vytvořit uživatelský účet při prvním přihlášení přes OAuth2"
-
-[provider.oauth2.generic.blockRegistration]
-label = "Blokovat registraci"
-description = "Zabránit registraci nových uživatelů přes OAuth2"
-
-[provider.smtp]
-name = "SMTP pošta"
-scope = "E-mailová upozornění"
-
-[provider.smtp.enabled]
-label = "Povolit poštu"
-description = "Povolit e-mailová upozornění a funkce SMTP"
-
-[provider.smtp.host]
-label = "SMTP hostitel"
-description = "Název hostitele nebo IP adresa vašeho SMTP serveru"
-
-[provider.smtp.port]
-label = "SMTP port"
-description = "Číslo portu pro připojení SMTP (obvykle 25, 465 nebo 587)"
-
-[provider.smtp.username]
-label = "SMTP uživatelské jméno"
-description = "Uživatelské jméno pro ověřování SMTP"
-
-[provider.smtp.password]
-label = "SMTP heslo"
-description = "Heslo pro ověřování SMTP"
-
-[provider.smtp.from]
-label = "Adresa odesílatele"
-description = "E-mailová adresa použitá jako odesílatel"
-
-[provider.saml2]
-name = "SAML2"
-scope = "SSO (SAML)"
-
-[provider.saml2.enabled]
-label = "Povolit SAML2"
-description = "Povolit ověřování pomocí SAML2 (pouze Enterprise)"
-
-[provider.saml2.provider]
-label = "Název poskytovatele"
-description = "Název vašeho poskytovatele SAML2"
-
-[provider.saml2.registrationId]
-label = "Registration ID"
-description = "Název vaší aplikace poskytovatele služeb (SP)"
-
-[provider.saml2.idpMetadataUri]
-label = "IDP Metadata URI"
-description = "URI metadat vašeho poskytovatele"
-
-[provider.saml2.idpSingleLoginUrl]
-label = "IDP Single Login URL"
-description = "URL pro zahájení SSO"
-
-[provider.saml2.idpSingleLogoutUrl]
-label = "IDP Single Logout URL"
-description = "URL pro zahájení SLO"
-
-[provider.saml2.idpIssuer]
-label = "Vydavatel IDP"
-description = "ID vašeho poskytovatele"
-
-[provider.saml2.idpCert]
-label = "Certifikát IDP"
-description = "Cesta k certifikátu (např. classpath:okta.cert)"
-
-[provider.saml2.privateKey]
-label = "Soukromý klíč"
-description = "Cesta k vašemu soukromému klíči"
-
-[provider.saml2.spCert]
-label = "Certifikát SP"
-description = "Cesta k vašemu podepisovacímu certifikátu"
-
-[provider.saml2.autoCreateUser]
-label = "Automaticky vytvářet uživatele"
-description = "Automaticky vytvořit uživatelský účet při prvním přihlášení přes SAML2"
-
-[provider.saml2.blockRegistration]
-label = "Blokovat registraci"
-description = "Zabránit registraci nových uživatelů přes SAML2"
-
-[provider.googledrive]
-name = "Google Drive"
-scope = "Import souborů"
-
-[provider.googledrive.enabled]
-label = "Povolit výběr souborů z Google Drive"
-description = "Umožnit uživatelům importovat soubory přímo z Google Drive"
-
-[provider.googledrive.clientId]
-label = "Client ID"
-description = "Google OAuth 2.0 Client ID z Google Cloud Console"
-
-[provider.googledrive.apiKey]
-label = "API Key"
-description = "Google API Key pro Google Picker API z Google Cloud Console"
-
-[provider.googledrive.appId]
-label = "App ID"
-description = "Google Drive App ID z Google Cloud Console"

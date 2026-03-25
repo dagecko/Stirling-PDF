@@ -1,3 +1,4 @@
+accessInvite = "Invite"
 addToDoc = "Afegeix al document"
 alphabet = "Alfabet"
 apply = "Aplica"
@@ -13,16 +14,17 @@ chooseFile = "Tria fitxer"
 close = "Tanca"
 color = "Color"
 comingSoon = "Properament"
+confirm = "Confirm"
 confirmClose = "Confirma el tancament"
 confirmCloseCancel = "Cancel·la"
 confirmCloseConfirm = "Tanca el fitxer"
-confirmCloseMessage = "Segur que vols tancar aquest fitxer?"
 confirmCloseDiscard = "Descarta els canvis i tanca"
+confirmCloseMessage = "Segur que vols tancar aquest fitxer?"
 confirmCloseSave = "Desa i tanca"
+confirmCloseSaveFailed = "S'ha desat amb errors. No s'ha pogut desar {{count}} fitxer{{plural}}."
+confirmCloseSaveFailedTitle = "Error en desar"
 confirmCloseUnsaved = "Aquest fitxer té canvis no desats."
 confirmCloseUnsavedList = "Tens {{count}} fitxer{{plural}} amb canvis no desats.\n\n{{fileList}}"
-confirmCloseSaveFailedTitle = "Error en desar"
-confirmCloseSaveFailed = "S'ha desat amb errors. No s'ha pogut desar {{count}} fitxer{{plural}}."
 confirmPasswordErrorMessage = "La contrasenya no pot estar buida ni tenir espais al principi o al final."
 custom = "Personalitzat..."
 customPosition = "Posició personalitzada"
@@ -42,11 +44,12 @@ downloadComplete = "Descarrega completa"
 downloadPdf = "Descarregueu PDF"
 downloadUnavailable = "Descàrrega no disponible per a aquest element"
 edit = "Edita"
+editSecret = "Edita aquest valor"
 editYourNewFiles = "Edita els fitxers nous"
 exportAndContinue = "Exporta i continua"
 false = "Fals"
-fileSavedToDisk = "Fitxer desat al disc"
 fileNotSavedToDisk = "No s'ha desat al disc"
+fileSavedToDisk = "Fitxer desat al disc"
 fileSelected = "Seleccionat: {{filename}}"
 filesSelected = "fitxers seleccionats"
 font = "Tipus de lletra"
@@ -60,12 +63,15 @@ help = "Ajuda"
 imgPrompt = "Selecciona Imatge(s)"
 incorrectPasswordMessage = "La contrasenya actual és incorrecta."
 info = "Informació"
+insufficientCredits = "Crèdits insuficients. Necessaris: {{requiredCredits}}, Disponibles: {{currentBalance}}, Falten: {{shortfall}}"
 invalidPasswordMessage = "La contrasenya no pot estar buida ni tenir espais al principi o al final."
 invalidUndoData = "No es pot desfer: dades d’operació no vàlides"
 invalidUsernameMessage = "Nom d’usuari no vàlid, només pot contenir lletres, números i els següents caràcters especials @._+- o ha de ser una adreça de correu electrònic vàlida."
 joinDiscord = "Uneix-te al nostre servidor de Discord"
 keepWorking = "Continua treballant"
 loading = "Carregant..."
+loadingCredits = "Comprovant els crèdits..."
+loadingProStatus = "Comprovant l’estat de la subscripció..."
 logOut = "Tanca la sessió"
 marginTooltip = "Distància entre el número de pàgina i la vora de la pàgina."
 moreOptions = "Més opcions"
@@ -79,6 +85,7 @@ noFilesToUndo = "No es pot desfer: no s’han processat fitxers en l’última o
 noOperationToUndo = "No hi ha cap operació per desfer"
 notAuthenticatedMessage = "Usuari no autenticat."
 nothingToUndo = "No hi ha res per desfer"
+noticeTopUpOrPlan = "No tens prou crèdits; recarrega o passa a un pla"
 noValidFiles = "No hi ha fitxers vàlids per processar"
 oops = "Vaja!"
 openInViewer = "Obre al visor"
@@ -95,9 +102,9 @@ pendingRedactionsTitle = "Redaccions no aplicades"
 pin = "Fixa el fitxer (mantén-lo actiu després d'executar l'eina)"
 poweredBy = "Impulsat per"
 pro = "Pro"
-processTimeWarning = "Alerta: Aquest procés pot tardar 1 minut depenent de la mida de l'arxiu"
 processingComplete = "El fitxer està llest."
 processingCompleteMultiple = "{{count}} fitxers estan llestos."
+processTimeWarning = "Alerta: Aquest procés pot tardar 1 minut depenent de la mida de l'arxiu"
 property = "Propietat"
 quickPosition = "Posició ràpida"
 red = "Vermell"
@@ -107,7 +114,6 @@ save = "Desa"
 saveToBrowser = "Desa al navegador"
 saveUnavailable = "No es pot desar aquest element"
 seeDockerHub = "Veure Docker Hub"
-editSecret = "Edita aquest valor"
 selectFillter = "-- Selecciona --"
 size = "Mida"
 sponsor = "Patrocinador"
@@ -142,10 +148,6 @@ welcome = "Benvingut"
 white = "Blanc"
 WorkInProgess = "En desenvolupament, pot no funcionar o contenir errors. Si us plau, informa de qualsevol problema!"
 yes = "Si"
-insufficientCredits = "Crèdits insuficients. Necessaris: {{requiredCredits}}, Disponibles: {{currentBalance}}, Falten: {{shortfall}}"
-loadingCredits = "Comprovant els crèdits..."
-loadingProStatus = "Comprovant l’estat de la subscripció..."
-noticeTopUpOrPlan = "No tens prou crèdits; recarrega o passa a un pla"
 
 [account]
 accountSettings = "Opcions del compte"
@@ -849,6 +851,14 @@ title = "Endpoints de l'API"
 userDefaults = "Valors per defecte de les preferències d'usuari"
 userDefaultsDescription = "Defineix els valors per defecte de les preferències d'usuari. Els usuaris poden sobreescriure'ls a la configuració personal."
 
+[admin.settings.endpoints.defaultHideUnavailableConversions]
+description = "Elimina les opcions de conversió deshabilitades en lloc de mostrar-les en gris"
+label = "Amaga per defecte les conversions no disponibles"
+
+[admin.settings.endpoints.defaultHideUnavailableTools]
+description = "Elimina les eines deshabilitades en lloc de mostrar-les en gris"
+label = "Amaga per defecte les eines no disponibles"
+
 [admin.settings.endpoints.groupsToRemove]
 description = "Seleccioneu grups d'endpoints per deshabilitar"
 label = "Grups d'endpoints deshabilitats"
@@ -856,14 +866,6 @@ label = "Grups d'endpoints deshabilitats"
 [admin.settings.endpoints.toRemove]
 description = "Seleccioneu endpoints individuals per deshabilitar"
 label = "Endpoints deshabilitats"
-
-[admin.settings.endpoints.defaultHideUnavailableTools]
-description = "Elimina les eines deshabilitades en lloc de mostrar-les en gris"
-label = "Amaga per defecte les eines no disponibles"
-
-[admin.settings.endpoints.defaultHideUnavailableConversions]
-description = "Elimina les opcions de conversió deshabilitades en lloc de mostrar-les en gris"
-label = "Amaga per defecte les conversions no disponibles"
 
 [admin.settings.enterpriseRequired]
 message = "Es requereix una llicència Enterprise per accedir a {{featureName}}. Esteu veient dades de demostració com a referència."
@@ -972,6 +974,10 @@ label = "Idioma per defecte"
 description = "Mida màxima de fitxer a pujar (p. ex., 100MB, 1GB)"
 label = "Límit de càrrega de fitxers"
 
+[admin.settings.general.frontendUrl]
+description = "URL base per al frontend (p. ex., https://pdf.example.com). S'utilitza per a enllaços d'invitació per correu i pujades via codi QR mòbil. Deixa-ho en blanc per usar l'URL del backend."
+label = "Frontend URL"
+
 [admin.settings.general.hideDisabledTools]
 description = "Amaga les eines desactivades de la interfície"
 label = "Amaga les eines desactivades"
@@ -983,10 +989,6 @@ label = "Amaga Google Drive"
 [admin.settings.general.hideDisabledTools.mobileScanner]
 description = "Amaga el botó de l'escàner QR mòbil quan no estigui habilitat"
 label = "Amaga l'escàner mòbil"
-
-[admin.settings.general.frontendUrl]
-description = "URL base per al frontend (p. ex., https://pdf.example.com). S'utilitza per a enllaços d'invitació per correu i pujades via codi QR mòbil. Deixa-ho en blanc per usar l'URL del backend."
-label = "Frontend URL"
 
 [admin.settings.general.homeDescription]
 description = "Text descriptiu que es mostra a la pàgina d'inici"
@@ -1167,9 +1169,25 @@ description = "Configureu l'autenticació, el comportament d'inici de sessió i 
 title = "Seguretat"
 
 [admin.settings.security.audit]
+hideDetails = "Amaga els detalls del nivell d'auditoria"
 label = "Registre d'auditoria"
 showDetails = "Mostra els detalls del nivell d'auditoria"
-hideDetails = "Amaga els detalls del nivell d'auditoria"
+
+[admin.settings.security.audit.advancedOptions]
+description = "Les opcions següents incrementen el temps de processament i l'ús de memòria. Activeu-les només si són realment necessàries."
+title = "Opcions avançades"
+
+[admin.settings.security.audit.captureFileHash]
+description = "Extreu l'empremta SHA-256 dels fitxers PDF pujats per a la verificació d'integritat. Independent del nivell d'auditoria."
+label = "Captura l'empremta del fitxer (SHA-256)"
+
+[admin.settings.security.audit.captureOperationResults]
+description = "Captura els valors de retorn dels mètodes. No recomanat: incrementa significativament el volum del registre i l'ús de disc."
+label = "Captura els resultats de l'operació"
+
+[admin.settings.security.audit.capturePdfAuthor]
+description = "Extreu el camp d'autor dels documents PDF durant el processament. Requereix anàlisi del PDF, augmenta la latència. Independent del nivell d'auditoria."
+label = "Captura les metadades d'autor del PDF"
 
 [admin.settings.security.audit.enabled]
 description = "Fa un seguiment de les accions d'usuari i els esdeveniments del sistema per al compliment i la monitorització de seguretat"
@@ -1180,30 +1198,14 @@ description = "0=APAGAT, 1=BÀSIC, 2=ESTÀNDARD, 3=DETALLAT"
 label = "Nivell d'auditoria"
 
 [admin.settings.security.audit.levelDetails]
-off = "Sense registre d'auditoria (excepte esdeveniments de seguretat crítics)"
 basic = "Operacions de fitxers PDF (compressió, divisió, unió, etc.) i canvis de configuració. Captura: estat de l'operació (èxit/error), paràmetres del mètode, temporització. Volum de registre mínim."
+off = "Sense registre d'auditoria (excepte esdeveniments de seguretat crítics)"
 standard = "Esdeveniments BASIC més: inici/tancament de sessió d'usuari, canvis de compte, sol·licituds GET generals. Exclou crides de sondeig continu (/auth/me, /app-config, /health, etc.) per reduir el soroll del registre. Ideal per a la majoria de desplegaments."
 verbose = "Esdeveniments STANDARD més: crides de sondeig continu, totes les sol·licituds GET, temporització detallada. Avís: alt volum de registre i impacte en el rendiment."
 
 [admin.settings.security.audit.retentionDays]
 description = "Nombre de dies per conservar els registres d'auditoria"
 label = "Retenció d'auditoria (dies)"
-
-[admin.settings.security.audit.advancedOptions]
-title = "Opcions avançades"
-description = "Les opcions següents incrementen el temps de processament i l'ús de memòria. Activeu-les només si són realment necessàries."
-
-[admin.settings.security.audit.captureFileHash]
-description = "Extreu l'empremta SHA-256 dels fitxers PDF pujats per a la verificació d'integritat. Independent del nivell d'auditoria."
-label = "Captura l'empremta del fitxer (SHA-256)"
-
-[admin.settings.security.audit.capturePdfAuthor]
-description = "Extreu el camp d'autor dels documents PDF durant el processament. Requereix anàlisi del PDF, augmenta la latència. Independent del nivell d'auditoria."
-label = "Captura les metadades d'autor del PDF"
-
-[admin.settings.security.audit.captureOperationResults]
-description = "Captura els valors de retorn dels mètodes. No recomanat: incrementa significativament el volum del registre i l'ús de disc."
-label = "Captura els resultats de l'operació"
 
 [admin.settings.security.csrfDisabled]
 description = "Desactiva la protecció contra Cross-Site Request Forgery (no recomanat)"
@@ -1272,6 +1274,14 @@ label = "Nom d'usuari inicial"
 [admin.settings.security.jwt]
 label = "Configuració de JWT"
 
+[admin.settings.security.jwt.allowedClockSkewSeconds]
+description = "Tolerància a la desviació horària client/servidor durant la validació del token (per defecte: 60 segons)"
+label = "Tolerància de desviació horària (segons)"
+
+[admin.settings.security.jwt.desktopTokenExpiryMinutes]
+description = "Durada en minuts del token d'accés per als clients d'escriptori. Les aplicacions d'escriptori es detecten automàticament mitjançant el User-Agent i reben sessions més llargues per a una millor experiència d'usuari (per defecte: 43200 = 30 dies)"
+label = "Caducitat del token d'escriptori (minuts)"
+
 [admin.settings.security.jwt.enableKeyCleanup]
 description = "Elimina automàticament les claus JWT caducades"
 label = "Habilita la neteja de claus"
@@ -1280,29 +1290,21 @@ label = "Habilita la neteja de claus"
 description = "Rota automàticament periòdicament les claus de signatura JWT"
 label = "Habilita la rotació de claus"
 
-[admin.settings.security.jwt.tokenExpiryMinutes]
-description = "Durada en minuts del token d'accés per als clients web (per defecte: 1440 = 24 hores)"
-label = "Caducitat del token web (minuts)"
-
-[admin.settings.security.jwt.desktopTokenExpiryMinutes]
-description = "Durada en minuts del token d'accés per als clients d'escriptori. Les aplicacions d'escriptori es detecten automàticament mitjançant el User-Agent i reben sessions més llargues per a una millor experiència d'usuari (per defecte: 43200 = 30 dies)"
-label = "Caducitat del token d'escriptori (minuts)"
-
-[admin.settings.security.jwt.allowedClockSkewSeconds]
-description = "Tolerància a la desviació horària client/servidor durant la validació del token (per defecte: 60 segons)"
-label = "Tolerància de desviació horària (segons)"
+[admin.settings.security.jwt.persistence]
+description = "Desa les claus JWT de manera persistent per sobreviure als reinicis del servidor"
+label = "Habilita la persistència de claus"
 
 [admin.settings.security.jwt.refreshGraceMinutes]
 description = "Permet renovar el token dins d'aquest nombre de minuts després de la caducitat (per defecte: 15 minuts, màxim 3 intents)"
 label = "Període de gràcia de renovació (minuts)"
 
-[admin.settings.security.jwt.persistence]
-description = "Desa les claus JWT de manera persistent per sobreviure als reinicis del servidor"
-label = "Habilita la persistència de claus"
-
 [admin.settings.security.jwt.secureCookie]
 description = "Requereix HTTPS per a les galetes JWT (recomanat per a producció)"
 label = "Galeta segura"
+
+[admin.settings.security.jwt.tokenExpiryMinutes]
+description = "Durada en minuts del token d'accés per als clients web (per defecte: 1440 = 24 hores)"
+label = "Caducitat del token web (minuts)"
 
 [admin.settings.security.loginAttemptCount]
 description = "Nombre màxim d'intents d'inici de sessió fallits abans de bloquejar el compte"
@@ -1330,6 +1332,34 @@ description = "Controls whether the application can be embedded in iframes"
 disabled = "Disabled (No X-Frame-Options header)"
 label = "X-Frame-Options"
 sameorigin = "Same Origin (Allow framing from same domain)"
+
+[admin.settings.storage]
+description = "Control server storage and sharing options."
+title = "File Storage & Sharing"
+
+[admin.settings.storage.enabled]
+description = "Allow users to store files on the server."
+label = "Enable Server File Storage"
+
+[admin.settings.storage.sharing.email]
+description = "Allow sharing with email addresses."
+label = "Enable Email Sharing"
+mailLink = "Configure Mail Settings"
+mailNote = "Requires mail configuration. "
+
+[admin.settings.storage.sharing.enabled]
+description = "Allow users to share stored files."
+label = "Enable Sharing"
+
+[admin.settings.storage.sharing.links]
+description = "Allow sharing via signed-in links."
+frontendUrlLink = "Configure in System Settings"
+frontendUrlNote = "Requires a Frontend URL. "
+label = "Enable Share Links"
+
+[admin.settings.storage.signing.enabled]
+description = "Allow users to create multi-participant document signing sessions. Requires server file storage to be enabled."
+label = "Enable Group Signing (Alpha)"
 
 [admin.settings.telegram]
 description = "Configura la connectivitat del bot de Telegram, els controls d'accés i el comportament dels missatges de retroacció."
@@ -1491,6 +1521,7 @@ settings = "Pots canviar la configuració de les analítiques al fitxer config/s
 title = "Vols ajudar a millorar Stirling PDF?"
 
 [annotation]
+annotationStyle = "Estil d’anotació"
 applyChanges = "Aplica els canvis"
 backgroundColor = "Color de fons"
 borderOff = "Vora: desactivada"
@@ -1500,6 +1531,8 @@ chooseColor = "Tria el color"
 circle = "Cercle"
 clearBackground = "Elimina el fons"
 color = "Color"
+comment = "Comentari"
+comments = "Comentaris"
 contents = "Text"
 delete = "Suprimeix"
 desc = "Utilitza ressaltador, ploma, text i notes. Els canvis es mantenen en viu—no cal aplanar."
@@ -1517,7 +1550,6 @@ editStampHint = "Per canviar la imatge, suprimeix aquest segell i n'afegeix un d
 editSwitchToSelect = "Canvia a Selecciona i edita per editar aquesta anotació."
 editText = "Edita el quadre de text"
 editTextMarkup = "Edita el marcat de text"
-annotationStyle = "Estil d’anotació"
 ellipse = "El·lipse"
 exit = "Surt del mode d'anotació"
 fillColor = "Color de farciment"
@@ -1527,14 +1559,11 @@ freehandHighlighter = "Ressaltador a mà alçada"
 highlight = "Ressaltador"
 imagePreview = "Previsualització"
 inkHighlighter = "Ressaltador a mà alçada"
+insertText = "Insereix text"
 line = "Línia"
 lineArrow = "Fletxa"
 noBackground = "Sense fons"
 note = "Nota"
-comment = "Comentari"
-comments = "Comentaris"
-insertText = "Insereix text"
-replaceText = "Substitueix el text"
 noteIcon = "Icona de nota"
 notesStamps = "Notes i segells"
 opacity = "Opacitat"
@@ -1544,6 +1573,7 @@ polyline = "Polilínia"
 properties = "Propietats"
 rectangle = "Rectangle"
 redo = "Refés"
+replaceText = "Substitueix el text"
 saveChanges = "Desa els canvis"
 saveFailed = "No s'ha pogut desar la còpia"
 saveReady = "Baixada preparada"
@@ -1597,68 +1627,6 @@ goToSettings = "Vés a la configuració d'auditoria"
 notAvailable = "Sistema d’auditoria no disponible"
 notAvailableMessage = "El sistema d’auditoria no està configurat o no està disponible."
 
-[audit.error]
-title = "Error en carregar el sistema d’auditoria"
-
-[audit.export]
-clearFilters = "Neteja"
-description = "Exporta els esdeveniments d'auditoria en format CSV o JSON. Utilitza filtres per limitar les dades exportades."
-endDate = "Data de finalització"
-error = "No s'han pogut exportar les dades"
-exportButton = "Exporta dades"
-fieldAuthor = "Autor (del PDF)"
-fieldDate = "Data"
-fieldDocumentName = "Nom del document"
-fieldFileHash = "Empremta del fitxer (SHA-256)"
-fieldIpAddress = "Adreça IP"
-fieldOperationResults = "Resultats de l'operació"
-fieldOutcome = "Resultat (Èxit/Error)"
-fieldTool = "Eina"
-fieldUsername = "Nom d'usuari"
-filterByType = "Filtra per tipus"
-filterByUser = "Filtra per usuari"
-filters = "Filtres (opcional)"
-format = "Format d'exportació"
-selectFields = "Selecciona els camps a incloure"
-startDate = "Data d'inici"
-title = "Exporta dades d'auditoria"
-verboseRequired = "Requereix el nivell d'auditoria VERBOSE"
-
-[audit.systemStatus]
-autoRefresh = "Actualització automàtica"
-autoRefreshLabel = "Actualitza automàticament cada 30 s"
-captureBySettings = "Habilita-ho a la configuració"
-capturedFields = "Camps capturats"
-date = "Data"
-days = "dies"
-disabled = "Deshabilitat"
-documentName = "Nom del document"
-enabled = "Habilitat"
-fileHash = "Empremta del fitxer"
-level = "Nivell d'auditoria"
-pdfAuthor = "Autor del PDF"
-retention = "Període de retenció"
-status = "Registre d'auditoria"
-title = "Estat del sistema"
-tool = "Eina"
-totalEvents = "Total d'esdeveniments"
-username = "Nom d'usuari"
-verboseOnly = "Només VERBOSE"
-
-[audit.stats]
-activeUsers = "Usuaris actius"
-attention = "Cal atenció"
-avgLatency = "Latència mitjana"
-error = "Error en carregar les estadístiques"
-errorLoadingStats = "No s'han pogut carregar les estadístiques"
-excellent = "Excel·lent"
-good = "Bo"
-noData = "N/D"
-successRate = "Taxa d'èxit"
-title = "Resum"
-totalEvents = "Esdeveniments totals"
-vsLastPeriod = "vs període anterior"
-
 [audit.charts]
 byTool = "Eines més utilitzades"
 byType = "Esdeveniments per tipus"
@@ -1671,6 +1639,27 @@ noData = "No hi ha dades per a aquest període"
 overTime = "Esdeveniments al llarg del temps"
 title = "Panell d'auditoria"
 week = "Setmana"
+
+[audit.clearData]
+cancel = "Cancel·la"
+codeDoesNotMatch = "El codi no coincideix"
+codePlaceholder = "Escriu el codi aquí"
+confirmationCode = "Codi de confirmació"
+confirmationRequired = "Suprimeix totes les dades d'auditoria"
+confirmMessage = "Això eliminarà permanentment tots els registres d'auditoria. Introduïu el codi de confirmació a continuació per continuar."
+confirmTitle = "Confirmeu que voleu suprimir"
+deleteButton = "Suprimeix"
+enterCode = "Codi de confirmació"
+enterCodeBelow = "Introduïu el codi exactament com es mostra a dalt (distingeix majúscules i minúscules)"
+initiateDelete = "Suprimeix totes les dades"
+irreversible = "IRREVERSIBLE"
+success = "Èxit"
+successMessage = "Totes les dades d'auditoria s'han buidat correctament"
+warning1 = "Aquesta acció no es pot desfer"
+warning2 = "En suprimir les dades d'auditoria s'eliminaran permanentment tots els registres històrics d'auditoria, incloent-hi esdeveniments de seguretat, activitats d'usuari i operacions de fitxers de la base de dades."
+
+[audit.error]
+title = "Error en carregar el sistema d’auditoria"
 
 [audit.events]
 actions = "Accions"
@@ -1698,40 +1687,81 @@ type = "Tipus"
 user = "Usuari"
 viewDetails = "Veure detalls"
 
+[audit.export]
+clearFilters = "Neteja"
+description = "Exporta els esdeveniments d'auditoria en format CSV o JSON. Utilitza filtres per limitar les dades exportades."
+endDate = "Data de finalització"
+error = "No s'han pogut exportar les dades"
+exportButton = "Exporta dades"
+fieldAuthor = "Autor (del PDF)"
+fieldDate = "Data"
+fieldDocumentName = "Nom del document"
+fieldFileHash = "Empremta del fitxer (SHA-256)"
+fieldIpAddress = "Adreça IP"
+fieldOperationResults = "Resultats de l'operació"
+fieldOutcome = "Resultat (Èxit/Error)"
+fieldTool = "Eina"
+fieldUsername = "Nom d'usuari"
+filterByType = "Filtra per tipus"
+filterByUser = "Filtra per usuari"
+filters = "Filtres (opcional)"
+format = "Format d'exportació"
+selectFields = "Selecciona els camps a incloure"
+startDate = "Data d'inici"
+title = "Exporta dades d'auditoria"
+verboseRequired = "Requereix el nivell d'auditoria VERBOSE"
+
 [audit.filters]
 allOutcomes = "Tots"
 failureOnly = "Només errors"
-last7Days = "Últims 7 dies"
 last30Days = "Últims 30 dies"
+last7Days = "Últims 7 dies"
 outcomeFilter = "Resultat"
 quickPresets = "Filtres ràpids"
 successOnly = "Només èxits"
 thisMonth = "Aquest mes"
 today = "Avui"
 
+[audit.stats]
+activeUsers = "Usuaris actius"
+attention = "Cal atenció"
+avgLatency = "Latència mitjana"
+error = "Error en carregar les estadístiques"
+errorLoadingStats = "No s'han pogut carregar les estadístiques"
+excellent = "Excel·lent"
+good = "Bo"
+noData = "N/D"
+successRate = "Taxa d'èxit"
+title = "Resum"
+totalEvents = "Esdeveniments totals"
+vsLastPeriod = "vs període anterior"
+
+[audit.systemStatus]
+autoRefresh = "Actualització automàtica"
+autoRefreshLabel = "Actualitza automàticament cada 30 s"
+captureBySettings = "Habilita-ho a la configuració"
+capturedFields = "Camps capturats"
+date = "Data"
+days = "dies"
+disabled = "Deshabilitat"
+documentName = "Nom del document"
+enabled = "Habilitat"
+fileHash = "Empremta del fitxer"
+level = "Nivell d'auditoria"
+pdfAuthor = "Autor del PDF"
+retention = "Període de retenció"
+status = "Registre d'auditoria"
+title = "Estat del sistema"
+tool = "Eina"
+totalEvents = "Total d'esdeveniments"
+username = "Nom d'usuari"
+verboseOnly = "Només VERBOSE"
+
 [audit.tabs]
 clearData = "Buida les dades"
 dashboard = "Panell"
 events = "Esdeveniments d'auditoria"
 export = "Exporta"
-
-[audit.clearData]
-cancel = "Cancel·la"
-codeDoesNotMatch = "El codi no coincideix"
-codePlaceholder = "Escriu el codi aquí"
-confirmationCode = "Codi de confirmació"
-confirmationRequired = "Suprimeix totes les dades d'auditoria"
-confirmMessage = "Això eliminarà permanentment tots els registres d'auditoria. Introduïu el codi de confirmació a continuació per continuar."
-confirmTitle = "Confirmeu que voleu suprimir"
-deleteButton = "Suprimeix"
-enterCode = "Codi de confirmació"
-enterCodeBelow = "Introduïu el codi exactament com es mostra a dalt (distingeix majúscules i minúscules)"
-initiateDelete = "Suprimeix totes les dades"
-irreversible = "IRREVERSIBLE"
-success = "Èxit"
-successMessage = "Totes les dades d'auditoria s'han buidat correctament"
-warning1 = "Aquesta acció no es pot desfer"
-warning2 = "En suprimir les dades d'auditoria s'eliminaran permanentment tots els registres històrics d'auditoria, incloent-hi esdeveniments de seguretat, activitats d'usuari i operacions de fitxers de la base de dades."
 
 [auth]
 accessDenied = "Accés denegat"
@@ -2058,29 +2088,69 @@ keywords = "Paraules clau: odd, even"
 numbers = "Números/intervals: 5, 10-20"
 progressions = "Progressions: 3n, 4n+1"
 
+[certificateChoice.tooltip]
+header = "Certificate Types"
+
+[certificateChoice.tooltip.organization]
+bullet1 = "Managed by system administrators"
+bullet2 = "Shared across authorized users"
+bullet3 = "Represents company identity, not individual"
+bullet4 = "Best for: Official documents, team signatures"
+description = "A shared certificate provided by your organization. Used for company-wide signing authority."
+title = "Organization Certificate"
+
+[certificateChoice.tooltip.personal]
+bullet1 = "Generated automatically on first use"
+bullet2 = "Tied to your user account"
+bullet3 = "Cannot be shared with other users"
+bullet4 = "Best for: Personal documents, individual accountability"
+description = "An auto-generated certificate unique to your user account. Suitable for individual signatures."
+title = "Personal Certificate"
+
+[certificateChoice.tooltip.upload]
+bullet1 = "Requires P12/PFX file and password"
+bullet2 = "Can be issued by external Certificate Authorities"
+bullet3 = "Higher trust level for legal documents"
+bullet4 = "Best for: Legally binding contracts, external validation"
+description = "Use your own PKCS#12 certificate file. Provides full control over certificate properties."
+title = "Upload Custom P12"
+
 [certSign]
+allSigned = "All participants have signed. Ready to finalize."
+awaitingSignatures = "Awaiting signatures"
 chooseCertificate = "Trieu el fitxer de certificat"
 chooseJksFile = "Trieu el fitxer JKS"
 chooseP12File = "Trieu el fitxer PKCS12"
 choosePfxFile = "Trieu el fitxer PFX"
 choosePrivateKey = "Trieu el fitxer de clau privada"
+declined = "Declined"
+fetchFailed = "Failed to load signing data"
 filenamePrefix = "signat"
+finalized = "Finalized"
 location = "Ubicació"
 logoTitle = "Logotip"
 name = "Nom"
 noLogo = "Sense logotip"
+notified = "Pending"
 pageNumber = "Número de pàgina"
+partialNote = "You can finalize early with current signatures. Unsigned participants will be excluded."
 password = "Introduïu la contrasenya del vostre magatzem de claus o clau privada (si n'hi ha):"
 passwordOptional = "Deixeu en blanc si no hi ha contrasenya"
+pending = "Pending"
+readyToFinalize = "Ready to finalize"
 reason = "Motiu"
 serverCertMessage = "S'usa el certificat del servidor: no calen fitxers ni contrasenya"
 showLogo = "Mostra el logotip"
+signatureProgress = "{{signedCount}}/{{totalCount}} signatures"
+signed = "Signed"
 tags = "autentica,PEM,P12,oficial,encripta"
 title = "Signatura amb Certificat"
+viewed = "Viewed"
 
 [certSign.appearance]
 invisible = "Invisible"
 stepTitle = "Aparença de la signatura"
+visibility = "Visibility"
 visible = "Visible"
 
 [certSign.appearance.options]
@@ -2129,8 +2199,214 @@ title = "Quina opció hauria d'utilitzar?"
 [certSign.certTypeStep]
 stepTitle = "Format del certificat"
 
+[certSign.collab.addParticipants]
+add = "Add {{count}} Participant(s)"
+back = "Back"
+configureSignatures = "Configure Signature Settings"
+continue = "Continue to Signature Settings"
+reasonHelp = "Pre-set a signing reason for these participants (optional, they can override when signing)"
+reasonPlaceholder = "e.g. Approval, Review..."
+selectUsers = "Select Users"
+
+[certSign.collab.finalize]
+button = "Finalize and Load Signed PDF"
+early = "Finalize with Current Signatures"
+
+[certSign.collab.sessionCreation]
+includeSummaryPage = "Include Signature Summary Page"
+includeSummaryPageHelp = "A summary page will be added at the end with all signature metadata. The digital certificate signature boxes on individual pages will be suppressed (wet signatures are unaffected)."
+
+[certSign.collab.sessionDetail]
+addButton = "Add Participants"
+addParticipants = "Add Participants"
+addParticipantsError = "Failed to add participants"
+backToList = "Back to Sessions"
+deleteConfirm = "Are you sure? This cannot be undone."
+deleted = "Session deleted"
+deleteError = "Failed to delete session"
+deleteSession = "Delete Session"
+dueDate = "Due Date"
+finalizeError = "Failed to finalize session"
+loadPdfError = "Failed to load signed PDF"
+loadSignedPdf = "Load Signed PDF into Active Files"
+messageLabel = "Message"
+noAdditionalInfo = "No additional information"
+owner = "Owner"
+participantRemoved = "Participant removed"
+participants = "Participants"
+participantsAdded = "Participants added successfully"
+removeParticipant = "Remove"
+removeParticipantError = "Failed to remove participant"
+selectUsers = "Select users..."
+sessionInfo = "Session Info"
+workbenchTitle = "Session Management"
+
+[certSign.collab.sessionList]
+active = "Active"
+finalized = "Finalized"
+
+[certSign.collab.signatureSettings]
+description = "Configure how signatures will appear for all participants"
+title = "Signature Appearance"
+
+[certSign.collab.signRequest]
+addedToFiles = "Document added to active files"
+addSignature = "Add Your Signature"
+addToFiles = "Add to Active Files"
+advancedSettings = "Advanced Settings"
+backToList = "Back to Sign Requests"
+certificateChoice = "Select a certificate to sign with"
+changeSignature = "Change signature"
+clearSignature = "Clear Signature"
+completeAndSign = "Complete & Sign"
+createNewSignature = "Create New Signature"
+decline = "Decline Request"
+declineButton = "Decline"
+deleteSelected = "Delete selected signature"
+drawSignature = "Draw your signature below"
+dueDate = "Due Date"
+fileTooLarge = "File size must be less than 5MB"
+fontFamily = "Font Family"
+fontSize = "Font Size: {{size}}px"
+fontSizePlaceholder = "Size"
+from = "From"
+invalidCertFile = "Please select a P12 or PFX certificate file"
+invalidFileType = "Please select an image file"
+location = "Location (Optional)"
+locationPlaceholder = "Where are you signing from?"
+message = "Message"
+noCertificate = "Please select a certificate file"
+noSignatures = "Please place at least one signature on the PDF"
+p12File = "P12/PFX Certificate File"
+password = "Certificate Password"
+passwordPlaceholder = "Enter password..."
+penColor = "Pen Color"
+penSize = "Pen Size: {{size}}px"
+placementActive = "Click PDF to place"
+placeSignatureButton = "Place Signature on PDF"
+reason = "Reason (Optional)"
+reasonPlaceholder = "Why are you signing?"
+removeCertFile = "Remove File"
+removeImage = "Remove Image"
+savedSignatures = "Saved Signatures"
+selectFile = "Select Image File"
+selectSignatureTitle = "Select or Create Signature"
+signatureInfo = "These settings are configured by the document owner"
+signaturePlaced = "Signature placed on page"
+signatureSettings = "Signature Settings"
+signatureText = "Signature Text"
+signatureTextPlaceholder = "Enter your name..."
+signatureTypeLabel = "Signature Type"
+signButton = "Sign Document"
+signingTitle = "Signing"
+textColor = "Text Color"
+typeSignature = "Type your name to create a signature"
+uploadCert = "Custom Certificate"
+uploadCertDesc = "Use your own P12/PFX certificate"
+uploadSignature = "Upload your signature image"
+usePersonalCert = "Personal Certificate"
+usePersonalCertDesc = "Auto-generated for your account"
+useServerCert = "Organization Certificate"
+useServerCertDesc = "Shared organization certificate"
+workbenchTitle = "Sign Request"
+
+[certSign.collab.signRequest.canvas]
+colorPickerTitle = "Choose stroke colour"
+continue = "Continue"
+
+[certSign.collab.signRequest.certModal]
+description = "You have placed {{count}} signature(s). Choose your certificate to complete signing."
+sign = "Sign Document"
+title = "Configure Certificate"
+
+[certSign.collab.signRequest.image]
+hint = "Upload a PNG or JPG image of your signature"
+
+[certSign.collab.signRequest.mode]
+move = "Move Signature"
+place = "Place Signature"
+title = "Sign or move mode"
+
+[certSign.collab.signRequest.modeTabs]
+draw = "Draw"
+image = "Upload"
+text = "Type"
+
+[certSign.collab.signRequest.placeSignature]
+message = "Click on the PDF to place your signature"
+title = "Place Signature"
+
+[certSign.collab.signRequest.preview]
+imageAlt = "Selected signature"
+missing = "No preview"
+textFallback = "Signature"
+
+[certSign.collab.signRequest.saved]
+defaultCanvasLabel = "Drawing signature"
+defaultImageLabel = "Uploaded signature"
+defaultLabel = "Signature"
+defaultTextLabel = "Typed signature"
+delete = "Delete signature"
+none = "No saved signatures"
+
+[certSign.collab.signRequest.signatureType]
+draw = "Draw"
+type = "Type"
+upload = "Upload"
+
+[certSign.collab.signRequest.steps]
+back = "Back"
+cancelPlacement = "Cancel Placement"
+certificate = "Certificate"
+clickMultipleTimes = "Click on the PDF multiple times to place signatures. Drag any signature to move or resize it."
+clickToPlace = "Click on the PDF where you would like your signature to appear."
+continue = "Continue to Certificate Selection"
+continueToPlacement = "Continue to Placement"
+continueToReview = "Continue to Review"
+createSignature = "Create Signature"
+invisible = "Invisible"
+location = "Location:"
+multipleSignatures = "{{count}} signatures will be applied to the PDF"
+oneSignature = "1 signature will be applied to the PDF"
+placeOnPdf = "Place on PDF"
+reason = "Reason:"
+reviewTitle = "Review Before Signing"
+signaturePlaced = "Signature placed on page {{page}}. You can adjust the position by clicking again or continue to review."
+visibility = "Visibility:"
+visible = "Visible"
+yourSignatures = "Your Signatures ({{count}})"
+
+[certSign.collab.signRequest.text]
+colorLabel = "Color"
+fontLabel = "Font"
+fontSizeLabel = "Size"
+fontSizePlaceholder = "16"
+label = "Signature Text"
+modalHint = "Enter your name, then click Continue to place it on the PDF."
+placeholder = "Enter your name..."
+
+[certSign.collab.userSelector]
+inviteUsers = "Add Users"
+loadError = "Failed to load users"
+noTeam = "No Team"
+noUsers = "No other users found."
+placeholder = "Select users..."
+
 [certSign.error]
 failed = "S'ha produït un error en processar les signatures."
+
+[certSign.mobile]
+panelActions = "Actions"
+panelDocument = "Document"
+panelPeople = "People"
+
+[certSign.sessions]
+deleted = "Session deleted"
+fetchFailed = "Failed to load session details"
+finalized = "Session finalized"
+loaded = "Signed PDF loaded"
+pdfNotReady = "PDF Not Ready"
+pdfNotReadyDesc = "The signed PDF is being generated. Please try again in a moment."
 
 [certSign.sign]
 results = "PDF signat"
@@ -2368,6 +2644,9 @@ title = "Canviar Permissos"
 
 [changePermissions.tooltip.warning]
 text = "Per fer que aquests permisos no es puguin canviar, utilitzeu l’eina Afegir contrasenya per establir una contrasenya del propietari."
+
+[cloudBadge]
+tooltip = "Aquesta operació utilitzarà els vostres crèdits del núvol"
 
 [colorPicker]
 title = "Tria el color"
@@ -2709,9 +2988,11 @@ blackwhite = "Blanc i negre"
 cbrDpi = "DPI per al renderitzat d'imatges"
 cbrOptions = "Opcions CBR"
 cbrOutputOptions = "Opcions de PDF a CBR"
+cbrToPdf = "CBR → PDF"
 cbzDpi = "DPI per al renderitzat d'imatges"
 cbzOptions = "Opcions de CBZ a PDF"
 cbzOutputOptions = "Opcions de PDF a CBZ"
+cbzToPdf = "CBZ → PDF"
 color = "Color"
 colorType = "Tipus de color"
 combineImages = "Combina imatges"
@@ -2729,13 +3010,16 @@ desc = "Converteix fitxers entre diferents formats"
 downloadConverted = "Baixa el fitxer convertit"
 downloadHtml = "Baixa el fitxer HTML intermedi en lloc del PDF"
 dpi = "DPI"
+ebookToPdf = "Llibre electrònic → PDF"
 emailOptions = "Opcions de correu a PDF"
+emlToPdf = "Correu electrònic → PDF"
 errorConversion = "S'ha produït un error en convertir el fitxer."
 errorNoFiles = "Selecciona com a mínim un fitxer per convertir."
 errorNoFormat = "Selecciona tant el format d'origen com el de destinació."
 errorNotSupported = "La conversió de {{from}} a {{to}} no és compatible."
 fileFormat = "Format de fitxer"
 files = "Fitxers"
+fileToPdf = "Office/Document → PDF"
 fillPage = "Omple la Pàgina"
 fitDocumentToPage = "Ajusta el document a la pàgina"
 fitOption = "Opció d'ajust"
@@ -2763,6 +3047,9 @@ pdfaFormat = "Format PDF/A"
 pdfaNote = "PDF/A-1b és més compatible; PDF/A-2b admet més funcions."
 pdfaOptions = "Opcions de PDF/A"
 pdfOptions = "Opcions de PDF"
+pdfToCbr = "PDF → CBR"
+pdfToCbz = "PDF → CBZ"
+pdfToEpub = "PDF → EPUB"
 pdfxDescription = "PDF/X és un subconjunt de PDF estàndard ISO per a una impressió fiable i un intercanvi de gràfics fiable."
 pdfxDigitalSignatureWarning = "El PDF conté una signatura digital. Aquesta se suprimirà en el pas següent."
 pptExt = "PowerPoint (.pptx)"
@@ -2777,6 +3064,7 @@ sourceFormatPlaceholder = "Format d'origen"
 strictMode = "Strict Mode"
 strictModeDesc = "Error if conversion is not perfect (uses VeraPDF verification)"
 svgPdfOptions = "SVG to PDF Options"
+svgToPdf = "SVG → PDF"
 svgVectorNote = "SVG files are rendered as vector graphics for crisp output at any resolution. Dimensions from the SVG determine the PDF page size."
 targetFormatPlaceholder = "Format de destinació"
 textRtf = "Text/RTF"
@@ -2786,15 +3074,6 @@ webOptions = "Opcions de web a PDF"
 wordDoc = "Document de Word"
 wordDocExt = "Document de Word (.docx)"
 zoomLevel = "Nivell de zoom"
-cbrToPdf = "CBR → PDF"
-cbzToPdf = "CBZ → PDF"
-ebookToPdf = "Llibre electrònic → PDF"
-emlToPdf = "Correu electrònic → PDF"
-fileToPdf = "Office/Document → PDF"
-pdfToCbr = "PDF → CBR"
-pdfToCbz = "PDF → CBZ"
-pdfToEpub = "PDF → EPUB"
-svgToPdf = "SVG → PDF"
 
 [convert.ebookOptions]
 ebookOptions = "Opcions d'eBook a PDF"
@@ -2858,6 +3137,77 @@ description = "These cookies are essential for the website to function properly.
 [cookieBanner.services]
 posthog = "PostHog Analytics"
 scarf = "Scarf Pixel"
+
+[credits]
+enableOverageBilling = "Habilita la facturació per excés"
+maybeLater = "Potser més tard"
+upgrade = "Actualitza"
+
+[credits.insufficient]
+brief = "Crèdits insuficients. Necessiteu {{required}} crèdits però en teniu {{current}}."
+freeTier = "Actualitzeu a Team per obtenir 10x més crèdits i facturació per excés il·limitada."
+managedMember = "Poseu-vos en contacte amb el vostre líder d'equip per obtenir ajuda."
+message = "No teniu prou crèdits per executar {{tool}}. Actualment teniu {{current}} crèdits."
+messageWithAmount = "Necessiteu {{required}} crèdits per executar {{tool}}, però només en teniu {{current}}."
+teamMember = "Habiliteu la facturació per excés per no quedar-vos mai sense crèdits."
+title = "Crèdits insuficients"
+
+[credits.modal]
+advancedMonitoring = "Monitoratge avançat"
+allInOneWorkspace = "Espai de treball PDF tot en un (visualitzador, eines i agent)"
+apiSandbox = "API sandbox"
+contactSales = "Contacta amb vendes"
+creditsRemaining = "{{current}} de {{total}} restants"
+creditsThisMonth = "Crèdits mensuals"
+current = "Pla actual"
+customPricing = "Personalitzat"
+customSmartFolders = "Carpetes intel·ligents personalitzades"
+dedicatedSupportSlas = "Suport dedicat i SLA"
+enterpriseSubscription = "Enterprise"
+everythingInCredits = "Tot el de Crèdits, a més:"
+everythingInFree = "Tot el de Gratuït, a més:"
+fasterThroughput = "Rendiment 10x més ràpid"
+forRegularWork = "Per a treball habitual amb PDF:"
+freeTier = "Nivell gratuït"
+fullyPrivateFiles = "Fitxers totalment privats"
+largeFileProcessing = "Processament de fitxers grans"
+managedMemberMessage = "Teniu accés il·limitat a crèdits a través del vostre equip. Si necessiteu ajuda, poseu-vos en contacte amb el vostre líder d'equip."
+managedMemberTitle = "Crèdits il·limitats"
+meteringBillingNote = "Els crèdits per excés es facturen mensualment juntament amb la subscripció Team. Podeu fer el seguiment del vostre ús en qualsevol moment a la configuració del compte."
+meteringExplanation = "El vostre pla Team inclou {{credits}} crèdits al mes. Quan s'esgotin, la facturació per excés proporciona automàticament crèdits addicionals perquè no hàgiu de deixar de treballar."
+meteringIncluded = "{{credits}} crèdits/mes inclosos amb Team"
+meteringNeverRunOut = "No us quedeu mai sense crèdits"
+meteringNoCommitment = "Sense compromís, podeu cancel·lar en qualsevol moment"
+meteringPayAsYouGo = "Pagueu només pel que utilitzeu"
+meteringPrice = "Crèdits addicionals a {{price}}/crèdit"
+meteringTitle = "Facturació per excés segons ús"
+monthlyCredits = "crèdits mensuals"
+orgWideAccess = "Controls d'accés per a tota l'organització"
+overage = "excés"
+perMonth = "/mes"
+popular = "Popular"
+premiumAiModels = "Models d'IA premium"
+prioritySupport = "Suport prioritari"
+privateDocCloud = "Núvol de documents privat"
+ragFineTuning = "RAG + afinament"
+secureApiAccess = "Accés d'API segur"
+selfHostLink = "Revisa la documentació i els plans"
+selfHostPrompt = "Voleu autoallotjar?"
+standardThroughput = "Rendiment estàndard"
+subtitle = "Actualitzeu a Team per obtenir 10x més crèdits i un processament més ràpid."
+subtitlePro = "Habiliteu la facturació automàtica per excés per no quedar-vos mai sense crèdits."
+teamLeaderOnly = "Només els líders d'equip poden habilitar la facturació per excés"
+teamSubscription = "Team"
+titleExhausted = "Heu utilitzat els crèdits gratuïts"
+titleExhaustedPro = "Us heu quedat sense crèdits"
+unlimitedApiAccess = "Accés d'API il·limitat"
+unlimitedMonthlyCredits = "Llicència de lloc"
+unlimitedSeats = "Usuaris il·limitats"
+
+[credits.modal.features]
+everythingInCredits = "Tot el de Crèdits, a més:"
+everythingInFree = "Tot el de Gratuït, a més:"
+forRegularWork = "Per a treball habitual amb PDF:"
 
 [crop]
 autoCrop = "Retalla automàticament els espais en blanc"
@@ -3175,10 +3525,14 @@ addFiles = "Afegeix fitxers"
 [fileManager]
 active = "Actiu"
 addToUpload = "Afegeix a la pujada"
+changesNotUploaded = "Changes not uploaded"
 clearAll = "Neteja-ho tot"
 clearSelection = "Neteja la selecció"
 clickToUpload = "Feu clic per pujar fitxers"
 closeFile = "Tanca el fitxer"
+cloudFile = "Cloud file"
+copyCreated = "Copy saved to this device."
+copyFailed = "Could not create a copy."
 delete = "Esborra"
 deleteAll = "Suprimeix-ho tot"
 deleteSelected = "Suprimeix seleccionades"
@@ -3197,14 +3551,24 @@ fileSize = "Mida"
 filesSelected = "fitxers seleccionats"
 filesStored = "fitxers emmagatzemats"
 fileVersion = "Versió"
+filterAll = "All"
+filterLocal = "Local"
+filterSharedByMe = "Shared by me"
+filterSharedWithMe = "Shared with me"
 googleDrive = "Google Drive"
 googleDriveNotAvailable = "La integració amb Google Drive no està disponible"
 googleDriveShort = "Drive"
 hideHistory = "Amaga l'historial"
 lastModified = "Última modificació"
+lastSynced = "Last synced"
+leaveShare = "Remove from my list"
+leaveShareFailed = "Could not remove the shared file."
+leaveShareSuccess = "Removed from your shared list."
 loadingFiles = "Carregant fitxers..."
 loadingHistory = "Carregant l'historial..."
 localFiles = "Fitxers locals"
+localOnly = "Local only"
+makeCopy = "Make a copy"
 mobileShort = "Mòbil"
 mobileUpload = "Pujada des del mòbil"
 mobileUploadNotAvailable = "La pujada des del mòbil no està habilitada"
@@ -3217,14 +3581,35 @@ openFile = "Obre fitxer"
 openFiles = "Obre fitxers"
 openInFileEditor = "Obre a l'editor de fitxers"
 openInPageEditor = "Obre a l'editor de pàgines"
+owner = "Owner"
+ownerUnknown = "Unknown"
 recent = "Recents"
 reloadFiles = "Torna a carregar els fitxers"
+removeBoth = "Remove from both"
+removeFilePrompt = "This file is saved on this device and on your server. Where would you like to remove it from?"
+removeFileTitle = "Remove file"
+removeLocalOnly = "This device only"
+removeServerFailed = "Could not remove the file from the server."
+removeServerOnly = "Server only"
+removeServerOnlyPrompt = "This file is stored only on your server. Would you like to remove it from the server?"
+removeServerSuccess = "Removed from server."
+removeSharedPrompt = "This file is shared with you. You can remove it from this device or your shared list."
+removeSharedServerOnlyBlockedPrompt = "This file is shared with you and stored only on the server."
+removeSharedServerOnlyPrompt = "This file is shared with you and stored only on the server. Remove it from your list?"
 restore = "Restaura"
 saveSelected = "Desa la selecció"
 searchFiles = "Cerca fitxers..."
 selectAll = "Selecciona-ho tot"
 selectedCount = "{{count}} seleccionats"
 selectedFiles = "Fitxers seleccionats"
+share = "Share"
+sharedByYou = "Shared by you"
+sharedEditNoticeBody = "You do not have edit rights to the server version of this file. Any edits you make will be saved as a local copy."
+sharedEditNoticeConfirm = "Got it"
+sharedEditNoticeTitle = "Read-only server copy"
+sharedWithYou = "Shared with you"
+shareSelected = "Share Selected"
+sharing = "Sharing"
 showAll = "Mostra-ho tot"
 showHistory = "Mostra l'historial"
 sortByDate = "Ordena per data"
@@ -3234,14 +3619,19 @@ storage = "Emmagatzematge"
 storageCleared = "El navegador ha netejat l'emmagatzematge. S'han eliminat els fitxers. Torneu a pujar-los."
 storageError = "S'ha produït un error d'emmagatzematge"
 storageLow = "L'emmagatzematge s'està esgotant. Penseu a eliminar fitxers antics."
+storageState = "Storage"
 subtitle = "Afegiu fitxers al vostre emmagatzematge per accedir-hi fàcilment a totes les eines"
 supportMessage = "Impulsat per una base de dades del navegador per a capacitat il·limitada"
+synced = "Synced"
 title = "Puja fitxers PDF"
 toolChain = "Eines aplicades"
 totalSelected = "Total seleccionat"
 unsupported = "No compatible"
 unzip = "Descomprimeix"
+updateOnServer = "Update on Server"
 uploadError = "No s'han pogut pujar alguns fitxers."
+uploadSelected = "Upload Selected"
+uploadToServer = "Upload to Server"
 
 [files]
 addFiles = "Afegeix fitxers"
@@ -3473,6 +3863,77 @@ javaScript = "JavaScript"
 layers = "Capes"
 multimedia = "Multimèdia"
 
+[groupSigning.steps]
+back = "Back"
+completed = "Completed"
+current = "Current"
+stepLabel = "Step {{number}}"
+
+[groupSigning.steps.configureDefaults]
+continue = "Continue to Review"
+invisible = "Signatures will be invisible (metadata only)"
+locationLabel = "Location:"
+preview = "Preview"
+reasonLabel = "Reason:"
+title = "Configure Signature Settings"
+visible = "Signatures will be visible on page {{page}}"
+
+[groupSigning.steps.review]
+document = "Document"
+dueDate = "Due Date (Optional)"
+dueDatePlaceholder = "Select due date..."
+invisible = "Invisible (metadata only)"
+location = "Location:"
+logo = "Logo:"
+logoHidden = "No logo"
+logoShown = "Stirling PDF logo shown"
+participantCount = "{{count}} participant(s) will sign in order"
+participants = "Participants"
+reason = "Reason:"
+send = "Send Signing Requests"
+signatureSettings = "Signature Settings"
+title = "Review Session Details"
+titleShort = "Review & Send"
+visibility = "Visibility:"
+visible = "Visible on page {{page}}"
+
+[groupSigning.steps.selectDocument]
+continue = "Continue to Participant Selection"
+noFile = "Please select a single PDF file from your active files to create a signing session."
+selectedFile = "Selected document"
+title = "Select Document"
+
+[groupSigning.steps.selectParticipants]
+continue = "Continue to Signature Settings"
+count = "{{count}} participant(s) selected"
+label = "Select participants"
+placeholder = "Choose participants to sign..."
+title = "Choose Participants"
+
+[groupSigning.tooltip]
+header = "About Group Signing"
+
+[groupSigning.tooltip.finalization]
+bullet1 = "All signatures are applied in the participant order you specified"
+bullet2 = "You can finalize with partial signatures if needed"
+bullet3 = "Once finalized, the session cannot be modified"
+description = "Once all participants have signed (or you choose to finalize early), you can generate the final signed PDF."
+title = "Finalization Process"
+
+[groupSigning.tooltip.roles]
+bullet1 = "Owner (you): Creates session, configures signature defaults, finalizes document"
+bullet2 = "Participants: Create their signature, choose certificate, place on PDF"
+bullet3 = "Participants cannot modify signature visibility, reason, or location settings"
+description = "You control the signature appearance settings for all participants."
+title = "Participant Roles"
+
+[groupSigning.tooltip.sequential]
+bullet1 = "First participant must sign before the second can access the document"
+bullet2 = "Ensures proper signing order for legal compliance"
+bullet3 = "You can reorder participants by dragging them in the list"
+description = "Participants sign documents in the order you specify. Each signer receives a notification when it is their turn."
+title = "Sequential Signing"
+
 [guestBanner]
 dismiss = "Tanca el bàner"
 message = "Creeu un compte gratuït per desar la vostra feina, accedir a més funcions i donar suport al projecte."
@@ -3535,10 +3996,6 @@ title = "Anota"
 desc = "Construeix fluxos de treball multietapa enllaçant accions PDF. Ideal per a tasques recurrents."
 tags = "flux de treball,seqüència,automatització"
 title = "Automatitza"
-
-[home.formFill]
-desc = "Omple els camps de formulari del PDF de manera interactiva amb un editor visual"
-title = "Omple el formulari"
 
 [home.autoRename]
 desc = "Canvia automàticament el nom d'un fitxer PDF en funció de la capçalera detectada"
@@ -3634,6 +4091,10 @@ title = "Extreu Pàgines"
 desc = "Elimina tots els elements i formularis interactius d'un PDF"
 tags = "simplifica,elimina,interactiu"
 title = "Aplanar"
+
+[home.formFill]
+desc = "Omple els camps de formulari del PDF de manera interactiva amb un editor visual"
+title = "Omple el formulari"
 
 [home.getPdfInfo]
 desc = "Recupera tota la informació possible sobre els PDFs"
@@ -3785,11 +4246,6 @@ desc = "Afegeix signatura al PDF mitjançant dibuix, text o imatge"
 tags = "signatura,autògraf"
 title = "Signa"
 
-[home.timestampPdf]
-desc = "Afegeix una marca de temps RFC 3161 al document per demostrar quan existia el teu PDF"
-tags = "marca de temps,RFC 3161,TSA,autoritat de marques de temps,marca de temps de document,prova d’existència,testimoni de marca de temps,marca de temps de confiança,signar amb marca de temps,notaritzar"
-title = "Marca de temps al PDF"
-
 [home.split]
 desc = "Divideix PDFs en múltiples documents"
 tags = "divideix,separa,trenca"
@@ -3809,6 +4265,11 @@ title = "Divideix el PDF per seccions"
 desc = "Mostra la documentació de l'API i prova endpoints"
 tags = "API,documentació,prova"
 title = "Documentació de l'API"
+
+[home.timestampPdf]
+desc = "Afegeix una marca de temps RFC 3161 al document per demostrar quan existia el teu PDF"
+tags = "marca de temps,RFC 3161,TSA,autoritat de marques de temps,marca de temps de document,prova d’existència,testimoni de marca de temps,marca de temps de confiança,signar amb marca de temps,notaritzar"
+title = "Marca de temps al PDF"
 
 [home.unlockPDFForms]
 desc = "Elimina la propietat de només lectura dels camps de formulari en un document PDF."
@@ -3922,6 +4383,18 @@ nav = "Llicències"
 title = "Llicències de Tercers"
 version = "Versió"
 
+[localMode]
+toolUnavailable = "Aquesta eina requereix un compte. Inicia sessió a Stirling Cloud o connecta’t a un servidor autoallotjat per utilitzar-la."
+
+[localMode.banner]
+message = "Inicia sessió per desbloquejar totes les eines."
+signIn = "Inicia sessió"
+title = "Executant-se localment"
+
+[localMode.toolPicker]
+message = "Inicia sessió per desbloquejar totes les eines."
+signIn = "Inicia sessió"
+
 [login]
 accountCreatedSuccess = "Compte creat correctament! Ara podeu iniciar sessió."
 alreadyLoggedIn = "Ja has iniciat sessió a"
@@ -3982,12 +4455,12 @@ sendResetLink = "Envia l’enllaç de restabliment"
 sessionExpired = "La sessió ha caducat. Torneu a iniciar sessió."
 signin = "Accedir"
 signInAnonymously = "Registra't com a convidat"
-subtitle = "Torna a iniciar sessió a Stirling PDF"
 signingIn = "Iniciant sessió..."
 signinTitle = "Autenticat"
 signInWith = "Inicia sessió amb"
 signOut = "Tanca la sessió"
 ssoSignIn = "Inicia sessió mitjançant inici de sessió únic"
+subtitle = "Torna a iniciar sessió a Stirling PDF"
 title = "Accedir"
 toManySessions = "Tens massa sessions actives"
 unexpectedError = "Error inesperat: {{message}}"
@@ -4301,15 +4774,6 @@ viewSwitcher = "Utilitzeu aquests controls per seleccionar com voleu veure els v
 workbench = "Aquesta és la <strong>Taula de treball</strong> - l’àrea principal on visualitzeu i editeu els vostres PDF."
 wrapUp = "Ja està tot! Heu après les àrees principals de l’aplicació i com utilitzar-les. Feu clic al botó <strong>Ajuda</strong> quan vulgueu per tornar a veure aquesta visita."
 
-[onboarding.freeTrial]
-afterTrialWithoutPayment = "Quan acabi la prova, continuaràs amb el nostre nivell gratuït. Afegeix un mètode de pagament per mantenir l’accés a Pro."
-afterTrialWithPayment = "La teva subscripció Pro s’iniciarà automàticament quan acabi la prova."
-body = "Durant la prova tens accés complet a les funcions de Stirling PDF Pro. Gaudeix de conversions il·limitades, fitxers de mida més gran i processament prioritari."
-daysRemaining = "{{days}} dies restants"
-daysRemainingSingular = "{{days}} dia restant"
-title = "La teva prova Pro de 30 dies"
-trialEnds = "La prova acaba el {{date}}"
-
 [onboarding.buttons]
 back = "Enrere"
 download = "Baixa →"
@@ -4322,6 +4786,15 @@ skipTheTour = "Omet la visita guiada"
 body = "Stirling funciona millor com a aplicació d'escriptori. Pots usar-la fora de línia, accedir als documents més ràpid i fer edicions localment a l'ordinador."
 title = "Baixa"
 titleWithOs = "Baixa per a {{osLabel}}"
+
+[onboarding.freeTrial]
+afterTrialWithoutPayment = "Quan acabi la prova, continuaràs amb el nostre nivell gratuït. Afegeix un mètode de pagament per mantenir l’accés a Pro."
+afterTrialWithPayment = "La teva subscripció Pro s’iniciarà automàticament quan acabi la prova."
+body = "Durant la prova tens accés complet a les funcions de Stirling PDF Pro. Gaudeix de conversions il·limitades, fitxers de mida més gran i processament prioritari."
+daysRemaining = "{{days}} dies restants"
+daysRemainingSingular = "{{days}} dia restant"
+title = "La teva prova Pro de 30 dies"
+trialEnds = "La prova acaba el {{date}}"
 
 [onboarding.planOverview]
 adminBodyLoginDisabled = "Quan habilitis el mode d'inici de sessió, podràs gestionar usuaris, configurar paràmetres i supervisar la salut del servidor. Les primeres <strong>{{freeTierLimit}}</strong> persones del teu servidor poden usar Stirling gratuïtament."
@@ -4458,106 +4931,6 @@ title = "Editor de pàgines"
 zoomIn = "Amplia"
 zoomOut = "Redueix"
 
-[viewer]
-cannotPreviewFile = "No es pot previsualitzar el fitxer"
-dualPageView = "Vista de dues pàgines"
-firstPage = "Primera pàgina"
-lastPage = "Última pàgina"
-nextPage = "Pàgina següent"
-onlyPdfSupported = "El visualitzador només admet fitxers PDF. Aquest fitxer sembla ser d'un format diferent."
-previousPage = "Pàgina anterior"
-singlePageView = "Vista d'una sola pàgina"
-unknownFile = "Fitxer desconegut"
-zoomIn = "Amplia"
-zoomOut = "Redueix"
-
-[viewer.attachments]
-title = "Adjunts"
-searchPlaceholder = "Cerca adjunts"
-noSupport = "Aquest visor no admet adjunts."
-noDocument = "Obre un PDF per veure'n els adjunts."
-loading = "Carregant els adjunts..."
-empty = "No hi ha adjunts en aquest document"
-noMatch = "No hi ha adjunts que coincideixin amb la cerca"
-
-[viewer.comments]
-title = "Comentaris"
-hint = "Afegeix comentaris amb les eines Comentari, Insereix text o Substitueix el text. Apareixeran aquí per pàgina."
-placeholder = "Escriu el teu comentari..."
-pageLabel = "Pàgina {{page}}"
-oneComment = "1 comentari"
-nComments = "{{count}} comentaris"
-addCommentPlaceholder = "Afegeix un comentari..."
-addLink = "Afegeix un enllaç"
-goToLink = "Vés a l’enllaç"
-addComment = "Afegeix un comentari"
-viewComment = "Mostra el comentari"
-addReplyPlaceholder = "Afegeix una resposta..."
-saveReply = "Desa la resposta"
-send = "Envia"
-moreActions = "Més accions"
-typeComment = "Comentari"
-typeInsertText = "Insereix text"
-typeReplaceText = "Substitueix el text"
-locateAnnotation = "Localitza al document"
-deleteTitle = "Eliminar l’anotació dels comentaris?"
-deleteDescription = "Aquesta anotació té un comentari adjunt. Pots eliminar només el comentari de la barra lateral i mantenir l’anotació, o bé suprimir-ho tot."
-removeCommentOnly = "Elimina només el comentari"
-deleteAnnotationAndComment = "Suprimeix l’anotació i el comentari"
-
-[viewer.formBar]
-title = "Camps del formulari"
-unsavedBadge = "No desats"
-unsavedDesc = "Tens canvis no desats"
-hasFieldsDesc = "Aquest PDF conté camps emplenables"
-dismiss = "Descarta"
-apply = "Aplica els canvis"
-download = "Descarrega el PDF"
-
-[rightRail]
-closeSelected = "Tanca els fitxers seleccionats"
-selectAll = "Selecciona-ho tot"
-deselectAll = "Desselecciona-ho tot"
-selectByNumber = "Selecciona per números de pàgina"
-deleteSelected = "Suprimeix les pàgines seleccionades"
-closePdf = "Tanca el PDF"
-exportAll = "Exporta el PDF"
-downloadSelected = "Descarrega els fitxers seleccionats"
-annotations = "Anotacions"
-exportSelected = "Exporta les pàgines seleccionades"
-formFill = "Omplir formulari"
-saveChanges = "Desa els canvis"
-toggleAttachments = "Mostra/amaga els adjunts"
-toggleTheme = "Canvia el tema"
-language = "Idioma"
-toggleAnnotations = "Mostra/oculta les anotacions"
-search = "Cerca al PDF"
-panMode = "Mode de desplaçament"
-applyRedactionsFirst = "Aplica primer les redaccions"
-rotateLeft = "Gira a l'esquerra"
-rotateRight = "Gira a la dreta"
-toggleSidebar = "Mostra/oculta la barra lateral"
-toggleBookmarks = "Mostra/amaga marcadors"
-toggleComments = "Comentaris"
-print = "Imprimeix el PDF"
-ruler = "Regle / Mesura"
-readAloud = "Lectura en veu alta"
-readAloudSpeed = "Velocitat"
-readAloudLanguage = "Idioma"
-selectLanguage = "Selecciona l’idioma"
-draw = "Dibuixa"
-redact = "Redacta"
-exitRedaction = "Surt del mode de redacció"
-save = "Desa"
-downloadAll = "Descarrega-ho tot"
-saveAll = "Desa-ho tot"
-saveAs = "Desa com a"
-
-[textAlign]
-left = "Esquerra"
-center = "Centre"
-right = "Dreta"
-
 [pageExtracter]
 header = "Extreu Pàgines"
 placeholder = "(p. ex. 1,2,8 o 4,7,12-16 o 2n-1)"
@@ -4580,10 +4953,24 @@ tags = "fusió,composició,vista única,organitzar"
 title = "Disposició de Múltiples Pàgines"
 top = "Marge superior"
 
-[pageLayout.mode]
-default = "Per defecte"
-custom = "Personalitzat"
-label = "Mode:"
+[pageLayout.advanced.tooltip.arrangement]
+bullet1 = "Per files: Omple primer cada fila."
+bullet2 = "Per columnes: Omple primer cada columna."
+text = "Controla si les pàgines omplen la quadrícula fila per fila o columna per columna."
+title = "Organització de pàgina"
+
+[pageLayout.advanced.tooltip.header]
+title = "Opcions avançades de disposició"
+
+[pageLayout.advanced.tooltip.orientation]
+text = "Tria la direcció final del full. La vertical funciona millor per a contingut alt, mentre que l’horitzontal s’ajusta a dissenys més amples."
+title = "Orientació"
+
+[pageLayout.advanced.tooltip.readingDirection]
+bullet1 = "LTR: Ordre d’esquerra a dreta."
+bullet2 = "RTL: Ordre de dreta a esquerra."
+text = "Defineix l’ordre horitzontal a la quadrícula, útil per a convencions de documents d’esquerra a dreta i de dreta a esquerra."
+title = "Direcció de lectura"
 
 [pageLayout.arrangement]
 byColumns = "Per columnes"
@@ -4598,100 +4985,86 @@ label = "Organització de pàgina:"
 
 [pageLayout.error]
 failed = "S'ha produït un error en crear la disposició multipàgina."
-outerVerticalMarginsTooLarge = "Els marges superior/inferior són massa grans per a aquesta mida de pàgina."
-outerHorizontalMarginsTooLarge = "Els marges esquerre/dret són massa grans per a aquesta mida de pàgina."
 innerMarginTooLarge = "El marge intern és massa gran per al disseny seleccionat."
+outerHorizontalMarginsTooLarge = "Els marges esquerre/dret són massa grans per a aquesta mida de pàgina."
+outerVerticalMarginsTooLarge = "Els marges superior/inferior són massa grans per a aquesta mida de pàgina."
 
-[pageLayout.orientation]
-landscape = "Horitzontal"
-portrait = "Vertical"
-label = "Orientació:"
-
-[pageLayout.readingDirection]
-ltr = "D’esquerra a dreta"
-rtl = "De dreta a esquerra"
-label = "Direcció de lectura:"
-
-[pageLayout.tooltip.header]
-title = "Guia de disposició de pàgina"
-
-[pageLayout.tooltip.overview]
-title = "Què és la disposició de pàgina?"
-text = "Ajusta múltiples pàgines en un sol full per a dossiers o per estalviar paper."
-
-[pageLayout.tooltip.mode]
-title = "Mode"
-text = "Tria com es configura la quadrícula:"
-bullet1 = "Per defecte: Tria un valor predefinit i la quadrícula es calcula automàticament."
-bullet2 = "Personalitzat: Defineix manualment files i columnes."
-
-[pageLayout.tooltip.pagesPerSheet]
-title = "Pàgines per full (Mode per defecte)"
-text = "Tria quantes pàgines per full (p. ex., 4 → 2×2, 9 → 3×3)."
-
-[pageLayout.tooltip.rowsCols]
-title = "Files i columnes (Mode personalitzat)"
-text = "Defineix les dimensions exactes de la quadrícula. Pàgines totals per full = files × columnes."
-
-[pageLayout.tooltip.orientation]
-title = "Orientació"
-text = "Defineix l’orientació del full de sortida:"
-bullet1 = "Vertical: Més alt que ample."
-bullet2 = "Horitzontal: Més ample que alt."
-
-[pageLayout.tooltip.arrangement]
-title = "Organització de pàgina"
-text = "Controla l’ordre amb què les pàgines omplen la quadrícula:"
-bullet1 = "Per files: Omple fila per fila (d’esquerra a dreta o de dreta a esquerra)."
-bullet2 = "Per columnes: Omple de dalt a baix, columna per columna."
-
-[pageLayout.tooltip.readingDirection]
-title = "Direcció de lectura"
-text = "Controla l’ordre horitzontal de les pàgines:"
-bullet1 = "LTR: d’esquerra a dreta."
-bullet2 = "RTL: de dreta a esquerra."
-
-[pageLayout.tooltip.addBorder]
+[pageLayout.marginsBorders.tooltip.borders]
+text = "Activa les vores per dibuixar línies al voltant de cada pàgina col·locada. Això pot ajudar a la separació visual o al retall."
 title = "Afegeix vores"
-text = "Dibuixa línies de vora al voltant de cada cel·la de pàgina per a guies de tall o separació visual."
+
+[pageLayout.marginsBorders.tooltip.borderWidth]
+text = "El gruix de la vora només s’aplica quan les vores estan activades. Valors més alts generen línies més gruixudes."
+title = "Gruix de la vora"
 
 [pageLayout.marginsBorders.tooltip.header]
 title = "Marges i vores"
 
-[pageLayout.marginsBorders.tooltip.margins]
-title = "Marges"
-text = "Utilitza els marges superior, inferior, esquerre i dret per controlar l’espai al voltant del full complet de sortida."
-
 [pageLayout.marginsBorders.tooltip.innerMargin]
-title = "Marge intern"
 text = "El marge intern afegeix espai entre les cel·les de la quadrícula per millorar la separació i la llegibilitat."
+title = "Marge intern"
 
-[pageLayout.marginsBorders.tooltip.borders]
+[pageLayout.marginsBorders.tooltip.margins]
+text = "Utilitza els marges superior, inferior, esquerre i dret per controlar l’espai al voltant del full complet de sortida."
+title = "Marges"
+
+[pageLayout.mode]
+custom = "Personalitzat"
+default = "Per defecte"
+label = "Mode:"
+
+[pageLayout.orientation]
+label = "Orientació:"
+landscape = "Horitzontal"
+portrait = "Vertical"
+
+[pageLayout.readingDirection]
+label = "Direcció de lectura:"
+ltr = "D’esquerra a dreta"
+rtl = "De dreta a esquerra"
+
+[pageLayout.tooltip.addBorder]
+text = "Dibuixa línies de vora al voltant de cada cel·la de pàgina per a guies de tall o separació visual."
 title = "Afegeix vores"
-text = "Activa les vores per dibuixar línies al voltant de cada pàgina col·locada. Això pot ajudar a la separació visual o al retall."
 
-[pageLayout.marginsBorders.tooltip.borderWidth]
-title = "Gruix de la vora"
-text = "El gruix de la vora només s’aplica quan les vores estan activades. Valors més alts generen línies més gruixudes."
-
-[pageLayout.advanced.tooltip.header]
-title = "Opcions avançades de disposició"
-
-[pageLayout.advanced.tooltip.orientation]
-title = "Orientació"
-text = "Tria la direcció final del full. La vertical funciona millor per a contingut alt, mentre que l’horitzontal s’ajusta a dissenys més amples."
-
-[pageLayout.advanced.tooltip.arrangement]
+[pageLayout.tooltip.arrangement]
+bullet1 = "Per files: Omple fila per fila (d’esquerra a dreta o de dreta a esquerra)."
+bullet2 = "Per columnes: Omple de dalt a baix, columna per columna."
+text = "Controla l’ordre amb què les pàgines omplen la quadrícula:"
 title = "Organització de pàgina"
-text = "Controla si les pàgines omplen la quadrícula fila per fila o columna per columna."
-bullet1 = "Per files: Omple primer cada fila."
-bullet2 = "Per columnes: Omple primer cada columna."
 
-[pageLayout.advanced.tooltip.readingDirection]
+[pageLayout.tooltip.header]
+title = "Guia de disposició de pàgina"
+
+[pageLayout.tooltip.mode]
+bullet1 = "Per defecte: Tria un valor predefinit i la quadrícula es calcula automàticament."
+bullet2 = "Personalitzat: Defineix manualment files i columnes."
+text = "Tria com es configura la quadrícula:"
+title = "Mode"
+
+[pageLayout.tooltip.orientation]
+bullet1 = "Vertical: Més alt que ample."
+bullet2 = "Horitzontal: Més ample que alt."
+text = "Defineix l’orientació del full de sortida:"
+title = "Orientació"
+
+[pageLayout.tooltip.overview]
+text = "Ajusta múltiples pàgines en un sol full per a dossiers o per estalviar paper."
+title = "Què és la disposició de pàgina?"
+
+[pageLayout.tooltip.pagesPerSheet]
+text = "Tria quantes pàgines per full (p. ex., 4 → 2×2, 9 → 3×3)."
+title = "Pàgines per full (Mode per defecte)"
+
+[pageLayout.tooltip.readingDirection]
+bullet1 = "LTR: d’esquerra a dreta."
+bullet2 = "RTL: de dreta a esquerra."
+text = "Controla l’ordre horitzontal de les pàgines:"
 title = "Direcció de lectura"
-text = "Defineix l’ordre horitzontal a la quadrícula, útil per a convencions de documents d’esquerra a dreta i de dreta a esquerra."
-bullet1 = "LTR: Ordre d’esquerra a dreta."
-bullet2 = "RTL: Ordre de dreta a esquerra."
+
+[pageLayout.tooltip.rowsCols]
+text = "Defineix les dimensions exactes de la quadrícula. Pàgines totals per full = files × columnes."
+title = "Files i columnes (Mode personalitzat)"
 
 [pageRemover]
 header = "Eliminació de Pàgines PDF"
@@ -4777,6 +5150,9 @@ title = "Consells"
 autoClose = "Aquesta finestra es tancarà automàticament..."
 billingPeriod = "Període de facturació"
 canCloseWindow = "Ara pots tancar aquesta finestra."
+checkoutInstructions = "Completeu la compra a la finestra del navegador que s'acaba d'obrir. Un cop finalitzat el pagament, torneu aquí i feu clic al botó següent per actualitzar la vostra informació de facturació."
+checkoutOpened = "Pàgina de pagament oberta al navegador"
+closeLater = "Ho faré més tard"
 emailInvalid = "Introdueix una adreça de correu vàlida"
 enterpriseNote = "Els seients es poden ajustar al checkout (1-1000)."
 error = "Error de pagament"
@@ -4798,6 +5174,7 @@ perMonth = "/mes"
 perYear = "/any"
 preparing = "S’està preparant el pagament..."
 redirecting = "Redirigint al pagament segur..."
+refreshBilling = "Ja he completat el pagament - Actualitza la facturació"
 stripeNotConfigured = "Stripe no està configurat"
 stripeNotConfiguredMessage = "La integració de pagaments de Stripe no està configurada. Contacta amb l'administrador."
 success = "Pagament correcte!"
@@ -4809,10 +5186,6 @@ upgradeCompleteMessage = "La subscripció s'ha actualitzat correctament. La clau
 upgradeSuccess = "Pagament correcte! La subscripció s'ha actualitzat. La llicència s'ha actualitzat al servidor. Rebràs un correu de confirmació aviat."
 upgradeTitle = "Actualitza a {{planName}}"
 yearly = "Anual"
-checkoutOpened = "Pàgina de pagament oberta al navegador"
-checkoutInstructions = "Completeu la compra a la finestra del navegador que s'acaba d'obrir. Un cop finalitzat el pagament, torneu aquí i feu clic al botó següent per actualitzar la vostra informació de facturació."
-refreshBilling = "Ja he completat el pagament - Actualitza la facturació"
-closeLater = "Ho faré més tard"
 
 [payment.emailStage]
 continue = "Continua"
@@ -5036,13 +5409,6 @@ prompt = "Selecciona la pàgina per extreure la taula"
 submit = "Extreu"
 title = "PDF a CSV"
 
-[PDFToXLSX]
-header = "PDF a Excel"
-prompt = "Trieu les pàgines per extreure'n taules"
-submit = "Converteix"
-title = "PDF a Excel (XLSX)"
-tags = "full de càlcul,excel,xlsx,taula,extreure,convertir"
-
 [PDFToHTML]
 credit = "Utilitza pdftohtml per a la conversió d'Arxius."
 header = "PDF a HTML"
@@ -5141,6 +5507,13 @@ title = "PDF a Word"
 [PDFToWord.selectText]
 1 = "Format d'Arxiu de Sortida"
 
+[PDFToXLSX]
+header = "PDF a Excel"
+prompt = "Trieu les pàgines per extreure'n taules"
+submit = "Converteix"
+tags = "full de càlcul,excel,xlsx,taula,extreure,convertir"
+title = "PDF a Excel (XLSX)"
+
 [PDFToXML]
 credit = "Utilitza LibreOffice per a la conversió d'Arxius."
 header = "PDF a XML"
@@ -5206,10 +5579,10 @@ manage = "Gestiona"
 perMonth = "/mes"
 perSeat = "/seient"
 popular = "Popular"
-selectPlan = "Selecciona el pla"
-selectCredits = "Selecciona la quantitat de crèdits"
-showComparison = "Compara totes les funcions"
 purchase = "Compra"
+selectCredits = "Selecciona la quantitat de crèdits"
+selectPlan = "Selecciona el pla"
+showComparison = "Compara totes les funcions"
 totalCost = "Cost total"
 upgrade = "Actualitza"
 withServer = "+ Pla Server"
@@ -5218,19 +5591,29 @@ withServer = "+ Pla Server"
 subtitle = "Detalls de la vostra subscripció actual"
 title = "Pla actiu"
 
+[plan.api]
+large = "5,000 crèdits"
+medium = "1,000 crèdits"
+small = "500 crèdits"
+xsmall = "100 crèdits"
+
+[plan.apiPackages]
+subtitle = "Compra crèdits de l’API per a les teves aplicacions"
+title = "Paquets de crèdits de l’API"
+
 [plan.availablePlans]
-subtitle = "Trieu el pla que s’adapta a les vostres necessitats"
 loadError = "No s'ha pogut carregar el preu dels plans. S'utilitzen els valors per defecte."
+subtitle = "Trieu el pla que s’adapta a les vostres necessitats"
 title = "Plans disponibles"
 
 [plan.enterprise]
-siteLicense = "Llicència de lloc"
 highlight1 = "Preus personalitzats"
 highlight2 = "Suport dedicat"
 highlight3 = "Funcions més recents"
 name = "Enterprise"
 requiresServer = "Requereix servidor"
 requiresServerMessage = "Actualitza primer al pla Server abans de passar a Enterprise."
+siteLicense = "Llicència de lloc"
 
 [plan.feature]
 api = "Accés a l’API"
@@ -5302,16 +5685,6 @@ successMessage = "La llicència s'ha activat correctament. Ara pots tancar aques
 name = "Equip"
 siteLicense = "Llicència de lloc"
 
-[plan.api]
-large = "5,000 crèdits"
-medium = "1,000 crèdits"
-small = "500 crèdits"
-xsmall = "100 crèdits"
-
-[plan.apiPackages]
-subtitle = "Compra crèdits de l’API per a les teves aplicacions"
-title = "Paquets de crèdits de l’API"
-
 [plan.trial]
 badge = "Prova"
 continueWithFree = "Continua amb el nivell gratuït"
@@ -5326,77 +5699,6 @@ subscribeToPro = "Subscriu-te a Pro"
 subscriptionScheduled = "Subscripció programada: comença el {{date}}"
 title = "Prova gratuïta activa"
 
-[credits]
-enableOverageBilling = "Habilita la facturació per excés"
-maybeLater = "Potser més tard"
-upgrade = "Actualitza"
-
-[credits.modal]
-advancedMonitoring = "Monitoratge avançat"
-allInOneWorkspace = "Espai de treball PDF tot en un (visualitzador, eines i agent)"
-apiSandbox = "API sandbox"
-contactSales = "Contacta amb vendes"
-creditsRemaining = "{{current}} de {{total}} restants"
-creditsThisMonth = "Crèdits mensuals"
-current = "Pla actual"
-customPricing = "Personalitzat"
-customSmartFolders = "Carpetes intel·ligents personalitzades"
-dedicatedSupportSlas = "Suport dedicat i SLA"
-enterpriseSubscription = "Enterprise"
-everythingInCredits = "Tot el de Crèdits, a més:"
-everythingInFree = "Tot el de Gratuït, a més:"
-fasterThroughput = "Rendiment 10x més ràpid"
-forRegularWork = "Per a treball habitual amb PDF:"
-freeTier = "Nivell gratuït"
-fullyPrivateFiles = "Fitxers totalment privats"
-largeFileProcessing = "Processament de fitxers grans"
-managedMemberMessage = "Teniu accés il·limitat a crèdits a través del vostre equip. Si necessiteu ajuda, poseu-vos en contacte amb el vostre líder d'equip."
-managedMemberTitle = "Crèdits il·limitats"
-meteringBillingNote = "Els crèdits per excés es facturen mensualment juntament amb la subscripció Team. Podeu fer el seguiment del vostre ús en qualsevol moment a la configuració del compte."
-meteringExplanation = "El vostre pla Team inclou {{credits}} crèdits al mes. Quan s'esgotin, la facturació per excés proporciona automàticament crèdits addicionals perquè no hàgiu de deixar de treballar."
-meteringIncluded = "{{credits}} crèdits/mes inclosos amb Team"
-meteringNoCommitment = "Sense compromís, podeu cancel·lar en qualsevol moment"
-meteringNeverRunOut = "No us quedeu mai sense crèdits"
-meteringPayAsYouGo = "Pagueu només pel que utilitzeu"
-meteringPrice = "Crèdits addicionals a {{price}}/crèdit"
-meteringTitle = "Facturació per excés segons ús"
-monthlyCredits = "crèdits mensuals"
-orgWideAccess = "Controls d'accés per a tota l'organització"
-overage = "excés"
-perMonth = "/mes"
-popular = "Popular"
-premiumAiModels = "Models d'IA premium"
-prioritySupport = "Suport prioritari"
-privateDocCloud = "Núvol de documents privat"
-ragFineTuning = "RAG + afinament"
-secureApiAccess = "Accés d'API segur"
-selfHostLink = "Revisa la documentació i els plans"
-selfHostPrompt = "Voleu autoallotjar?"
-standardThroughput = "Rendiment estàndard"
-subtitle = "Actualitzeu a Team per obtenir 10x més crèdits i un processament més ràpid."
-subtitlePro = "Habiliteu la facturació automàtica per excés per no quedar-vos mai sense crèdits."
-teamLeaderOnly = "Només els líders d'equip poden habilitar la facturació per excés"
-teamSubscription = "Team"
-titleExhausted = "Heu utilitzat els crèdits gratuïts"
-titleExhaustedPro = "Us heu quedat sense crèdits"
-unlimitedApiAccess = "Accés d'API il·limitat"
-unlimitedMonthlyCredits = "Llicència de lloc"
-unlimitedSeats = "Usuaris il·limitats"
-
-[credits.modal.features]
-everythingInCredits = "Tot el de Crèdits, a més:"
-everythingInFree = "Tot el de Gratuït, a més:"
-forRegularWork = "Per a treball habitual amb PDF:"
-
-[credits.insufficient]
-brief = "Crèdits insuficients. Necessiteu {{required}} crèdits però en teniu {{current}}."
-freeTier = "Actualitzeu a Team per obtenir 10x més crèdits i facturació per excés il·limitada."
-managedMember = "Poseu-vos en contacte amb el vostre líder d'equip per obtenir ajuda."
-message = "No teniu prou crèdits per executar {{tool}}. Actualment teniu {{current}} crèdits."
-messageWithAmount = "Necessiteu {{required}} crèdits per executar {{tool}}, però només en teniu {{current}}."
-teamMember = "Habiliteu la facturació per excés per no quedar-vos mai sense crèdits."
-title = "Crèdits insuficients"
-
 [printFile]
 header = "Imprimir Fitxer a la Impresora"
 submit = "Imprimir"
@@ -5406,21 +5708,274 @@ title = "Imprimir Fitxer"
 1 = "Selecciona el Fitxer per Imprimir"
 2 = "Introdueix el Nom de la Impresora"
 
+[provider.googledrive]
+name = "Google Drive"
+scope = "Importació de fitxers"
+
+[provider.googledrive.apiKey]
+description = "Clau d'API de Google per a l'API Google Picker de Google Cloud Console"
+label = "Clau d'API"
+
+[provider.googledrive.appId]
+description = "ID d'aplicació de Google Drive de Google Cloud Console"
+label = "ID d'aplicació"
+
+[provider.googledrive.clientId]
+description = "ID de client OAuth 2.0 de Google de Google Cloud Console"
+label = "ID de client"
+
+[provider.googledrive.enabled]
+description = "Permet als usuaris importar fitxers directament des de Google Drive"
+label = "Habilita el selector de fitxers de Google Drive"
+
+[provider.oauth2.generic]
+name = "OAuth2 genèric"
+scope = "SSO"
+
+[provider.oauth2.generic.autoCreateUser]
+description = "Crea automàticament comptes d'usuari en el primer inici de sessió amb OAuth2"
+label = "Crea usuaris automàticament"
+
+[provider.oauth2.generic.blockRegistration]
+description = "Impedeix el registre de nous usuaris via OAuth2"
+label = "Bloca el registre"
+
+[provider.oauth2.generic.clientId]
+description = "L'ID de client OAuth2 del vostre proveïdor"
+label = "ID de client"
+
+[provider.oauth2.generic.clientSecret]
+description = "El secret de client OAuth2 del vostre proveïdor"
+label = "Secret del client"
+
+[provider.oauth2.generic.enabled]
+description = "Habilita l'autenticació utilitzant un proveïdor OAuth2 personalitzat"
+label = "Habilita OAuth2 genèric"
+
+[provider.oauth2.generic.issuer]
+description = "Proveïdor que admet OpenID Connect Discovery (/.well-known/openid-configuration)"
+label = "URL de l'emissor"
+
+[provider.oauth2.generic.provider]
+description = "El nom del vostre proveïdor OAuth2 (p. ex., Azure AD, Okta)"
+label = "Nom del proveïdor"
+
+[provider.oauth2.generic.scopes]
+description = "Àmbits OAuth2 separats per comes"
+label = "Àmbits"
+
+[provider.oauth2.generic.useAsUsername]
+description = "Camp a utilitzar com a nom d'usuari"
+label = "Utilitza com a nom d'usuari"
+
+[provider.oauth2.github]
+scope = "Autenticació d'inici de sessió"
+
+[provider.oauth2.github.clientId]
+description = "L'ID de client OAuth2 de GitHub Developer Settings"
+label = "ID de client"
+
+[provider.oauth2.github.clientSecret]
+description = "El secret de client OAuth2 de GitHub Developer Settings"
+label = "Secret del client"
+
+[provider.oauth2.github.scopes]
+description = "Àmbits OAuth2 separats per comes"
+label = "Àmbits"
+
+[provider.oauth2.github.useAsUsername]
+description = "Camp a utilitzar com a nom d'usuari (email, login, name)"
+label = "Utilitza com a nom d'usuari"
+
+[provider.oauth2.google]
+scope = "Autenticació d'inici de sessió"
+
+[provider.oauth2.google.clientId]
+description = "L'ID de client OAuth2 de Google Cloud Console"
+label = "ID de client"
+
+[provider.oauth2.google.clientSecret]
+description = "El secret de client OAuth2 de Google Cloud Console"
+label = "Secret del client"
+
+[provider.oauth2.google.scopes]
+description = "Àmbits OAuth2 separats per comes"
+label = "Àmbits"
+
+[provider.oauth2.google.useAsUsername]
+description = "Camp a utilitzar com a nom d'usuari (email, name, given_name, family_name)"
+label = "Utilitza com a nom d'usuari"
+
+[provider.oauth2.keycloak]
+scope = "SSO"
+
+[provider.oauth2.keycloak.clientId]
+description = "L'ID de client OAuth2 de Keycloak"
+label = "ID de client"
+
+[provider.oauth2.keycloak.clientSecret]
+description = "El secret de client OAuth2 de Keycloak"
+label = "Secret del client"
+
+[provider.oauth2.keycloak.issuer]
+description = "URL del punt final OpenID Connect Discovery del reialme de Keycloak"
+label = "URL de l'emissor"
+
+[provider.oauth2.keycloak.scopes]
+description = "Àmbits OAuth2 separats per comes"
+label = "Àmbits"
+
+[provider.oauth2.keycloak.useAsUsername]
+description = "Camp a utilitzar com a nom d'usuari (email, name, given_name, family_name, preferred_username)"
+label = "Utilitza com a nom d'usuari"
+
+[provider.saml2]
+name = "SAML2"
+scope = "SSO (SAML)"
+
+[provider.saml2.autoCreateUser]
+description = "Crea automàticament comptes d'usuari en el primer inici de sessió amb SAML2"
+label = "Crea usuaris automàticament"
+
+[provider.saml2.blockRegistration]
+description = "Impedeix el registre de nous usuaris via SAML2"
+label = "Bloca el registre"
+
+[provider.saml2.enabled]
+description = "Habilita l'autenticació SAML2 (només Enterprise)"
+label = "Habilita SAML2"
+
+[provider.saml2.idpCert]
+description = "El camí del certificat (p. ex., classpath:okta.cert)"
+label = "Certificat de l'IdP"
+
+[provider.saml2.idpIssuer]
+description = "L'ID del vostre proveïdor"
+label = "Emissor de l'IdP"
+
+[provider.saml2.idpMetadataUri]
+description = "L'URI de les metadades del vostre proveïdor"
+label = "URI de metadades de l'IdP"
+
+[provider.saml2.idpSingleLoginUrl]
+description = "La URL per iniciar l'SSO"
+label = "URL d'inici de sessió únic de l'IdP"
+
+[provider.saml2.idpSingleLogoutUrl]
+description = "La URL per iniciar el SLO"
+label = "URL de tancament de sessió únic de l'IdP"
+
+[provider.saml2.privateKey]
+description = "El camí de la vostra clau privada"
+label = "Clau privada"
+
+[provider.saml2.provider]
+description = "El nom del vostre proveïdor SAML2"
+label = "Nom del proveïdor"
+
+[provider.saml2.registrationId]
+description = "El nom de la vostra aplicació del Proveïdor de Servei (SP)"
+label = "ID de registre"
+
+[provider.saml2.spCert]
+description = "El camí del vostre certificat de signatura"
+label = "Certificat del SP"
+
+[provider.smtp]
+name = "Correu SMTP"
+scope = "Notificacions per correu electrònic"
+
+[provider.smtp.enabled]
+description = "Habilita les notificacions per correu i la funcionalitat SMTP"
+label = "Habilita el correu"
+
+[provider.smtp.from]
+description = "L'adreça de correu electrònic a utilitzar com a remitent"
+label = "Adreça del remitent"
+
+[provider.smtp.host]
+description = "El nom d'amfitrió o l'adreça IP del vostre servidor SMTP"
+label = "Servidor SMTP"
+
+[provider.smtp.password]
+description = "Contrasenya per a l'autenticació SMTP"
+label = "Contrasenya SMTP"
+
+[provider.smtp.port]
+description = "El número de port per a la connexió SMTP (normalment 25, 465 o 587)"
+label = "Port SMTP"
+
+[provider.smtp.username]
+description = "Nom d'usuari per a l'autenticació SMTP"
+label = "Nom d'usuari SMTP"
+
 [quickAccess]
+access = "Access"
+accessAddPerson = "Add another person"
+accessBack = "Back"
+accessCopyLink = "Copy link"
+accessEmail = "Email Address"
+accessEmailPlaceholder = "name@company.com"
+accessFileLabel = "File"
+accessGeneral = "General Access"
+accessInviteTitle = "Invite People"
+accessOwner = "Owner"
+accessPanel = "Document access"
+accessPeople = "People with access"
+accessRemove = "Remove"
+accessRestricted = "Restricted"
+accessRestrictedHint = "Only people with access can open"
+accessRole = "Role"
+accessRoleCommenter = "Commenter"
+accessRoleEditor = "Editor"
+accessRoleViewer = "Viewer"
+accessSelectedFile = "Selected file"
+accessSendInvite = "Send Invite"
+accessTitle = "Document Access"
+accessYou = "You"
 account = "Compte"
+activeSessions = "Active Sessions"
+activeTab = "Active"
 activity = "Registre"
 adminSettings = "Ajustos admin"
+allSessions = "All Sessions"
 allTools = "All Tools"
 automate = "Auto"
+back = "Back"
+certSign = "Certificate Sign"
+completedSessions = "Completed Sessions"
+completedTab = "Completed"
 config = "Config"
+createNew = "Create New Request"
+createSession = "Create Signing Request"
+dueDate = "Due date (optional)"
 files = "Fitxers"
+filterDeclined = "Declined"
+filterMine = "Mine"
+filterOverdue = "Overdue"
+filterSigned = "Signed"
 help = "Ajuda"
+newRequest = "New Request"
+noActiveSessions = "No pending sign requests or active sessions"
+noCompletedSessions = "No completed sessions"
+noFile = "No file selected"
 read = "Llegeix"
 reader = "Lector"
+refresh = "Refresh"
+requestSignatures = "Request Signatures"
+searchDocuments = "Search documents…"
+selectedFile = "Selected file"
+selectSingleFileToRequest = "Select a single PDF file to request signatures"
+selectUsers = "Select users to sign"
+selectUsersPlaceholder = "Choose participants..."
+sendingRequest = "Sending..."
 settings = "Ajustos"
 showMeAround = "Fes-me una visita guiada"
 sign = "Signa"
+signatureRequests = "Signature Requests"
+signYourself = "Sign Yourself"
 tours = "Visites guiades"
+wetSign = "Add Signature"
 
 [quickAccess.helpMenu]
 adminTour = "Visita per a administradors"
@@ -5461,15 +6016,15 @@ title = "Paraules a redactar"
 failed = "S'ha produït un error en aplicar la redacció al PDF."
 
 [redact.manual]
+activate = "Activa l'eina d'ocultació"
+active = "Mode d'ocultació actiu"
 apply = "Aplica"
 applyChanges = "Aplica els canvis"
 applyRedactions = "Apply Redactions"
 applyWarning = "⚠️ Aplicació permanent: no es pot desfer i les dades que hi ha a sota s'eliminaran"
 boxRedaction = "Redacció dibuixant quadres"
-colourPicker = "Selector de color"
 colorLabel = "Color d'ocultació"
-active = "Mode d'ocultació actiu"
-activate = "Activa l'eina d'ocultació"
+colourPicker = "Selector de color"
 controlsTitle = "Controls de redacció manuals"
 convertPDFToImageLabel = "Converteix PDF a PDF-imatge (S'utilitza per eliminar el text darrere del quadre)"
 export = "Exporta"
@@ -5865,6 +6420,45 @@ title = "Alt contrast"
 text = "Inverteix completament tots els colors del PDF, creant un efecte similar a un negatiu. Útil per crear versions en mode fosc dels documents o reduir la fatiga visual en condicions de poca llum."
 title = "Inverteix tots els colors"
 
+[rightRail]
+annotations = "Anotacions"
+applyRedactionsFirst = "Aplica primer les redaccions"
+closePdf = "Tanca el PDF"
+closeSelected = "Tanca els fitxers seleccionats"
+deleteSelected = "Suprimeix les pàgines seleccionades"
+deselectAll = "Desselecciona-ho tot"
+downloadAll = "Descarrega-ho tot"
+downloadSelected = "Descarrega els fitxers seleccionats"
+draw = "Dibuixa"
+exitRedaction = "Surt del mode de redacció"
+exportAll = "Exporta el PDF"
+exportSelected = "Exporta les pàgines seleccionades"
+formFill = "Omplir formulari"
+language = "Idioma"
+panMode = "Mode de desplaçament"
+print = "Imprimeix el PDF"
+readAloud = "Lectura en veu alta"
+readAloudLanguage = "Idioma"
+readAloudSpeed = "Velocitat"
+redact = "Redacta"
+rotateLeft = "Gira a l'esquerra"
+rotateRight = "Gira a la dreta"
+ruler = "Regle / Mesura"
+save = "Desa"
+saveAll = "Desa-ho tot"
+saveAs = "Desa com a"
+saveChanges = "Desa els canvis"
+search = "Cerca al PDF"
+selectAll = "Selecciona-ho tot"
+selectByNumber = "Selecciona per números de pàgina"
+selectLanguage = "Selecciona l’idioma"
+toggleAnnotations = "Mostra/oculta les anotacions"
+toggleAttachments = "Mostra/amaga els adjunts"
+toggleBookmarks = "Mostra/amaga marcadors"
+toggleComments = "Comentaris"
+toggleSidebar = "Mostra/oculta la barra lateral"
+toggleTheme = "Canvia el tema"
+
 [rotate]
 rotateLeft = "Gira en sentit antihorari"
 rotateRight = "Gira en sentit horari"
@@ -5887,32 +6481,6 @@ text = "Gira les pàgines del teu PDF en sentit horari o antihorari en increment
 
 [rotate.tooltip.header]
 title = "Resum de la configuració de rotació"
-
-[timestampPdf]
-completed = "S’ha aplicat la marca de temps al PDF correctament"
-desc = "Afegeix una marca de temps RFC 3161 al teu PDF amb un servidor d’una autoritat de marques de temps (TSA) de confiança."
-filenamePrefix = "amb-marca-de-temps"
-results = "Resultats de la marca de temps"
-submit = "Aplica la marca de temps"
-title = "Marca de temps al PDF"
-
-[timestampPdf.error]
-failed = "S’ha produït un error en aplicar la marca de temps al PDF."
-generic = "Ha fallat l’aplicació de la marca de temps"
-
-[timestampPdf.files]
-placeholder = "Selecciona un fitxer PDF a la vista principal per començar"
-
-[timestampPdf.options]
-note = "Només s’envia un resum SHA-256 del document al servidor TSA; el fitxer PDF no s’envia mai al servidor TSA."
-title = "Servidor de marques de temps (TSA)"
-
-[timestampPdf.options.tsaUrl]
-desc = "Tria una autoritat de marques de temps de confiança"
-label = "Selecciona un servidor TSA"
-
-[timestampPdf.steps]
-settings = "Configuració"
 
 [sanitize]
 completed = "Sanitització completada correctament"
@@ -6050,11 +6618,44 @@ toolNotAvailableLocally = "El teu servidor de Stirling-PDF és fora de línia i 
 expired = "La teva sessió ha expirat. Si us plau, actualitza la pàgina i torna a intentar-ho."
 refreshPage = "Actualitza la pàgina"
 
+[sessionManagement.tooltip]
+header = "Managing Signing Sessions"
+
+[sessionManagement.tooltip.addParticipants]
+bullet1 = "New participants added to the end of signing order"
+bullet2 = "Cannot add participants after session is finalized"
+bullet3 = "Each participant receives a notification when it's their turn"
+description = "You can add more participants to an active session at any time before finalization."
+title = "Adding Participants"
+
+[sessionManagement.tooltip.finalization]
+bullet1 = "<b>Full finalization</b>: All participants have signed"
+bullet2 = "<b>Partial finalization</b>: Some participants haven't signed yet"
+bullet3 = "Unsigned participants will be excluded from the final document"
+bullet4 = "Once finalized, you can load the signed PDF into active files"
+description = "Finalization combines all signatures into a single signed PDF. This action cannot be undone."
+title = "Session Finalization"
+
+[sessionManagement.tooltip.participantRemoval]
+bullet1 = "Cannot remove participants who have already signed"
+bullet2 = "Removed participants no longer receive notifications"
+bullet3 = "Signing order adjusts automatically"
+description = "Participants can be removed from sessions before they sign."
+title = "Removing Participants"
+
+[sessionManagement.tooltip.signatureOrder]
+bullet1 = "Each signature is applied sequentially to the PDF"
+bullet2 = "Later signers can see earlier signatures"
+bullet3 = "Critical for approval workflows and legal chains of custody"
+description = "The order you specify when creating the session determines who signs first."
+title = "Signature Order"
+
 [settings.configuration]
 advanced = "Avançat"
 database = "Base de dades"
 endpoints = "Endpoints"
 features = "Funcions"
+storageSharing = "File Storage & Sharing"
 systemSettings = "Configuració del sistema"
 title = "Configuració"
 
@@ -6070,70 +6671,6 @@ user = "Sessió iniciada com"
 local = "Només local"
 saas = "Stirling Cloud"
 selfhosted = "Autoallotjat"
-
-[settings.planBilling]
-currentPlan = "Pla actual"
-loading = "S'està carregant la informació de facturació..."
-notAvailable = "Pla i Facturació només disponible quan esteu connectats a Stirling Cloud (mode SaaS)."
-title = "Pla i Facturació"
-
-[settings.planBilling.billing]
-manageBilling = "Gestiona la facturació"
-nextBillingDate = "Data de la propera facturació"
-overageCost = "Cost d'excés actual: {{amount}} ({{credits}} crèdits)"
-
-[settings.planBilling.credits]
-estimatedCost = "Cost estimat: {{amount}}"
-freeTierInfo = "El pla gratuït inclou {{freeCredits}} crèdits per mes. Actualitzeu a Team per {{teamCredits}} crèdits/mes i facturació per excés segons ús."
-included = "{{count}} crèdits/mes (inclosos)"
-noOverage = "Aquest mes no hi ha càrrecs per excés. Esteu utilitzant els {{count}} crèdits inclosos."
-overage = "+ {{count}} per excés"
-overageInfo = "Els crèdits per excés es facturen a {{price}} per crèdit. Només pagareu el que utilitzeu més enllà de la vostra assignació mensual."
-title = "Ús de crèdits"
-
-[settings.planBilling.errors]
-fetchFailed = "No s'han pogut obtenir les dades de facturació"
-retry = "Torna-ho a provar"
-
-[settings.planBilling.status]
-active = "Actiu"
-canceled = "Cancel·lat"
-pastDue = "Vençut"
-trial = "Prova"
-
-[settings.planBilling.tier]
-enterprise = "Enterprise"
-enterpriseDescription = "Funcions i suport d'empresa personalitzats"
-free = "Gratuït"
-freeDescription = "50 crèdits per mes"
-team = "Team"
-teamBadge = "Team"
-teamDescription = "500 crèdits/mes inclosos, facturació automàtica per excés per a un servei ininterromput"
-teamTooltipCredits = "El pla Team inclou {{credits}} crèdits/mes."
-teamTooltipFineprint = "Només pagueu allò que utilitzeu més enllà dels crèdits inclosos."
-teamTooltipOverage = "La facturació automàtica per excés a {{price}}/crèdit garanteix un servei ininterromput."
-
-[settings.planBilling.team]
-managedByTeam = "Gestionat per l'equip"
-memberCount = "{{count}} membres de l'equip"
-
-[settings.planBilling.trial]
-daysRemaining = "Queden {{days}} dies"
-daysRemainingFull = "La vostra prova finalitza d'aquí a {{days}} dies"
-endDate = "Caduca: {{date}}"
-endsOn = "Fi de la prova"
-title = "Prova gratuïta activa"
-
-[settings.planBilling.upgrade]
-cta = "Actualitza a Team"
-featureApi = "Accés d'API per a automatització"
-featureCredits = "{{teamCredits}} crèdits per mes (vs {{freeCredits}} en Gratuït)"
-featureMembers = "Membres d'equip il·limitats"
-featureSupport = "Suport prioritari"
-featureThroughput = "Taxa de processament més ràpida"
-opensInBrowser = "S'obre al navegador per completar l'actualització"
-subtitle = "Actualitzeu a Team per:"
-title = "Actualitzeu el vostre pla"
 
 [settings.developer]
 apiKeys = "Claus API"
@@ -6217,6 +6754,70 @@ plan = "Pla"
 title = "Llicències i analítiques"
 usageAnalytics = "Analítiques d'ús"
 
+[settings.planBilling]
+currentPlan = "Pla actual"
+loading = "S'està carregant la informació de facturació..."
+notAvailable = "Pla i Facturació només disponible quan esteu connectats a Stirling Cloud (mode SaaS)."
+title = "Pla i Facturació"
+
+[settings.planBilling.billing]
+manageBilling = "Gestiona la facturació"
+nextBillingDate = "Data de la propera facturació"
+overageCost = "Cost d'excés actual: {{amount}} ({{credits}} crèdits)"
+
+[settings.planBilling.credits]
+estimatedCost = "Cost estimat: {{amount}}"
+freeTierInfo = "El pla gratuït inclou {{freeCredits}} crèdits per mes. Actualitzeu a Team per {{teamCredits}} crèdits/mes i facturació per excés segons ús."
+included = "{{count}} crèdits/mes (inclosos)"
+noOverage = "Aquest mes no hi ha càrrecs per excés. Esteu utilitzant els {{count}} crèdits inclosos."
+overage = "+ {{count}} per excés"
+overageInfo = "Els crèdits per excés es facturen a {{price}} per crèdit. Només pagareu el que utilitzeu més enllà de la vostra assignació mensual."
+title = "Ús de crèdits"
+
+[settings.planBilling.errors]
+fetchFailed = "No s'han pogut obtenir les dades de facturació"
+retry = "Torna-ho a provar"
+
+[settings.planBilling.status]
+active = "Actiu"
+canceled = "Cancel·lat"
+pastDue = "Vençut"
+trial = "Prova"
+
+[settings.planBilling.team]
+managedByTeam = "Gestionat per l'equip"
+memberCount = "{{count}} membres de l'equip"
+
+[settings.planBilling.tier]
+enterprise = "Enterprise"
+enterpriseDescription = "Funcions i suport d'empresa personalitzats"
+free = "Gratuït"
+freeDescription = "50 crèdits per mes"
+team = "Team"
+teamBadge = "Team"
+teamDescription = "500 crèdits/mes inclosos, facturació automàtica per excés per a un servei ininterromput"
+teamTooltipCredits = "El pla Team inclou {{credits}} crèdits/mes."
+teamTooltipFineprint = "Només pagueu allò que utilitzeu més enllà dels crèdits inclosos."
+teamTooltipOverage = "La facturació automàtica per excés a {{price}}/crèdit garanteix un servei ininterromput."
+
+[settings.planBilling.trial]
+daysRemaining = "Queden {{days}} dies"
+daysRemainingFull = "La vostra prova finalitza d'aquí a {{days}} dies"
+endDate = "Caduca: {{date}}"
+endsOn = "Fi de la prova"
+title = "Prova gratuïta activa"
+
+[settings.planBilling.upgrade]
+cta = "Actualitza a Team"
+featureApi = "Accés d'API per a automatització"
+featureCredits = "{{teamCredits}} crèdits per mes (vs {{freeCredits}} en Gratuït)"
+featureMembers = "Membres d'equip il·limitats"
+featureSupport = "Suport prioritari"
+featureThroughput = "Taxa de processament més ràpida"
+opensInBrowser = "S'obre al navegador per completar l'actualització"
+subtitle = "Actualitzeu a Team per:"
+title = "Actualitzeu el vostre pla"
+
 [settings.policiesPrivacy]
 legal = "Legal"
 privacy = "Privadesa"
@@ -6253,6 +6854,9 @@ security = "Seguretat"
 telegram = "Telegram"
 title = "Seguretat i autenticació"
 
+[settings.team]
+title = "Equip"
+
 [settings.tooltips]
 enableLoginFirst = "Activa primer el mode d'inici de sessió"
 requiresEnterprise = "Requereix llicència Enterprise"
@@ -6262,21 +6866,6 @@ people = "Persones"
 teams = "Equips"
 title = "Espai de treball"
 
-[settings.team]
-title = "Equip"
-
-[localMode]
-toolUnavailable = "Aquesta eina requereix un compte. Inicia sessió a Stirling Cloud o connecta’t a un servidor autoallotjat per utilitzar-la."
-
-[localMode.banner]
-message = "Inicia sessió per desbloquejar totes les eines."
-signIn = "Inicia sessió"
-title = "Executant-se localment"
-
-[localMode.toolPicker]
-message = "Inicia sessió per desbloquejar totes les eines."
-signIn = "Inicia sessió"
-
 [setup]
 description = "Comença triant com vols usar Stirling PDF"
 welcome = "Benvingut a Stirling PDF"
@@ -6284,7 +6873,6 @@ welcome = "Benvingut a Stirling PDF"
 [setup.login]
 connectingTo = "Connectant amb:"
 hideInstructions = "Amagueu les instruccions"
-skipSignIn = "Continua sense iniciar sessió"
 instructions = "Per habilitar l'inici de sessió al vostre servidor de Stirling PDF:"
 instructionsEnvVar = "Establiu la variable d'entorn:"
 instructionsOrYml = "O a settings.yml:"
@@ -6294,6 +6882,7 @@ orContinueWith = "O continua amb el correu electrònic"
 serverRequirement = "Nota: el servidor ha de tenir l'inici de sessió habilitat."
 showInstructions = "Com s'habilita?"
 signInWith = "Inicia sessió amb"
+skipSignIn = "Continua sense iniciar sessió"
 sso = "Inici de sessió únic"
 submit = "Inicia sessió"
 subtitle = "Introdueix les credencials per continuar"
@@ -6529,6 +7118,46 @@ saved = "Desades"
 text = "Text"
 title = "Tipus de signatura"
 
+[signatureSettings.tooltip]
+header = "Signature Appearance Settings"
+
+[signatureSettings.tooltip.location]
+bullet1 = "Examples: \"New York, USA\", \"London Office\", \"Remote\""
+bullet2 = "Not the same as page position"
+bullet3 = "May be required for certain legal jurisdictions"
+description = "Optional geographic location where the signature was applied. Stored in certificate metadata."
+title = "Signature Location"
+
+[signatureSettings.tooltip.logo]
+bullet1 = "Displayed alongside signature and text"
+bullet2 = "Supports PNG, JPG formats"
+bullet3 = "Enhances professional appearance"
+description = "Add a company logo to visible signatures for branding and authenticity."
+title = "Company Logo"
+
+[signatureSettings.tooltip.reason]
+bullet1 = "Examples: \"Approval\", \"Contract Agreement\", \"Review Complete\""
+bullet2 = "Visible in PDF signature properties"
+bullet3 = "Useful for audit trails and compliance"
+description = "Optional text explaining why the document is being signed. Stored in certificate metadata."
+title = "Signature Reason"
+
+[signatureSettings.tooltip.visibility]
+bullet1 = "<b>Visible</b>: Signature appears on PDF with custom appearance"
+bullet2 = "<b>Invisible</b>: Certificate embedded without visual mark"
+bullet3 = "Invisible signatures still provide cryptographic validation"
+description = "Controls whether the signature is visible on the document or embedded invisibly."
+title = "Signature Visibility"
+
+[signRequest]
+declined = "Sign request declined"
+fetchFailed = "Failed to load sign request"
+signed = "Document signed successfully"
+
+[signSession]
+created = "Signing request sent"
+createFailed = "Failed to create signing request"
+
 [signup]
 accountCreatedSuccessfully = "Compte creat correctament! Ara podeu iniciar sessió."
 alreadyHaveAccount = "Ja teniu compte? Inicieu sessió"
@@ -6608,15 +7237,15 @@ desc = "Separació automàtica amb fulls separadors"
 name = "Separador de pàgina"
 tooltip = "Utilitza fulls separadors amb codis QR entre documents quan escanegis"
 
-[split.methods.byPoster]
-name = "Fragments imprimibles"
-desc = "Divideix pàgines grans en mides imprimibles"
-tooltip = "Divideix pàgines sobredimensionades en fragments més petits adequats per imprimir en paper estàndard (A4, Letter, etc.)"
-
 [split.methods.byPages]
 desc = "Extreu pàgines específiques (1,3,5-10)"
 name = "Números de pàgina"
 tooltip = "Introdueix números de pàgina separats per comes o intervals amb guions"
+
+[split.methods.byPoster]
+desc = "Divideix pàgines grans en mides imprimibles"
+name = "Fragments imprimibles"
+tooltip = "Divideix pàgines sobredimensionades en fragments més petits adequats per imprimir en paper estàndard (A4, Letter, etc.)"
 
 [split.methods.bySections]
 desc = "Divideix les pàgines en seccions de quadrícula"
@@ -6644,27 +7273,27 @@ title = "Tria el teu mètode de divisió"
 text = "Tria com vols dividir el teu document PDF. Cada mètode està optimitzat per a casos d'ús i tipus de document diferents."
 title = "Selecció del mètode de divisió"
 
+[split.poster]
+rightToLeft = "Divideix de dreta a esquerra"
+
+[split.poster.pageSize]
+description = "Mida de les pàgines de sortida per a la impressió"
+label = "Mida de pàgina de destinació"
+
+[split.poster.xFactor]
+description = "Nombre de columnes en què dividir cada pàgina"
+label = "Divisions horitzontals"
+
+[split.poster.yFactor]
+description = "Nombre de files en què dividir cada pàgina"
+label = "Divisions verticals"
+
 [split.settings]
 selectMethodFirst = "Selecciona primer un mètode de divisió"
 
 [split.steps]
 chooseMethod = "Tria mètode"
 settings = "Opcions"
-
-[split.poster]
-rightToLeft = "Divideix de dreta a esquerra"
-
-[split.poster.pageSize]
-label = "Mida de pàgina de destinació"
-description = "Mida de les pàgines de sortida per a la impressió"
-
-[split.poster.xFactor]
-label = "Divisions horitzontals"
-description = "Nombre de columnes en què dividir cada pàgina"
-
-[split.poster.yFactor]
-label = "Divisions verticals"
-description = "Nombre de files en què dividir cada pàgina"
 
 [split.tooltip.byChapters]
 bullet1 = "Nivell de marcador: en quin nivell dividir (1=nív. superior)"
@@ -6703,6 +7332,13 @@ bullet5 = "Activa el mode dúplex si escaneges ambdós costats dels fulls separa
 text = "Divideix automàticament documents escanejats utilitzant fulls separadors físics amb codis QR. Perfecte per processar diversos documents escanejats junts."
 title = "Divideix per separador de pàgina"
 
+[split.tooltip.byPages]
+bullet1 = "Punts de divisió simples: 3,7 (divideix després de les pàgines 3 i 7)"
+bullet2 = "Punts de divisió per interval: 3-8 (divideix abans de la pàgina 3 i després de la pàgina 8)"
+bullet3 = "Mixt: 2,5-10,15 (divideix després de la pàgina 2, abans de la 5, després de la 10 i després de la 15)"
+text = "Divideix el teu PDF en números de pàgina específics. Amb 'n' divideix després de la pàgina n. Amb 'n-m' divideix abans de la pàgina n i després de la pàgina m."
+title = "Divideix en números de pàgina"
+
 [split.tooltip.byPoster]
 bullet1 = "Mida de pàgina de destinació: Trieu la mida del paper de sortida (A4, Letter, etc.)"
 bullet2 = "Divisions horitzontals/verticals: Mida de la quadrícula per a la divisió"
@@ -6710,13 +7346,6 @@ bullet3 = "De dreta a esquerra: Inverteix l'ordre de les columnes per a disposic
 bullet4 = "Imprimiu i munteu les peces per crear el pòster"
 text = "Divideix pàgines PDF grans en fragments més petits imprimibles adequats per a mides de paper estàndard. Perfecte per crear pòsters a partir de pàgines sobredimensionades."
 title = "Divideix per imprimir pòster"
-
-[split.tooltip.byPages]
-bullet1 = "Punts de divisió simples: 3,7 (divideix després de les pàgines 3 i 7)"
-bullet2 = "Punts de divisió per interval: 3-8 (divideix abans de la pàgina 3 i després de la pàgina 8)"
-bullet3 = "Mixt: 2,5-10,15 (divideix després de la pàgina 2, abans de la 5, després de la 10 i després de la 15)"
-text = "Divideix el teu PDF en números de pàgina específics. Amb 'n' divideix després de la pàgina n. Amb 'n-m' divideix abans de la pàgina n i després de la pàgina m."
-title = "Divideix en números de pàgina"
 
 [split.tooltip.bySections]
 bullet1 = "Horitzontal: nombre de files a crear"
@@ -6816,6 +7445,106 @@ storageQuotaExceeded = "Quota d'emmagatzematge superada. Elimineu alguns fitxers
 storageUsed = "Emmagatzematge temporal utilitzat"
 temporaryNotice = "Els fitxers s'emmagatzemen temporalment al vostre navegador i poden esborrar-se automàticament"
 
+[storageShare]
+accessDenied = "You do not have access to this shared file. Ask the owner to share it with you."
+accessDeniedBody = "You do not have access to this file. Ask the owner to share it with you."
+accessDeniedTitle = "No access"
+accessed = "Accessed"
+accessFailed = "Unable to load activity."
+accessLimitedCommenter = "Comment access is coming soon. Ask the owner for editor access if you need to download."
+accessLimitedTitle = "Limited access"
+accessLimitedViewer = "This link is view-only. Ask the owner for editor access if you need to download."
+addUser = "Add"
+bulkDescription = "Create one link to share all selected files with signed-in users."
+bulkTitle = "Share selected files"
+commenterHint = "Commenting is coming soon."
+copied = "Link copied to clipboard"
+copy = "Copy"
+copyFailed = "Copy failed"
+copyLink = "Copy share link"
+createdAt = "Created"
+description = "Create a share link for this file. Signed-in users with the link can access it."
+download = "Download"
+downloaded = "Downloaded"
+downloadFailed = "Unable to download this file."
+downloadsCount = "Downloads: {{count}}"
+emailWarningBody = "This looks like an email address. If this person is not already a Stirling PDF user, they will not be able to access the file."
+emailWarningConfirm = "Share anyway"
+emailWarningTitle = "Email address"
+errorTitle = "Share failed"
+expiredBody = "This share link is invalid or has expired."
+expiredTitle = "Link expired"
+failure = "Unable to generate a share link. Please try again."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+generate = "Generate Link"
+generated = "Share link generated"
+goToLogin = "Go to login"
+hideActivity = "Hide activity"
+invalidUsername = "Enter a valid username or email address."
+lastAccessed = "Last accessed"
+linkAccessTitle = "Share link access"
+linkLabel = "Share link"
+linksDisabled = "Share links are disabled."
+linksDisabledBody = "Share links are disabled by your server settings."
+loadFailed = "Unable to open shared file."
+loading = "Loading share link..."
+loginPrompt = "Sign in to access this shared file."
+loginRequired = "Login required"
+manage = "Manage sharing"
+manageDescription = "Create and manage links to share this file."
+manageLoadFailed = "Unable to load share links."
+manageTitle = "Manage Sharing"
+noActivity = "No activity yet."
+noLinks = "No active share links yet."
+noSharedUsers = "No users have access yet."
+openInApp = "Open in Stirling PDF"
+ownerLabel = "Owner"
+ownerOnly = "Only the owner can manage sharing."
+ownerUnknown = "Unknown"
+removeLink = "Remove link"
+removeUser = "Remove"
+requiresLogin = "This shared file requires login."
+revoked = "Share link removed"
+revokeFailed = "Unable to remove the share link."
+roleCommenter = "Commenter"
+roleEditor = "Editor"
+roleLabel = "Role"
+roleViewer = "Viewer"
+selectSingleFile = "Select a single file to manage sharing."
+sharedUsersTitle = "Shared users"
+shareHeading = "Shared file"
+sharingDisabled = "Sharing is disabled."
+sharingDisabledBody = "Sharing has been disabled by your server settings."
+title = "Share File"
+titleDefault = "Shared file"
+tryAgain = "Please try again later."
+unknownUser = "Unknown user"
+userAdded = "User added to shared list."
+userAddFailed = "Unable to share with that user."
+usernameLabel = "Username or email"
+usernamePlaceholder = "Enter a username or email"
+userRemoved = "User removed from shared list."
+userRemoveFailed = "Unable to remove that user."
+viewActivity = "View activity"
+viewed = "Viewed"
+viewsCount = "Views: {{count}}"
+
+[storageUpload]
+bulkDescription = "This uploads the selected files to your server storage."
+bulkTitle = "Upload selected files"
+description = "This uploads the current file to server storage for your own access."
+errorTitle = "Upload failed"
+failure = "Upload failed. Please check your login and storage settings."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+hint = "Public links and access modes are controlled by your server settings."
+more = " +{{count}} more"
+success = "Uploaded to server"
+title = "Upload to Server"
+updateButton = "Update on Server"
+uploadButton = "Upload to Server"
+
 [subscription]
 cancelsOn = "Es cancel·la el {{date}}"
 renewsOn = "Es renova el {{date}}"
@@ -6859,8 +7588,116 @@ title = "Documentació de l'API"
 [tableExtraxt]
 tags = "CSV,Extracció de taules,extreure,convertir"
 
+[team]
+cancelInviteError = "No s'ha pogut cancel·lar la invitació"
+confirmCancelInvite = "Esteu segur que voleu cancel·lar aquesta invitació?"
+confirmLeave = "Esteu segur que voleu sortir d'aquest equip?"
+confirmLeaveLeader = "Com a líder d'equip, sortir us eliminarà de l'equip. N'esteu segur?"
+confirmRemove = "Esteu segur que voleu eliminar aquest membre?"
+editName = "Edita el nom de l'equip"
+inviteCancelled = "Invitació cancel·lada"
+inviteError = "No s'ha pogut enviar la invitació"
+inviteSent = "Invitació enviada correctament"
+leader = "Líder"
+leaveButton = "Surt de l'equip"
+leaveError = "No s'ha pogut sortir de l'equip"
+leaveSuccess = "Heu sortit de l'equip correctament"
+loading = "S'està carregant la informació de l'equip..."
+memberCount = "{{count}} membres"
+memberRemoved = "Membre eliminat correctament"
+namePlaceholder = "Introduïu el nom de l'equip"
+personal = "Personal"
+removeError = "No s'ha pogut eliminar el membre"
+renameError = "No s'ha pogut canviar el nom de l'equip"
+renameSuccess = "S'ha canviat el nom de l'equip correctament"
+
+[team.features]
+badge = "Funcions d'equip"
+subtitle = "Col·laboreu amb el vostre equip"
+title = "Col·laboració d'equip"
+viewPlans = "Mostra els plans"
+
+[team.features.billing]
+description = "Gestiona la facturació i les subscripcions"
+title = "Gestió de facturació"
+
+[team.features.credits]
+description = "Bossa de crèdits compartida per a tots els membres"
+title = "Crèdits compartits"
+
+[team.features.dashboard]
+description = "Visualitza l'activitat i l'ús de l'equip"
+title = "Tauler de l'equip"
+
+[team.features.invite]
+description = "Afegeix membres al vostre equip"
+title = "Convida membres"
+
+[team.invitationBanner]
+acceptButton = "Accepta"
+message = "us ha convidat a unir-vos"
+rejectButton = "Rebutja"
+
+[team.invite]
+cancelLabel = "Cancel·la"
+invalidEmail = "Adreça de correu electrònic no vàlida"
+placeholder = "Introduïu l'adreça de correu electrònic"
+sendButton = "Envia la invitació"
+title = "Convida un membre de l'equip"
+
+[team.members]
+emailColumn = "Correu electrònic"
+empty = "Encara no hi ha membres de l'equip"
+nameColumn = "Nom"
+pending = "Pendent"
+remove = "Elimina"
+roleColumn = "Rol"
+title = "Membres de l'equip"
+
+[team.upgrade]
+button = "Actualitza a Team"
+description = "Desbloqueja les funcions de col·laboració d'equip"
+title = "Actualitza al pla Team"
+
+[textAlign]
+center = "Centre"
+left = "Esquerra"
+right = "Dreta"
+
 [theme]
 toggle = "Commuta el tema"
+
+[timestampPdf]
+completed = "S’ha aplicat la marca de temps al PDF correctament"
+desc = "Afegeix una marca de temps RFC 3161 al teu PDF amb un servidor d’una autoritat de marques de temps (TSA) de confiança."
+filenamePrefix = "amb-marca-de-temps"
+results = "Resultats de la marca de temps"
+submit = "Aplica la marca de temps"
+title = "Marca de temps al PDF"
+
+[timestampPdf.error]
+failed = "S’ha produït un error en aplicar la marca de temps al PDF."
+generic = "Ha fallat l’aplicació de la marca de temps"
+
+[timestampPdf.files]
+placeholder = "Selecciona un fitxer PDF a la vista principal per començar"
+
+[timestampPdf.options]
+note = "Només s’envia un resum SHA-256 del document al servidor TSA; el fitxer PDF no s’envia mai al servidor TSA."
+title = "Servidor de marques de temps (TSA)"
+
+[timestampPdf.options.tsaUrl]
+desc = "Tria una autoritat de marques de temps de confiança"
+label = "Selecciona un servidor TSA"
+
+[timestampPdf.steps]
+settings = "Configuració"
+
+[tool]
+endpointUnavailable = "Aquesta eina no està disponible al teu servidor."
+endpointUnavailableClickable = "No disponible en aquest mode. Fes clic per iniciar sessió."
+invalidParams = "Omple els paràmetres requerits."
+noFiles = "Afegeix un fitxer per començar."
 
 [toolPanel]
 alpha = "Alfa"
@@ -6920,12 +7757,6 @@ pageFormatting = "Format de pàgina"
 removal = "Eliminació"
 signing = "Signatura"
 verification = "Verificació"
-
-[tool]
-endpointUnavailable = "Aquesta eina no està disponible al teu servidor."
-endpointUnavailableClickable = "No disponible en aquest mode. Fes clic per iniciar sessió."
-invalidParams = "Omple els paràmetres requerits."
-noFiles = "Afegeix un fitxer per començar."
 
 [tools]
 noSearchResults = "No s’han trobat eines"
@@ -7145,6 +7976,66 @@ fileManager = "Gestor de fitxers"
 pageEditor = "Editor de pàgines"
 viewer = "Visor"
 
+[viewer]
+cannotPreviewFile = "No es pot previsualitzar el fitxer"
+disableColorFilter = "Disable Colour Filter"
+dualPageView = "Vista de dues pàgines"
+enableDarkFilter = "Enable Dark Filter"
+enableSepiaFilter = "Enable Sepia Filter"
+firstPage = "Primera pàgina"
+lastPage = "Última pàgina"
+nextPage = "Pàgina següent"
+onlyPdfSupported = "El visualitzador només admet fitxers PDF. Aquest fitxer sembla ser d'un format diferent."
+previousPage = "Pàgina anterior"
+resetZoom = "Reset zoom"
+singlePageView = "Vista d'una sola pàgina"
+unknownFile = "Fitxer desconegut"
+zoomIn = "Amplia"
+zoomOut = "Redueix"
+
+[viewer.attachments]
+empty = "No hi ha adjunts en aquest document"
+loading = "Carregant els adjunts..."
+noDocument = "Obre un PDF per veure'n els adjunts."
+noMatch = "No hi ha adjunts que coincideixin amb la cerca"
+noSupport = "Aquest visor no admet adjunts."
+searchPlaceholder = "Cerca adjunts"
+title = "Adjunts"
+
+[viewer.comments]
+addComment = "Afegeix un comentari"
+addCommentPlaceholder = "Afegeix un comentari..."
+addLink = "Afegeix un enllaç"
+addReplyPlaceholder = "Afegeix una resposta..."
+deleteAnnotationAndComment = "Suprimeix l’anotació i el comentari"
+deleteDescription = "Aquesta anotació té un comentari adjunt. Pots eliminar només el comentari de la barra lateral i mantenir l’anotació, o bé suprimir-ho tot."
+deleteTitle = "Eliminar l’anotació dels comentaris?"
+goToLink = "Vés a l’enllaç"
+hint = "Afegeix comentaris amb les eines Comentari, Insereix text o Substitueix el text. Apareixeran aquí per pàgina."
+locateAnnotation = "Localitza al document"
+moreActions = "Més accions"
+nComments = "{{count}} comentaris"
+oneComment = "1 comentari"
+pageLabel = "Pàgina {{page}}"
+placeholder = "Escriu el teu comentari..."
+removeCommentOnly = "Elimina només el comentari"
+saveReply = "Desa la resposta"
+send = "Envia"
+title = "Comentaris"
+typeComment = "Comentari"
+typeInsertText = "Insereix text"
+typeReplaceText = "Substitueix el text"
+viewComment = "Mostra el comentari"
+
+[viewer.formBar]
+apply = "Aplica els canvis"
+dismiss = "Descarta"
+download = "Descarrega el PDF"
+hasFieldsDesc = "Aquest PDF conté camps emplenables"
+title = "Camps del formulari"
+unsavedBadge = "No desats"
+unsavedDesc = "Tens canvis no desats"
+
 [viewPdf]
 header = "Visualitza PDF"
 tags = "veure,llegir,anotar,text,imatge"
@@ -7323,6 +8214,30 @@ title = "Text de la marca d'aigua"
 [watermark.watermarkType]
 image = "Imatge"
 text = "Text"
+
+[wetSignature.tooltip]
+header = "Signature Creation Methods"
+
+[wetSignature.tooltip.draw]
+bullet1 = "Customize pen color and thickness"
+bullet2 = "Clear and redraw until satisfied"
+bullet3 = "Works on touch devices (tablets, phones)"
+description = "Create a handwritten signature using your mouse or touchscreen. Best for personal, authentic signatures."
+title = "Draw Signature"
+
+[wetSignature.tooltip.type]
+bullet1 = "Choose from multiple fonts"
+bullet2 = "Customize text size and color"
+bullet3 = "Perfect for standardized signatures"
+description = "Generate a signature from typed text. Fast and consistent, suitable for business documents."
+title = "Type Signature"
+
+[wetSignature.tooltip.upload]
+bullet1 = "Supports PNG, JPG, and other image formats"
+bullet2 = "Transparent backgrounds recommended for best results"
+bullet3 = "Image will be resized to fit signature area"
+description = "Upload a pre-created signature image. Ideal if you have a scanned signature or company logo."
+title = "Upload Signature Image"
 
 [workspace]
 title = "Espai de treball"
@@ -7584,278 +8499,3 @@ cancel = "Cancel·la"
 confirm = "Extreu"
 message = "Aquest ZIP conté {{count}} fitxers. Vols extreure'l igualment?"
 title = "Fitxer ZIP gran"
-
-[cloudBadge]
-tooltip = "Aquesta operació utilitzarà els vostres crèdits del núvol"
-
-[team]
-cancelInviteError = "No s'ha pogut cancel·lar la invitació"
-confirmCancelInvite = "Esteu segur que voleu cancel·lar aquesta invitació?"
-confirmLeave = "Esteu segur que voleu sortir d'aquest equip?"
-confirmLeaveLeader = "Com a líder d'equip, sortir us eliminarà de l'equip. N'esteu segur?"
-confirmRemove = "Esteu segur que voleu eliminar aquest membre?"
-editName = "Edita el nom de l'equip"
-inviteCancelled = "Invitació cancel·lada"
-inviteError = "No s'ha pogut enviar la invitació"
-inviteSent = "Invitació enviada correctament"
-leader = "Líder"
-leaveButton = "Surt de l'equip"
-leaveError = "No s'ha pogut sortir de l'equip"
-leaveSuccess = "Heu sortit de l'equip correctament"
-loading = "S'està carregant la informació de l'equip..."
-memberCount = "{{count}} membres"
-memberRemoved = "Membre eliminat correctament"
-namePlaceholder = "Introduïu el nom de l'equip"
-personal = "Personal"
-removeError = "No s'ha pogut eliminar el membre"
-renameError = "No s'ha pogut canviar el nom de l'equip"
-renameSuccess = "S'ha canviat el nom de l'equip correctament"
-
-[team.invitationBanner]
-message = "us ha convidat a unir-vos"
-acceptButton = "Accepta"
-rejectButton = "Rebutja"
-
-[team.features]
-badge = "Funcions d'equip"
-subtitle = "Col·laboreu amb el vostre equip"
-title = "Col·laboració d'equip"
-viewPlans = "Mostra els plans"
-
-[team.features.billing]
-description = "Gestiona la facturació i les subscripcions"
-title = "Gestió de facturació"
-
-[team.features.credits]
-description = "Bossa de crèdits compartida per a tots els membres"
-title = "Crèdits compartits"
-
-[team.features.dashboard]
-description = "Visualitza l'activitat i l'ús de l'equip"
-title = "Tauler de l'equip"
-
-[team.features.invite]
-description = "Afegeix membres al vostre equip"
-title = "Convida membres"
-
-[team.invite]
-cancelLabel = "Cancel·la"
-invalidEmail = "Adreça de correu electrònic no vàlida"
-placeholder = "Introduïu l'adreça de correu electrònic"
-sendButton = "Envia la invitació"
-title = "Convida un membre de l'equip"
-
-[team.members]
-emailColumn = "Correu electrònic"
-empty = "Encara no hi ha membres de l'equip"
-nameColumn = "Nom"
-pending = "Pendent"
-remove = "Elimina"
-roleColumn = "Rol"
-title = "Membres de l'equip"
-
-[team.upgrade]
-button = "Actualitza a Team"
-description = "Desbloqueja les funcions de col·laboració d'equip"
-title = "Actualitza al pla Team"
-
-[provider.oauth2.google]
-scope = "Autenticació d'inici de sessió"
-
-[provider.oauth2.google.clientId]
-label = "ID de client"
-description = "L'ID de client OAuth2 de Google Cloud Console"
-
-[provider.oauth2.google.clientSecret]
-label = "Secret del client"
-description = "El secret de client OAuth2 de Google Cloud Console"
-
-[provider.oauth2.google.scopes]
-label = "Àmbits"
-description = "Àmbits OAuth2 separats per comes"
-
-[provider.oauth2.google.useAsUsername]
-label = "Utilitza com a nom d'usuari"
-description = "Camp a utilitzar com a nom d'usuari (email, name, given_name, family_name)"
-
-[provider.oauth2.github]
-scope = "Autenticació d'inici de sessió"
-
-[provider.oauth2.github.clientId]
-label = "ID de client"
-description = "L'ID de client OAuth2 de GitHub Developer Settings"
-
-[provider.oauth2.github.clientSecret]
-label = "Secret del client"
-description = "El secret de client OAuth2 de GitHub Developer Settings"
-
-[provider.oauth2.github.scopes]
-label = "Àmbits"
-description = "Àmbits OAuth2 separats per comes"
-
-[provider.oauth2.github.useAsUsername]
-label = "Utilitza com a nom d'usuari"
-description = "Camp a utilitzar com a nom d'usuari (email, login, name)"
-
-[provider.oauth2.keycloak]
-scope = "SSO"
-
-[provider.oauth2.keycloak.issuer]
-label = "URL de l'emissor"
-description = "URL del punt final OpenID Connect Discovery del reialme de Keycloak"
-
-[provider.oauth2.keycloak.clientId]
-label = "ID de client"
-description = "L'ID de client OAuth2 de Keycloak"
-
-[provider.oauth2.keycloak.clientSecret]
-label = "Secret del client"
-description = "El secret de client OAuth2 de Keycloak"
-
-[provider.oauth2.keycloak.scopes]
-label = "Àmbits"
-description = "Àmbits OAuth2 separats per comes"
-
-[provider.oauth2.keycloak.useAsUsername]
-label = "Utilitza com a nom d'usuari"
-description = "Camp a utilitzar com a nom d'usuari (email, name, given_name, family_name, preferred_username)"
-
-[provider.oauth2.generic]
-name = "OAuth2 genèric"
-scope = "SSO"
-
-[provider.oauth2.generic.enabled]
-label = "Habilita OAuth2 genèric"
-description = "Habilita l'autenticació utilitzant un proveïdor OAuth2 personalitzat"
-
-[provider.oauth2.generic.provider]
-label = "Nom del proveïdor"
-description = "El nom del vostre proveïdor OAuth2 (p. ex., Azure AD, Okta)"
-
-[provider.oauth2.generic.issuer]
-label = "URL de l'emissor"
-description = "Proveïdor que admet OpenID Connect Discovery (/.well-known/openid-configuration)"
-
-[provider.oauth2.generic.clientId]
-label = "ID de client"
-description = "L'ID de client OAuth2 del vostre proveïdor"
-
-[provider.oauth2.generic.clientSecret]
-label = "Secret del client"
-description = "El secret de client OAuth2 del vostre proveïdor"
-
-[provider.oauth2.generic.scopes]
-label = "Àmbits"
-description = "Àmbits OAuth2 separats per comes"
-
-[provider.oauth2.generic.useAsUsername]
-label = "Utilitza com a nom d'usuari"
-description = "Camp a utilitzar com a nom d'usuari"
-
-[provider.oauth2.generic.autoCreateUser]
-label = "Crea usuaris automàticament"
-description = "Crea automàticament comptes d'usuari en el primer inici de sessió amb OAuth2"
-
-[provider.oauth2.generic.blockRegistration]
-label = "Bloca el registre"
-description = "Impedeix el registre de nous usuaris via OAuth2"
-
-[provider.smtp]
-name = "Correu SMTP"
-scope = "Notificacions per correu electrònic"
-
-[provider.smtp.enabled]
-label = "Habilita el correu"
-description = "Habilita les notificacions per correu i la funcionalitat SMTP"
-
-[provider.smtp.host]
-label = "Servidor SMTP"
-description = "El nom d'amfitrió o l'adreça IP del vostre servidor SMTP"
-
-[provider.smtp.port]
-label = "Port SMTP"
-description = "El número de port per a la connexió SMTP (normalment 25, 465 o 587)"
-
-[provider.smtp.username]
-label = "Nom d'usuari SMTP"
-description = "Nom d'usuari per a l'autenticació SMTP"
-
-[provider.smtp.password]
-label = "Contrasenya SMTP"
-description = "Contrasenya per a l'autenticació SMTP"
-
-[provider.smtp.from]
-label = "Adreça del remitent"
-description = "L'adreça de correu electrònic a utilitzar com a remitent"
-
-[provider.saml2]
-name = "SAML2"
-scope = "SSO (SAML)"
-
-[provider.saml2.enabled]
-label = "Habilita SAML2"
-description = "Habilita l'autenticació SAML2 (només Enterprise)"
-
-[provider.saml2.provider]
-label = "Nom del proveïdor"
-description = "El nom del vostre proveïdor SAML2"
-
-[provider.saml2.registrationId]
-label = "ID de registre"
-description = "El nom de la vostra aplicació del Proveïdor de Servei (SP)"
-
-[provider.saml2.idpMetadataUri]
-label = "URI de metadades de l'IdP"
-description = "L'URI de les metadades del vostre proveïdor"
-
-[provider.saml2.idpSingleLoginUrl]
-label = "URL d'inici de sessió únic de l'IdP"
-description = "La URL per iniciar l'SSO"
-
-[provider.saml2.idpSingleLogoutUrl]
-label = "URL de tancament de sessió únic de l'IdP"
-description = "La URL per iniciar el SLO"
-
-[provider.saml2.idpIssuer]
-label = "Emissor de l'IdP"
-description = "L'ID del vostre proveïdor"
-
-[provider.saml2.idpCert]
-label = "Certificat de l'IdP"
-description = "El camí del certificat (p. ex., classpath:okta.cert)"
-
-[provider.saml2.privateKey]
-label = "Clau privada"
-description = "El camí de la vostra clau privada"
-
-[provider.saml2.spCert]
-label = "Certificat del SP"
-description = "El camí del vostre certificat de signatura"
-
-[provider.saml2.autoCreateUser]
-label = "Crea usuaris automàticament"
-description = "Crea automàticament comptes d'usuari en el primer inici de sessió amb SAML2"
-
-[provider.saml2.blockRegistration]
-label = "Bloca el registre"
-description = "Impedeix el registre de nous usuaris via SAML2"
-
-[provider.googledrive]
-name = "Google Drive"
-scope = "Importació de fitxers"
-
-[provider.googledrive.enabled]
-label = "Habilita el selector de fitxers de Google Drive"
-description = "Permet als usuaris importar fitxers directament des de Google Drive"
-
-[provider.googledrive.clientId]
-label = "ID de client"
-description = "ID de client OAuth 2.0 de Google de Google Cloud Console"
-
-[provider.googledrive.apiKey]
-label = "Clau d'API"
-description = "Clau d'API de Google per a l'API Google Picker de Google Cloud Console"
-
-[provider.googledrive.appId]
-label = "ID d'aplicació"
-description = "ID d'aplicació de Google Drive de Google Cloud Console"

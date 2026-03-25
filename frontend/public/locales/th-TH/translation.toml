@@ -1,3 +1,4 @@
+accessInvite = "Invite"
 addToDoc = "เพิ่มเข้าสู่เอกสาร"
 alphabet = "ตัวอักษร"
 apply = "ใช้"
@@ -13,16 +14,17 @@ chooseFile = "เลือกไฟล์"
 close = "ปิด"
 color = "สี"
 comingSoon = "เร็วๆ นี้"
+confirm = "Confirm"
 confirmClose = "ยืนยันการปิด"
 confirmCloseCancel = "ยกเลิก"
 confirmCloseConfirm = "ปิดไฟล์"
-confirmCloseMessage = "แน่ใจหรือไม่ว่าต้องการปิดไฟล์นี้?"
 confirmCloseDiscard = "ยกเลิกการเปลี่ยนแปลงและปิด"
+confirmCloseMessage = "แน่ใจหรือไม่ว่าต้องการปิดไฟล์นี้?"
 confirmCloseSave = "บันทึกและปิด"
+confirmCloseSaveFailed = "บันทึกพร้อมข้อผิดพลาด มี {{count}} ไฟล์{{plural}} ที่ไม่สามารถบันทึกได้"
+confirmCloseSaveFailedTitle = "บันทึกล้มเหลว"
 confirmCloseUnsaved = "ไฟล์นี้มีการเปลี่ยนแปลงที่ยังไม่บันทึก"
 confirmCloseUnsavedList = "คุณมี {{count}} ไฟล์{{plural}} ที่ยังไม่บันทึกการเปลี่ยนแปลง\n\n{{fileList}}"
-confirmCloseSaveFailedTitle = "บันทึกล้มเหลว"
-confirmCloseSaveFailed = "บันทึกพร้อมข้อผิดพลาด มี {{count}} ไฟล์{{plural}} ที่ไม่สามารถบันทึกได้"
 confirmPasswordErrorMessage = "รหัสผ่านใหม่และยืนยันรหัสผ่านใหม่ต้องตรงกัน"
 custom = "ปรับแต่ง..."
 customPosition = "ตำแหน่งกำหนดเอง"
@@ -42,11 +44,12 @@ downloadComplete = "การดาวน์โหลดเสร็จสมบ
 downloadPdf = "ดาวน์โหลด PDF"
 downloadUnavailable = "ไม่สามารถดาวน์โหลดรายการนี้ได้"
 edit = "แก้ไข"
+editSecret = "แก้ไขค่านี้"
 editYourNewFiles = "แก้ไขไฟล์ใหม่ของคุณ"
 exportAndContinue = "ส่งออกและทำต่อ"
 false = "เท็จ"
-fileSavedToDisk = "บันทึกไฟล์ลงดิสก์แล้ว"
 fileNotSavedToDisk = "ยังไม่ได้บันทึกลงดิสก์"
+fileSavedToDisk = "บันทึกไฟล์ลงดิสก์แล้ว"
 fileSelected = "ที่เลือก: {{filename}}"
 filesSelected = "ไฟล์ที่เลือก"
 font = "ฟอนต์"
@@ -60,12 +63,15 @@ help = "ช่วยเหลือ"
 imgPrompt = "เลือกภาพ"
 incorrectPasswordMessage = "รหัสผ่านปัจจุบันไม่ถูกต้อง"
 info = "ข้อมูล"
+insufficientCredits = "เครดิตไม่เพียงพอ ต้องการ: {{requiredCredits}} มีอยู่: {{currentBalance}} ขาด: {{shortfall}}"
 invalidPasswordMessage = "รหัสผ่านไม่ควรว่าง และไม่ควรมีพื้นที่ว่างที่ขอบของข้อความ"
 invalidUndoData = "ไม่สามารถยกเลิก: ข้อมูลการดำเนินการไม่ถูกต้อง"
 invalidUsernameMessage = "ชื่อผู้ใช้ไม่ถูกต้อง ชื่อผู้ใช้สามารถประกอบด้วยตัวอักษร ตัวเลข และอักขระพิเศษต่อไปนี้ @._+- หรือจะต้องเป็นที่อยู่อีเมลที่ถูกต้อง"
 joinDiscord = "เข้าร่วมเซิร์ฟเวอร์ Discord ของเรา"
 keepWorking = "ทำงานต่อ"
 loading = "กำลังโหลด..."
+loadingCredits = "กำลังตรวจสอบเครดิต..."
+loadingProStatus = "กำลังตรวจสอบสถานะการสมัครสมาชิก..."
 logOut = "ออกจากระบบ"
 marginTooltip = "ระยะห่างระหว่างหมายเลขหน้ากับขอบกระดาษ"
 moreOptions = "ตัวเลือกเพิ่มเติม"
@@ -79,6 +85,7 @@ noFilesToUndo = "ไม่สามารถยกเลิก: ไม่มี�
 noOperationToUndo = "ไม่มีการดำเนินการให้ยกเลิก"
 notAuthenticatedMessage = "ผู้ใช้ไม่ได้รับการยืนยัน"
 nothingToUndo = "ไม่มีรายการให้เลิกทำ"
+noticeTopUpOrPlan = "เครดิตไม่พอ โปรดเติมเครดิตหรืออัปเกรดเป็นแผน"
 noValidFiles = "ไม่มีไฟล์ที่ใช้ได้สำหรับประมวลผล"
 oops = "อุ๊ย!"
 openInViewer = "เปิดในโปรแกรมดู"
@@ -95,9 +102,9 @@ pendingRedactionsTitle = "การปกปิดที่ยังไม่ไ
 pin = "ปักหมุดไฟล์ (คงไว้หลังรันเครื่องมือ)"
 poweredBy = "ขับเคลื่อนโดย"
 pro = "โปร"
-processTimeWarning = "คำเตือน: กระบวนการนี้อาจใช้เวลาสูงสุดหนึ่งนาทีขึ้นอยู่กับขนาดไฟล์"
 processingComplete = "ไฟล์ของคุณพร้อมแล้ว"
 processingCompleteMultiple = "ไฟล์ {{count}} รายการพร้อมแล้ว"
+processTimeWarning = "คำเตือน: กระบวนการนี้อาจใช้เวลาสูงสุดหนึ่งนาทีขึ้นอยู่กับขนาดไฟล์"
 property = "คุณสมบัติ"
 quickPosition = "ตำแหน่งแบบด่วน"
 red = "แดง"
@@ -107,7 +114,6 @@ save = "บันทึก"
 saveToBrowser = "บันทึกในเบราว์เซอร์"
 saveUnavailable = "ไม่สามารถบันทึกสำหรับรายการนี้"
 seeDockerHub = "ดู Docker Hub"
-editSecret = "แก้ไขค่านี้"
 selectFillter = "-- เลือก --"
 size = "ขนาด"
 sponsor = "ผู้สนับสนุน"
@@ -142,10 +148,6 @@ welcome = "ยินดีต้อนรับ"
 white = "ขาว"
 WorkInProgess = "กำลังดำเนินการ อาจไม่ทำงานหรือมีบั๊ก โปรดรายงานปัญหาใด ๆ!"
 yes = "ใช่"
-insufficientCredits = "เครดิตไม่เพียงพอ ต้องการ: {{requiredCredits}} มีอยู่: {{currentBalance}} ขาด: {{shortfall}}"
-loadingCredits = "กำลังตรวจสอบเครดิต..."
-loadingProStatus = "กำลังตรวจสอบสถานะการสมัครสมาชิก..."
-noticeTopUpOrPlan = "เครดิตไม่พอ โปรดเติมเครดิตหรืออัปเกรดเป็นแผน"
 
 [account]
 accountSettings = "การตั้งค่าบัญชี"
@@ -849,6 +851,14 @@ title = "API Endpoints"
 userDefaults = "ค่าเริ่มต้นของการตั้งค่าผู้ใช้"
 userDefaultsDescription = "กำหนดค่าเริ่มต้นสำหรับการตั้งค่าผู้ใช้ ผู้ใช้สามารถแทนที่ได้ในการตั้งค่าส่วนตัวของตน"
 
+[admin.settings.endpoints.defaultHideUnavailableConversions]
+description = "นำตัวเลือกการแปลงที่ปิดใช้งานออกแทนที่จะแสดงเป็นสีเทา"
+label = "ซ่อนการแปลงที่ไม่พร้อมใช้งานโดยค่าเริ่มต้น"
+
+[admin.settings.endpoints.defaultHideUnavailableTools]
+description = "นำเครื่องมือที่ปิดใช้งานออกแทนที่จะแสดงเป็นสีเทา"
+label = "ซ่อนเครื่องมือที่ไม่พร้อมใช้งานโดยค่าเริ่มต้น"
+
 [admin.settings.endpoints.groupsToRemove]
 description = "เลือกกลุ่มจุดปลายทางที่จะปิดใช้งาน"
 label = "กลุ่ม Endpoints ที่ปิดใช้งาน"
@@ -856,14 +866,6 @@ label = "กลุ่ม Endpoints ที่ปิดใช้งาน"
 [admin.settings.endpoints.toRemove]
 description = "เลือกจุดปลายทางเป็นรายรายการเพื่อปิดใช้งาน"
 label = "Endpoints ที่ปิดใช้งาน"
-
-[admin.settings.endpoints.defaultHideUnavailableTools]
-description = "นำเครื่องมือที่ปิดใช้งานออกแทนที่จะแสดงเป็นสีเทา"
-label = "ซ่อนเครื่องมือที่ไม่พร้อมใช้งานโดยค่าเริ่มต้น"
-
-[admin.settings.endpoints.defaultHideUnavailableConversions]
-description = "นำตัวเลือกการแปลงที่ปิดใช้งานออกแทนที่จะแสดงเป็นสีเทา"
-label = "ซ่อนการแปลงที่ไม่พร้อมใช้งานโดยค่าเริ่มต้น"
 
 [admin.settings.enterpriseRequired]
 message = "ต้องมีสิทธิ์การใช้งานสำหรับองค์กรเพื่อเข้าถึง {{featureName}} ขณะนี้คุณกำลังดูข้อมูลสาธิตเพื่อเป็นข้อมูลอ้างอิง"
@@ -972,6 +974,10 @@ label = "Locale เริ่มต้น"
 description = "ขนาดไฟล์อัปโหลดสูงสุด (เช่น 100MB, 1GB)"
 label = "ขนาดอัปโหลดไฟล์สูงสุด"
 
+[admin.settings.general.frontendUrl]
+description = "URL ฐานสำหรับ Frontend (เช่น https://pdf.example.com) ใช้สำหรับลิงก์เชิญทางอีเมลและการอัปโหลดด้วยรหัส QR บนมือถือ เว้นว่างเพื่อใช้ Backend URL"
+label = "Frontend URL"
+
 [admin.settings.general.hideDisabledTools]
 description = "ซ่อนเครื่องมือที่ปิดใช้งานออกจากอินเทอร์เฟซ"
 label = "ซ่อนเครื่องมือที่ปิดใช้งาน"
@@ -983,10 +989,6 @@ label = "ซ่อน Google Drive"
 [admin.settings.general.hideDisabledTools.mobileScanner]
 description = "ซ่อนปุ่มสแกน QR บนมือถือเมื่อไม่ได้เปิดใช้งาน"
 label = "ซ่อนสแกนเนอร์มือถือ"
-
-[admin.settings.general.frontendUrl]
-description = "URL ฐานสำหรับ Frontend (เช่น https://pdf.example.com) ใช้สำหรับลิงก์เชิญทางอีเมลและการอัปโหลดด้วยรหัส QR บนมือถือ เว้นว่างเพื่อใช้ Backend URL"
-label = "Frontend URL"
 
 [admin.settings.general.homeDescription]
 description = "ข้อความคำอธิบายที่แสดงบนหน้าแรก"
@@ -1167,9 +1169,25 @@ description = "กำหนดค่าการยืนยันตัวต�
 title = "ความปลอดภัย"
 
 [admin.settings.security.audit]
+hideDetails = "ซ่อนรายละเอียดระดับการตรวจสอบ"
 label = "บันทึกการตรวจสอบ"
 showDetails = "แสดงรายละเอียดระดับการตรวจสอบ"
-hideDetails = "ซ่อนรายละเอียดระดับการตรวจสอบ"
+
+[admin.settings.security.audit.advancedOptions]
+description = "ตัวเลือกต่อไปนี้จะเพิ่มเวลาและหน่วยความจำในการประมวลผล เปิดใช้เฉพาะเมื่อจำเป็นจริงๆ"
+title = "ตัวเลือกขั้นสูง"
+
+[admin.settings.security.audit.captureFileHash]
+description = "ดึงค่าแฮช SHA-256 ของไฟล์ PDF ที่อัปโหลดเพื่อการตรวจสอบความถูกต้อง ไม่ขึ้นกับระดับการตรวจสอบ"
+label = "เก็บแฮชไฟล์ (SHA-256)"
+
+[admin.settings.security.audit.captureOperationResults]
+description = "เก็บค่าที่เมธอดส่งกลับ ไม่แนะนำ: เพิ่มปริมาณล็อกและการใช้ดิสก์อย่างมาก"
+label = "เก็บผลการดำเนินการ"
+
+[admin.settings.security.audit.capturePdfAuthor]
+description = "ดึงค่าผู้เขียนจากเอกสาร PDF ระหว่างประมวลผล ต้องแยกวิเคราะห์ PDF ทำให้เกิดความหน่วงมากขึ้น ไม่ขึ้นกับระดับการตรวจสอบ"
+label = "เก็บข้อมูลเมตาผู้เขียน PDF"
 
 [admin.settings.security.audit.enabled]
 description = "ติดตามการกระทำของผู้ใช้และเหตุการณ์ของระบบเพื่อการปฏิบัติตามและการตรวจสอบความปลอดภัย"
@@ -1180,30 +1198,14 @@ description = "0=ปิด, 1=พื้นฐาน, 2=มาตรฐาน, 3=
 label = "ระดับการตรวจสอบ"
 
 [admin.settings.security.audit.levelDetails]
-off = "ไม่บันทึกการตรวจสอบ (ยกเว้นเหตุการณ์ด้านความปลอดภัยที่สำคัญ)"
 basic = "การดำเนินการกับไฟล์ PDF (บีบอัด แยก รวม ฯลฯ) และการเปลี่ยนแปลงการตั้งค่า บันทึก: สถานะการดำเนินการ (สำเร็จ/ล้มเหลว) พารามิเตอร์ของเมธอด เวลา ปริมาณล็อกขั้นต่ำ"
+off = "ไม่บันทึกการตรวจสอบ (ยกเว้นเหตุการณ์ด้านความปลอดภัยที่สำคัญ)"
 standard = "เหตุการณ์แบบ BASIC เพิ่มเติม: การเข้าสู่ระบบ/ออกจากระบบของผู้ใช้ การเปลี่ยนแปลงบัญชี คำขอ GET ทั่วไป ไม่รวมการเรียกแบบโพลลิงอย่างต่อเนื่อง (/auth/me, /app-config, /health ฯลฯ) เพื่อลดสัญญาณรบกวนของล็อก เหมาะสำหรับการใช้งานส่วนใหญ่"
 verbose = "เหตุการณ์แบบ STANDARD เพิ่มเติม: การเรียกแบบโพลลิงอย่างต่อเนื่อง คำขอ GET ทั้งหมด รายละเอียดเวลา คำเตือน: ปริมาณล็อกสูงและกระทบต่อประสิทธิภาพ"
 
 [admin.settings.security.audit.retentionDays]
 description = "จำนวนวันที่เก็บบันทึกการตรวจสอบ"
 label = "ระยะเวลาเก็บบันทึก (วัน)"
-
-[admin.settings.security.audit.advancedOptions]
-title = "ตัวเลือกขั้นสูง"
-description = "ตัวเลือกต่อไปนี้จะเพิ่มเวลาและหน่วยความจำในการประมวลผล เปิดใช้เฉพาะเมื่อจำเป็นจริงๆ"
-
-[admin.settings.security.audit.captureFileHash]
-description = "ดึงค่าแฮช SHA-256 ของไฟล์ PDF ที่อัปโหลดเพื่อการตรวจสอบความถูกต้อง ไม่ขึ้นกับระดับการตรวจสอบ"
-label = "เก็บแฮชไฟล์ (SHA-256)"
-
-[admin.settings.security.audit.capturePdfAuthor]
-description = "ดึงค่าผู้เขียนจากเอกสาร PDF ระหว่างประมวลผล ต้องแยกวิเคราะห์ PDF ทำให้เกิดความหน่วงมากขึ้น ไม่ขึ้นกับระดับการตรวจสอบ"
-label = "เก็บข้อมูลเมตาผู้เขียน PDF"
-
-[admin.settings.security.audit.captureOperationResults]
-description = "เก็บค่าที่เมธอดส่งกลับ ไม่แนะนำ: เพิ่มปริมาณล็อกและการใช้ดิสก์อย่างมาก"
-label = "เก็บผลการดำเนินการ"
 
 [admin.settings.security.csrfDisabled]
 description = "ปิดการป้องกัน Cross-Site Request Forgery (ไม่แนะนำ)"
@@ -1272,6 +1274,14 @@ label = "ชื่อผู้ใช้เริ่มต้น"
 [admin.settings.security.jwt]
 label = "การกำหนดค่า JWT"
 
+[admin.settings.security.jwt.allowedClockSkewSeconds]
+description = "ค่าความคลาดเคลื่อนเวลาระหว่างไคลเอนต์/เซิร์ฟเวอร์ระหว่างการตรวจสอบโทเค็น (ค่าเริ่มต้น: 60 วินาที)"
+label = "ค่าความคลาดเคลื่อนของนาฬิกา (วินาที)"
+
+[admin.settings.security.jwt.desktopTokenExpiryMinutes]
+description = "อายุการใช้งานโทเค็นการเข้าถึงสำหรับไคลเอนต์เดสก์ท็อปเป็นนาที ตรวจพบแอปเดสก์ท็อปโดยอัตโนมัติผ่าน User-Agent และจะได้รับช่วงเวลาเซสชันที่ยาวขึ้นเพื่อ UX ที่ดีกว่า (ค่าเริ่มต้น: 43200 = 30 วัน)"
+label = "การหมดอายุของโทเค็นเดสก์ท็อป (นาที)"
+
 [admin.settings.security.jwt.enableKeyCleanup]
 description = "ลบคีย์ JWT ที่หมดอายุโดยอัตโนมัติ"
 label = "เปิดใช้งานการล้างคีย์"
@@ -1280,29 +1290,21 @@ label = "เปิดใช้งานการล้างคีย์"
 description = "หมุนคีย์ลงนาม JWT โดยอัตโนมัติเป็นระยะ"
 label = "เปิดใช้งานการหมุนคีย์"
 
-[admin.settings.security.jwt.tokenExpiryMinutes]
-description = "อายุการใช้งานโทเค็นการเข้าถึงสำหรับไคลเอนต์เว็บเป็นนาที (ค่าเริ่มต้น: 1440 = 24 ชั่วโมง)"
-label = "การหมดอายุของโทเค็นเว็บ (นาที)"
-
-[admin.settings.security.jwt.desktopTokenExpiryMinutes]
-description = "อายุการใช้งานโทเค็นการเข้าถึงสำหรับไคลเอนต์เดสก์ท็อปเป็นนาที ตรวจพบแอปเดสก์ท็อปโดยอัตโนมัติผ่าน User-Agent และจะได้รับช่วงเวลาเซสชันที่ยาวขึ้นเพื่อ UX ที่ดีกว่า (ค่าเริ่มต้น: 43200 = 30 วัน)"
-label = "การหมดอายุของโทเค็นเดสก์ท็อป (นาที)"
-
-[admin.settings.security.jwt.allowedClockSkewSeconds]
-description = "ค่าความคลาดเคลื่อนเวลาระหว่างไคลเอนต์/เซิร์ฟเวอร์ระหว่างการตรวจสอบโทเค็น (ค่าเริ่มต้น: 60 วินาที)"
-label = "ค่าความคลาดเคลื่อนของนาฬิกา (วินาที)"
+[admin.settings.security.jwt.persistence]
+description = "จัดเก็บคีย์ JWT แบบคงอยู่เพื่อให้ผ่านการรีสตาร์ทเซิร์ฟเวอร์"
+label = "เปิดใช้งานการคงอยู่ของคีย์"
 
 [admin.settings.security.jwt.refreshGraceMinutes]
 description = "อนุญาตให้รีเฟรชโทเค็นภายในจำนวนนาทีนับจากหมดอายุ (ค่าเริ่มต้น: 15 นาที สูงสุด 3 ครั้ง)"
 label = "ช่วงผ่อนผันสำหรับการรีเฟรช (นาที)"
 
-[admin.settings.security.jwt.persistence]
-description = "จัดเก็บคีย์ JWT แบบคงอยู่เพื่อให้ผ่านการรีสตาร์ทเซิร์ฟเวอร์"
-label = "เปิดใช้งานการคงอยู่ของคีย์"
-
 [admin.settings.security.jwt.secureCookie]
 description = "ต้องใช้ HTTPS สำหรับคุกกี้ JWT (แนะนำสำหรับการใช้งานจริง)"
 label = "คุกกี้แบบปลอดภัย"
+
+[admin.settings.security.jwt.tokenExpiryMinutes]
+description = "อายุการใช้งานโทเค็นการเข้าถึงสำหรับไคลเอนต์เว็บเป็นนาที (ค่าเริ่มต้น: 1440 = 24 ชั่วโมง)"
+label = "การหมดอายุของโทเค็นเว็บ (นาที)"
 
 [admin.settings.security.loginAttemptCount]
 description = "จำนวนครั้งสูงสุดของการเข้าสู่ระบบที่ล้มเหลวก่อนล็อกบัญชี"
@@ -1330,6 +1332,34 @@ description = "Controls whether the application can be embedded in iframes"
 disabled = "Disabled (No X-Frame-Options header)"
 label = "X-Frame-Options"
 sameorigin = "Same Origin (Allow framing from same domain)"
+
+[admin.settings.storage]
+description = "Control server storage and sharing options."
+title = "File Storage & Sharing"
+
+[admin.settings.storage.enabled]
+description = "Allow users to store files on the server."
+label = "Enable Server File Storage"
+
+[admin.settings.storage.sharing.email]
+description = "Allow sharing with email addresses."
+label = "Enable Email Sharing"
+mailLink = "Configure Mail Settings"
+mailNote = "Requires mail configuration. "
+
+[admin.settings.storage.sharing.enabled]
+description = "Allow users to share stored files."
+label = "Enable Sharing"
+
+[admin.settings.storage.sharing.links]
+description = "Allow sharing via signed-in links."
+frontendUrlLink = "Configure in System Settings"
+frontendUrlNote = "Requires a Frontend URL. "
+label = "Enable Share Links"
+
+[admin.settings.storage.signing.enabled]
+description = "Allow users to create multi-participant document signing sessions. Requires server file storage to be enabled."
+label = "Enable Group Signing (Alpha)"
 
 [admin.settings.telegram]
 description = "กำหนดค่าการเชื่อมต่อบอต Telegram การควบคุมการเข้าถึง และพฤติกรรมข้อความตอบกลับ"
@@ -1491,6 +1521,7 @@ settings = "คุณสามารถเปลี่ยนแปลงกา�
 title = "คุณต้องการที่จะทำให้ Stirling PDF ดียิ่งขึ้นไหม?"
 
 [annotation]
+annotationStyle = "สไตล์คำอธิบายประกอบ"
 applyChanges = "ใช้การเปลี่ยนแปลง"
 backgroundColor = "สีพื้นหลัง"
 borderOff = "เส้นขอบ: ปิด"
@@ -1500,6 +1531,8 @@ chooseColor = "เลือกสี"
 circle = "วงกลม"
 clearBackground = "ลบพื้นหลัง"
 color = "สี"
+comment = "ความคิดเห็น"
+comments = "ความคิดเห็น"
 contents = "ข้อความ"
 delete = "ลบ"
 desc = "ใช้ไฮไลต์ ปากกา ข้อความ และโน้ต การเปลี่ยนแปลงมีผลทันที—ไม่ต้องแปลงเป็นชั้นเดียว"
@@ -1517,7 +1550,6 @@ editStampHint = "หากต้องการเปลี่ยนรูปภ
 editSwitchToSelect = "สลับไปยัง เลือกและแก้ไข เพื่อแก้ไขคำอธิบายประกอบนี้"
 editText = "แก้ไขกล่องข้อความ"
 editTextMarkup = "แก้ไขการมาร์กอัปข้อความ"
-annotationStyle = "สไตล์คำอธิบายประกอบ"
 ellipse = "วงรี"
 exit = "ออกจากโหมดคำอธิบายประกอบ"
 fillColor = "สีพื้น"
@@ -1527,14 +1559,11 @@ freehandHighlighter = "ไฮไลต์แบบวาดอิสระ"
 highlight = "ไฮไลต์"
 imagePreview = "แสดงตัวอย่าง"
 inkHighlighter = "ไฮไลต์แบบวาดอิสระ"
+insertText = "แทรกข้อความ"
 line = "เส้น"
 lineArrow = "ลูกศร"
 noBackground = "ไม่มีพื้นหลัง"
 note = "โน้ต"
-comment = "ความคิดเห็น"
-comments = "ความคิดเห็น"
-insertText = "แทรกข้อความ"
-replaceText = "แทนที่ข้อความ"
 noteIcon = "ไอคอนโน้ต"
 notesStamps = "โน้ตและตราประทับ"
 opacity = "ความทึบ"
@@ -1544,6 +1573,7 @@ polyline = "โพลีไลน์"
 properties = "คุณสมบัติ"
 rectangle = "สี่เหลี่ยมผืนผ้า"
 redo = "ทำซ้ำ"
+replaceText = "แทนที่ข้อความ"
 saveChanges = "บันทึกการเปลี่ยนแปลง"
 saveFailed = "ไม่สามารถบันทึกสำเนาได้"
 saveReady = "พร้อมดาวน์โหลด"
@@ -1597,68 +1627,6 @@ goToSettings = "ไปที่การตั้งค่าการตรว�
 notAvailable = "ระบบบันทึกการตรวจสอบไม่พร้อมใช้งาน"
 notAvailableMessage = "ระบบบันทึกการตรวจสอบยังไม่ได้กำหนดค่าหรือไม่พร้อมใช้งาน"
 
-[audit.error]
-title = "เกิดข้อผิดพลาดในการโหลดระบบบันทึกการตรวจสอบ"
-
-[audit.export]
-clearFilters = "ล้าง"
-description = "ส่งออกเหตุการณ์การตรวจสอบเป็นไฟล์ CSV หรือ JSON ใช้ตัวกรองเพื่อจำกัดข้อมูลที่ส่งออก"
-endDate = "วันที่สิ้นสุด"
-error = "ไม่สามารถส่งออกข้อมูล"
-exportButton = "ส่งออกข้อมูล"
-fieldAuthor = "ผู้เขียน (จาก PDF)"
-fieldDate = "วันที่"
-fieldDocumentName = "ชื่อเอกสาร"
-fieldFileHash = "แฮชไฟล์ (SHA-256)"
-fieldIpAddress = "ที่อยู่ IP"
-fieldOperationResults = "ผลการดำเนินการ"
-fieldOutcome = "ผลลัพธ์ (สำเร็จ/ล้มเหลว)"
-fieldTool = "เครื่องมือ"
-fieldUsername = "ชื่อผู้ใช้"
-filterByType = "กรองตามประเภท"
-filterByUser = "กรองตามผู้ใช้"
-filters = "ตัวกรอง (ไม่บังคับ)"
-format = "รูปแบบการส่งออก"
-selectFields = "เลือกฟิลด์ที่จะรวม"
-startDate = "วันที่เริ่มต้น"
-title = "ส่งออกข้อมูลการตรวจสอบ"
-verboseRequired = "ต้องใช้ระดับการตรวจสอบแบบ VERBOSE"
-
-[audit.systemStatus]
-autoRefresh = "รีเฟรชอัตโนมัติ"
-autoRefreshLabel = "รีเฟรชอัตโนมัติทุก 30 วินาที"
-captureBySettings = "เปิดใช้งานในการตั้งค่า"
-capturedFields = "ฟิลด์ที่เก็บข้อมูล"
-date = "วันที่"
-days = "วัน"
-disabled = "ปิดใช้งาน"
-documentName = "ชื่อเอกสาร"
-enabled = "เปิดใช้งาน"
-fileHash = "แฮชไฟล์"
-level = "ระดับการตรวจสอบ"
-pdfAuthor = "ผู้เขียน PDF"
-retention = "ระยะเวลาเก็บรักษา"
-status = "การบันทึกการตรวจสอบ"
-title = "สถานะระบบ"
-tool = "เครื่องมือ"
-totalEvents = "จำนวนเหตุการณ์ทั้งหมด"
-username = "ชื่อผู้ใช้"
-verboseOnly = "เฉพาะ VERBOSE"
-
-[audit.stats]
-activeUsers = "ผู้ใช้ที่ใช้งานอยู่"
-attention = "ต้องดำเนินการ"
-avgLatency = "เวลาแฝงเฉลี่ย"
-error = "เกิดข้อผิดพลาดในการโหลดสถิติ"
-errorLoadingStats = "ไม่สามารถโหลดสถิติได้"
-excellent = "ยอดเยี่ยม"
-good = "ดี"
-noData = "N/A"
-successRate = "อัตราความสำเร็จ"
-title = "สรุป"
-totalEvents = "เหตุการณ์ทั้งหมด"
-vsLastPeriod = "เทียบกับช่วงก่อนหน้า"
-
 [audit.charts]
 byTool = "เครื่องมือที่ถูกใช้มากที่สุด"
 byType = "เหตุการณ์ตามประเภท"
@@ -1671,6 +1639,27 @@ noData = "ไม่มีข้อมูลสำหรับช่วงนี�
 overTime = "เหตุการณ์ตามช่วงเวลา"
 title = "แดชบอร์ดการตรวจสอบ"
 week = "สัปดาห์"
+
+[audit.clearData]
+cancel = "ยกเลิก"
+codeDoesNotMatch = "โค้ดไม่ตรงกัน"
+codePlaceholder = "พิมพ์รหัสที่นี่"
+confirmationCode = "รหัสยืนยัน"
+confirmationRequired = "ลบข้อมูลการตรวจสอบทั้งหมด"
+confirmMessage = "การดำเนินการนี้จะลบล็อกการตรวจสอบทั้งหมดอย่างถาวร ป้อนรหัสยืนยันด้านล่างเพื่อดำเนินการต่อ"
+confirmTitle = "โปรดยืนยันว่าคุณต้องการลบ"
+deleteButton = "ลบ"
+enterCode = "รหัสยืนยัน"
+enterCodeBelow = "ป้อนรหัสให้ตรงกับที่แสดงด้านบน (ตัวพิมพ์เล็ก-ใหญ่มีผล)"
+initiateDelete = "ลบข้อมูลทั้งหมด"
+irreversible = "ไม่สามารถย้อนกลับได้"
+success = "สำเร็จ"
+successMessage = "ล้างข้อมูลการตรวจสอบทั้งหมดเรียบร้อยแล้ว"
+warning1 = "ไม่สามารถยกเลิกการทำรายการนี้ได้"
+warning2 = "การลบข้อมูลการตรวจสอบจะลบล็อกการตรวจสอบทั้งหมดในอดีตอย่างถาวร รวมทั้งเหตุการณ์ด้านความปลอดภัย กิจกรรมของผู้ใช้ และการดำเนินการกับไฟล์ออกจากฐานข้อมูล"
+
+[audit.error]
+title = "เกิดข้อผิดพลาดในการโหลดระบบบันทึกการตรวจสอบ"
 
 [audit.events]
 actions = "การดำเนินการ"
@@ -1698,40 +1687,81 @@ type = "ประเภท"
 user = "ผู้ใช้"
 viewDetails = "ดูรายละเอียด"
 
+[audit.export]
+clearFilters = "ล้าง"
+description = "ส่งออกเหตุการณ์การตรวจสอบเป็นไฟล์ CSV หรือ JSON ใช้ตัวกรองเพื่อจำกัดข้อมูลที่ส่งออก"
+endDate = "วันที่สิ้นสุด"
+error = "ไม่สามารถส่งออกข้อมูล"
+exportButton = "ส่งออกข้อมูล"
+fieldAuthor = "ผู้เขียน (จาก PDF)"
+fieldDate = "วันที่"
+fieldDocumentName = "ชื่อเอกสาร"
+fieldFileHash = "แฮชไฟล์ (SHA-256)"
+fieldIpAddress = "ที่อยู่ IP"
+fieldOperationResults = "ผลการดำเนินการ"
+fieldOutcome = "ผลลัพธ์ (สำเร็จ/ล้มเหลว)"
+fieldTool = "เครื่องมือ"
+fieldUsername = "ชื่อผู้ใช้"
+filterByType = "กรองตามประเภท"
+filterByUser = "กรองตามผู้ใช้"
+filters = "ตัวกรอง (ไม่บังคับ)"
+format = "รูปแบบการส่งออก"
+selectFields = "เลือกฟิลด์ที่จะรวม"
+startDate = "วันที่เริ่มต้น"
+title = "ส่งออกข้อมูลการตรวจสอบ"
+verboseRequired = "ต้องใช้ระดับการตรวจสอบแบบ VERBOSE"
+
 [audit.filters]
 allOutcomes = "ทั้งหมด"
 failureOnly = "เฉพาะที่ล้มเหลว"
-last7Days = "7 วันที่ผ่านมา"
 last30Days = "30 วันที่ผ่านมา"
+last7Days = "7 วันที่ผ่านมา"
 outcomeFilter = "ผลลัพธ์"
 quickPresets = "ตัวกรองด่วน"
 successOnly = "เฉพาะที่สำเร็จ"
 thisMonth = "เดือนนี้"
 today = "วันนี้"
 
+[audit.stats]
+activeUsers = "ผู้ใช้ที่ใช้งานอยู่"
+attention = "ต้องดำเนินการ"
+avgLatency = "เวลาแฝงเฉลี่ย"
+error = "เกิดข้อผิดพลาดในการโหลดสถิติ"
+errorLoadingStats = "ไม่สามารถโหลดสถิติได้"
+excellent = "ยอดเยี่ยม"
+good = "ดี"
+noData = "N/A"
+successRate = "อัตราความสำเร็จ"
+title = "สรุป"
+totalEvents = "เหตุการณ์ทั้งหมด"
+vsLastPeriod = "เทียบกับช่วงก่อนหน้า"
+
+[audit.systemStatus]
+autoRefresh = "รีเฟรชอัตโนมัติ"
+autoRefreshLabel = "รีเฟรชอัตโนมัติทุก 30 วินาที"
+captureBySettings = "เปิดใช้งานในการตั้งค่า"
+capturedFields = "ฟิลด์ที่เก็บข้อมูล"
+date = "วันที่"
+days = "วัน"
+disabled = "ปิดใช้งาน"
+documentName = "ชื่อเอกสาร"
+enabled = "เปิดใช้งาน"
+fileHash = "แฮชไฟล์"
+level = "ระดับการตรวจสอบ"
+pdfAuthor = "ผู้เขียน PDF"
+retention = "ระยะเวลาเก็บรักษา"
+status = "การบันทึกการตรวจสอบ"
+title = "สถานะระบบ"
+tool = "เครื่องมือ"
+totalEvents = "จำนวนเหตุการณ์ทั้งหมด"
+username = "ชื่อผู้ใช้"
+verboseOnly = "เฉพาะ VERBOSE"
+
 [audit.tabs]
 clearData = "ล้างข้อมูล"
 dashboard = "แดชบอร์ด"
 events = "เหตุการณ์การตรวจสอบ"
 export = "ส่งออก"
-
-[audit.clearData]
-cancel = "ยกเลิก"
-codeDoesNotMatch = "โค้ดไม่ตรงกัน"
-codePlaceholder = "พิมพ์รหัสที่นี่"
-confirmationCode = "รหัสยืนยัน"
-confirmationRequired = "ลบข้อมูลการตรวจสอบทั้งหมด"
-confirmMessage = "การดำเนินการนี้จะลบล็อกการตรวจสอบทั้งหมดอย่างถาวร ป้อนรหัสยืนยันด้านล่างเพื่อดำเนินการต่อ"
-confirmTitle = "โปรดยืนยันว่าคุณต้องการลบ"
-deleteButton = "ลบ"
-enterCode = "รหัสยืนยัน"
-enterCodeBelow = "ป้อนรหัสให้ตรงกับที่แสดงด้านบน (ตัวพิมพ์เล็ก-ใหญ่มีผล)"
-initiateDelete = "ลบข้อมูลทั้งหมด"
-irreversible = "ไม่สามารถย้อนกลับได้"
-success = "สำเร็จ"
-successMessage = "ล้างข้อมูลการตรวจสอบทั้งหมดเรียบร้อยแล้ว"
-warning1 = "ไม่สามารถยกเลิกการทำรายการนี้ได้"
-warning2 = "การลบข้อมูลการตรวจสอบจะลบล็อกการตรวจสอบทั้งหมดในอดีตอย่างถาวร รวมทั้งเหตุการณ์ด้านความปลอดภัย กิจกรรมของผู้ใช้ และการดำเนินการกับไฟล์ออกจากฐานข้อมูล"
 
 [auth]
 accessDenied = "ปฏิเสธการเข้าถึง"
@@ -2058,29 +2088,69 @@ keywords = "คีย์เวิร์ด: odd, even"
 numbers = "ตัวเลข/ช่วง: 5, 10-20"
 progressions = "ลำดับขั้น: 3n, 4n+1"
 
+[certificateChoice.tooltip]
+header = "Certificate Types"
+
+[certificateChoice.tooltip.organization]
+bullet1 = "Managed by system administrators"
+bullet2 = "Shared across authorized users"
+bullet3 = "Represents company identity, not individual"
+bullet4 = "Best for: Official documents, team signatures"
+description = "A shared certificate provided by your organization. Used for company-wide signing authority."
+title = "Organization Certificate"
+
+[certificateChoice.tooltip.personal]
+bullet1 = "Generated automatically on first use"
+bullet2 = "Tied to your user account"
+bullet3 = "Cannot be shared with other users"
+bullet4 = "Best for: Personal documents, individual accountability"
+description = "An auto-generated certificate unique to your user account. Suitable for individual signatures."
+title = "Personal Certificate"
+
+[certificateChoice.tooltip.upload]
+bullet1 = "Requires P12/PFX file and password"
+bullet2 = "Can be issued by external Certificate Authorities"
+bullet3 = "Higher trust level for legal documents"
+bullet4 = "Best for: Legally binding contracts, external validation"
+description = "Use your own PKCS#12 certificate file. Provides full control over certificate properties."
+title = "Upload Custom P12"
+
 [certSign]
+allSigned = "All participants have signed. Ready to finalize."
+awaitingSignatures = "Awaiting signatures"
 chooseCertificate = "เลือกไฟล์ใบรับรอง"
 chooseJksFile = "เลือกไฟล์ JKS"
 chooseP12File = "เลือกไฟล์ PKCS12"
 choosePfxFile = "เลือกไฟล์ PFX"
 choosePrivateKey = "เลือกไฟล์กุญแจส่วนตัว"
+declined = "Declined"
+fetchFailed = "Failed to load signing data"
 filenamePrefix = "ลงนาม"
+finalized = "Finalized"
 location = "ตำแหน่ง"
 logoTitle = "โลโก้"
 name = "ชื่อ"
 noLogo = "ไม่มีโลโก้"
+notified = "Pending"
 pageNumber = "หมายเลขหน้า"
+partialNote = "You can finalize early with current signatures. Unsigned participants will be excluded."
 password = "ใส่รหัสผ่าน Keystore หรือคีย์ส่วนตัวของคุณ (ถ้ามี):"
 passwordOptional = "เว้นว่างหากไม่มีรหัสผ่าน"
+pending = "Pending"
+readyToFinalize = "Ready to finalize"
 reason = "เหตุผล"
 serverCertMessage = "กำลังใช้ใบรับรองของเซิร์ฟเวอร์ - ไม่ต้องใช้ไฟล์หรือรหัสผ่าน"
 showLogo = "แสดงโลโก้"
+signatureProgress = "{{signedCount}}/{{totalCount}} signatures"
+signed = "Signed"
 tags = "ยืนยัน, PEM, P12, เป็นทางการ, เข้ารหัส"
 title = "การเซ็นชื่อด้วยใบรับรอง"
+viewed = "Viewed"
 
 [certSign.appearance]
 invisible = "มองไม่เห็น"
 stepTitle = "ลักษณะลายเซ็น"
+visibility = "Visibility"
 visible = "มองเห็นได้"
 
 [certSign.appearance.options]
@@ -2129,8 +2199,214 @@ title = "ควรใช้ตัวเลือกใด?"
 [certSign.certTypeStep]
 stepTitle = "รูปแบบใบรับรอง"
 
+[certSign.collab.addParticipants]
+add = "Add {{count}} Participant(s)"
+back = "Back"
+configureSignatures = "Configure Signature Settings"
+continue = "Continue to Signature Settings"
+reasonHelp = "Pre-set a signing reason for these participants (optional, they can override when signing)"
+reasonPlaceholder = "e.g. Approval, Review..."
+selectUsers = "Select Users"
+
+[certSign.collab.finalize]
+button = "Finalize and Load Signed PDF"
+early = "Finalize with Current Signatures"
+
+[certSign.collab.sessionCreation]
+includeSummaryPage = "Include Signature Summary Page"
+includeSummaryPageHelp = "A summary page will be added at the end with all signature metadata. The digital certificate signature boxes on individual pages will be suppressed (wet signatures are unaffected)."
+
+[certSign.collab.sessionDetail]
+addButton = "Add Participants"
+addParticipants = "Add Participants"
+addParticipantsError = "Failed to add participants"
+backToList = "Back to Sessions"
+deleteConfirm = "Are you sure? This cannot be undone."
+deleted = "Session deleted"
+deleteError = "Failed to delete session"
+deleteSession = "Delete Session"
+dueDate = "Due Date"
+finalizeError = "Failed to finalize session"
+loadPdfError = "Failed to load signed PDF"
+loadSignedPdf = "Load Signed PDF into Active Files"
+messageLabel = "Message"
+noAdditionalInfo = "No additional information"
+owner = "Owner"
+participantRemoved = "Participant removed"
+participants = "Participants"
+participantsAdded = "Participants added successfully"
+removeParticipant = "Remove"
+removeParticipantError = "Failed to remove participant"
+selectUsers = "Select users..."
+sessionInfo = "Session Info"
+workbenchTitle = "Session Management"
+
+[certSign.collab.sessionList]
+active = "Active"
+finalized = "Finalized"
+
+[certSign.collab.signatureSettings]
+description = "Configure how signatures will appear for all participants"
+title = "Signature Appearance"
+
+[certSign.collab.signRequest]
+addedToFiles = "Document added to active files"
+addSignature = "Add Your Signature"
+addToFiles = "Add to Active Files"
+advancedSettings = "Advanced Settings"
+backToList = "Back to Sign Requests"
+certificateChoice = "Select a certificate to sign with"
+changeSignature = "Change signature"
+clearSignature = "Clear Signature"
+completeAndSign = "Complete & Sign"
+createNewSignature = "Create New Signature"
+decline = "Decline Request"
+declineButton = "Decline"
+deleteSelected = "Delete selected signature"
+drawSignature = "Draw your signature below"
+dueDate = "Due Date"
+fileTooLarge = "File size must be less than 5MB"
+fontFamily = "Font Family"
+fontSize = "Font Size: {{size}}px"
+fontSizePlaceholder = "Size"
+from = "From"
+invalidCertFile = "Please select a P12 or PFX certificate file"
+invalidFileType = "Please select an image file"
+location = "Location (Optional)"
+locationPlaceholder = "Where are you signing from?"
+message = "Message"
+noCertificate = "Please select a certificate file"
+noSignatures = "Please place at least one signature on the PDF"
+p12File = "P12/PFX Certificate File"
+password = "Certificate Password"
+passwordPlaceholder = "Enter password..."
+penColor = "Pen Color"
+penSize = "Pen Size: {{size}}px"
+placementActive = "Click PDF to place"
+placeSignatureButton = "Place Signature on PDF"
+reason = "Reason (Optional)"
+reasonPlaceholder = "Why are you signing?"
+removeCertFile = "Remove File"
+removeImage = "Remove Image"
+savedSignatures = "Saved Signatures"
+selectFile = "Select Image File"
+selectSignatureTitle = "Select or Create Signature"
+signatureInfo = "These settings are configured by the document owner"
+signaturePlaced = "Signature placed on page"
+signatureSettings = "Signature Settings"
+signatureText = "Signature Text"
+signatureTextPlaceholder = "Enter your name..."
+signatureTypeLabel = "Signature Type"
+signButton = "Sign Document"
+signingTitle = "Signing"
+textColor = "Text Color"
+typeSignature = "Type your name to create a signature"
+uploadCert = "Custom Certificate"
+uploadCertDesc = "Use your own P12/PFX certificate"
+uploadSignature = "Upload your signature image"
+usePersonalCert = "Personal Certificate"
+usePersonalCertDesc = "Auto-generated for your account"
+useServerCert = "Organization Certificate"
+useServerCertDesc = "Shared organization certificate"
+workbenchTitle = "Sign Request"
+
+[certSign.collab.signRequest.canvas]
+colorPickerTitle = "Choose stroke colour"
+continue = "Continue"
+
+[certSign.collab.signRequest.certModal]
+description = "You have placed {{count}} signature(s). Choose your certificate to complete signing."
+sign = "Sign Document"
+title = "Configure Certificate"
+
+[certSign.collab.signRequest.image]
+hint = "Upload a PNG or JPG image of your signature"
+
+[certSign.collab.signRequest.mode]
+move = "Move Signature"
+place = "Place Signature"
+title = "Sign or move mode"
+
+[certSign.collab.signRequest.modeTabs]
+draw = "Draw"
+image = "Upload"
+text = "Type"
+
+[certSign.collab.signRequest.placeSignature]
+message = "Click on the PDF to place your signature"
+title = "Place Signature"
+
+[certSign.collab.signRequest.preview]
+imageAlt = "Selected signature"
+missing = "No preview"
+textFallback = "Signature"
+
+[certSign.collab.signRequest.saved]
+defaultCanvasLabel = "Drawing signature"
+defaultImageLabel = "Uploaded signature"
+defaultLabel = "Signature"
+defaultTextLabel = "Typed signature"
+delete = "Delete signature"
+none = "No saved signatures"
+
+[certSign.collab.signRequest.signatureType]
+draw = "Draw"
+type = "Type"
+upload = "Upload"
+
+[certSign.collab.signRequest.steps]
+back = "Back"
+cancelPlacement = "Cancel Placement"
+certificate = "Certificate"
+clickMultipleTimes = "Click on the PDF multiple times to place signatures. Drag any signature to move or resize it."
+clickToPlace = "Click on the PDF where you would like your signature to appear."
+continue = "Continue to Certificate Selection"
+continueToPlacement = "Continue to Placement"
+continueToReview = "Continue to Review"
+createSignature = "Create Signature"
+invisible = "Invisible"
+location = "Location:"
+multipleSignatures = "{{count}} signatures will be applied to the PDF"
+oneSignature = "1 signature will be applied to the PDF"
+placeOnPdf = "Place on PDF"
+reason = "Reason:"
+reviewTitle = "Review Before Signing"
+signaturePlaced = "Signature placed on page {{page}}. You can adjust the position by clicking again or continue to review."
+visibility = "Visibility:"
+visible = "Visible"
+yourSignatures = "Your Signatures ({{count}})"
+
+[certSign.collab.signRequest.text]
+colorLabel = "Color"
+fontLabel = "Font"
+fontSizeLabel = "Size"
+fontSizePlaceholder = "16"
+label = "Signature Text"
+modalHint = "Enter your name, then click Continue to place it on the PDF."
+placeholder = "Enter your name..."
+
+[certSign.collab.userSelector]
+inviteUsers = "Add Users"
+loadError = "Failed to load users"
+noTeam = "No Team"
+noUsers = "No other users found."
+placeholder = "Select users..."
+
 [certSign.error]
 failed = "เกิดข้อผิดพลาดขณะประมวลผลลายเซ็น"
+
+[certSign.mobile]
+panelActions = "Actions"
+panelDocument = "Document"
+panelPeople = "People"
+
+[certSign.sessions]
+deleted = "Session deleted"
+fetchFailed = "Failed to load session details"
+finalized = "Session finalized"
+loaded = "Signed PDF loaded"
+pdfNotReady = "PDF Not Ready"
+pdfNotReadyDesc = "The signed PDF is being generated. Please try again in a moment."
 
 [certSign.sign]
 results = "PDF ที่ลงนามแล้ว"
@@ -2368,6 +2644,9 @@ title = "เปลี่ยนสิทธิ์"
 
 [changePermissions.tooltip.warning]
 text = "เพื่อให้สิทธิ์เหล่านี้ไม่สามารถเปลี่ยนได้ ให้ใช้เครื่องมือเพิ่มรหัสผ่านเพื่อตั้งรหัสผ่านเจ้าของ"
+
+[cloudBadge]
+tooltip = "การดำเนินการนี้จะใช้เครดิตคลาวด์ของคุณ"
 
 [colorPicker]
 title = "เลือกสี"
@@ -2709,9 +2988,11 @@ blackwhite = "ขาวดำ"
 cbrDpi = "DPI สำหรับการเรนเดอร์ภาพ"
 cbrOptions = "ตัวเลือก CBR"
 cbrOutputOptions = "ตัวเลือก PDF เป็น CBR"
+cbrToPdf = "CBR → PDF"
 cbzDpi = "DPI สำหรับการเรนเดอร์ภาพ"
 cbzOptions = "ตัวเลือก CBZ เป็น PDF"
 cbzOutputOptions = "ตัวเลือก PDF เป็น CBZ"
+cbzToPdf = "CBZ → PDF"
 color = "สี"
 colorType = "ชนิดสี"
 combineImages = "รวมรูปภาพ"
@@ -2729,13 +3010,16 @@ desc = "แปลงไฟล์ระหว่างรูปแบบต่า
 downloadConverted = "ดาวน์โหลดไฟล์ที่แปลงแล้ว"
 downloadHtml = "ดาวน์โหลดไฟล์ HTML ขั้นกลางแทน PDF"
 dpi = "DPI"
+ebookToPdf = "eBook → PDF"
 emailOptions = "ตัวเลือก Email เป็น PDF"
+emlToPdf = "อีเมล → PDF"
 errorConversion = "เกิดข้อผิดพลาดระหว่างการแปลงไฟล์"
 errorNoFiles = "โปรดเลือกอย่างน้อยหนึ่งไฟล์เพื่อแปลง"
 errorNoFormat = "โปรดเลือกรูปแบบต้นทางและปลายทาง"
 errorNotSupported = "ไม่รองรับการแปลงจาก {{from}} เป็น {{to}}"
 fileFormat = "รูปแบบไฟล์"
 files = "ไฟล์"
+fileToPdf = "Office/Document → PDF"
 fillPage = "เติมหน้า"
 fitDocumentToPage = "ปรับเอกสารให้พอดีกับหน้า"
 fitOption = "ตัวเลือกการปรับพอดี"
@@ -2763,6 +3047,9 @@ pdfaFormat = "รูปแบบ PDF/A"
 pdfaNote = "PDF/A-1b เข้ากันได้มากกว่า ส่วน PDF/A-2b รองรับฟีเจอร์มากกว่า"
 pdfaOptions = "ตัวเลือก PDF/A"
 pdfOptions = "ตัวเลือก PDF"
+pdfToCbr = "PDF → CBR"
+pdfToCbz = "PDF → CBZ"
+pdfToEpub = "PDF → EPUB"
 pdfxDescription = "PDF/X เป็นชุดย่อยของ PDF ตามมาตรฐาน ISO สำหรับการพิมพ์และแลกเปลี่ยนกราฟิกที่เชื่อถือได้"
 pdfxDigitalSignatureWarning = "ไฟล์ PDF มีลายเซ็นดิจิทัล ซึ่งจะถูกลบในขั้นตอนถัดไป"
 pptExt = "PowerPoint (.pptx)"
@@ -2777,6 +3064,7 @@ sourceFormatPlaceholder = "รูปแบบต้นทาง"
 strictMode = "Strict Mode"
 strictModeDesc = "Error if conversion is not perfect (uses VeraPDF verification)"
 svgPdfOptions = "SVG to PDF Options"
+svgToPdf = "SVG → PDF"
 svgVectorNote = "SVG files are rendered as vector graphics for crisp output at any resolution. Dimensions from the SVG determine the PDF page size."
 targetFormatPlaceholder = "รูปแบบปลายทาง"
 textRtf = "ข้อความ/RTF"
@@ -2786,15 +3074,6 @@ webOptions = "ตัวเลือก Web เป็น PDF"
 wordDoc = "เอกสาร Word"
 wordDocExt = "เอกสาร Word (.docx)"
 zoomLevel = "ระดับการซูม"
-cbrToPdf = "CBR → PDF"
-cbzToPdf = "CBZ → PDF"
-ebookToPdf = "eBook → PDF"
-emlToPdf = "อีเมล → PDF"
-fileToPdf = "Office/Document → PDF"
-pdfToCbr = "PDF → CBR"
-pdfToCbz = "PDF → CBZ"
-pdfToEpub = "PDF → EPUB"
-svgToPdf = "SVG → PDF"
 
 [convert.ebookOptions]
 ebookOptions = "ตัวเลือก eBook เป็น PDF"
@@ -2858,6 +3137,77 @@ description = "These cookies are essential for the website to function properly.
 [cookieBanner.services]
 posthog = "PostHog Analytics"
 scarf = "Scarf Pixel"
+
+[credits]
+enableOverageBilling = "เปิดใช้งานการคิดค่าบริการส่วนเกิน"
+maybeLater = "ไว้ทีหลัง"
+upgrade = "อัปเกรด"
+
+[credits.insufficient]
+brief = "เครดิตไม่เพียงพอ คุณต้องใช้ {{required}} เครดิต แต่มีเพียง {{current}}"
+freeTier = "อัปเกรดเป็น Team เพื่อรับเครดิตมากขึ้น 10 เท่าและการคิดค่าบริการส่วนเกินแบบไม่จำกัด"
+managedMember = "โปรดติดต่อหัวหน้าทีมของคุณเพื่อขอความช่วยเหลือ"
+message = "คุณมีเครดิตไม่เพียงพอที่จะรัน {{tool}} ขณะนี้คุณมี {{current}} เครดิต"
+messageWithAmount = "คุณต้องใช้ {{required}} เครดิตเพื่อรัน {{tool}} แต่คุณมีเพียง {{current}}"
+teamMember = "เปิดใช้งานการคิดค่าบริการส่วนเกินเพื่อไม่ให้เครดิตหมด"
+title = "เครดิตไม่เพียงพอ"
+
+[credits.modal]
+advancedMonitoring = "การมอนิเตอร์ขั้นสูง"
+allInOneWorkspace = "พื้นที่ทำงาน PDF แบบครบวงจร (ตัวดูไฟล์ เครื่องมือ และเอเจนต์)"
+apiSandbox = "API sandbox"
+contactSales = "ติดต่อฝ่ายขาย"
+creditsRemaining = "เหลือ {{current}} จาก {{total}}"
+creditsThisMonth = "เครดิตรายเดือน"
+current = "แผนปัจจุบัน"
+customPricing = "กำหนดเอง"
+customSmartFolders = "โฟลเดอร์อัจฉริยะกำหนดเอง"
+dedicatedSupportSlas = "การสนับสนุนเฉพาะทางและ SLA"
+enterpriseSubscription = "Enterprise"
+everythingInCredits = "ทุกอย่างใน Credits และเพิ่มเติม:"
+everythingInFree = "ทุกอย่างใน Free และเพิ่มเติม:"
+fasterThroughput = "อัตราการประมวลผลเร็วขึ้น 10 เท่า"
+forRegularWork = "สำหรับงาน PDF ทั่วไป:"
+freeTier = "ฟรี"
+fullyPrivateFiles = "ไฟล์เป็นส่วนตัวอย่างเต็มรูปแบบ"
+largeFileProcessing = "ประมวลผลไฟล์ขนาดใหญ่"
+managedMemberMessage = "คุณมีสิทธิ์เข้าถึงเครดิตไม่จำกัดผ่านทีมของคุณ หากต้องการความช่วยเหลือ โปรดติดต่อหัวหน้าทีมของคุณ"
+managedMemberTitle = "เครดิตไม่จำกัด"
+meteringBillingNote = "เครดิตส่วนเกินจะถูกเรียกเก็บทุกเดือนพร้อมกับการสมัครสมาชิก Team ของคุณ ติดตามการใช้งานได้ตลอดเวลาในการตั้งค่าบัญชีของคุณ"
+meteringExplanation = "แผน Team ของคุณรวม {{credits}} เครดิตต่อเดือน เมื่อใช้หมด ระบบคิดค่าบริการส่วนเกินจะเพิ่มเครดิตให้อัตโนมัติเพื่อไม่ให้การทำงานของคุณสะดุด"
+meteringIncluded = "รวม {{credits}} เครดิต/เดือน กับ Team"
+meteringNeverRunOut = "ไม่ให้เครดิตหมด"
+meteringNoCommitment = "ไม่มีข้อผูกมัด ยกเลิกได้ทุกเมื่อ"
+meteringPayAsYouGo = "จ่ายตามที่ใช้จริง"
+meteringPrice = "เครดิตเพิ่มเติมที่ {{price}}/เครดิต"
+meteringTitle = "การคิดค่าบริการส่วนเกินแบบจ่ายตามการใช้งาน"
+monthlyCredits = "เครดิตรายเดือน"
+orgWideAccess = "การควบคุมการเข้าถึงทั่วทั้งองค์กร"
+overage = "ส่วนเกิน"
+perMonth = "/เดือน"
+popular = "ยอดนิยม"
+premiumAiModels = "โมเดล AI ระดับพรีเมียม"
+prioritySupport = "การสนับสนุนแบบเร่งด่วน"
+privateDocCloud = "Private Document Cloud"
+ragFineTuning = "RAG + fine-tuning"
+secureApiAccess = "การเข้าถึง API อย่างปลอดภัย"
+selfHostLink = "ดูเอกสารและแผน"
+selfHostPrompt = "ต้องการโฮสต์เองไหม?"
+standardThroughput = "อัตราการประมวลผลมาตรฐาน"
+subtitle = "อัปเกรดเป็น Team เพื่อรับเครดิตเพิ่ม 10 เท่าและประมวลผลได้เร็วขึ้น"
+subtitlePro = "เปิดใช้งานการคิดค่าบริการส่วนเกินเพื่อไม่ให้เครดิตหมด"
+teamLeaderOnly = "เฉพาะหัวหน้าทีมเท่านั้นที่สามารถเปิดใช้งานการคิดค่าบริการส่วนเกิน"
+teamSubscription = "Team"
+titleExhausted = "คุณใช้เครดิตฟรีหมดแล้ว"
+titleExhaustedPro = "เครดิตของคุณหมดแล้ว"
+unlimitedApiAccess = "การเข้าถึง API แบบไม่จำกัด"
+unlimitedMonthlyCredits = "สิทธิ์การใช้งานทั้งไซต์"
+unlimitedSeats = "ผู้ใช้ไม่จำกัด"
+
+[credits.modal.features]
+everythingInCredits = "ทุกอย่างใน Credits และเพิ่มเติม:"
+everythingInFree = "ทุกอย่างใน Free และเพิ่มเติม:"
+forRegularWork = "สำหรับงาน PDF ทั่วไป:"
 
 [crop]
 autoCrop = "ครอบตัดช่องว่างอัตโนมัติ"
@@ -3175,10 +3525,14 @@ addFiles = "เพิ่มไฟล์"
 [fileManager]
 active = "ใช้งานอยู่"
 addToUpload = "เพิ่มไปยังอัปโหลด"
+changesNotUploaded = "Changes not uploaded"
 clearAll = "ล้างทั้งหมด"
 clearSelection = "ล้างการเลือก"
 clickToUpload = "คลิกเพื่ออัปโหลดไฟล์"
 closeFile = "ปิดไฟล์"
+cloudFile = "Cloud file"
+copyCreated = "Copy saved to this device."
+copyFailed = "Could not create a copy."
 delete = "ลบ"
 deleteAll = "ลบทั้งหมด"
 deleteSelected = "ลบที่เลือก"
@@ -3197,14 +3551,24 @@ fileSize = "ขนาด"
 filesSelected = "ไฟล์ที่เลือก"
 filesStored = "ไฟล์ที่จัดเก็บ"
 fileVersion = "เวอร์ชัน"
+filterAll = "All"
+filterLocal = "Local"
+filterSharedByMe = "Shared by me"
+filterSharedWithMe = "Shared with me"
 googleDrive = "Google Drive"
 googleDriveNotAvailable = "ไม่สามารถใช้งานการเชื่อมต่อกับ Google Drive"
 googleDriveShort = "Drive"
 hideHistory = "ซ่อนประวัติ"
 lastModified = "แก้ไขล่าสุด"
+lastSynced = "Last synced"
+leaveShare = "Remove from my list"
+leaveShareFailed = "Could not remove the shared file."
+leaveShareSuccess = "Removed from your shared list."
 loadingFiles = "กำลังโหลดไฟล์..."
 loadingHistory = "กำลังโหลดประวัติ..."
 localFiles = "ไฟล์ในเครื่อง"
+localOnly = "Local only"
+makeCopy = "Make a copy"
 mobileShort = "มือถือ"
 mobileUpload = "อัปโหลดจากมือถือ"
 mobileUploadNotAvailable = "ไม่ได้เปิดใช้งานการอัปโหลดจากมือถือ"
@@ -3217,14 +3581,35 @@ openFile = "เปิดไฟล์"
 openFiles = "เปิดไฟล์"
 openInFileEditor = "เปิดในตัวแก้ไขไฟล์"
 openInPageEditor = "เปิดในตัวแก้ไขหน้า"
+owner = "Owner"
+ownerUnknown = "Unknown"
 recent = "ล่าสุด"
 reloadFiles = "โหลดไฟล์ใหม่"
+removeBoth = "Remove from both"
+removeFilePrompt = "This file is saved on this device and on your server. Where would you like to remove it from?"
+removeFileTitle = "Remove file"
+removeLocalOnly = "This device only"
+removeServerFailed = "Could not remove the file from the server."
+removeServerOnly = "Server only"
+removeServerOnlyPrompt = "This file is stored only on your server. Would you like to remove it from the server?"
+removeServerSuccess = "Removed from server."
+removeSharedPrompt = "This file is shared with you. You can remove it from this device or your shared list."
+removeSharedServerOnlyBlockedPrompt = "This file is shared with you and stored only on the server."
+removeSharedServerOnlyPrompt = "This file is shared with you and stored only on the server. Remove it from your list?"
 restore = "กู้คืน"
 saveSelected = "บันทึกที่เลือก"
 searchFiles = "ค้นหาไฟล์..."
 selectAll = "เลือกทั้งหมด"
 selectedCount = "เลือกแล้ว {{count}} รายการ"
 selectedFiles = "ไฟล์ที่เลือก"
+share = "Share"
+sharedByYou = "Shared by you"
+sharedEditNoticeBody = "You do not have edit rights to the server version of this file. Any edits you make will be saved as a local copy."
+sharedEditNoticeConfirm = "Got it"
+sharedEditNoticeTitle = "Read-only server copy"
+sharedWithYou = "Shared with you"
+shareSelected = "Share Selected"
+sharing = "Sharing"
 showAll = "แสดงทั้งหมด"
 showHistory = "แสดงประวัติ"
 sortByDate = "เรียงตามวันที่"
@@ -3234,14 +3619,19 @@ storage = "ที่เก็บ"
 storageCleared = "เบราว์เซอร์ได้ล้างที่เก็บ ไฟล์ถูกลบแล้ว โปรดอัปโหลดใหม่"
 storageError = "เกิดข้อผิดพลาดของที่เก็บ"
 storageLow = "พื้นที่เก็บข้อมูลใกล้เต็ม โปรดพิจารณาลบไฟล์เก่า"
+storageState = "Storage"
 subtitle = "เพิ่มไฟล์ไปยังที่เก็บของคุณเพื่อเข้าถึงได้ง่ายข้ามเครื่องมือ"
 supportMessage = "ขับเคลื่อนด้วยพื้นที่จัดเก็บฐานข้อมูลของเบราว์เซอร์เพื่อความจุที่ไม่จำกัด"
+synced = "Synced"
 title = "อัปโหลดไฟล์ PDF"
 toolChain = "เครื่องมือที่ใช้"
 totalSelected = "จำนวนที่เลือกทั้งหมด"
 unsupported = "ไม่รองรับ"
 unzip = "แตกไฟล์"
+updateOnServer = "Update on Server"
 uploadError = "อัปโหลดไฟล์บางไฟล์ไม่สำเร็จ"
+uploadSelected = "Upload Selected"
+uploadToServer = "Upload to Server"
 
 [files]
 addFiles = "เพิ่มไฟล์"
@@ -3473,6 +3863,77 @@ javaScript = "JavaScript"
 layers = "เลเยอร์"
 multimedia = "มัลติมีเดีย"
 
+[groupSigning.steps]
+back = "Back"
+completed = "Completed"
+current = "Current"
+stepLabel = "Step {{number}}"
+
+[groupSigning.steps.configureDefaults]
+continue = "Continue to Review"
+invisible = "Signatures will be invisible (metadata only)"
+locationLabel = "Location:"
+preview = "Preview"
+reasonLabel = "Reason:"
+title = "Configure Signature Settings"
+visible = "Signatures will be visible on page {{page}}"
+
+[groupSigning.steps.review]
+document = "Document"
+dueDate = "Due Date (Optional)"
+dueDatePlaceholder = "Select due date..."
+invisible = "Invisible (metadata only)"
+location = "Location:"
+logo = "Logo:"
+logoHidden = "No logo"
+logoShown = "Stirling PDF logo shown"
+participantCount = "{{count}} participant(s) will sign in order"
+participants = "Participants"
+reason = "Reason:"
+send = "Send Signing Requests"
+signatureSettings = "Signature Settings"
+title = "Review Session Details"
+titleShort = "Review & Send"
+visibility = "Visibility:"
+visible = "Visible on page {{page}}"
+
+[groupSigning.steps.selectDocument]
+continue = "Continue to Participant Selection"
+noFile = "Please select a single PDF file from your active files to create a signing session."
+selectedFile = "Selected document"
+title = "Select Document"
+
+[groupSigning.steps.selectParticipants]
+continue = "Continue to Signature Settings"
+count = "{{count}} participant(s) selected"
+label = "Select participants"
+placeholder = "Choose participants to sign..."
+title = "Choose Participants"
+
+[groupSigning.tooltip]
+header = "About Group Signing"
+
+[groupSigning.tooltip.finalization]
+bullet1 = "All signatures are applied in the participant order you specified"
+bullet2 = "You can finalize with partial signatures if needed"
+bullet3 = "Once finalized, the session cannot be modified"
+description = "Once all participants have signed (or you choose to finalize early), you can generate the final signed PDF."
+title = "Finalization Process"
+
+[groupSigning.tooltip.roles]
+bullet1 = "Owner (you): Creates session, configures signature defaults, finalizes document"
+bullet2 = "Participants: Create their signature, choose certificate, place on PDF"
+bullet3 = "Participants cannot modify signature visibility, reason, or location settings"
+description = "You control the signature appearance settings for all participants."
+title = "Participant Roles"
+
+[groupSigning.tooltip.sequential]
+bullet1 = "First participant must sign before the second can access the document"
+bullet2 = "Ensures proper signing order for legal compliance"
+bullet3 = "You can reorder participants by dragging them in the list"
+description = "Participants sign documents in the order you specify. Each signer receives a notification when it is their turn."
+title = "Sequential Signing"
+
 [guestBanner]
 dismiss = "ปิดแบนเนอร์"
 message = "สร้างบัญชีฟรีเพื่อบันทึกงานของคุณ เข้าถึงฟีเจอร์เพิ่มเติม และสนับสนุนโครงการ"
@@ -3535,10 +3996,6 @@ title = "ใส่คำอธิบายประกอบ"
 desc = "สร้างเวิร์กโฟลว์หลายขั้นตอนโดยเชื่อมโยงการกระทำ PDF เข้าด้วยกัน เหมาะสำหรับงานที่เกิดซ้ำ"
 tags = "เวิร์กโฟลว์,ลำดับ,ระบบอัตโนมัติ"
 title = "ทำให้อัตโนมัติ"
-
-[home.formFill]
-desc = "กรอกช่องแบบฟอร์ม PDF แบบโต้ตอบด้วยเครื่องมือแก้ไขแบบภาพ"
-title = "กรอกแบบฟอร์ม"
 
 [home.autoRename]
 desc = "เปลี่ยนชื่อไฟล์ PDF อัตโนมัติตามส่วนหัวที่ตรวจพบ"
@@ -3634,6 +4091,10 @@ title = "แยกหน้า"
 desc = "ลบองค์ประกอบแบบอินเตอร์แอคทีฟและฟอร์มทั้งหมดจาก PDF"
 tags = "ทำให้เรียบ,ลบ,โต้ตอบ"
 title = "แบน"
+
+[home.formFill]
+desc = "กรอกช่องแบบฟอร์ม PDF แบบโต้ตอบด้วยเครื่องมือแก้ไขแบบภาพ"
+title = "กรอกแบบฟอร์ม"
 
 [home.getPdfInfo]
 desc = "รับข้อมูลที่เป็นไปได้ทั้งหมดเกี่ยวกับ PDF"
@@ -3785,11 +4246,6 @@ desc = "เพิ่มลายเซ็นลงใน PDF ด้วยกา�
 tags = "ลายเซ็น,ลงนาม"
 title = "เซ็นชื่อ"
 
-[home.timestampPdf]
-desc = "เพิ่มการประทับเวลาเอกสารตาม RFC 3161 เพื่อพิสูจน์ว่า PDF ของคุณมีอยู่เมื่อใด"
-tags = "การประทับเวลา,RFC 3161,TSA,หน่วยงานประทับเวลา,การประทับเวลาเอกสาร,หลักฐานการมีอยู่,โทเค็นการประทับเวลา,การประทับเวลาที่เชื่อถือได้,ลงนามการประทับเวลา,รับรอง"
-title = "ประทับเวลา PDF"
-
 [home.split]
 desc = "แยก PDF เป็นหลายเอกสาร"
 tags = "แบ่ง,แยก,แตก"
@@ -3809,6 +4265,11 @@ title = "แยก PDF ตามส่วน"
 desc = "ดูเอกสาร API และทดสอบเอ็นด์พอยต์"
 tags = "API,documentation,test"
 title = "เอกสาร API"
+
+[home.timestampPdf]
+desc = "เพิ่มการประทับเวลาเอกสารตาม RFC 3161 เพื่อพิสูจน์ว่า PDF ของคุณมีอยู่เมื่อใด"
+tags = "การประทับเวลา,RFC 3161,TSA,หน่วยงานประทับเวลา,การประทับเวลาเอกสาร,หลักฐานการมีอยู่,โทเค็นการประทับเวลา,การประทับเวลาที่เชื่อถือได้,ลงนามการประทับเวลา,รับรอง"
+title = "ประทับเวลา PDF"
 
 [home.unlockPDFForms]
 desc = "ลบคุณสมบัติอ่านอย่างเดียวของช่องฟอร์มในเอกสาร PDF"
@@ -3922,6 +4383,18 @@ nav = "ใบอนุญาต"
 title = "ใบอนุญาตบุคคลที่สาม"
 version = "เวอร์ชัน"
 
+[localMode]
+toolUnavailable = "เครื่องมือนี้ต้องมีบัญชี ลงชื่อเข้าใช้ Stirling Cloud หรือเชื่อมต่อกับเซิร์ฟเวอร์ที่โฮสต์เองเพื่อใช้งาน"
+
+[localMode.banner]
+message = "ลงชื่อเข้าใช้เพื่อปลดล็อกเครื่องมือทั้งหมด"
+signIn = "ลงชื่อเข้าใช้"
+title = "ทำงานภายในเครื่อง"
+
+[localMode.toolPicker]
+message = "ลงชื่อเข้าใช้เพื่อปลดล็อกเครื่องมือทั้งหมด"
+signIn = "ลงชื่อเข้าใช้"
+
 [login]
 accountCreatedSuccess = "สร้างบัญชีสำเร็จ! ตอนนี้คุณสามารถลงชื่อเข้าใช้ได้"
 alreadyLoggedIn = "คุณได้เข้าสู่ระบบใน"
@@ -3982,12 +4455,12 @@ sendResetLink = "ส่งลิงก์รีเซ็ต"
 sessionExpired = "เซสชันของคุณหมดอายุ โปรดลงชื่อเข้าใช้อีกครั้ง"
 signin = "ลงชื่อเข้าใช้"
 signInAnonymously = "เข้าสู่ระบบในฐานะแขก"
-subtitle = "ลงชื่อเข้าใช้ Stirling PDF อีกครั้ง"
 signingIn = "กำลังลงชื่อเข้าใช้..."
 signinTitle = "กรุณาลงชื่อเข้าใช้"
 signInWith = "ลงชื่อเข้าใช้ด้วย"
 signOut = "ออกจากระบบ"
 ssoSignIn = "เข้าสู่ระบบด้วย Single Sign-on"
+subtitle = "ลงชื่อเข้าใช้ Stirling PDF อีกครั้ง"
 title = "ลงชื่อเข้าใช้"
 toManySessions = "คุณมีการเข้าสู่ระบบพร้อมกันเกินกว่ากำหนด"
 unexpectedError = "ข้อผิดพลาดที่ไม่คาดคิด: {{message}}"
@@ -4301,15 +4774,6 @@ viewSwitcher = "ใช้ตัวควบคุมเหล่านี้เ�
 workbench = "นี่คือ <strong>Workbench</strong> - พื้นที่หลักที่คุณใช้ดูและแก้ไข PDF ของคุณ"
 wrapUp = "เสร็จเรียบร้อย! คุณได้เรียนรู้พื้นที่หลักของแอปและวิธีใช้งานแล้ว คลิกปุ่ม <strong>ช่วยเหลือ</strong> เมื่อใดก็ได้เพื่อดูทัวร์นี้อีกครั้ง"
 
-[onboarding.freeTrial]
-afterTrialWithoutPayment = "หลังสิ้นสุดช่วงทดลอง คุณจะใช้งานต่อในระดับฟรี เพิ่มวิธีชำระเงินเพื่อคงสิทธิ์การเข้าถึง Pro"
-afterTrialWithPayment = "การสมัครสมาชิก Pro ของคุณจะเริ่มโดยอัตโนมัติเมื่อสิ้นสุดช่วงทดลอง"
-body = "คุณสามารถเข้าถึงคุณสมบัติ Stirling PDF Pro ได้เต็มรูปแบบระหว่างช่วงทดลอง เพลิดเพลินกับการแปลงแบบไม่จำกัด รองรับขนาดไฟล์ที่ใหญ่ขึ้น และการประมวลผลแบบมีลำดับความสำคัญ"
-daysRemaining = "เหลือ {{days}} วัน"
-daysRemainingSingular = "เหลือ {{days}} วัน"
-title = "ทดลองใช้ฟรี Pro 30 วันของคุณ"
-trialEnds = "ช่วงทดลองสิ้นสุด {{date}}"
-
 [onboarding.buttons]
 back = "ย้อนกลับ"
 download = "ดาวน์โหลด →"
@@ -4322,6 +4786,15 @@ skipTheTour = "ข้ามทัวร์"
 body = "Stirling ใช้งานได้ดีที่สุดแบบแอปเดสก์ท็อป คุณสามารถใช้งานออฟไลน์ เข้าถึงเอกสารได้เร็วขึ้น และแก้ไขบนคอมพิวเตอร์ของคุณโดยตรง"
 title = "ดาวน์โหลด"
 titleWithOs = "ดาวน์โหลดสำหรับ {{osLabel}}"
+
+[onboarding.freeTrial]
+afterTrialWithoutPayment = "หลังสิ้นสุดช่วงทดลอง คุณจะใช้งานต่อในระดับฟรี เพิ่มวิธีชำระเงินเพื่อคงสิทธิ์การเข้าถึง Pro"
+afterTrialWithPayment = "การสมัครสมาชิก Pro ของคุณจะเริ่มโดยอัตโนมัติเมื่อสิ้นสุดช่วงทดลอง"
+body = "คุณสามารถเข้าถึงคุณสมบัติ Stirling PDF Pro ได้เต็มรูปแบบระหว่างช่วงทดลอง เพลิดเพลินกับการแปลงแบบไม่จำกัด รองรับขนาดไฟล์ที่ใหญ่ขึ้น และการประมวลผลแบบมีลำดับความสำคัญ"
+daysRemaining = "เหลือ {{days}} วัน"
+daysRemainingSingular = "เหลือ {{days}} วัน"
+title = "ทดลองใช้ฟรี Pro 30 วันของคุณ"
+trialEnds = "ช่วงทดลองสิ้นสุด {{date}}"
 
 [onboarding.planOverview]
 adminBodyLoginDisabled = "เมื่อเปิดใช้โหมดล็อกอิน คุณจะสามารถจัดการผู้ใช้ กำหนดค่าต่างๆ และติดตามสุขภาพเซิร์ฟเวอร์ ผู้ใช้ <strong>{{freeTierLimit}}</strong> คนแรกบนเซิร์ฟเวอร์ของคุณใช้งาน Stirling ได้ฟรี"
@@ -4458,106 +4931,6 @@ title = "ตัวแก้ไขหน้า"
 zoomIn = "ซูมเข้า"
 zoomOut = "ซูมออก"
 
-[viewer]
-cannotPreviewFile = "ไม่สามารถแสดงตัวอย่างไฟล์ได้"
-dualPageView = "มุมมองสองหน้า"
-firstPage = "หน้าแรก"
-lastPage = "หน้าสุดท้าย"
-nextPage = "หน้าถัดไป"
-onlyPdfSupported = "ตัวแสดงผลรองรับเฉพาะไฟล์ PDF ไฟล์นี้ดูเหมือนจะเป็นรูปแบบอื่น"
-previousPage = "หน้าก่อนหน้า"
-singlePageView = "มุมมองหน้าเดียว"
-unknownFile = "ไฟล์ไม่รู้จัก"
-zoomIn = "ซูมเข้า"
-zoomOut = "ซูมออก"
-
-[viewer.attachments]
-title = "ไฟล์แนบ"
-searchPlaceholder = "ค้นหาไฟล์แนบ"
-noSupport = "ตัวแสดงผลนี้ไม่รองรับไฟล์แนบ"
-noDocument = "เปิด PDF เพื่อดูไฟล์แนบ"
-loading = "กำลังโหลดไฟล์แนบ..."
-empty = "ไม่มีไฟล์แนบในเอกสารนี้"
-noMatch = "ไม่มีไฟล์แนบที่ตรงกับการค้นหา"
-
-[viewer.comments]
-title = "ความคิดเห็น"
-hint = "วางความคิดเห็นด้วยเครื่องมือ ความคิดเห็น แทรกข้อความ หรือ แทนที่ข้อความ โดยจะแสดงที่นี่ตามหน้า"
-placeholder = "พิมพ์ความคิดเห็นของคุณ..."
-pageLabel = "หน้า {{page}}"
-oneComment = "1 ความคิดเห็น"
-nComments = "{{count}} ความคิดเห็น"
-addCommentPlaceholder = "เพิ่มความคิดเห็น..."
-addLink = "เพิ่มลิงก์"
-goToLink = "ไปที่ลิงก์"
-addComment = "เพิ่มความคิดเห็น"
-viewComment = "ดูความคิดเห็น"
-addReplyPlaceholder = "เพิ่มการตอบกลับ..."
-saveReply = "บันทึกการตอบกลับ"
-send = "ส่ง"
-moreActions = "การดำเนินการเพิ่มเติม"
-typeComment = "ความคิดเห็น"
-typeInsertText = "แทรกข้อความ"
-typeReplaceText = "แทนที่ข้อความ"
-locateAnnotation = "ค้นหาตำแหน่งในเอกสาร"
-deleteTitle = "เอาคำอธิบายประกอบออกจากความคิดเห็นหรือไม่?"
-deleteDescription = "คำอธิบายประกอบนี้มีความคิดเห็นแนบอยู่ คุณสามารถลบเฉพาะความคิดเห็นจากแถบด้านข้างโดยคงคำอธิบายประกอบไว้ หรือจะลบทั้งหมด"
-removeCommentOnly = "ลบเฉพาะความคิดเห็น"
-deleteAnnotationAndComment = "ลบคำอธิบายประกอบและความคิดเห็น"
-
-[viewer.formBar]
-title = "ช่องแบบฟอร์ม"
-unsavedBadge = "ยังไม่บันทึก"
-unsavedDesc = "คุณมีการเปลี่ยนแปลงที่ยังไม่บันทึก"
-hasFieldsDesc = "PDF นี้มีช่องที่กรอกได้"
-dismiss = "ปิด"
-apply = "ใช้การเปลี่ยนแปลง"
-download = "ดาวน์โหลด PDF"
-
-[rightRail]
-closeSelected = "ปิดไฟล์ที่เลือก"
-selectAll = "เลือกทั้งหมด"
-deselectAll = "ยกเลิกการเลือกทั้งหมด"
-selectByNumber = "เลือกตามหมายเลขหน้า"
-deleteSelected = "ลบหน้าที่เลือก"
-closePdf = "ปิด PDF"
-exportAll = "ส่งออก PDF"
-downloadSelected = "ดาวน์โหลดไฟล์ที่เลือก"
-annotations = "คำอธิบายประกอบ"
-exportSelected = "ส่งออกหน้าที่เลือก"
-formFill = "กรอกแบบฟอร์ม"
-saveChanges = "บันทึกการเปลี่ยนแปลง"
-toggleAttachments = "สลับไฟล์แนบ"
-toggleTheme = "สลับธีม"
-language = "ภาษา"
-toggleAnnotations = "สลับการแสดงคำอธิบายประกอบ"
-search = "ค้นหาใน PDF"
-panMode = "โหมดเลื่อนดู"
-applyRedactionsFirst = "ใช้การปกปิดก่อน"
-rotateLeft = "หมุนซ้าย"
-rotateRight = "หมุนขวา"
-toggleSidebar = "สลับแถบข้าง"
-toggleBookmarks = "สลับที่คั่นหน้า"
-toggleComments = "ความคิดเห็น"
-print = "พิมพ์ PDF"
-ruler = "ไม้บรรทัด / วัด"
-readAloud = "อ่านออกเสียง"
-readAloudSpeed = "ความเร็ว"
-readAloudLanguage = "ภาษา"
-selectLanguage = "เลือกภาษา"
-draw = "วาด"
-redact = "ปกปิด"
-exitRedaction = "ออกจากโหมดการปกปิด"
-save = "บันทึก"
-downloadAll = "ดาวน์โหลดทั้งหมด"
-saveAll = "บันทึกทั้งหมด"
-saveAs = "บันทึกเป็น"
-
-[textAlign]
-left = "ชิดซ้าย"
-center = "กึ่งกลาง"
-right = "ชิดขวา"
-
 [pageExtracter]
 header = "แยกหน้า"
 placeholder = "(เช่น 1,2,8 หรือ 4,7,12-16 หรือ 2n-1)"
@@ -4580,10 +4953,24 @@ tags = "รวม, ประกอบ, มุมมองเดียว, จั
 title = "เลย์เอาต์หลายหน้า"
 top = "ระยะขอบบน"
 
-[pageLayout.mode]
-default = "ค่าเริ่มต้น"
-custom = "กำหนดเอง"
-label = "โหมด:"
+[pageLayout.advanced.tooltip.arrangement]
+bullet1 = "ตามแถว: เติมแต่ละแถวก่อน"
+bullet2 = "ตามคอลัมน์: เติมแต่ละคอลัมน์ก่อน"
+text = "กำหนดว่าจะเติมกริดทีละแถวหรือทีละคอลัมน์"
+title = "การจัดเรียงหน้า"
+
+[pageLayout.advanced.tooltip.header]
+title = "ตัวเลือกเลย์เอาต์ขั้นสูง"
+
+[pageLayout.advanced.tooltip.orientation]
+text = "เลือกทิศทางสุดท้ายของแผ่น แนวตั้งเหมาะกับเนื้อหาสูง ส่วนแนวนอนเหมาะกับเลย์เอาต์ที่กว้าง"
+title = "การวางแนว"
+
+[pageLayout.advanced.tooltip.readingDirection]
+bullet1 = "LTR: ลำดับซ้ายไปขวา"
+bullet2 = "RTL: ลำดับขวาไปซ้าย"
+text = "กำหนดลำดับแนวนอนในกริด มีประโยชน์สำหรับเอกสารแบบซ้ายไปขวาและขวาไปซ้าย"
+title = "ทิศทางการอ่าน"
 
 [pageLayout.arrangement]
 byColumns = "ตามคอลัมน์"
@@ -4598,100 +4985,86 @@ label = "การจัดเรียงหน้า:"
 
 [pageLayout.error]
 failed = "เกิดข้อผิดพลาดขณะสร้างเลย์เอาต์หลายหน้า"
-outerVerticalMarginsTooLarge = "ระยะขอบบน/ล่างใหญ่เกินไปสำหรับขนาดหน้านี้"
-outerHorizontalMarginsTooLarge = "ระยะขอบซ้าย/ขวาใหญ่เกินไปสำหรับขนาดหน้านี้"
 innerMarginTooLarge = "ระยะขอบด้านในใหญ่เกินไปสำหรับเลย์เอาต์ที่เลือก"
+outerHorizontalMarginsTooLarge = "ระยะขอบซ้าย/ขวาใหญ่เกินไปสำหรับขนาดหน้านี้"
+outerVerticalMarginsTooLarge = "ระยะขอบบน/ล่างใหญ่เกินไปสำหรับขนาดหน้านี้"
 
-[pageLayout.orientation]
-landscape = "แนวนอน"
-portrait = "แนวตั้ง"
-label = "การวางแนว:"
-
-[pageLayout.readingDirection]
-ltr = "ซ้ายไปขวา"
-rtl = "ขวาไปซ้าย"
-label = "ทิศทางการอ่าน:"
-
-[pageLayout.tooltip.header]
-title = "คู่มือเลย์เอาต์หน้า"
-
-[pageLayout.tooltip.overview]
-title = "เลย์เอาต์หน้าคืออะไร?"
-text = "จัดหลายหน้าให้อยู่ในแผ่นเดียวสำหรับเอกสารแจก หรือเพื่อประหยัดกระดาษ"
-
-[pageLayout.tooltip.mode]
-title = "โหมด"
-text = "เลือกวิธีการกำหนดค่ากริด:"
-bullet1 = "ค่าเริ่มต้น: เลือกค่าพรีเซ็ตแล้วระบบจะคำนวณกริดให้อัตโนมัติ"
-bullet2 = "กำหนดเอง: ตั้งค่าแถวและคอลัมน์ด้วยตนเอง"
-
-[pageLayout.tooltip.pagesPerSheet]
-title = "จำนวนหน้าต่อแผ่น (โหมดค่าเริ่มต้น)"
-text = "เลือกจำนวนหน้าต่อแผ่น (เช่น 4 → 2×2, 9 → 3×3)"
-
-[pageLayout.tooltip.rowsCols]
-title = "แถวและคอลัมน์ (โหมดกำหนดเอง)"
-text = "กำหนดขนาดกริดอย่างแม่นยำ จำนวนหน้าต่อแผ่น = แถว × คอลัมน์"
-
-[pageLayout.tooltip.orientation]
-title = "การวางแนว"
-text = "กำหนดการวางแนวของแผ่นผลลัพธ์:"
-bullet1 = "แนวตั้ง: สูงมากกว่ากว้าง"
-bullet2 = "แนวนอน: กว้างมากกว่าสูง"
-
-[pageLayout.tooltip.arrangement]
-title = "การจัดเรียงหน้า"
-text = "ควบคุมลำดับการเติมหน้าลงในกริด:"
-bullet1 = "ตามแถว: เติมทีละแถว (ซ้ายไปขวาหรือขวาไปซ้าย)"
-bullet2 = "ตามคอลัมน์: เติมจากบนลงล่าง ทีละคอลัมน์"
-
-[pageLayout.tooltip.readingDirection]
-title = "ทิศทางการอ่าน"
-text = "ควบคุมลำดับแนวนอนของหน้า:"
-bullet1 = "LTR: ซ้ายไปขวา"
-bullet2 = "RTL: ขวาไปซ้าย"
-
-[pageLayout.tooltip.addBorder]
+[pageLayout.marginsBorders.tooltip.borders]
+text = "เปิดใช้เส้นขอบเพื่อวาดเส้นรอบแต่ละหน้าที่วางอยู่ ช่วยแยกสายตาหรือใช้ในการตัดแต่ง"
 title = "เพิ่มเส้นขอบ"
-text = "วาดเส้นขอบรอบแต่ละช่องของหน้าเพื่อช่วยตัดหรือแยกสายตา"
+
+[pageLayout.marginsBorders.tooltip.borderWidth]
+text = "ความหนาของเส้นขอบจะมีผลเมื่อเปิดใช้เส้นขอบเท่านั้น ค่ายิ่งสูงเส้นยิ่งหนา"
+title = "ความหนาของเส้นขอบ"
 
 [pageLayout.marginsBorders.tooltip.header]
 title = "ระยะขอบและเส้นขอบ"
 
-[pageLayout.marginsBorders.tooltip.margins]
-title = "ระยะขอบ"
-text = "ใช้ระยะขอบบน ล่าง ซ้าย และขวาเพื่อควบคุมช่องว่างรอบแผ่นผลลัพธ์ทั้งหมด"
-
 [pageLayout.marginsBorders.tooltip.innerMargin]
-title = "ระยะขอบด้านใน"
 text = "ระยะขอบด้านในช่วยเพิ่มช่องว่างระหว่างช่องในกริดของหน้า เพื่อแยกและอ่านได้ง่ายขึ้น"
+title = "ระยะขอบด้านใน"
 
-[pageLayout.marginsBorders.tooltip.borders]
+[pageLayout.marginsBorders.tooltip.margins]
+text = "ใช้ระยะขอบบน ล่าง ซ้าย และขวาเพื่อควบคุมช่องว่างรอบแผ่นผลลัพธ์ทั้งหมด"
+title = "ระยะขอบ"
+
+[pageLayout.mode]
+custom = "กำหนดเอง"
+default = "ค่าเริ่มต้น"
+label = "โหมด:"
+
+[pageLayout.orientation]
+label = "การวางแนว:"
+landscape = "แนวนอน"
+portrait = "แนวตั้ง"
+
+[pageLayout.readingDirection]
+label = "ทิศทางการอ่าน:"
+ltr = "ซ้ายไปขวา"
+rtl = "ขวาไปซ้าย"
+
+[pageLayout.tooltip.addBorder]
+text = "วาดเส้นขอบรอบแต่ละช่องของหน้าเพื่อช่วยตัดหรือแยกสายตา"
 title = "เพิ่มเส้นขอบ"
-text = "เปิดใช้เส้นขอบเพื่อวาดเส้นรอบแต่ละหน้าที่วางอยู่ ช่วยแยกสายตาหรือใช้ในการตัดแต่ง"
 
-[pageLayout.marginsBorders.tooltip.borderWidth]
-title = "ความหนาของเส้นขอบ"
-text = "ความหนาของเส้นขอบจะมีผลเมื่อเปิดใช้เส้นขอบเท่านั้น ค่ายิ่งสูงเส้นยิ่งหนา"
-
-[pageLayout.advanced.tooltip.header]
-title = "ตัวเลือกเลย์เอาต์ขั้นสูง"
-
-[pageLayout.advanced.tooltip.orientation]
-title = "การวางแนว"
-text = "เลือกทิศทางสุดท้ายของแผ่น แนวตั้งเหมาะกับเนื้อหาสูง ส่วนแนวนอนเหมาะกับเลย์เอาต์ที่กว้าง"
-
-[pageLayout.advanced.tooltip.arrangement]
+[pageLayout.tooltip.arrangement]
+bullet1 = "ตามแถว: เติมทีละแถว (ซ้ายไปขวาหรือขวาไปซ้าย)"
+bullet2 = "ตามคอลัมน์: เติมจากบนลงล่าง ทีละคอลัมน์"
+text = "ควบคุมลำดับการเติมหน้าลงในกริด:"
 title = "การจัดเรียงหน้า"
-text = "กำหนดว่าจะเติมกริดทีละแถวหรือทีละคอลัมน์"
-bullet1 = "ตามแถว: เติมแต่ละแถวก่อน"
-bullet2 = "ตามคอลัมน์: เติมแต่ละคอลัมน์ก่อน"
 
-[pageLayout.advanced.tooltip.readingDirection]
+[pageLayout.tooltip.header]
+title = "คู่มือเลย์เอาต์หน้า"
+
+[pageLayout.tooltip.mode]
+bullet1 = "ค่าเริ่มต้น: เลือกค่าพรีเซ็ตแล้วระบบจะคำนวณกริดให้อัตโนมัติ"
+bullet2 = "กำหนดเอง: ตั้งค่าแถวและคอลัมน์ด้วยตนเอง"
+text = "เลือกวิธีการกำหนดค่ากริด:"
+title = "โหมด"
+
+[pageLayout.tooltip.orientation]
+bullet1 = "แนวตั้ง: สูงมากกว่ากว้าง"
+bullet2 = "แนวนอน: กว้างมากกว่าสูง"
+text = "กำหนดการวางแนวของแผ่นผลลัพธ์:"
+title = "การวางแนว"
+
+[pageLayout.tooltip.overview]
+text = "จัดหลายหน้าให้อยู่ในแผ่นเดียวสำหรับเอกสารแจก หรือเพื่อประหยัดกระดาษ"
+title = "เลย์เอาต์หน้าคืออะไร?"
+
+[pageLayout.tooltip.pagesPerSheet]
+text = "เลือกจำนวนหน้าต่อแผ่น (เช่น 4 → 2×2, 9 → 3×3)"
+title = "จำนวนหน้าต่อแผ่น (โหมดค่าเริ่มต้น)"
+
+[pageLayout.tooltip.readingDirection]
+bullet1 = "LTR: ซ้ายไปขวา"
+bullet2 = "RTL: ขวาไปซ้าย"
+text = "ควบคุมลำดับแนวนอนของหน้า:"
 title = "ทิศทางการอ่าน"
-text = "กำหนดลำดับแนวนอนในกริด มีประโยชน์สำหรับเอกสารแบบซ้ายไปขวาและขวาไปซ้าย"
-bullet1 = "LTR: ลำดับซ้ายไปขวา"
-bullet2 = "RTL: ลำดับขวาไปซ้าย"
+
+[pageLayout.tooltip.rowsCols]
+text = "กำหนดขนาดกริดอย่างแม่นยำ จำนวนหน้าต่อแผ่น = แถว × คอลัมน์"
+title = "แถวและคอลัมน์ (โหมดกำหนดเอง)"
 
 [pageRemover]
 header = "ตัวลบหน้า PDF"
@@ -4777,6 +5150,9 @@ title = "เคล็ดลับ"
 autoClose = "หน้าต่างนี้จะปิดโดยอัตโนมัติ..."
 billingPeriod = "รอบบิล"
 canCloseWindow = "คุณสามารถปิดหน้าต่างนี้ได้แล้ว"
+checkoutInstructions = "กรุณาทำการซื้อให้เสร็จในหน้าต่างเบราว์เซอร์ที่เพิ่งเปิดขึ้น หลังการชำระเงินเสร็จสิ้น กลับมาที่นี่และกดปุ่มด้านล่างเพื่อรีเฟรชข้อมูลการเรียกเก็บเงินของคุณ"
+checkoutOpened = "เปิดหน้าชำระเงินในเบราว์เซอร์แล้ว"
+closeLater = "ทำภายหลัง"
 emailInvalid = "โปรดกรอกที่อยู่อีเมลที่ถูกต้อง"
 enterpriseNote = "ปรับจำนวนที่นั่งได้ในหน้าเช็คเอาต์ (1-1000)"
 error = "ข้อผิดพลาดในการชำระเงิน"
@@ -4798,6 +5174,7 @@ perMonth = "/เดือน"
 perYear = "/ปี"
 preparing = "กำลังเตรียมหน้าชำระเงินของคุณ..."
 redirecting = "กำลังเปลี่ยนเส้นทางไปยังการชำระเงินที่ปลอดภัย..."
+refreshBilling = "ชำระเงินเสร็จแล้ว - รีเฟรชการเรียกเก็บเงิน"
 stripeNotConfigured = "ยังไม่ได้ตั้งค่า Stripe"
 stripeNotConfiguredMessage = "ยังไม่ได้ตั้งค่าการชำระเงินผ่าน Stripe โปรดติดต่อผู้ดูแลระบบของคุณ"
 success = "ชำระเงินสำเร็จ!"
@@ -4809,10 +5186,6 @@ upgradeCompleteMessage = "การสมัครของคุณอัปเ
 upgradeSuccess = "ชำระเงินสำเร็จ! การสมัครของคุณได้รับการอัปเกรดแล้ว ไลเซนส์บนเซิร์ฟเวอร์ของคุณถูกอัปเดตแล้ว คุณจะได้รับอีเมลยืนยันในไม่ช้า"
 upgradeTitle = "อัปเกรดเป็น {{planName}}"
 yearly = "รายปี"
-checkoutOpened = "เปิดหน้าชำระเงินในเบราว์เซอร์แล้ว"
-checkoutInstructions = "กรุณาทำการซื้อให้เสร็จในหน้าต่างเบราว์เซอร์ที่เพิ่งเปิดขึ้น หลังการชำระเงินเสร็จสิ้น กลับมาที่นี่และกดปุ่มด้านล่างเพื่อรีเฟรชข้อมูลการเรียกเก็บเงินของคุณ"
-refreshBilling = "ชำระเงินเสร็จแล้ว - รีเฟรชการเรียกเก็บเงิน"
-closeLater = "ทำภายหลัง"
 
 [payment.emailStage]
 continue = "ดำเนินการต่อ"
@@ -5036,13 +5409,6 @@ prompt = "เลือกหน้าที่ต้องการแยกต�
 submit = "แยก"
 title = "PDF เป็น CSV"
 
-[PDFToXLSX]
-header = "PDF เป็น Excel"
-prompt = "เลือกหน้าที่ต้องการดึงตาราง"
-submit = "แปลง"
-title = "PDF เป็น Excel (XLSX)"
-tags = "สเปรดชีต,excel,xlsx,ตาราง,แยก,แปลง"
-
 [PDFToHTML]
 credit = "บริการนี้ใช้ pdftohtml สำหรับการแปลงไฟล์"
 header = "PDF เป็น HTML"
@@ -5141,6 +5507,13 @@ title = "PDF เป็น Word"
 [PDFToWord.selectText]
 1 = "รูปแบบไฟล์ผลลัพธ์"
 
+[PDFToXLSX]
+header = "PDF เป็น Excel"
+prompt = "เลือกหน้าที่ต้องการดึงตาราง"
+submit = "แปลง"
+tags = "สเปรดชีต,excel,xlsx,ตาราง,แยก,แปลง"
+title = "PDF เป็น Excel (XLSX)"
+
 [PDFToXML]
 credit = "บริการนี้ใช้ LibreOffice สำหรับการแปลงไฟล์"
 header = "PDF เป็น XML"
@@ -5206,10 +5579,10 @@ manage = "จัดการ"
 perMonth = "/เดือน"
 perSeat = "/ที่นั่ง"
 popular = "ยอดนิยม"
-selectPlan = "เลือกแพ็กเกจ"
-selectCredits = "เลือกจำนวนเครดิต"
-showComparison = "เปรียบเทียบฟีเจอร์ทั้งหมด"
 purchase = "ซื้อ"
+selectCredits = "เลือกจำนวนเครดิต"
+selectPlan = "เลือกแพ็กเกจ"
+showComparison = "เปรียบเทียบฟีเจอร์ทั้งหมด"
 totalCost = "ราคารวม"
 upgrade = "อัปเกรด"
 withServer = "+ แพ็กเกจเซิร์ฟเวอร์"
@@ -5218,19 +5591,29 @@ withServer = "+ แพ็กเกจเซิร์ฟเวอร์"
 subtitle = "รายละเอียดการสมัครใช้งานปัจจุบันของคุณ"
 title = "แผนที่ใช้งาน"
 
+[plan.api]
+large = "5,000 เครดิต"
+medium = "1,000 เครดิต"
+small = "500 เครดิต"
+xsmall = "100 เครดิต"
+
+[plan.apiPackages]
+subtitle = "ซื้อเครดิต API สำหรับแอปของคุณ"
+title = "แพ็กเกจเครดิต API"
+
 [plan.availablePlans]
-subtitle = "เลือกแผนที่เหมาะกับความต้องการของคุณ"
 loadError = "ไม่สามารถโหลดราคาของแผนได้ กำลังใช้ค่าเริ่มต้น"
+subtitle = "เลือกแผนที่เหมาะกับความต้องการของคุณ"
 title = "แผนที่มีให้"
 
 [plan.enterprise]
-siteLicense = "สิทธิ์การใช้งานทั้งไซต์"
 highlight1 = "กำหนดราคาเอง"
 highlight2 = "การสนับสนุนเฉพาะทาง"
 highlight3 = "ฟีเจอร์ล่าสุด"
 name = "องค์กร"
 requiresServer = "ต้องใช้เซิร์ฟเวอร์"
 requiresServerMessage = "โปรดอัปเกรดเป็นแพ็กเกจ Server ก่อนจึงอัปเกรดเป็น Enterprise"
+siteLicense = "สิทธิ์การใช้งานทั้งไซต์"
 
 [plan.feature]
 api = "การเข้าถึง API"
@@ -5302,16 +5685,6 @@ successMessage = "เปิดใช้งานไลเซนส์ของ�
 name = "Team"
 siteLicense = "สิทธิ์การใช้งานทั้งไซต์"
 
-[plan.api]
-large = "5,000 เครดิต"
-medium = "1,000 เครดิต"
-small = "500 เครดิต"
-xsmall = "100 เครดิต"
-
-[plan.apiPackages]
-subtitle = "ซื้อเครดิต API สำหรับแอปของคุณ"
-title = "แพ็กเกจเครดิต API"
-
 [plan.trial]
 badge = "ทดลอง"
 continueWithFree = "ใช้งานต่อด้วยระดับฟรี"
@@ -5326,77 +5699,6 @@ subscribeToPro = "สมัครสมาชิก Pro"
 subscriptionScheduled = "กำหนดเวลาการสมัครสมาชิกแล้ว - เริ่ม {{date}}"
 title = "ทดลองใช้ฟรีอยู่"
 
-[credits]
-enableOverageBilling = "เปิดใช้งานการคิดค่าบริการส่วนเกิน"
-maybeLater = "ไว้ทีหลัง"
-upgrade = "อัปเกรด"
-
-[credits.modal]
-advancedMonitoring = "การมอนิเตอร์ขั้นสูง"
-allInOneWorkspace = "พื้นที่ทำงาน PDF แบบครบวงจร (ตัวดูไฟล์ เครื่องมือ และเอเจนต์)"
-apiSandbox = "API sandbox"
-contactSales = "ติดต่อฝ่ายขาย"
-creditsRemaining = "เหลือ {{current}} จาก {{total}}"
-creditsThisMonth = "เครดิตรายเดือน"
-current = "แผนปัจจุบัน"
-customPricing = "กำหนดเอง"
-customSmartFolders = "โฟลเดอร์อัจฉริยะกำหนดเอง"
-dedicatedSupportSlas = "การสนับสนุนเฉพาะทางและ SLA"
-enterpriseSubscription = "Enterprise"
-everythingInCredits = "ทุกอย่างใน Credits และเพิ่มเติม:"
-everythingInFree = "ทุกอย่างใน Free และเพิ่มเติม:"
-fasterThroughput = "อัตราการประมวลผลเร็วขึ้น 10 เท่า"
-forRegularWork = "สำหรับงาน PDF ทั่วไป:"
-freeTier = "ฟรี"
-fullyPrivateFiles = "ไฟล์เป็นส่วนตัวอย่างเต็มรูปแบบ"
-largeFileProcessing = "ประมวลผลไฟล์ขนาดใหญ่"
-managedMemberMessage = "คุณมีสิทธิ์เข้าถึงเครดิตไม่จำกัดผ่านทีมของคุณ หากต้องการความช่วยเหลือ โปรดติดต่อหัวหน้าทีมของคุณ"
-managedMemberTitle = "เครดิตไม่จำกัด"
-meteringBillingNote = "เครดิตส่วนเกินจะถูกเรียกเก็บทุกเดือนพร้อมกับการสมัครสมาชิก Team ของคุณ ติดตามการใช้งานได้ตลอดเวลาในการตั้งค่าบัญชีของคุณ"
-meteringExplanation = "แผน Team ของคุณรวม {{credits}} เครดิตต่อเดือน เมื่อใช้หมด ระบบคิดค่าบริการส่วนเกินจะเพิ่มเครดิตให้อัตโนมัติเพื่อไม่ให้การทำงานของคุณสะดุด"
-meteringIncluded = "รวม {{credits}} เครดิต/เดือน กับ Team"
-meteringNoCommitment = "ไม่มีข้อผูกมัด ยกเลิกได้ทุกเมื่อ"
-meteringNeverRunOut = "ไม่ให้เครดิตหมด"
-meteringPayAsYouGo = "จ่ายตามที่ใช้จริง"
-meteringPrice = "เครดิตเพิ่มเติมที่ {{price}}/เครดิต"
-meteringTitle = "การคิดค่าบริการส่วนเกินแบบจ่ายตามการใช้งาน"
-monthlyCredits = "เครดิตรายเดือน"
-orgWideAccess = "การควบคุมการเข้าถึงทั่วทั้งองค์กร"
-overage = "ส่วนเกิน"
-perMonth = "/เดือน"
-popular = "ยอดนิยม"
-premiumAiModels = "โมเดล AI ระดับพรีเมียม"
-prioritySupport = "การสนับสนุนแบบเร่งด่วน"
-privateDocCloud = "Private Document Cloud"
-ragFineTuning = "RAG + fine-tuning"
-secureApiAccess = "การเข้าถึง API อย่างปลอดภัย"
-selfHostLink = "ดูเอกสารและแผน"
-selfHostPrompt = "ต้องการโฮสต์เองไหม?"
-standardThroughput = "อัตราการประมวลผลมาตรฐาน"
-subtitle = "อัปเกรดเป็น Team เพื่อรับเครดิตเพิ่ม 10 เท่าและประมวลผลได้เร็วขึ้น"
-subtitlePro = "เปิดใช้งานการคิดค่าบริการส่วนเกินเพื่อไม่ให้เครดิตหมด"
-teamLeaderOnly = "เฉพาะหัวหน้าทีมเท่านั้นที่สามารถเปิดใช้งานการคิดค่าบริการส่วนเกิน"
-teamSubscription = "Team"
-titleExhausted = "คุณใช้เครดิตฟรีหมดแล้ว"
-titleExhaustedPro = "เครดิตของคุณหมดแล้ว"
-unlimitedApiAccess = "การเข้าถึง API แบบไม่จำกัด"
-unlimitedMonthlyCredits = "สิทธิ์การใช้งานทั้งไซต์"
-unlimitedSeats = "ผู้ใช้ไม่จำกัด"
-
-[credits.modal.features]
-everythingInCredits = "ทุกอย่างใน Credits และเพิ่มเติม:"
-everythingInFree = "ทุกอย่างใน Free และเพิ่มเติม:"
-forRegularWork = "สำหรับงาน PDF ทั่วไป:"
-
-[credits.insufficient]
-brief = "เครดิตไม่เพียงพอ คุณต้องใช้ {{required}} เครดิต แต่มีเพียง {{current}}"
-freeTier = "อัปเกรดเป็น Team เพื่อรับเครดิตมากขึ้น 10 เท่าและการคิดค่าบริการส่วนเกินแบบไม่จำกัด"
-managedMember = "โปรดติดต่อหัวหน้าทีมของคุณเพื่อขอความช่วยเหลือ"
-message = "คุณมีเครดิตไม่เพียงพอที่จะรัน {{tool}} ขณะนี้คุณมี {{current}} เครดิต"
-messageWithAmount = "คุณต้องใช้ {{required}} เครดิตเพื่อรัน {{tool}} แต่คุณมีเพียง {{current}}"
-teamMember = "เปิดใช้งานการคิดค่าบริการส่วนเกินเพื่อไม่ให้เครดิตหมด"
-title = "เครดิตไม่เพียงพอ"
-
 [printFile]
 header = "พิมพ์ไฟล์ไปยังเครื่องพิมพ์"
 submit = "พิมพ์"
@@ -5406,21 +5708,274 @@ title = "พิมพ์ไฟล์"
 1 = "เลือกไฟล์ที่จะพิมพ์"
 2 = "ป้อนชื่อเครื่องพิมพ์"
 
+[provider.googledrive]
+name = "Google Drive"
+scope = "นำเข้าไฟล์"
+
+[provider.googledrive.apiKey]
+description = "Google API Key สำหรับ Google Picker API จาก Google Cloud Console"
+label = "API Key"
+
+[provider.googledrive.appId]
+description = "Google Drive App ID จาก Google Cloud Console"
+label = "App ID"
+
+[provider.googledrive.clientId]
+description = "Google OAuth 2.0 Client ID จาก Google Cloud Console"
+label = "Client ID"
+
+[provider.googledrive.enabled]
+description = "อนุญาตให้ผู้นำเข้าไฟล์จาก Google Drive ได้โดยตรง"
+label = "เปิดใช้งานตัวเลือกไฟล์ Google Drive"
+
+[provider.oauth2.generic]
+name = "OAuth2 ทั่วไป"
+scope = "SSO"
+
+[provider.oauth2.generic.autoCreateUser]
+description = "สร้างบัญชีผู้ใช้อัตโนมัติเมื่อเข้าสู่ระบบด้วย OAuth2 ครั้งแรก"
+label = "สร้างผู้ใช้อัตโนมัติ"
+
+[provider.oauth2.generic.blockRegistration]
+description = "ป้องกันการลงทะเบียนผู้ใช้ใหม่ผ่าน OAuth2"
+label = "บล็อกการลงทะเบียน"
+
+[provider.oauth2.generic.clientId]
+description = "OAuth2 Client ID จากผู้ให้บริการของคุณ"
+label = "Client ID"
+
+[provider.oauth2.generic.clientSecret]
+description = "OAuth2 Client Secret จากผู้ให้บริการของคุณ"
+label = "Client Secret"
+
+[provider.oauth2.generic.enabled]
+description = "เปิดใช้งานการยืนยันตัวตนด้วยผู้ให้บริการ OAuth2 แบบกำหนดเอง"
+label = "เปิดใช้งาน OAuth2 ทั่วไป"
+
+[provider.oauth2.generic.issuer]
+description = "ผู้ให้บริการที่รองรับ OpenID Connect Discovery (/.well-known/openid-configuration)"
+label = "Issuer URL"
+
+[provider.oauth2.generic.provider]
+description = "ชื่อผู้ให้บริการ OAuth2 ของคุณ (เช่น Azure AD, Okta)"
+label = "ชื่อผู้ให้บริการ"
+
+[provider.oauth2.generic.scopes]
+description = "OAuth2 scopes คั่นด้วยเครื่องหมายจุลภาค"
+label = "Scopes"
+
+[provider.oauth2.generic.useAsUsername]
+description = "ฟิลด์ที่จะใช้เป็นชื่อผู้ใช้"
+label = "ใช้เป็นชื่อผู้ใช้"
+
+[provider.oauth2.github]
+scope = "การยืนยันตัวตนสำหรับลงชื่อเข้าใช้"
+
+[provider.oauth2.github.clientId]
+description = "OAuth2 Client ID จาก GitHub Developer Settings"
+label = "Client ID"
+
+[provider.oauth2.github.clientSecret]
+description = "OAuth2 Client Secret จาก GitHub Developer Settings"
+label = "Client Secret"
+
+[provider.oauth2.github.scopes]
+description = "OAuth2 scopes คั่นด้วยเครื่องหมายจุลภาค"
+label = "Scopes"
+
+[provider.oauth2.github.useAsUsername]
+description = "ฟิลด์ที่จะใช้เป็นชื่อผู้ใช้ (email, login, name)"
+label = "ใช้เป็นชื่อผู้ใช้"
+
+[provider.oauth2.google]
+scope = "การยืนยันตัวตนสำหรับลงชื่อเข้าใช้"
+
+[provider.oauth2.google.clientId]
+description = "OAuth2 Client ID จาก Google Cloud Console"
+label = "Client ID"
+
+[provider.oauth2.google.clientSecret]
+description = "OAuth2 Client Secret จาก Google Cloud Console"
+label = "Client Secret"
+
+[provider.oauth2.google.scopes]
+description = "OAuth2 scopes คั่นด้วยเครื่องหมายจุลภาค"
+label = "Scopes"
+
+[provider.oauth2.google.useAsUsername]
+description = "ฟิลด์ที่จะใช้เป็นชื่อผู้ใช้ (email, name, given_name, family_name)"
+label = "ใช้เป็นชื่อผู้ใช้"
+
+[provider.oauth2.keycloak]
+scope = "SSO"
+
+[provider.oauth2.keycloak.clientId]
+description = "OAuth2 Client ID จาก Keycloak"
+label = "Client ID"
+
+[provider.oauth2.keycloak.clientSecret]
+description = "OAuth2 Client Secret จาก Keycloak"
+label = "Client Secret"
+
+[provider.oauth2.keycloak.issuer]
+description = "URL ของจุดค้นพบ OpenID Connect ของ realm ใน Keycloak"
+label = "Issuer URL"
+
+[provider.oauth2.keycloak.scopes]
+description = "OAuth2 scopes คั่นด้วยเครื่องหมายจุลภาค"
+label = "Scopes"
+
+[provider.oauth2.keycloak.useAsUsername]
+description = "ฟิลด์ที่จะใช้เป็นชื่อผู้ใช้ (email, name, given_name, family_name, preferred_username)"
+label = "ใช้เป็นชื่อผู้ใช้"
+
+[provider.saml2]
+name = "SAML2"
+scope = "SSO (SAML)"
+
+[provider.saml2.autoCreateUser]
+description = "สร้างบัญชีผู้ใช้อัตโนมัติเมื่อเข้าสู่ระบบด้วย SAML2 ครั้งแรก"
+label = "สร้างผู้ใช้อัตโนมัติ"
+
+[provider.saml2.blockRegistration]
+description = "ป้องกันการลงทะเบียนผู้ใช้ใหม่ผ่าน SAML2"
+label = "บล็อกการลงทะเบียน"
+
+[provider.saml2.enabled]
+description = "เปิดใช้งานการยืนยันตัวตนด้วย SAML2 (เฉพาะ Enterprise)"
+label = "เปิดใช้งาน SAML2"
+
+[provider.saml2.idpCert]
+description = "พาธใบรับรอง (เช่น classpath:okta.cert)"
+label = "IDP Certificate"
+
+[provider.saml2.idpIssuer]
+description = "ID ของผู้ให้บริการของคุณ"
+label = "IDP Issuer"
+
+[provider.saml2.idpMetadataUri]
+description = "URI สำหรับ metadata ของผู้ให้บริการของคุณ"
+label = "IDP Metadata URI"
+
+[provider.saml2.idpSingleLoginUrl]
+description = "URL สำหรับเริ่มต้น SSO"
+label = "IDP Single Login URL"
+
+[provider.saml2.idpSingleLogoutUrl]
+description = "URL สำหรับเริ่มต้น SLO"
+label = "IDP Single Logout URL"
+
+[provider.saml2.privateKey]
+description = "พาธคีย์ส่วนตัวของคุณ"
+label = "Private Key"
+
+[provider.saml2.provider]
+description = "ชื่อผู้ให้บริการ SAML2 ของคุณ"
+label = "ชื่อผู้ให้บริการ"
+
+[provider.saml2.registrationId]
+description = "ชื่อแอป Service Provider (SP) ของคุณ"
+label = "Registration ID"
+
+[provider.saml2.spCert]
+description = "พาธใบรับรองสำหรับการลงนามของคุณ"
+label = "SP Certificate"
+
+[provider.smtp]
+name = "SMTP Mail"
+scope = "การแจ้งเตือนทางอีเมล"
+
+[provider.smtp.enabled]
+description = "เปิดใช้งานการแจ้งเตือนทางอีเมลและฟังก์ชัน SMTP"
+label = "เปิดใช้งานอีเมล"
+
+[provider.smtp.from]
+description = "ที่อยู่อีเมลที่จะใช้เป็นผู้ส่ง"
+label = "ที่อยู่อีเมลผู้ส่ง"
+
+[provider.smtp.host]
+description = "ชื่อโฮสต์หรือที่อยู่ IP ของเซิร์ฟเวอร์ SMTP ของคุณ"
+label = "SMTP Host"
+
+[provider.smtp.password]
+description = "รหัสผ่านสำหรับการยืนยันตัวตน SMTP"
+label = "SMTP Password"
+
+[provider.smtp.port]
+description = "หมายเลขพอร์ตสำหรับการเชื่อมต่อ SMTP (โดยทั่วไป 25, 465 หรือ 587)"
+label = "SMTP Port"
+
+[provider.smtp.username]
+description = "ชื่อผู้ใช้สำหรับการยืนยันตัวตน SMTP"
+label = "SMTP Username"
+
 [quickAccess]
+access = "Access"
+accessAddPerson = "Add another person"
+accessBack = "Back"
+accessCopyLink = "Copy link"
+accessEmail = "Email Address"
+accessEmailPlaceholder = "name@company.com"
+accessFileLabel = "File"
+accessGeneral = "General Access"
+accessInviteTitle = "Invite People"
+accessOwner = "Owner"
+accessPanel = "Document access"
+accessPeople = "People with access"
+accessRemove = "Remove"
+accessRestricted = "Restricted"
+accessRestrictedHint = "Only people with access can open"
+accessRole = "Role"
+accessRoleCommenter = "Commenter"
+accessRoleEditor = "Editor"
+accessRoleViewer = "Viewer"
+accessSelectedFile = "Selected file"
+accessSendInvite = "Send Invite"
+accessTitle = "Document Access"
+accessYou = "You"
 account = "บัญชี"
+activeSessions = "Active Sessions"
+activeTab = "Active"
 activity = "กิจกรรม"
 adminSettings = "ตั้งค่า แอดมิน"
+allSessions = "All Sessions"
 allTools = "All Tools"
 automate = "ออโต้"
+back = "Back"
+certSign = "Certificate Sign"
+completedSessions = "Completed Sessions"
+completedTab = "Completed"
 config = "คอนฟิก"
+createNew = "Create New Request"
+createSession = "Create Signing Request"
+dueDate = "Due date (optional)"
 files = "ไฟล์"
+filterDeclined = "Declined"
+filterMine = "Mine"
+filterOverdue = "Overdue"
+filterSigned = "Signed"
 help = "วิธีใช้"
+newRequest = "New Request"
+noActiveSessions = "No pending sign requests or active sessions"
+noCompletedSessions = "No completed sessions"
+noFile = "No file selected"
 read = "อ่าน"
 reader = "ตัวอ่าน"
+refresh = "Refresh"
+requestSignatures = "Request Signatures"
+searchDocuments = "Search documents…"
+selectedFile = "Selected file"
+selectSingleFileToRequest = "Select a single PDF file to request signatures"
+selectUsers = "Select users to sign"
+selectUsersPlaceholder = "Choose participants..."
+sendingRequest = "Sending..."
 settings = "ตั้งค่า"
 showMeAround = "พาชมรอบๆ"
 sign = "เซ็นชื่อ"
+signatureRequests = "Signature Requests"
+signYourself = "Sign Yourself"
 tours = "ทัวร์"
+wetSign = "Add Signature"
 
 [quickAccess.helpMenu]
 adminTour = "ทัวร์ผู้ดูแล"
@@ -5461,15 +6016,15 @@ title = "คำที่จะปกปิด"
 failed = "เกิดข้อผิดพลาดขณะปกปิดข้อมูลใน PDF"
 
 [redact.manual]
+activate = "เปิดใช้งานเครื่องมือปกปิด"
+active = "โหมดการปกปิดทำงานอยู่"
 apply = "ใช้"
 applyChanges = "นำการเปลี่ยนแปลงไปใช้"
 applyRedactions = "Apply Redactions"
 applyWarning = "⚠️ การใช้แบบถาวร ไม่สามารถยกเลิกได้ และข้อมูลด้านล่างจะถูกลบ"
 boxRedaction = "วาดกล่องเพื่อปกปิด"
-colourPicker = "ตัวเลือกสี"
 colorLabel = "สีของการปกปิด"
-active = "โหมดการปกปิดทำงานอยู่"
-activate = "เปิดใช้งานเครื่องมือปกปิด"
+colourPicker = "ตัวเลือกสี"
 controlsTitle = "การควบคุมการปกปิดแบบแมนนวล"
 convertPDFToImageLabel = "แปลง PDF เป็น PDF-Image (ใช้เพื่อลบข้อความที่อยู่หลังกรอบ)"
 export = "ส่งออก"
@@ -5865,6 +6420,45 @@ title = "คอนทราสต์สูง"
 text = "กลับสีทั้งหมดใน PDF ให้กลายเป็นภาพเชิงลบ มีประโยชน์สำหรับสร้างเวอร์ชันโหมดมืดของเอกสารหรือช่วยลดอาการล้าตาในที่แสงน้อย"
 title = "กลับสีทั้งหมด"
 
+[rightRail]
+annotations = "คำอธิบายประกอบ"
+applyRedactionsFirst = "ใช้การปกปิดก่อน"
+closePdf = "ปิด PDF"
+closeSelected = "ปิดไฟล์ที่เลือก"
+deleteSelected = "ลบหน้าที่เลือก"
+deselectAll = "ยกเลิกการเลือกทั้งหมด"
+downloadAll = "ดาวน์โหลดทั้งหมด"
+downloadSelected = "ดาวน์โหลดไฟล์ที่เลือก"
+draw = "วาด"
+exitRedaction = "ออกจากโหมดการปกปิด"
+exportAll = "ส่งออก PDF"
+exportSelected = "ส่งออกหน้าที่เลือก"
+formFill = "กรอกแบบฟอร์ม"
+language = "ภาษา"
+panMode = "โหมดเลื่อนดู"
+print = "พิมพ์ PDF"
+readAloud = "อ่านออกเสียง"
+readAloudLanguage = "ภาษา"
+readAloudSpeed = "ความเร็ว"
+redact = "ปกปิด"
+rotateLeft = "หมุนซ้าย"
+rotateRight = "หมุนขวา"
+ruler = "ไม้บรรทัด / วัด"
+save = "บันทึก"
+saveAll = "บันทึกทั้งหมด"
+saveAs = "บันทึกเป็น"
+saveChanges = "บันทึกการเปลี่ยนแปลง"
+search = "ค้นหาใน PDF"
+selectAll = "เลือกทั้งหมด"
+selectByNumber = "เลือกตามหมายเลขหน้า"
+selectLanguage = "เลือกภาษา"
+toggleAnnotations = "สลับการแสดงคำอธิบายประกอบ"
+toggleAttachments = "สลับไฟล์แนบ"
+toggleBookmarks = "สลับที่คั่นหน้า"
+toggleComments = "ความคิดเห็น"
+toggleSidebar = "สลับแถบข้าง"
+toggleTheme = "สลับธีม"
+
 [rotate]
 rotateLeft = "หมุนทวนเข็มนาฬิกา"
 rotateRight = "หมุนตามเข็มนาฬิกา"
@@ -5887,32 +6481,6 @@ text = "หมุนหน้าของ PDF ตามหรือทวนเ�
 
 [rotate.tooltip.header]
 title = "ภาพรวมการตั้งค่าการหมุน"
-
-[timestampPdf]
-completed = "ประทับเวลาบน PDF สำเร็จ"
-desc = "เพิ่มการประทับเวลาเอกสาร RFC 3161 ให้กับ PDF ของคุณโดยใช้เซิร์ฟเวอร์ Time Stamp Authority (TSA) ที่เชื่อถือได้"
-filenamePrefix = "timestamped"
-results = "ผลลัพธ์การประทับเวลา"
-submit = "ใช้การประทับเวลา"
-title = "ประทับเวลา PDF"
-
-[timestampPdf.error]
-failed = "เกิดข้อผิดพลาดระหว่างการประทับเวลา PDF"
-generic = "การประทับเวลาไม่สำเร็จ"
-
-[timestampPdf.files]
-placeholder = "เลือกไฟล์ PDF ในมุมมองหลักเพื่อเริ่มต้น"
-
-[timestampPdf.options]
-note = "จะส่งเพียงแฮชแบบ SHA-256 ของเอกสารของคุณไปยังเซิร์ฟเวอร์ TSA; ไฟล์ PDF จะไม่ถูกส่งไปยังเซิร์ฟเวอร์ TSA"
-title = "เซิร์ฟเวอร์การประทับเวลา (TSA)"
-
-[timestampPdf.options.tsaUrl]
-desc = "เลือก Time Stamp Authority ที่เชื่อถือได้"
-label = "เลือกเซิร์ฟเวอร์ TSA"
-
-[timestampPdf.steps]
-settings = "การตั้งค่า"
 
 [sanitize]
 completed = "ทำให้ปลอดภัยเสร็จสมบูรณ์"
@@ -6050,11 +6618,44 @@ toolNotAvailableLocally = "เซิร์ฟเวอร์ Stirling-PDF ขอ
 expired = "สถานะของคุณในระบบหมดอายุ กรุณารีเฟรชหน้าและลองใหม่อีกครั้ง"
 refreshPage = "รีเฟรชหน้า"
 
+[sessionManagement.tooltip]
+header = "Managing Signing Sessions"
+
+[sessionManagement.tooltip.addParticipants]
+bullet1 = "New participants added to the end of signing order"
+bullet2 = "Cannot add participants after session is finalized"
+bullet3 = "Each participant receives a notification when it's their turn"
+description = "You can add more participants to an active session at any time before finalization."
+title = "Adding Participants"
+
+[sessionManagement.tooltip.finalization]
+bullet1 = "<b>Full finalization</b>: All participants have signed"
+bullet2 = "<b>Partial finalization</b>: Some participants haven't signed yet"
+bullet3 = "Unsigned participants will be excluded from the final document"
+bullet4 = "Once finalized, you can load the signed PDF into active files"
+description = "Finalization combines all signatures into a single signed PDF. This action cannot be undone."
+title = "Session Finalization"
+
+[sessionManagement.tooltip.participantRemoval]
+bullet1 = "Cannot remove participants who have already signed"
+bullet2 = "Removed participants no longer receive notifications"
+bullet3 = "Signing order adjusts automatically"
+description = "Participants can be removed from sessions before they sign."
+title = "Removing Participants"
+
+[sessionManagement.tooltip.signatureOrder]
+bullet1 = "Each signature is applied sequentially to the PDF"
+bullet2 = "Later signers can see earlier signatures"
+bullet3 = "Critical for approval workflows and legal chains of custody"
+description = "The order you specify when creating the session determines who signs first."
+title = "Signature Order"
+
 [settings.configuration]
 advanced = "ขั้นสูง"
 database = "ฐานข้อมูล"
 endpoints = "Endpoints"
 features = "ฟีเจอร์"
+storageSharing = "File Storage & Sharing"
 systemSettings = "การตั้งค่าระบบ"
 title = "การกำหนดค่า"
 
@@ -6070,70 +6671,6 @@ user = "เข้าสู่ระบบเป็น"
 local = "ภายในเครื่องเท่านั้น"
 saas = "Stirling Cloud"
 selfhosted = "โฮสต์เอง"
-
-[settings.planBilling]
-currentPlan = "แผนปัจจุบัน"
-loading = "กำลังโหลดข้อมูลการเรียกเก็บเงิน..."
-notAvailable = "แผนและการเรียกเก็บเงินใช้ได้เฉพาะเมื่อเชื่อมต่อกับ Stirling Cloud (โหมด SaaS)"
-title = "แผนและการเรียกเก็บเงิน"
-
-[settings.planBilling.billing]
-manageBilling = "จัดการการเรียกเก็บเงิน"
-nextBillingDate = "รอบบิลถัดไป"
-overageCost = "ค่าใช้จ่ายส่วนเกินปัจจุบัน: {{amount}} ({{credits}} เครดิต)"
-
-[settings.planBilling.credits]
-estimatedCost = "ค่าใช้จ่ายโดยประมาณ: {{amount}}"
-freeTierInfo = "แผนฟรีรวม {{freeCredits}} เครดิตต่อเดือน อัปเกรดเป็น Team เพื่อรับ {{teamCredits}} เครดิต/เดือน และการคิดค่าบริการส่วนเกินแบบจ่ายตามการใช้งาน"
-included = "{{count}} เครดิต/เดือน (รวม)"
-noOverage = "ไม่มีค่าบริการส่วนเกินในเดือนนี้ คุณกำลังใช้ {{count}} เครดิตที่รวมมาให้"
-overage = "+ {{count}} ส่วนเกิน"
-overageInfo = "เครดิตส่วนเกินจะคิดที่ {{price}} ต่อเครดิต คุณจะจ่ายเฉพาะสิ่งที่ใช้เกินจากโควตารายเดือนของคุณ"
-title = "การใช้เครดิต"
-
-[settings.planBilling.errors]
-fetchFailed = "ไม่สามารถดึงข้อมูลการเรียกเก็บเงินได้"
-retry = "ลองใหม่"
-
-[settings.planBilling.status]
-active = "ใช้งานอยู่"
-canceled = "ยกเลิกแล้ว"
-pastDue = "ค้างชำระ"
-trial = "ทดลองใช้"
-
-[settings.planBilling.tier]
-enterprise = "Enterprise"
-enterpriseDescription = "ฟีเจอร์และการสนับสนุนระดับองค์กรที่ปรับแต่งได้"
-free = "Free"
-freeDescription = "50 เครดิตต่อเดือน"
-team = "Team"
-teamBadge = "Team"
-teamDescription = "รวม 500 เครดิต/เดือน พร้อมการคิดค่าบริการส่วนเกินอัตโนมัติเพื่อการใช้งานต่อเนื่อง"
-teamTooltipCredits = "แผน Team รวม {{credits}} เครดิต/เดือน"
-teamTooltipFineprint = "จ่ายเฉพาะส่วนที่ใช้เกินจากเครดิตที่รวมมาให้"
-teamTooltipOverage = "การคิดค่าบริการส่วนเกินอัตโนมัติที่ {{price}}/เครดิต ช่วยให้บริการไม่สะดุด"
-
-[settings.planBilling.team]
-managedByTeam = "จัดการโดยทีม"
-memberCount = "สมาชิก {{count}} คน"
-
-[settings.planBilling.trial]
-daysRemaining = "เหลืออีก {{days}} วัน"
-daysRemainingFull = "ช่วงทดลองใช้ของคุณจะสิ้นสุดใน {{days}} วัน"
-endDate = "หมดอายุ: {{date}}"
-endsOn = "สิ้นสุดการทดลองใช้"
-title = "กำลังใช้งานรุ่นทดลองฟรี"
-
-[settings.planBilling.upgrade]
-cta = "อัปเกรดเป็น Team"
-featureApi = "การเข้าถึง API เพื่อการอัตโนมัติ"
-featureCredits = "{{teamCredits}} เครดิตต่อเดือน (เทียบกับ {{freeCredits}} ใน Free)"
-featureMembers = "สมาชิกทีมไม่จำกัด"
-featureSupport = "การสนับสนุนแบบเร่งด่วน"
-featureThroughput = "การประมวลผลที่เร็วขึ้น"
-opensInBrowser = "เปิดในเบราว์เซอร์เพื่อทำการอัปเกรดให้เสร็จสิ้น"
-subtitle = "อัปเกรดเป็น Team เพื่อ:"
-title = "อัปเกรดแผนของคุณ"
 
 [settings.developer]
 apiKeys = "API Keys"
@@ -6217,6 +6754,70 @@ plan = "แผน"
 title = "สิทธิ์การใช้งานและการวิเคราะห์"
 usageAnalytics = "การวิเคราะห์การใช้งาน"
 
+[settings.planBilling]
+currentPlan = "แผนปัจจุบัน"
+loading = "กำลังโหลดข้อมูลการเรียกเก็บเงิน..."
+notAvailable = "แผนและการเรียกเก็บเงินใช้ได้เฉพาะเมื่อเชื่อมต่อกับ Stirling Cloud (โหมด SaaS)"
+title = "แผนและการเรียกเก็บเงิน"
+
+[settings.planBilling.billing]
+manageBilling = "จัดการการเรียกเก็บเงิน"
+nextBillingDate = "รอบบิลถัดไป"
+overageCost = "ค่าใช้จ่ายส่วนเกินปัจจุบัน: {{amount}} ({{credits}} เครดิต)"
+
+[settings.planBilling.credits]
+estimatedCost = "ค่าใช้จ่ายโดยประมาณ: {{amount}}"
+freeTierInfo = "แผนฟรีรวม {{freeCredits}} เครดิตต่อเดือน อัปเกรดเป็น Team เพื่อรับ {{teamCredits}} เครดิต/เดือน และการคิดค่าบริการส่วนเกินแบบจ่ายตามการใช้งาน"
+included = "{{count}} เครดิต/เดือน (รวม)"
+noOverage = "ไม่มีค่าบริการส่วนเกินในเดือนนี้ คุณกำลังใช้ {{count}} เครดิตที่รวมมาให้"
+overage = "+ {{count}} ส่วนเกิน"
+overageInfo = "เครดิตส่วนเกินจะคิดที่ {{price}} ต่อเครดิต คุณจะจ่ายเฉพาะสิ่งที่ใช้เกินจากโควตารายเดือนของคุณ"
+title = "การใช้เครดิต"
+
+[settings.planBilling.errors]
+fetchFailed = "ไม่สามารถดึงข้อมูลการเรียกเก็บเงินได้"
+retry = "ลองใหม่"
+
+[settings.planBilling.status]
+active = "ใช้งานอยู่"
+canceled = "ยกเลิกแล้ว"
+pastDue = "ค้างชำระ"
+trial = "ทดลองใช้"
+
+[settings.planBilling.team]
+managedByTeam = "จัดการโดยทีม"
+memberCount = "สมาชิก {{count}} คน"
+
+[settings.planBilling.tier]
+enterprise = "Enterprise"
+enterpriseDescription = "ฟีเจอร์และการสนับสนุนระดับองค์กรที่ปรับแต่งได้"
+free = "Free"
+freeDescription = "50 เครดิตต่อเดือน"
+team = "Team"
+teamBadge = "Team"
+teamDescription = "รวม 500 เครดิต/เดือน พร้อมการคิดค่าบริการส่วนเกินอัตโนมัติเพื่อการใช้งานต่อเนื่อง"
+teamTooltipCredits = "แผน Team รวม {{credits}} เครดิต/เดือน"
+teamTooltipFineprint = "จ่ายเฉพาะส่วนที่ใช้เกินจากเครดิตที่รวมมาให้"
+teamTooltipOverage = "การคิดค่าบริการส่วนเกินอัตโนมัติที่ {{price}}/เครดิต ช่วยให้บริการไม่สะดุด"
+
+[settings.planBilling.trial]
+daysRemaining = "เหลืออีก {{days}} วัน"
+daysRemainingFull = "ช่วงทดลองใช้ของคุณจะสิ้นสุดใน {{days}} วัน"
+endDate = "หมดอายุ: {{date}}"
+endsOn = "สิ้นสุดการทดลองใช้"
+title = "กำลังใช้งานรุ่นทดลองฟรี"
+
+[settings.planBilling.upgrade]
+cta = "อัปเกรดเป็น Team"
+featureApi = "การเข้าถึง API เพื่อการอัตโนมัติ"
+featureCredits = "{{teamCredits}} เครดิตต่อเดือน (เทียบกับ {{freeCredits}} ใน Free)"
+featureMembers = "สมาชิกทีมไม่จำกัด"
+featureSupport = "การสนับสนุนแบบเร่งด่วน"
+featureThroughput = "การประมวลผลที่เร็วขึ้น"
+opensInBrowser = "เปิดในเบราว์เซอร์เพื่อทำการอัปเกรดให้เสร็จสิ้น"
+subtitle = "อัปเกรดเป็น Team เพื่อ:"
+title = "อัปเกรดแผนของคุณ"
+
 [settings.policiesPrivacy]
 legal = "กฎหมาย"
 privacy = "ความเป็นส่วนตัว"
@@ -6253,6 +6854,9 @@ security = "ความปลอดภัย"
 telegram = "Telegram"
 title = "ความปลอดภัยและการยืนยันตัวตน"
 
+[settings.team]
+title = "ทีม"
+
 [settings.tooltips]
 enableLoginFirst = "เปิดใช้งานโหมดเข้าสู่ระบบก่อน"
 requiresEnterprise = "ต้องมีสิทธิ์การใช้งานระดับ Enterprise"
@@ -6262,21 +6866,6 @@ people = "สมาชิก"
 teams = "ทีม"
 title = "พื้นที่ทำงาน"
 
-[settings.team]
-title = "ทีม"
-
-[localMode]
-toolUnavailable = "เครื่องมือนี้ต้องมีบัญชี ลงชื่อเข้าใช้ Stirling Cloud หรือเชื่อมต่อกับเซิร์ฟเวอร์ที่โฮสต์เองเพื่อใช้งาน"
-
-[localMode.banner]
-message = "ลงชื่อเข้าใช้เพื่อปลดล็อกเครื่องมือทั้งหมด"
-signIn = "ลงชื่อเข้าใช้"
-title = "ทำงานภายในเครื่อง"
-
-[localMode.toolPicker]
-message = "ลงชื่อเข้าใช้เพื่อปลดล็อกเครื่องมือทั้งหมด"
-signIn = "ลงชื่อเข้าใช้"
-
 [setup]
 description = "เริ่มต้นโดยเลือกวิธีที่คุณต้องการใช้ Stirling PDF"
 welcome = "ยินดีต้อนรับสู่ Stirling PDF"
@@ -6284,7 +6873,6 @@ welcome = "ยินดีต้อนรับสู่ Stirling PDF"
 [setup.login]
 connectingTo = "กำลังเชื่อมต่อกับ:"
 hideInstructions = "ซ่อนคำแนะนำ"
-skipSignIn = "ดำเนินการต่อโดยไม่ต้องลงชื่อเข้าใช้"
 instructions = "วิธีเปิดใช้งานการเข้าสู่ระบบบนเซิร์ฟเวอร์ Stirling PDF ของคุณ:"
 instructionsEnvVar = "ตั้งค่าตัวแปรสภาพแวดล้อม:"
 instructionsOrYml = "หรือใน settings.yml:"
@@ -6294,6 +6882,7 @@ orContinueWith = "หรือดำเนินการต่อด้วย�
 serverRequirement = "หมายเหตุ: เซิร์ฟเวอร์ต้องเปิดใช้งานการเข้าสู่ระบบ"
 showInstructions = "เปิดใช้งานอย่างไร?"
 signInWith = "ลงชื่อเข้าใช้ด้วย"
+skipSignIn = "ดำเนินการต่อโดยไม่ต้องลงชื่อเข้าใช้"
 sso = "Single Sign-On"
 submit = "เข้าสู่ระบบ"
 subtitle = "ป้อนข้อมูลรับรองเพื่อดำเนินการต่อ"
@@ -6529,6 +7118,46 @@ saved = "ที่บันทึกไว้"
 text = "ข้อความ"
 title = "ประเภทลายเซ็น"
 
+[signatureSettings.tooltip]
+header = "Signature Appearance Settings"
+
+[signatureSettings.tooltip.location]
+bullet1 = "Examples: \"New York, USA\", \"London Office\", \"Remote\""
+bullet2 = "Not the same as page position"
+bullet3 = "May be required for certain legal jurisdictions"
+description = "Optional geographic location where the signature was applied. Stored in certificate metadata."
+title = "Signature Location"
+
+[signatureSettings.tooltip.logo]
+bullet1 = "Displayed alongside signature and text"
+bullet2 = "Supports PNG, JPG formats"
+bullet3 = "Enhances professional appearance"
+description = "Add a company logo to visible signatures for branding and authenticity."
+title = "Company Logo"
+
+[signatureSettings.tooltip.reason]
+bullet1 = "Examples: \"Approval\", \"Contract Agreement\", \"Review Complete\""
+bullet2 = "Visible in PDF signature properties"
+bullet3 = "Useful for audit trails and compliance"
+description = "Optional text explaining why the document is being signed. Stored in certificate metadata."
+title = "Signature Reason"
+
+[signatureSettings.tooltip.visibility]
+bullet1 = "<b>Visible</b>: Signature appears on PDF with custom appearance"
+bullet2 = "<b>Invisible</b>: Certificate embedded without visual mark"
+bullet3 = "Invisible signatures still provide cryptographic validation"
+description = "Controls whether the signature is visible on the document or embedded invisibly."
+title = "Signature Visibility"
+
+[signRequest]
+declined = "Sign request declined"
+fetchFailed = "Failed to load sign request"
+signed = "Document signed successfully"
+
+[signSession]
+created = "Signing request sent"
+createFailed = "Failed to create signing request"
+
 [signup]
 accountCreatedSuccessfully = "สร้างบัญชีสำเร็จ! ตอนนี้คุณสามารถลงชื่อเข้าใช้ได้"
 alreadyHaveAccount = "มีบัญชีอยู่แล้ว? ลงชื่อเข้าใช้"
@@ -6608,15 +7237,15 @@ desc = "แยกอัตโนมัติด้วยแผ่นคั่น
 name = "แผ่นแบ่งหน้า"
 tooltip = "ใช้แผ่นคั่น QR code ระหว่างเอกสารเมื่อสแกน"
 
-[split.methods.byPoster]
-name = "แบ่งเป็นชิ้นพิมพ์"
-desc = "แยกหน้าขนาดใหญ่ให้เป็นขนาดที่พิมพ์ได้"
-tooltip = "แบ่งหน้าที่มีขนาดใหญ่เกินเป็นชิ้นเล็กลง เหมาะสำหรับการพิมพ์บนกระดาษมาตรฐาน (A4, Letter ฯลฯ)"
-
 [split.methods.byPages]
 desc = "สกัดหน้าเฉพาะ (1,3,5-10)"
 name = "หมายเลขหน้า"
 tooltip = "กรอกหมายเลขหน้าคั่นด้วยจุลภาค หรือช่วงด้วยขีด"
+
+[split.methods.byPoster]
+desc = "แยกหน้าขนาดใหญ่ให้เป็นขนาดที่พิมพ์ได้"
+name = "แบ่งเป็นชิ้นพิมพ์"
+tooltip = "แบ่งหน้าที่มีขนาดใหญ่เกินเป็นชิ้นเล็กลง เหมาะสำหรับการพิมพ์บนกระดาษมาตรฐาน (A4, Letter ฯลฯ)"
 
 [split.methods.bySections]
 desc = "แบ่งหน้าเป็นตารางส่วน"
@@ -6644,27 +7273,27 @@ title = "เลือกวิธีการแยกของคุณ"
 text = "เลือกวิธีที่คุณต้องการแยกเอกสาร PDF ของคุณ แต่ละวิธีถูกปรับให้เหมาะกับกรณีใช้งานและประเภทเอกสารที่ต่างกัน"
 title = "การเลือกวิธีการแยก"
 
+[split.poster]
+rightToLeft = "แยกจากขวาไปซ้าย"
+
+[split.poster.pageSize]
+description = "ขนาดหน้าผลลัพธ์สำหรับการพิมพ์"
+label = "ขนาดหน้ากระดาษเป้าหมาย"
+
+[split.poster.xFactor]
+description = "จำนวนคอลัมน์ที่จะแบ่งแต่ละหน้า"
+label = "การแบ่งแนวนอน"
+
+[split.poster.yFactor]
+description = "จำนวนแถวที่จะแบ่งแต่ละหน้า"
+label = "การแบ่งแนวตั้ง"
+
 [split.settings]
 selectMethodFirst = "โปรดเลือกวิธีการแยกก่อน"
 
 [split.steps]
 chooseMethod = "เลือกวิธี"
 settings = "การตั้งค่า"
-
-[split.poster]
-rightToLeft = "แยกจากขวาไปซ้าย"
-
-[split.poster.pageSize]
-label = "ขนาดหน้ากระดาษเป้าหมาย"
-description = "ขนาดหน้าผลลัพธ์สำหรับการพิมพ์"
-
-[split.poster.xFactor]
-label = "การแบ่งแนวนอน"
-description = "จำนวนคอลัมน์ที่จะแบ่งแต่ละหน้า"
-
-[split.poster.yFactor]
-label = "การแบ่งแนวตั้ง"
-description = "จำนวนแถวที่จะแบ่งแต่ละหน้า"
 
 [split.tooltip.byChapters]
 bullet1 = "ระดับบุ๊กมาร์ก: เลือกระดับที่จะใช้แยก (1=ระดับบนสุด)"
@@ -6703,6 +7332,13 @@ bullet5 = "เปิดใช้โหมดพิมพ์สองหน้า
 text = "แยกเอกสารที่สแกนอัตโนมัติโดยใช้แผ่นคั่นที่มี QR codes เหมาะสำหรับประมวลผลเอกสารหลายชุดที่สแกนรวมกัน"
 title = "แยกด้วยแผ่นแบ่งหน้า"
 
+[split.tooltip.byPages]
+bullet1 = "จุดแยกเดี่ยว: 3,7 (ตัดหลังหน้า 3 และ 7)"
+bullet2 = "จุดแยกช่วง: 3-8 (ตัดก่อนหน้า 3 และหลังหน้า 8)"
+bullet3 = "ผสม: 2,5-10,15 (ตัดหลังหน้า 2 ก่อนหน้า 5 หลังหน้า 10 และหลังหน้า 15)"
+text = "แยก PDF ที่หมายเลขหน้าที่กำหนด การใช้ 'n' จะตัดหลังหน้า n การใช้ 'n-m' จะตัดก่อนหน้า n และหลังหน้า m"
+title = "แยกที่หมายเลขหน้า"
+
 [split.tooltip.byPoster]
 bullet1 = "ขนาดหน้ากระดาษเป้าหมาย: เลือกขนาดกระดาษผลลัพธ์ (A4, Letter ฯลฯ)"
 bullet2 = "การแบ่งแนวนอน/แนวตั้ง: ขนาดกริดสำหรับการแบ่งหน้า"
@@ -6710,13 +7346,6 @@ bullet3 = "ขวาไปซ้าย: สลับลำดับคอลั�
 bullet4 = "พิมพ์และประกอบชิ้นส่วนเพื่อสร้างโปสเตอร์ของคุณ"
 text = "แยกหน้า PDF ขนาดใหญ่เป็นชิ้นเล็กที่พิมพ์ได้ เหมาะกับขนาดกระดาษมาตรฐาน เหมาะสำหรับสร้างงานพิมพ์โปสเตอร์จากหน้าที่มีขนาดใหญ่เกิน"
 title = "แบ่งสำหรับพิมพ์โปสเตอร์"
-
-[split.tooltip.byPages]
-bullet1 = "จุดแยกเดี่ยว: 3,7 (ตัดหลังหน้า 3 และ 7)"
-bullet2 = "จุดแยกช่วง: 3-8 (ตัดก่อนหน้า 3 และหลังหน้า 8)"
-bullet3 = "ผสม: 2,5-10,15 (ตัดหลังหน้า 2 ก่อนหน้า 5 หลังหน้า 10 และหลังหน้า 15)"
-text = "แยก PDF ที่หมายเลขหน้าที่กำหนด การใช้ 'n' จะตัดหลังหน้า n การใช้ 'n-m' จะตัดก่อนหน้า n และหลังหน้า m"
-title = "แยกที่หมายเลขหน้า"
 
 [split.tooltip.bySections]
 bullet1 = "แนวนอน: จำนวนแถวที่จะสร้าง"
@@ -6816,6 +7445,106 @@ storageQuotaExceeded = "เกินโควตาพื้นที่จั�
 storageUsed = "ใช้พื้นที่จัดเก็บชั่วคราวไปแล้ว"
 temporaryNotice = "ไฟล์จะถูกเก็บชั่วคราวในเบราว์เซอร์ของคุณและอาจถูกลบโดยอัตโนมัติ"
 
+[storageShare]
+accessDenied = "You do not have access to this shared file. Ask the owner to share it with you."
+accessDeniedBody = "You do not have access to this file. Ask the owner to share it with you."
+accessDeniedTitle = "No access"
+accessed = "Accessed"
+accessFailed = "Unable to load activity."
+accessLimitedCommenter = "Comment access is coming soon. Ask the owner for editor access if you need to download."
+accessLimitedTitle = "Limited access"
+accessLimitedViewer = "This link is view-only. Ask the owner for editor access if you need to download."
+addUser = "Add"
+bulkDescription = "Create one link to share all selected files with signed-in users."
+bulkTitle = "Share selected files"
+commenterHint = "Commenting is coming soon."
+copied = "Link copied to clipboard"
+copy = "Copy"
+copyFailed = "Copy failed"
+copyLink = "Copy share link"
+createdAt = "Created"
+description = "Create a share link for this file. Signed-in users with the link can access it."
+download = "Download"
+downloaded = "Downloaded"
+downloadFailed = "Unable to download this file."
+downloadsCount = "Downloads: {{count}}"
+emailWarningBody = "This looks like an email address. If this person is not already a Stirling PDF user, they will not be able to access the file."
+emailWarningConfirm = "Share anyway"
+emailWarningTitle = "Email address"
+errorTitle = "Share failed"
+expiredBody = "This share link is invalid or has expired."
+expiredTitle = "Link expired"
+failure = "Unable to generate a share link. Please try again."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+generate = "Generate Link"
+generated = "Share link generated"
+goToLogin = "Go to login"
+hideActivity = "Hide activity"
+invalidUsername = "Enter a valid username or email address."
+lastAccessed = "Last accessed"
+linkAccessTitle = "Share link access"
+linkLabel = "Share link"
+linksDisabled = "Share links are disabled."
+linksDisabledBody = "Share links are disabled by your server settings."
+loadFailed = "Unable to open shared file."
+loading = "Loading share link..."
+loginPrompt = "Sign in to access this shared file."
+loginRequired = "Login required"
+manage = "Manage sharing"
+manageDescription = "Create and manage links to share this file."
+manageLoadFailed = "Unable to load share links."
+manageTitle = "Manage Sharing"
+noActivity = "No activity yet."
+noLinks = "No active share links yet."
+noSharedUsers = "No users have access yet."
+openInApp = "Open in Stirling PDF"
+ownerLabel = "Owner"
+ownerOnly = "Only the owner can manage sharing."
+ownerUnknown = "Unknown"
+removeLink = "Remove link"
+removeUser = "Remove"
+requiresLogin = "This shared file requires login."
+revoked = "Share link removed"
+revokeFailed = "Unable to remove the share link."
+roleCommenter = "Commenter"
+roleEditor = "Editor"
+roleLabel = "Role"
+roleViewer = "Viewer"
+selectSingleFile = "Select a single file to manage sharing."
+sharedUsersTitle = "Shared users"
+shareHeading = "Shared file"
+sharingDisabled = "Sharing is disabled."
+sharingDisabledBody = "Sharing has been disabled by your server settings."
+title = "Share File"
+titleDefault = "Shared file"
+tryAgain = "Please try again later."
+unknownUser = "Unknown user"
+userAdded = "User added to shared list."
+userAddFailed = "Unable to share with that user."
+usernameLabel = "Username or email"
+usernamePlaceholder = "Enter a username or email"
+userRemoved = "User removed from shared list."
+userRemoveFailed = "Unable to remove that user."
+viewActivity = "View activity"
+viewed = "Viewed"
+viewsCount = "Views: {{count}}"
+
+[storageUpload]
+bulkDescription = "This uploads the selected files to your server storage."
+bulkTitle = "Upload selected files"
+description = "This uploads the current file to server storage for your own access."
+errorTitle = "Upload failed"
+failure = "Upload failed. Please check your login and storage settings."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+hint = "Public links and access modes are controlled by your server settings."
+more = " +{{count}} more"
+success = "Uploaded to server"
+title = "Upload to Server"
+updateButton = "Update on Server"
+uploadButton = "Upload to Server"
+
 [subscription]
 cancelsOn = "ยกเลิกในวันที่ {{date}}"
 renewsOn = "ต่ออายุในวันที่ {{date}}"
@@ -6859,8 +7588,116 @@ title = "เอกสาร API"
 [tableExtraxt]
 tags = "CSV, การแยกตาราง, แยก, การแปลง"
 
+[team]
+cancelInviteError = "ยกเลิกคำเชิญไม่สำเร็จ"
+confirmCancelInvite = "คุณแน่ใจหรือไม่ว่าต้องการยกเลิกคำเชิญนี้?"
+confirmLeave = "คุณแน่ใจหรือไม่ว่าต้องการออกจากทีมนี้?"
+confirmLeaveLeader = "ในฐานะหัวหน้าทีม การออกจะนำคุณออกจากทีม คุณแน่ใจหรือไม่?"
+confirmRemove = "คุณแน่ใจหรือไม่ว่าต้องการลบสมาชิกนี้?"
+editName = "แก้ไขชื่อทีม"
+inviteCancelled = "ยกเลิกคำเชิญแล้ว"
+inviteError = "ส่งคำเชิญไม่สำเร็จ"
+inviteSent = "ส่งคำเชิญเรียบร้อยแล้ว"
+leader = "หัวหน้าทีม"
+leaveButton = "ออกจากทีม"
+leaveError = "ออกจากทีมไม่สำเร็จ"
+leaveSuccess = "ออกจากทีมเรียบร้อยแล้ว"
+loading = "กำลังโหลดข้อมูลทีม..."
+memberCount = "สมาชิก {{count}} คน"
+memberRemoved = "ลบสมาชิกเรียบร้อยแล้ว"
+namePlaceholder = "ป้อนชื่อทีม"
+personal = "ส่วนบุคคล"
+removeError = "ลบสมาชิกล้มเหลว"
+renameError = "เปลี่ยนชื่อทีมไม่สำเร็จ"
+renameSuccess = "เปลี่ยนชื่อทีมเรียบร้อยแล้ว"
+
+[team.features]
+badge = "ฟีเจอร์สำหรับทีม"
+subtitle = "ทำงานร่วมกันกับทีมของคุณ"
+title = "การทำงานร่วมกันในทีม"
+viewPlans = "ดูแผน"
+
+[team.features.billing]
+description = "จัดการการเรียกเก็บเงินและการสมัครสมาชิก"
+title = "การจัดการการเรียกเก็บเงิน"
+
+[team.features.credits]
+description = "พูลเครดิตร่วมสำหรับสมาชิกทุกคน"
+title = "เครดิตที่ใช้ร่วมกัน"
+
+[team.features.dashboard]
+description = "ดูความเคลื่อนไหวและการใช้งานของทีม"
+title = "แดชบอร์ดทีม"
+
+[team.features.invite]
+description = "เพิ่มสมาชิกในทีมของคุณ"
+title = "เชิญสมาชิก"
+
+[team.invitationBanner]
+acceptButton = "ยอมรับ"
+message = "ได้เชิญคุณให้เข้าร่วม"
+rejectButton = "ปฏิเสธ"
+
+[team.invite]
+cancelLabel = "ยกเลิก"
+invalidEmail = "ที่อยู่อีเมลไม่ถูกต้อง"
+placeholder = "ป้อนที่อยู่อีเมล"
+sendButton = "ส่งคำเชิญ"
+title = "เชิญสมาชิกทีม"
+
+[team.members]
+emailColumn = "อีเมล"
+empty = "ยังไม่มีสมาชิกทีม"
+nameColumn = "ชื่อ"
+pending = "รอดำเนินการ"
+remove = "ลบ"
+roleColumn = "บทบาท"
+title = "สมาชิกทีม"
+
+[team.upgrade]
+button = "อัปเกรดเป็น Team"
+description = "ปลดล็อกฟีเจอร์การทำงานร่วมกันของทีม"
+title = "อัปเกรดเป็นแผน Team"
+
+[textAlign]
+center = "กึ่งกลาง"
+left = "ชิดซ้าย"
+right = "ชิดขวา"
+
 [theme]
 toggle = "สลับธีม"
+
+[timestampPdf]
+completed = "ประทับเวลาบน PDF สำเร็จ"
+desc = "เพิ่มการประทับเวลาเอกสาร RFC 3161 ให้กับ PDF ของคุณโดยใช้เซิร์ฟเวอร์ Time Stamp Authority (TSA) ที่เชื่อถือได้"
+filenamePrefix = "timestamped"
+results = "ผลลัพธ์การประทับเวลา"
+submit = "ใช้การประทับเวลา"
+title = "ประทับเวลา PDF"
+
+[timestampPdf.error]
+failed = "เกิดข้อผิดพลาดระหว่างการประทับเวลา PDF"
+generic = "การประทับเวลาไม่สำเร็จ"
+
+[timestampPdf.files]
+placeholder = "เลือกไฟล์ PDF ในมุมมองหลักเพื่อเริ่มต้น"
+
+[timestampPdf.options]
+note = "จะส่งเพียงแฮชแบบ SHA-256 ของเอกสารของคุณไปยังเซิร์ฟเวอร์ TSA; ไฟล์ PDF จะไม่ถูกส่งไปยังเซิร์ฟเวอร์ TSA"
+title = "เซิร์ฟเวอร์การประทับเวลา (TSA)"
+
+[timestampPdf.options.tsaUrl]
+desc = "เลือก Time Stamp Authority ที่เชื่อถือได้"
+label = "เลือกเซิร์ฟเวอร์ TSA"
+
+[timestampPdf.steps]
+settings = "การตั้งค่า"
+
+[tool]
+endpointUnavailable = "เครื่องมือนี้ไม่พร้อมใช้งานบนเซิร์ฟเวอร์ของคุณ"
+endpointUnavailableClickable = "ไม่พร้อมใช้งานในโหมดนี้ คลิกเพื่อลงชื่อเข้าใช้"
+invalidParams = "กรอกการตั้งค่าที่จำเป็นให้ครบถ้วน"
+noFiles = "เพิ่มไฟล์เพื่อเริ่มต้น"
 
 [toolPanel]
 alpha = "อัลฟา"
@@ -6920,12 +7757,6 @@ pageFormatting = "การจัดรูปแบบหน้า"
 removal = "การลบ"
 signing = "การลงนาม"
 verification = "การตรวจสอบ"
-
-[tool]
-endpointUnavailable = "เครื่องมือนี้ไม่พร้อมใช้งานบนเซิร์ฟเวอร์ของคุณ"
-endpointUnavailableClickable = "ไม่พร้อมใช้งานในโหมดนี้ คลิกเพื่อลงชื่อเข้าใช้"
-invalidParams = "กรอกการตั้งค่าที่จำเป็นให้ครบถ้วน"
-noFiles = "เพิ่มไฟล์เพื่อเริ่มต้น"
 
 [tools]
 noSearchResults = "ไม่พบเครื่องมือ"
@@ -7145,6 +7976,66 @@ fileManager = "ตัวจัดการไฟล์"
 pageEditor = "ตัวแก้ไขหน้า"
 viewer = "ตัวดูเอกสาร"
 
+[viewer]
+cannotPreviewFile = "ไม่สามารถแสดงตัวอย่างไฟล์ได้"
+disableColorFilter = "Disable Colour Filter"
+dualPageView = "มุมมองสองหน้า"
+enableDarkFilter = "Enable Dark Filter"
+enableSepiaFilter = "Enable Sepia Filter"
+firstPage = "หน้าแรก"
+lastPage = "หน้าสุดท้าย"
+nextPage = "หน้าถัดไป"
+onlyPdfSupported = "ตัวแสดงผลรองรับเฉพาะไฟล์ PDF ไฟล์นี้ดูเหมือนจะเป็นรูปแบบอื่น"
+previousPage = "หน้าก่อนหน้า"
+resetZoom = "Reset zoom"
+singlePageView = "มุมมองหน้าเดียว"
+unknownFile = "ไฟล์ไม่รู้จัก"
+zoomIn = "ซูมเข้า"
+zoomOut = "ซูมออก"
+
+[viewer.attachments]
+empty = "ไม่มีไฟล์แนบในเอกสารนี้"
+loading = "กำลังโหลดไฟล์แนบ..."
+noDocument = "เปิด PDF เพื่อดูไฟล์แนบ"
+noMatch = "ไม่มีไฟล์แนบที่ตรงกับการค้นหา"
+noSupport = "ตัวแสดงผลนี้ไม่รองรับไฟล์แนบ"
+searchPlaceholder = "ค้นหาไฟล์แนบ"
+title = "ไฟล์แนบ"
+
+[viewer.comments]
+addComment = "เพิ่มความคิดเห็น"
+addCommentPlaceholder = "เพิ่มความคิดเห็น..."
+addLink = "เพิ่มลิงก์"
+addReplyPlaceholder = "เพิ่มการตอบกลับ..."
+deleteAnnotationAndComment = "ลบคำอธิบายประกอบและความคิดเห็น"
+deleteDescription = "คำอธิบายประกอบนี้มีความคิดเห็นแนบอยู่ คุณสามารถลบเฉพาะความคิดเห็นจากแถบด้านข้างโดยคงคำอธิบายประกอบไว้ หรือจะลบทั้งหมด"
+deleteTitle = "เอาคำอธิบายประกอบออกจากความคิดเห็นหรือไม่?"
+goToLink = "ไปที่ลิงก์"
+hint = "วางความคิดเห็นด้วยเครื่องมือ ความคิดเห็น แทรกข้อความ หรือ แทนที่ข้อความ โดยจะแสดงที่นี่ตามหน้า"
+locateAnnotation = "ค้นหาตำแหน่งในเอกสาร"
+moreActions = "การดำเนินการเพิ่มเติม"
+nComments = "{{count}} ความคิดเห็น"
+oneComment = "1 ความคิดเห็น"
+pageLabel = "หน้า {{page}}"
+placeholder = "พิมพ์ความคิดเห็นของคุณ..."
+removeCommentOnly = "ลบเฉพาะความคิดเห็น"
+saveReply = "บันทึกการตอบกลับ"
+send = "ส่ง"
+title = "ความคิดเห็น"
+typeComment = "ความคิดเห็น"
+typeInsertText = "แทรกข้อความ"
+typeReplaceText = "แทนที่ข้อความ"
+viewComment = "ดูความคิดเห็น"
+
+[viewer.formBar]
+apply = "ใช้การเปลี่ยนแปลง"
+dismiss = "ปิด"
+download = "ดาวน์โหลด PDF"
+hasFieldsDesc = "PDF นี้มีช่องที่กรอกได้"
+title = "ช่องแบบฟอร์ม"
+unsavedBadge = "ยังไม่บันทึก"
+unsavedDesc = "คุณมีการเปลี่ยนแปลงที่ยังไม่บันทึก"
+
 [viewPdf]
 header = "ดู PDF"
 tags = "ดู, อ่าน, เพิ่มคำอธิบาย, ข้อความ, รูปภาพ"
@@ -7323,6 +8214,30 @@ title = "ข้อความลายน้ำ"
 [watermark.watermarkType]
 image = "รูปภาพ"
 text = "ข้อความ"
+
+[wetSignature.tooltip]
+header = "Signature Creation Methods"
+
+[wetSignature.tooltip.draw]
+bullet1 = "Customize pen color and thickness"
+bullet2 = "Clear and redraw until satisfied"
+bullet3 = "Works on touch devices (tablets, phones)"
+description = "Create a handwritten signature using your mouse or touchscreen. Best for personal, authentic signatures."
+title = "Draw Signature"
+
+[wetSignature.tooltip.type]
+bullet1 = "Choose from multiple fonts"
+bullet2 = "Customize text size and color"
+bullet3 = "Perfect for standardized signatures"
+description = "Generate a signature from typed text. Fast and consistent, suitable for business documents."
+title = "Type Signature"
+
+[wetSignature.tooltip.upload]
+bullet1 = "Supports PNG, JPG, and other image formats"
+bullet2 = "Transparent backgrounds recommended for best results"
+bullet3 = "Image will be resized to fit signature area"
+description = "Upload a pre-created signature image. Ideal if you have a scanned signature or company logo."
+title = "Upload Signature Image"
 
 [workspace]
 title = "พื้นที่ทำงาน"
@@ -7584,278 +8499,3 @@ cancel = "ยกเลิก"
 confirm = "แตกไฟล์"
 message = "ZIP นี้มี {{count}} ไฟล์ ต้องการแตกไฟล์ต่อหรือไม่?"
 title = "ไฟล์ ZIP ขนาดใหญ่"
-
-[cloudBadge]
-tooltip = "การดำเนินการนี้จะใช้เครดิตคลาวด์ของคุณ"
-
-[team]
-cancelInviteError = "ยกเลิกคำเชิญไม่สำเร็จ"
-confirmCancelInvite = "คุณแน่ใจหรือไม่ว่าต้องการยกเลิกคำเชิญนี้?"
-confirmLeave = "คุณแน่ใจหรือไม่ว่าต้องการออกจากทีมนี้?"
-confirmLeaveLeader = "ในฐานะหัวหน้าทีม การออกจะนำคุณออกจากทีม คุณแน่ใจหรือไม่?"
-confirmRemove = "คุณแน่ใจหรือไม่ว่าต้องการลบสมาชิกนี้?"
-editName = "แก้ไขชื่อทีม"
-inviteCancelled = "ยกเลิกคำเชิญแล้ว"
-inviteError = "ส่งคำเชิญไม่สำเร็จ"
-inviteSent = "ส่งคำเชิญเรียบร้อยแล้ว"
-leader = "หัวหน้าทีม"
-leaveButton = "ออกจากทีม"
-leaveError = "ออกจากทีมไม่สำเร็จ"
-leaveSuccess = "ออกจากทีมเรียบร้อยแล้ว"
-loading = "กำลังโหลดข้อมูลทีม..."
-memberCount = "สมาชิก {{count}} คน"
-memberRemoved = "ลบสมาชิกเรียบร้อยแล้ว"
-namePlaceholder = "ป้อนชื่อทีม"
-personal = "ส่วนบุคคล"
-removeError = "ลบสมาชิกล้มเหลว"
-renameError = "เปลี่ยนชื่อทีมไม่สำเร็จ"
-renameSuccess = "เปลี่ยนชื่อทีมเรียบร้อยแล้ว"
-
-[team.invitationBanner]
-message = "ได้เชิญคุณให้เข้าร่วม"
-acceptButton = "ยอมรับ"
-rejectButton = "ปฏิเสธ"
-
-[team.features]
-badge = "ฟีเจอร์สำหรับทีม"
-subtitle = "ทำงานร่วมกันกับทีมของคุณ"
-title = "การทำงานร่วมกันในทีม"
-viewPlans = "ดูแผน"
-
-[team.features.billing]
-description = "จัดการการเรียกเก็บเงินและการสมัครสมาชิก"
-title = "การจัดการการเรียกเก็บเงิน"
-
-[team.features.credits]
-description = "พูลเครดิตร่วมสำหรับสมาชิกทุกคน"
-title = "เครดิตที่ใช้ร่วมกัน"
-
-[team.features.dashboard]
-description = "ดูความเคลื่อนไหวและการใช้งานของทีม"
-title = "แดชบอร์ดทีม"
-
-[team.features.invite]
-description = "เพิ่มสมาชิกในทีมของคุณ"
-title = "เชิญสมาชิก"
-
-[team.invite]
-cancelLabel = "ยกเลิก"
-invalidEmail = "ที่อยู่อีเมลไม่ถูกต้อง"
-placeholder = "ป้อนที่อยู่อีเมล"
-sendButton = "ส่งคำเชิญ"
-title = "เชิญสมาชิกทีม"
-
-[team.members]
-emailColumn = "อีเมล"
-empty = "ยังไม่มีสมาชิกทีม"
-nameColumn = "ชื่อ"
-pending = "รอดำเนินการ"
-remove = "ลบ"
-roleColumn = "บทบาท"
-title = "สมาชิกทีม"
-
-[team.upgrade]
-button = "อัปเกรดเป็น Team"
-description = "ปลดล็อกฟีเจอร์การทำงานร่วมกันของทีม"
-title = "อัปเกรดเป็นแผน Team"
-
-[provider.oauth2.google]
-scope = "การยืนยันตัวตนสำหรับลงชื่อเข้าใช้"
-
-[provider.oauth2.google.clientId]
-label = "Client ID"
-description = "OAuth2 Client ID จาก Google Cloud Console"
-
-[provider.oauth2.google.clientSecret]
-label = "Client Secret"
-description = "OAuth2 Client Secret จาก Google Cloud Console"
-
-[provider.oauth2.google.scopes]
-label = "Scopes"
-description = "OAuth2 scopes คั่นด้วยเครื่องหมายจุลภาค"
-
-[provider.oauth2.google.useAsUsername]
-label = "ใช้เป็นชื่อผู้ใช้"
-description = "ฟิลด์ที่จะใช้เป็นชื่อผู้ใช้ (email, name, given_name, family_name)"
-
-[provider.oauth2.github]
-scope = "การยืนยันตัวตนสำหรับลงชื่อเข้าใช้"
-
-[provider.oauth2.github.clientId]
-label = "Client ID"
-description = "OAuth2 Client ID จาก GitHub Developer Settings"
-
-[provider.oauth2.github.clientSecret]
-label = "Client Secret"
-description = "OAuth2 Client Secret จาก GitHub Developer Settings"
-
-[provider.oauth2.github.scopes]
-label = "Scopes"
-description = "OAuth2 scopes คั่นด้วยเครื่องหมายจุลภาค"
-
-[provider.oauth2.github.useAsUsername]
-label = "ใช้เป็นชื่อผู้ใช้"
-description = "ฟิลด์ที่จะใช้เป็นชื่อผู้ใช้ (email, login, name)"
-
-[provider.oauth2.keycloak]
-scope = "SSO"
-
-[provider.oauth2.keycloak.issuer]
-label = "Issuer URL"
-description = "URL ของจุดค้นพบ OpenID Connect ของ realm ใน Keycloak"
-
-[provider.oauth2.keycloak.clientId]
-label = "Client ID"
-description = "OAuth2 Client ID จาก Keycloak"
-
-[provider.oauth2.keycloak.clientSecret]
-label = "Client Secret"
-description = "OAuth2 Client Secret จาก Keycloak"
-
-[provider.oauth2.keycloak.scopes]
-label = "Scopes"
-description = "OAuth2 scopes คั่นด้วยเครื่องหมายจุลภาค"
-
-[provider.oauth2.keycloak.useAsUsername]
-label = "ใช้เป็นชื่อผู้ใช้"
-description = "ฟิลด์ที่จะใช้เป็นชื่อผู้ใช้ (email, name, given_name, family_name, preferred_username)"
-
-[provider.oauth2.generic]
-name = "OAuth2 ทั่วไป"
-scope = "SSO"
-
-[provider.oauth2.generic.enabled]
-label = "เปิดใช้งาน OAuth2 ทั่วไป"
-description = "เปิดใช้งานการยืนยันตัวตนด้วยผู้ให้บริการ OAuth2 แบบกำหนดเอง"
-
-[provider.oauth2.generic.provider]
-label = "ชื่อผู้ให้บริการ"
-description = "ชื่อผู้ให้บริการ OAuth2 ของคุณ (เช่น Azure AD, Okta)"
-
-[provider.oauth2.generic.issuer]
-label = "Issuer URL"
-description = "ผู้ให้บริการที่รองรับ OpenID Connect Discovery (/.well-known/openid-configuration)"
-
-[provider.oauth2.generic.clientId]
-label = "Client ID"
-description = "OAuth2 Client ID จากผู้ให้บริการของคุณ"
-
-[provider.oauth2.generic.clientSecret]
-label = "Client Secret"
-description = "OAuth2 Client Secret จากผู้ให้บริการของคุณ"
-
-[provider.oauth2.generic.scopes]
-label = "Scopes"
-description = "OAuth2 scopes คั่นด้วยเครื่องหมายจุลภาค"
-
-[provider.oauth2.generic.useAsUsername]
-label = "ใช้เป็นชื่อผู้ใช้"
-description = "ฟิลด์ที่จะใช้เป็นชื่อผู้ใช้"
-
-[provider.oauth2.generic.autoCreateUser]
-label = "สร้างผู้ใช้อัตโนมัติ"
-description = "สร้างบัญชีผู้ใช้อัตโนมัติเมื่อเข้าสู่ระบบด้วย OAuth2 ครั้งแรก"
-
-[provider.oauth2.generic.blockRegistration]
-label = "บล็อกการลงทะเบียน"
-description = "ป้องกันการลงทะเบียนผู้ใช้ใหม่ผ่าน OAuth2"
-
-[provider.smtp]
-name = "SMTP Mail"
-scope = "การแจ้งเตือนทางอีเมล"
-
-[provider.smtp.enabled]
-label = "เปิดใช้งานอีเมล"
-description = "เปิดใช้งานการแจ้งเตือนทางอีเมลและฟังก์ชัน SMTP"
-
-[provider.smtp.host]
-label = "SMTP Host"
-description = "ชื่อโฮสต์หรือที่อยู่ IP ของเซิร์ฟเวอร์ SMTP ของคุณ"
-
-[provider.smtp.port]
-label = "SMTP Port"
-description = "หมายเลขพอร์ตสำหรับการเชื่อมต่อ SMTP (โดยทั่วไป 25, 465 หรือ 587)"
-
-[provider.smtp.username]
-label = "SMTP Username"
-description = "ชื่อผู้ใช้สำหรับการยืนยันตัวตน SMTP"
-
-[provider.smtp.password]
-label = "SMTP Password"
-description = "รหัสผ่านสำหรับการยืนยันตัวตน SMTP"
-
-[provider.smtp.from]
-label = "ที่อยู่อีเมลผู้ส่ง"
-description = "ที่อยู่อีเมลที่จะใช้เป็นผู้ส่ง"
-
-[provider.saml2]
-name = "SAML2"
-scope = "SSO (SAML)"
-
-[provider.saml2.enabled]
-label = "เปิดใช้งาน SAML2"
-description = "เปิดใช้งานการยืนยันตัวตนด้วย SAML2 (เฉพาะ Enterprise)"
-
-[provider.saml2.provider]
-label = "ชื่อผู้ให้บริการ"
-description = "ชื่อผู้ให้บริการ SAML2 ของคุณ"
-
-[provider.saml2.registrationId]
-label = "Registration ID"
-description = "ชื่อแอป Service Provider (SP) ของคุณ"
-
-[provider.saml2.idpMetadataUri]
-label = "IDP Metadata URI"
-description = "URI สำหรับ metadata ของผู้ให้บริการของคุณ"
-
-[provider.saml2.idpSingleLoginUrl]
-label = "IDP Single Login URL"
-description = "URL สำหรับเริ่มต้น SSO"
-
-[provider.saml2.idpSingleLogoutUrl]
-label = "IDP Single Logout URL"
-description = "URL สำหรับเริ่มต้น SLO"
-
-[provider.saml2.idpIssuer]
-label = "IDP Issuer"
-description = "ID ของผู้ให้บริการของคุณ"
-
-[provider.saml2.idpCert]
-label = "IDP Certificate"
-description = "พาธใบรับรอง (เช่น classpath:okta.cert)"
-
-[provider.saml2.privateKey]
-label = "Private Key"
-description = "พาธคีย์ส่วนตัวของคุณ"
-
-[provider.saml2.spCert]
-label = "SP Certificate"
-description = "พาธใบรับรองสำหรับการลงนามของคุณ"
-
-[provider.saml2.autoCreateUser]
-label = "สร้างผู้ใช้อัตโนมัติ"
-description = "สร้างบัญชีผู้ใช้อัตโนมัติเมื่อเข้าสู่ระบบด้วย SAML2 ครั้งแรก"
-
-[provider.saml2.blockRegistration]
-label = "บล็อกการลงทะเบียน"
-description = "ป้องกันการลงทะเบียนผู้ใช้ใหม่ผ่าน SAML2"
-
-[provider.googledrive]
-name = "Google Drive"
-scope = "นำเข้าไฟล์"
-
-[provider.googledrive.enabled]
-label = "เปิดใช้งานตัวเลือกไฟล์ Google Drive"
-description = "อนุญาตให้ผู้นำเข้าไฟล์จาก Google Drive ได้โดยตรง"
-
-[provider.googledrive.clientId]
-label = "Client ID"
-description = "Google OAuth 2.0 Client ID จาก Google Cloud Console"
-
-[provider.googledrive.apiKey]
-label = "API Key"
-description = "Google API Key สำหรับ Google Picker API จาก Google Cloud Console"
-
-[provider.googledrive.appId]
-label = "App ID"
-description = "Google Drive App ID จาก Google Cloud Console"

@@ -1,3 +1,4 @@
+accessInvite = "Invite"
 addToDoc = "Dökümana Ekle"
 alphabet = "Alfabe"
 apply = "Uygula"
@@ -13,16 +14,17 @@ chooseFile = "Dosya Seç"
 close = "Kapat"
 color = "Renk"
 comingSoon = "Yakında"
+confirm = "Confirm"
 confirmClose = "Kapatmayı Onayla"
 confirmCloseCancel = "İptal"
 confirmCloseConfirm = "Dosyayı Kapat"
-confirmCloseMessage = "Bu dosyayı kapatmak istediğinizden emin misiniz?"
 confirmCloseDiscard = "Değişiklikleri at ve kapat"
+confirmCloseMessage = "Bu dosyayı kapatmak istediğinizden emin misiniz?"
 confirmCloseSave = "Kaydet ve kapat"
+confirmCloseSaveFailed = "Hatalarla kaydedildi. {{count}} dosya{{plural}} kaydedilemedi."
+confirmCloseSaveFailedTitle = "Kaydetme Başarısız"
 confirmCloseUnsaved = "Bu dosyada kaydedilmemiş değişiklikler var."
 confirmCloseUnsavedList = "Kaydedilmemiş değişiklikleri olan {{count}} dosya{{plural}} var.\n\n{{fileList}}"
-confirmCloseSaveFailedTitle = "Kaydetme Başarısız"
-confirmCloseSaveFailed = "Hatalarla kaydedildi. {{count}} dosya{{plural}} kaydedilemedi."
 confirmPasswordErrorMessage = "Yeni Şifre ve Yeni Şifreyi Onayla eşleşmelidir."
 custom = "Özel"
 customPosition = "Özel Konum"
@@ -42,11 +44,12 @@ downloadComplete = "İndirme Tamamlandı"
 downloadPdf = "PDF İndir"
 downloadUnavailable = "Bu öğe için indirme kullanılamıyor"
 edit = "Düzenle"
+editSecret = "Bu değeri düzenle"
 editYourNewFiles = "Yeni dosyalarınızı düzenleyin"
 exportAndContinue = "Dışa aktar ve Devam et"
 false = "Yanlış"
-fileSavedToDisk = "Dosya diske kaydedildi"
 fileNotSavedToDisk = "Diske kaydedilmedi"
+fileSavedToDisk = "Dosya diske kaydedildi"
 fileSelected = "Seçildi: {{filename}}"
 filesSelected = "dosya seçildi"
 font = "Yazı tipi"
@@ -60,12 +63,15 @@ help = "Yardım"
 imgPrompt = "Resim(leri) seçin"
 incorrectPasswordMessage = "Mevcut şifre yanlış."
 info = "Bilgi"
+insufficientCredits = "Yetersiz kredi. Gerekli: {{requiredCredits}}, Mevcut: {{currentBalance}}, Eksik: {{shortfall}}"
 invalidPasswordMessage = "Şifre boş olmamalı ve başında veya sonunda boşluk bulunmamalıdır."
 invalidUndoData = "Geri alma yapılamıyor: geçersiz işlem verisi"
 invalidUsernameMessage = "Geçersiz kullanıcı adı, kullanıcı adı yalnızca harf, rakam ve aşağıdaki özel karakterleri @._+- içerebilir veya geçerli bir e-posta adresi olmalıdır."
 joinDiscord = "Discord sunucumuza katılın"
 keepWorking = "Çalışmaya Devam Et"
 loading = "Yükleniyor..."
+loadingCredits = "Krediler kontrol ediliyor..."
+loadingProStatus = "Abonelik durumu kontrol ediliyor..."
 logOut = "Oturumu kapat"
 marginTooltip = "Sayfa numarası ile sayfa kenarı arasındaki mesafe."
 moreOptions = "Daha Fazla Seçenek"
@@ -79,6 +85,7 @@ noFilesToUndo = "Geri alma yapılamıyor: son işlemde işlenen dosya yok"
 noOperationToUndo = "Geri alınacak işlem yok"
 notAuthenticatedMessage = "Kullanıcı doğrulanmadı."
 nothingToUndo = "Geri alınacak bir şey yok"
+noticeTopUpOrPlan = "Yeterli kredi yok, lütfen bakiye yükleyin veya bir plana yükseltin"
 noValidFiles = "İşlenecek geçerli dosya yok"
 oops = "Tüh!"
 openInViewer = "Görüntüleyicide Aç"
@@ -95,9 +102,9 @@ pendingRedactionsTitle = "Uygulanmamış Karartmalar"
 pin = "Dosyayı Sabitle (araç çalıştıktan sonra etkin tut)"
 poweredBy = "Tarafından desteklenmektedir"
 pro = "Pro"
-processTimeWarning = "Uyarı: Bu işlem, dosya boyutuna bağlı olarak bir dakikaya kadar sürebilir."
 processingComplete = "Dosyanız hazır."
 processingCompleteMultiple = "{{count}} dosya hazır."
+processTimeWarning = "Uyarı: Bu işlem, dosya boyutuna bağlı olarak bir dakikaya kadar sürebilir."
 property = "Özellik"
 quickPosition = "Hızlı Konum"
 red = "Kırmızı"
@@ -107,7 +114,6 @@ save = "Kaydet"
 saveToBrowser = "Tarayıcıya Kaydet"
 saveUnavailable = "Bu öğe için kaydetme kullanılamıyor"
 seeDockerHub = "Docker Hub'a bakın"
-editSecret = "Bu değeri düzenle"
 selectFillter = "-- Seçiniz --"
 size = "Boyut"
 sponsor = "Bağış"
@@ -142,10 +148,6 @@ welcome = "Hoş geldiniz"
 white = "Beyaz"
 WorkInProgess = "Çalışmalar devam ediyor, Çalışmayabilir veya hatalı olabilir, Lütfen herhangi bir sorunu bildirin!"
 yes = "Evet"
-insufficientCredits = "Yetersiz kredi. Gerekli: {{requiredCredits}}, Mevcut: {{currentBalance}}, Eksik: {{shortfall}}"
-loadingCredits = "Krediler kontrol ediliyor..."
-loadingProStatus = "Abonelik durumu kontrol ediliyor..."
-noticeTopUpOrPlan = "Yeterli kredi yok, lütfen bakiye yükleyin veya bir plana yükseltin"
 
 [account]
 accountSettings = "Hesap Ayarları"
@@ -849,6 +851,14 @@ title = "API Uç Noktaları"
 userDefaults = "Kullanıcı Tercihi Varsayılanları"
 userDefaultsDescription = "Kullanıcı tercihleri için varsayılan değerleri ayarlayın. Kullanıcılar bunları kişisel ayarlarında geçersiz kılabilir."
 
+[admin.settings.endpoints.defaultHideUnavailableConversions]
+description = "Devre dışı dönüştürme seçeneklerini gri göstermek yerine kaldırın"
+label = "Kullanılamayan dönüştürmeleri varsayılan olarak gizle"
+
+[admin.settings.endpoints.defaultHideUnavailableTools]
+description = "Devre dışı araçları gri göstermek yerine kaldırın"
+label = "Kullanılamayan araçları varsayılan olarak gizle"
+
 [admin.settings.endpoints.groupsToRemove]
 description = "Devre dışı bırakılacak uç nokta gruplarını seçin"
 label = "Devre Dışı Uç Nokta Grupları"
@@ -856,14 +866,6 @@ label = "Devre Dışı Uç Nokta Grupları"
 [admin.settings.endpoints.toRemove]
 description = "Devre dışı bırakılacak bireysel uç noktaları seçin"
 label = "Devre Dışı Uç Noktalar"
-
-[admin.settings.endpoints.defaultHideUnavailableTools]
-description = "Devre dışı araçları gri göstermek yerine kaldırın"
-label = "Kullanılamayan araçları varsayılan olarak gizle"
-
-[admin.settings.endpoints.defaultHideUnavailableConversions]
-description = "Devre dışı dönüştürme seçeneklerini gri göstermek yerine kaldırın"
-label = "Kullanılamayan dönüştürmeleri varsayılan olarak gizle"
 
 [admin.settings.enterpriseRequired]
 message = "{{featureName}} erişimi için Kurumsal lisans gereklidir. Referans için demo verilerini görüntülüyorsunuz."
@@ -972,6 +974,10 @@ label = "Varsayılan Yerel Ayar"
 description = "Maksimum dosya yükleme boyutu (örn., 100MB, 1GB)"
 label = "Dosya Yükleme Sınırı"
 
+[admin.settings.general.frontendUrl]
+description = "Ön uç için temel URL (örn. https://pdf.example.com). E-posta davet bağlantıları ve mobil QR kod yüklemeleri için kullanılır. Arka uç URL'sini kullanmak için boş bırakın."
+label = "Ön Uç URL'si"
+
 [admin.settings.general.hideDisabledTools]
 description = "Devre dışı bırakılan araçları arayüzde gizle"
 label = "Devre Dışı Araçları Gizle"
@@ -983,10 +989,6 @@ label = "Google Drive'ı Gizle"
 [admin.settings.general.hideDisabledTools.mobileScanner]
 description = "Etkin değilken mobil QR tarayıcı düğmesini gizle"
 label = "Mobil QR Tarayıcıyı Gizle"
-
-[admin.settings.general.frontendUrl]
-description = "Ön uç için temel URL (örn. https://pdf.example.com). E-posta davet bağlantıları ve mobil QR kod yüklemeleri için kullanılır. Arka uç URL'sini kullanmak için boş bırakın."
-label = "Ön Uç URL'si"
 
 [admin.settings.general.homeDescription]
 description = "Ana sayfada gösterilen açıklama metni"
@@ -1167,9 +1169,25 @@ description = "Kimlik doğrulama, oturum açma davranışı ve güvenlik ilkeler
 title = "Güvenlik"
 
 [admin.settings.security.audit]
+hideDetails = "Denetim düzeyi ayrıntılarını gizle"
 label = "Denetim Günlüğü"
 showDetails = "Denetim düzeyi ayrıntılarını göster"
-hideDetails = "Denetim düzeyi ayrıntılarını gizle"
+
+[admin.settings.security.audit.advancedOptions]
+description = "Aşağıdaki seçenekler işlem süresini ve bellek kullanımını artırır. Yalnızca gerçekten gerektiğinde etkinleştirin."
+title = "Gelişmiş Seçenekler"
+
+[admin.settings.security.audit.captureFileHash]
+description = "Bütünlük doğrulaması için yüklenen PDF dosyalarının SHA-256 özetini çıkarın. Denetim düzeyinden bağımsızdır."
+label = "Dosya Özeti (SHA-256) Yakala"
+
+[admin.settings.security.audit.captureOperationResults]
+description = "Yöntem dönüş değerlerini yakalayın. Önerilmez: günlük hacmini ve disk kullanımını önemli ölçüde artırır."
+label = "İşlem Sonuçlarını Yakala"
+
+[admin.settings.security.audit.capturePdfAuthor]
+description = "İşlem sırasında PDF belgelerinden yazar alanını çıkarın. PDF ayrıştırma gerektirir, gecikmeyi artırır. Denetim düzeyinden bağımsızdır."
+label = "PDF Yazar Meta Verisini Yakala"
 
 [admin.settings.security.audit.enabled]
 description = "Uyumluluk ve güvenlik izleme için kullanıcı eylemlerini ve sistem olaylarını takip edin"
@@ -1180,30 +1198,14 @@ description = "0=KAPALI, 1=BAŞLANGIÇ, 2=STANDART, 3=AYRINTILI"
 label = "Denetim Düzeyi"
 
 [admin.settings.security.audit.levelDetails]
-off = "Günlük kaydı yok (kritik güvenlik olayları hariç)"
 basic = "PDF dosya işlemleri (compress, split, merge, vb.) ve ayar değişiklikleri. Yakalananlar: işlem durumu (başarılı/başarısız), yöntem parametreleri, zamanlama. Minimum günlük hacmi."
+off = "Günlük kaydı yok (kritik güvenlik olayları hariç)"
 standard = "BASIC olaylarına ek olarak: kullanıcı giriş/çıkışı, hesap değişiklikleri, genel GET istekleri. Günlük gürültüsünü azaltmak için sürekli yoklama çağrılarını (/auth/me, /app-config, /health, vb.) hariç tutar. Çoğu kurulum için idealdir."
 verbose = "STANDARD olaylarına ek olarak: sürekli yoklama çağrıları, tüm GET istekleri, ayrıntılı zamanlama. Uyarı: yüksek günlük hacmi ve performans etkisi."
 
 [admin.settings.security.audit.retentionDays]
 description = "Denetim günlüklerinin saklanacağı gün sayısı"
 label = "Denetim Saklama Süresi (gün)"
-
-[admin.settings.security.audit.advancedOptions]
-title = "Gelişmiş Seçenekler"
-description = "Aşağıdaki seçenekler işlem süresini ve bellek kullanımını artırır. Yalnızca gerçekten gerektiğinde etkinleştirin."
-
-[admin.settings.security.audit.captureFileHash]
-description = "Bütünlük doğrulaması için yüklenen PDF dosyalarının SHA-256 özetini çıkarın. Denetim düzeyinden bağımsızdır."
-label = "Dosya Özeti (SHA-256) Yakala"
-
-[admin.settings.security.audit.capturePdfAuthor]
-description = "İşlem sırasında PDF belgelerinden yazar alanını çıkarın. PDF ayrıştırma gerektirir, gecikmeyi artırır. Denetim düzeyinden bağımsızdır."
-label = "PDF Yazar Meta Verisini Yakala"
-
-[admin.settings.security.audit.captureOperationResults]
-description = "Yöntem dönüş değerlerini yakalayın. Önerilmez: günlük hacmini ve disk kullanımını önemli ölçüde artırır."
-label = "İşlem Sonuçlarını Yakala"
 
 [admin.settings.security.csrfDisabled]
 description = "Siteler Arası İstek Sahteciliği (CSRF) korumasını devre dışı bırak (önerilmez)"
@@ -1272,6 +1274,14 @@ label = "İlk Kullanıcı Adı"
 [admin.settings.security.jwt]
 label = "JWT Yapılandırması"
 
+[admin.settings.security.jwt.allowedClockSkewSeconds]
+description = "Jeton doğrulaması sırasında istemci/sunucu zaman sapmasına tolerans (varsayılan: 60 saniye)"
+label = "Zaman Sapması Toleransı (saniye)"
+
+[admin.settings.security.jwt.desktopTokenExpiryMinutes]
+description = "Masaüstü istemcileri için erişim jetonu ömrü (dakika cinsinden). Masaüstü uygulamaları User-Agent üzerinden otomatik olarak algılanır ve daha iyi UX için daha uzun oturumlar alır (varsayılan: 43200 = 30 gün)"
+label = "Masaüstü Jetonu Sona Erme (dakika)"
+
 [admin.settings.security.jwt.enableKeyCleanup]
 description = "Süresi dolan JWT anahtarlarını otomatik olarak kaldır"
 label = "Anahtar Temizlemeyi Etkinleştir"
@@ -1280,29 +1290,21 @@ label = "Anahtar Temizlemeyi Etkinleştir"
 description = "JWT imzalama anahtarlarını periyodik olarak otomatik döndür"
 label = "Anahtar Döndürmeyi Etkinleştir"
 
-[admin.settings.security.jwt.tokenExpiryMinutes]
-description = "Web istemcileri için erişim jetonu ömrü (dakika cinsinden) (varsayılan: 1440 = 24 saat)"
-label = "Web Jetonu Sona Erme (dakika)"
-
-[admin.settings.security.jwt.desktopTokenExpiryMinutes]
-description = "Masaüstü istemcileri için erişim jetonu ömrü (dakika cinsinden). Masaüstü uygulamaları User-Agent üzerinden otomatik olarak algılanır ve daha iyi UX için daha uzun oturumlar alır (varsayılan: 43200 = 30 gün)"
-label = "Masaüstü Jetonu Sona Erme (dakika)"
-
-[admin.settings.security.jwt.allowedClockSkewSeconds]
-description = "Jeton doğrulaması sırasında istemci/sunucu zaman sapmasına tolerans (varsayılan: 60 saniye)"
-label = "Zaman Sapması Toleransı (saniye)"
+[admin.settings.security.jwt.persistence]
+description = "Sunucu yeniden başlatmalarında korunması için JWT anahtarlarını kalıcı olarak sakla"
+label = "Anahtar Kalıcılığını Etkinleştir"
 
 [admin.settings.security.jwt.refreshGraceMinutes]
 description = "Jetonun süresi dolduktan sonra bu kadar dakika içinde yenilemeye izin ver (varsayılan: 15 dakika, en fazla 3 deneme)"
 label = "Yenileme Toleransı (dakika)"
 
-[admin.settings.security.jwt.persistence]
-description = "Sunucu yeniden başlatmalarında korunması için JWT anahtarlarını kalıcı olarak sakla"
-label = "Anahtar Kalıcılığını Etkinleştir"
-
 [admin.settings.security.jwt.secureCookie]
 description = "JWT çerezleri için HTTPS gerektir (üretim için önerilir)"
 label = "Güvenli Çerez"
+
+[admin.settings.security.jwt.tokenExpiryMinutes]
+description = "Web istemcileri için erişim jetonu ömrü (dakika cinsinden) (varsayılan: 1440 = 24 saat)"
+label = "Web Jetonu Sona Erme (dakika)"
 
 [admin.settings.security.loginAttemptCount]
 description = "Hesap kilitlenmeden önceki maksimum başarısız oturum açma denemesi sayısı"
@@ -1330,6 +1332,34 @@ description = "Controls whether the application can be embedded in iframes"
 disabled = "Disabled (No X-Frame-Options header)"
 label = "X-Frame-Options"
 sameorigin = "Same Origin (Allow framing from same domain)"
+
+[admin.settings.storage]
+description = "Control server storage and sharing options."
+title = "File Storage & Sharing"
+
+[admin.settings.storage.enabled]
+description = "Allow users to store files on the server."
+label = "Enable Server File Storage"
+
+[admin.settings.storage.sharing.email]
+description = "Allow sharing with email addresses."
+label = "Enable Email Sharing"
+mailLink = "Configure Mail Settings"
+mailNote = "Requires mail configuration. "
+
+[admin.settings.storage.sharing.enabled]
+description = "Allow users to share stored files."
+label = "Enable Sharing"
+
+[admin.settings.storage.sharing.links]
+description = "Allow sharing via signed-in links."
+frontendUrlLink = "Configure in System Settings"
+frontendUrlNote = "Requires a Frontend URL. "
+label = "Enable Share Links"
+
+[admin.settings.storage.signing.enabled]
+description = "Allow users to create multi-participant document signing sessions. Requires server file storage to be enabled."
+label = "Enable Group Signing (Alpha)"
 
 [admin.settings.telegram]
 description = "Telegram bot bağlantısını, erişim kontrollerini ve geri bildirim davranışını yapılandırın."
@@ -1491,6 +1521,7 @@ settings = "Analiz ayarlarını config/settings.yml dosyasından değiştirebili
 title = "Stirling PDF’i daha iyi hale getirmek ister misiniz?"
 
 [annotation]
+annotationStyle = "Açıklama stili"
 applyChanges = "Değişiklikleri Uygula"
 backgroundColor = "Arka plan rengi"
 borderOff = "Kenarlık: Kapalı"
@@ -1500,6 +1531,8 @@ chooseColor = "Renk seç"
 circle = "Daire"
 clearBackground = "Arka planı kaldır"
 color = "Renk"
+comment = "Yorum"
+comments = "Yorumlar"
 contents = "Metin"
 delete = "Sil"
 desc = "Vurgu, kalem, metin ve notları kullanın. Değişiklikler canlı kalır—düzleştirme gerekmez."
@@ -1517,7 +1550,6 @@ editStampHint = "Görseli değiştirmek için bu damgayı silip yenisini ekleyin
 editSwitchToSelect = "Bu açıklamayı düzenlemek için Seç ve Düzenle moduna geçin."
 editText = "Metin Kutusunu Düzenle"
 editTextMarkup = "Metin İşaretlemeyi Düzenle"
-annotationStyle = "Açıklama stili"
 ellipse = "Elips"
 exit = "Açıklama modundan çık"
 fillColor = "Dolgu Rengi"
@@ -1527,14 +1559,11 @@ freehandHighlighter = "Serbest Vurgu Kalemi"
 highlight = "Vurgula"
 imagePreview = "Önizleme"
 inkHighlighter = "Serbest Vurgu Kalemi"
+insertText = "Metin Ekle"
 line = "Çizgi"
 lineArrow = "Ok"
 noBackground = "Arka plan yok"
 note = "Not"
-comment = "Yorum"
-comments = "Yorumlar"
-insertText = "Metin Ekle"
-replaceText = "Metni Değiştir"
 noteIcon = "Not Simgesi"
 notesStamps = "Notlar ve Damgalar"
 opacity = "Opaklık"
@@ -1544,6 +1573,7 @@ polyline = "Kırık Çizgi"
 properties = "Özellikler"
 rectangle = "Dikdörtgen"
 redo = "Yinele"
+replaceText = "Metni Değiştir"
 saveChanges = "Değişiklikleri Kaydet"
 saveFailed = "Kopya kaydedilemiyor"
 saveReady = "İndirmeye hazır"
@@ -1597,68 +1627,6 @@ goToSettings = "Denetim Ayarlarına Git"
 notAvailable = "Denetim sistemi kullanılamıyor"
 notAvailableMessage = "Denetim sistemi yapılandırılmamış veya kullanılamıyor."
 
-[audit.error]
-title = "Denetim sistemi yüklenirken hata"
-
-[audit.export]
-clearFilters = "Temizle"
-description = "Denetim olaylarını CSV veya JSON biçiminde dışa aktarın. Dışa aktarılan verileri sınırlamak için filtreleri kullanın."
-endDate = "Bitiş tarihi"
-error = "Veriler dışa aktarılamadı"
-exportButton = "Verileri Dışa Aktar"
-fieldAuthor = "Yazar (PDF'den)"
-fieldDate = "Tarih"
-fieldDocumentName = "Belge Adı"
-fieldFileHash = "Dosya Özeti (SHA-256)"
-fieldIpAddress = "IP Adresi"
-fieldOperationResults = "İşlem Sonuçları"
-fieldOutcome = "Sonuç (Başarılı/Başarısız)"
-fieldTool = "Araç"
-fieldUsername = "Kullanıcı adı"
-filterByType = "Türe göre filtrele"
-filterByUser = "Kullanıcıya göre filtrele"
-filters = "Filtreler (İsteğe bağlı)"
-format = "Dışa Aktarım Biçimi"
-selectFields = "Dahil edilecek alanları seçin"
-startDate = "Başlangıç tarihi"
-title = "Denetim Verilerini Dışa Aktar"
-verboseRequired = "VERBOSE denetim düzeyi gerektirir"
-
-[audit.systemStatus]
-autoRefresh = "Otomatik yenileme"
-autoRefreshLabel = "Her 30 sn'de otomatik yenile"
-captureBySettings = "Ayarlar'da etkinleştir"
-capturedFields = "Yakalanan Alanlar"
-date = "Tarih"
-days = "gün"
-disabled = "Devre dışı"
-documentName = "Belge Adı"
-enabled = "Etkin"
-fileHash = "Dosya Özeti"
-level = "Denetim Düzeyi"
-pdfAuthor = "PDF Yazarı"
-retention = "Saklama Süresi"
-status = "Denetim Günlüğü"
-title = "Sistem Durumu"
-tool = "Araç"
-totalEvents = "Toplam Olay"
-username = "Kullanıcı adı"
-verboseOnly = "Yalnızca VERBOSE"
-
-[audit.stats]
-activeUsers = "Aktif Kullanıcılar"
-attention = "Dikkat gerekiyor"
-avgLatency = "Ort. Gecikme"
-error = "İstatistikler yüklenirken hata"
-errorLoadingStats = "İstatistikler yüklenemedi"
-excellent = "Mükemmel"
-good = "İyi"
-noData = "Yok"
-successRate = "Başarı Oranı"
-title = "Özet"
-totalEvents = "Toplam Olay"
-vsLastPeriod = "önceki döneme göre"
-
 [audit.charts]
 byTool = "En Çok Kullanılan Araçlar"
 byType = "Türüne Göre Olaylar"
@@ -1671,6 +1639,27 @@ noData = "Bu dönem için veri yok"
 overTime = "Zaman İçinde Olaylar"
 title = "Denetim Panosu"
 week = "Hafta"
+
+[audit.clearData]
+cancel = "İptal"
+codeDoesNotMatch = "Kod eşleşmiyor"
+codePlaceholder = "Kodu buraya yazın"
+confirmationCode = "Doğrulama Kodu"
+confirmationRequired = "Tüm Denetim Verilerini Sil"
+confirmMessage = "Bu işlem tüm denetim günlüklerini kalıcı olarak kaldıracaktır. Devam etmek için aşağıya doğrulama kodunu girin."
+confirmTitle = "Lütfen silmek istediğinizi onaylayın"
+deleteButton = "Sil"
+enterCode = "Doğrulama Kodu"
+enterCodeBelow = "Kodu yukarıda gösterildiği gibi aynen girin (büyük/küçük harfe duyarlı)"
+initiateDelete = "Tüm Verileri Sil"
+irreversible = "GERİ ALINAMAZ"
+success = "Başarılı"
+successMessage = "Tüm denetim verileri başarıyla temizlendi"
+warning1 = "Bu işlem geri alınamaz"
+warning2 = "Denetim verilerinin silinmesi, güvenlik olayları, kullanıcı etkinlikleri ve dosya işlemleri dahil olmak üzere veritabanındaki tüm geçmiş denetim günlüklerini kalıcı olarak kaldıracaktır."
+
+[audit.error]
+title = "Denetim sistemi yüklenirken hata"
 
 [audit.events]
 actions = "İşlemler"
@@ -1698,40 +1687,81 @@ type = "Tür"
 user = "Kullanıcı"
 viewDetails = "Ayrıntıları Görüntüle"
 
+[audit.export]
+clearFilters = "Temizle"
+description = "Denetim olaylarını CSV veya JSON biçiminde dışa aktarın. Dışa aktarılan verileri sınırlamak için filtreleri kullanın."
+endDate = "Bitiş tarihi"
+error = "Veriler dışa aktarılamadı"
+exportButton = "Verileri Dışa Aktar"
+fieldAuthor = "Yazar (PDF'den)"
+fieldDate = "Tarih"
+fieldDocumentName = "Belge Adı"
+fieldFileHash = "Dosya Özeti (SHA-256)"
+fieldIpAddress = "IP Adresi"
+fieldOperationResults = "İşlem Sonuçları"
+fieldOutcome = "Sonuç (Başarılı/Başarısız)"
+fieldTool = "Araç"
+fieldUsername = "Kullanıcı adı"
+filterByType = "Türe göre filtrele"
+filterByUser = "Kullanıcıya göre filtrele"
+filters = "Filtreler (İsteğe bağlı)"
+format = "Dışa Aktarım Biçimi"
+selectFields = "Dahil edilecek alanları seçin"
+startDate = "Başlangıç tarihi"
+title = "Denetim Verilerini Dışa Aktar"
+verboseRequired = "VERBOSE denetim düzeyi gerektirir"
+
 [audit.filters]
 allOutcomes = "Tümü"
 failureOnly = "Yalnızca başarısızlıklar"
-last7Days = "Son 7 gün"
 last30Days = "Son 30 gün"
+last7Days = "Son 7 gün"
 outcomeFilter = "Sonuç"
 quickPresets = "Hızlı filtreler"
 successOnly = "Yalnızca başarılar"
 thisMonth = "Bu ay"
 today = "Bugün"
 
+[audit.stats]
+activeUsers = "Aktif Kullanıcılar"
+attention = "Dikkat gerekiyor"
+avgLatency = "Ort. Gecikme"
+error = "İstatistikler yüklenirken hata"
+errorLoadingStats = "İstatistikler yüklenemedi"
+excellent = "Mükemmel"
+good = "İyi"
+noData = "Yok"
+successRate = "Başarı Oranı"
+title = "Özet"
+totalEvents = "Toplam Olay"
+vsLastPeriod = "önceki döneme göre"
+
+[audit.systemStatus]
+autoRefresh = "Otomatik yenileme"
+autoRefreshLabel = "Her 30 sn'de otomatik yenile"
+captureBySettings = "Ayarlar'da etkinleştir"
+capturedFields = "Yakalanan Alanlar"
+date = "Tarih"
+days = "gün"
+disabled = "Devre dışı"
+documentName = "Belge Adı"
+enabled = "Etkin"
+fileHash = "Dosya Özeti"
+level = "Denetim Düzeyi"
+pdfAuthor = "PDF Yazarı"
+retention = "Saklama Süresi"
+status = "Denetim Günlüğü"
+title = "Sistem Durumu"
+tool = "Araç"
+totalEvents = "Toplam Olay"
+username = "Kullanıcı adı"
+verboseOnly = "Yalnızca VERBOSE"
+
 [audit.tabs]
 clearData = "Verileri Temizle"
 dashboard = "Pano"
 events = "Denetim Olayları"
 export = "Dışa Aktar"
-
-[audit.clearData]
-cancel = "İptal"
-codeDoesNotMatch = "Kod eşleşmiyor"
-codePlaceholder = "Kodu buraya yazın"
-confirmationCode = "Doğrulama Kodu"
-confirmationRequired = "Tüm Denetim Verilerini Sil"
-confirmMessage = "Bu işlem tüm denetim günlüklerini kalıcı olarak kaldıracaktır. Devam etmek için aşağıya doğrulama kodunu girin."
-confirmTitle = "Lütfen silmek istediğinizi onaylayın"
-deleteButton = "Sil"
-enterCode = "Doğrulama Kodu"
-enterCodeBelow = "Kodu yukarıda gösterildiği gibi aynen girin (büyük/küçük harfe duyarlı)"
-initiateDelete = "Tüm Verileri Sil"
-irreversible = "GERİ ALINAMAZ"
-success = "Başarılı"
-successMessage = "Tüm denetim verileri başarıyla temizlendi"
-warning1 = "Bu işlem geri alınamaz"
-warning2 = "Denetim verilerinin silinmesi, güvenlik olayları, kullanıcı etkinlikleri ve dosya işlemleri dahil olmak üzere veritabanındaki tüm geçmiş denetim günlüklerini kalıcı olarak kaldıracaktır."
 
 [auth]
 accessDenied = "Erişim Reddedildi"
@@ -2058,29 +2088,69 @@ keywords = "Anahtar kelimeler: odd, even"
 numbers = "Sayılar/aralıklar: 5, 10-20"
 progressions = "İlerlemeler: 3n, 4n+1"
 
+[certificateChoice.tooltip]
+header = "Certificate Types"
+
+[certificateChoice.tooltip.organization]
+bullet1 = "Managed by system administrators"
+bullet2 = "Shared across authorized users"
+bullet3 = "Represents company identity, not individual"
+bullet4 = "Best for: Official documents, team signatures"
+description = "A shared certificate provided by your organization. Used for company-wide signing authority."
+title = "Organization Certificate"
+
+[certificateChoice.tooltip.personal]
+bullet1 = "Generated automatically on first use"
+bullet2 = "Tied to your user account"
+bullet3 = "Cannot be shared with other users"
+bullet4 = "Best for: Personal documents, individual accountability"
+description = "An auto-generated certificate unique to your user account. Suitable for individual signatures."
+title = "Personal Certificate"
+
+[certificateChoice.tooltip.upload]
+bullet1 = "Requires P12/PFX file and password"
+bullet2 = "Can be issued by external Certificate Authorities"
+bullet3 = "Higher trust level for legal documents"
+bullet4 = "Best for: Legally binding contracts, external validation"
+description = "Use your own PKCS#12 certificate file. Provides full control over certificate properties."
+title = "Upload Custom P12"
+
 [certSign]
+allSigned = "All participants have signed. Ready to finalize."
+awaitingSignatures = "Awaiting signatures"
 chooseCertificate = "Sertifika Dosyası Seç"
 chooseJksFile = "JKS Dosyası Seç"
 chooseP12File = "PKCS12 Dosyası Seç"
 choosePfxFile = "PFX Dosyası Seç"
 choosePrivateKey = "Özel Anahtar Dosyası Seç"
+declined = "Declined"
+fetchFailed = "Failed to load signing data"
 filenamePrefix = "imzalı"
+finalized = "Finalized"
 location = "Konum"
 logoTitle = "Logo"
 name = "İsim"
 noLogo = "Logo Yok"
+notified = "Pending"
 pageNumber = "Sayfa Numarası"
+partialNote = "You can finalize early with current signatures. Unsigned participants will be excluded."
 password = "Anahtar Deposu veya Özel Anahtar Şifrenizi Girin (Varsa):"
 passwordOptional = "Parola yoksa boş bırakın"
+pending = "Pending"
+readyToFinalize = "Ready to finalize"
 reason = "Neden"
 serverCertMessage = "Sunucu sertifikası kullanılıyor - dosya veya parola gerekmez"
 showLogo = "Logo Göster"
+signatureProgress = "{{signedCount}}/{{totalCount}} signatures"
+signed = "Signed"
 tags = "doğrula,PEM,P12,resmi,şifrele"
 title = "Sertifika İmzalama"
+viewed = "Viewed"
 
 [certSign.appearance]
 invisible = "Görünmez"
 stepTitle = "İmza Görünümü"
+visibility = "Visibility"
 visible = "Görünür"
 
 [certSign.appearance.options]
@@ -2129,8 +2199,214 @@ title = "Hangi seçeneği kullanmalıyım?"
 [certSign.certTypeStep]
 stepTitle = "Sertifika Biçimi"
 
+[certSign.collab.addParticipants]
+add = "Add {{count}} Participant(s)"
+back = "Back"
+configureSignatures = "Configure Signature Settings"
+continue = "Continue to Signature Settings"
+reasonHelp = "Pre-set a signing reason for these participants (optional, they can override when signing)"
+reasonPlaceholder = "e.g. Approval, Review..."
+selectUsers = "Select Users"
+
+[certSign.collab.finalize]
+button = "Finalize and Load Signed PDF"
+early = "Finalize with Current Signatures"
+
+[certSign.collab.sessionCreation]
+includeSummaryPage = "Include Signature Summary Page"
+includeSummaryPageHelp = "A summary page will be added at the end with all signature metadata. The digital certificate signature boxes on individual pages will be suppressed (wet signatures are unaffected)."
+
+[certSign.collab.sessionDetail]
+addButton = "Add Participants"
+addParticipants = "Add Participants"
+addParticipantsError = "Failed to add participants"
+backToList = "Back to Sessions"
+deleteConfirm = "Are you sure? This cannot be undone."
+deleted = "Session deleted"
+deleteError = "Failed to delete session"
+deleteSession = "Delete Session"
+dueDate = "Due Date"
+finalizeError = "Failed to finalize session"
+loadPdfError = "Failed to load signed PDF"
+loadSignedPdf = "Load Signed PDF into Active Files"
+messageLabel = "Message"
+noAdditionalInfo = "No additional information"
+owner = "Owner"
+participantRemoved = "Participant removed"
+participants = "Participants"
+participantsAdded = "Participants added successfully"
+removeParticipant = "Remove"
+removeParticipantError = "Failed to remove participant"
+selectUsers = "Select users..."
+sessionInfo = "Session Info"
+workbenchTitle = "Session Management"
+
+[certSign.collab.sessionList]
+active = "Active"
+finalized = "Finalized"
+
+[certSign.collab.signatureSettings]
+description = "Configure how signatures will appear for all participants"
+title = "Signature Appearance"
+
+[certSign.collab.signRequest]
+addedToFiles = "Document added to active files"
+addSignature = "Add Your Signature"
+addToFiles = "Add to Active Files"
+advancedSettings = "Advanced Settings"
+backToList = "Back to Sign Requests"
+certificateChoice = "Select a certificate to sign with"
+changeSignature = "Change signature"
+clearSignature = "Clear Signature"
+completeAndSign = "Complete & Sign"
+createNewSignature = "Create New Signature"
+decline = "Decline Request"
+declineButton = "Decline"
+deleteSelected = "Delete selected signature"
+drawSignature = "Draw your signature below"
+dueDate = "Due Date"
+fileTooLarge = "File size must be less than 5MB"
+fontFamily = "Font Family"
+fontSize = "Font Size: {{size}}px"
+fontSizePlaceholder = "Size"
+from = "From"
+invalidCertFile = "Please select a P12 or PFX certificate file"
+invalidFileType = "Please select an image file"
+location = "Location (Optional)"
+locationPlaceholder = "Where are you signing from?"
+message = "Message"
+noCertificate = "Please select a certificate file"
+noSignatures = "Please place at least one signature on the PDF"
+p12File = "P12/PFX Certificate File"
+password = "Certificate Password"
+passwordPlaceholder = "Enter password..."
+penColor = "Pen Color"
+penSize = "Pen Size: {{size}}px"
+placementActive = "Click PDF to place"
+placeSignatureButton = "Place Signature on PDF"
+reason = "Reason (Optional)"
+reasonPlaceholder = "Why are you signing?"
+removeCertFile = "Remove File"
+removeImage = "Remove Image"
+savedSignatures = "Saved Signatures"
+selectFile = "Select Image File"
+selectSignatureTitle = "Select or Create Signature"
+signatureInfo = "These settings are configured by the document owner"
+signaturePlaced = "Signature placed on page"
+signatureSettings = "Signature Settings"
+signatureText = "Signature Text"
+signatureTextPlaceholder = "Enter your name..."
+signatureTypeLabel = "Signature Type"
+signButton = "Sign Document"
+signingTitle = "Signing"
+textColor = "Text Color"
+typeSignature = "Type your name to create a signature"
+uploadCert = "Custom Certificate"
+uploadCertDesc = "Use your own P12/PFX certificate"
+uploadSignature = "Upload your signature image"
+usePersonalCert = "Personal Certificate"
+usePersonalCertDesc = "Auto-generated for your account"
+useServerCert = "Organization Certificate"
+useServerCertDesc = "Shared organization certificate"
+workbenchTitle = "Sign Request"
+
+[certSign.collab.signRequest.canvas]
+colorPickerTitle = "Choose stroke colour"
+continue = "Continue"
+
+[certSign.collab.signRequest.certModal]
+description = "You have placed {{count}} signature(s). Choose your certificate to complete signing."
+sign = "Sign Document"
+title = "Configure Certificate"
+
+[certSign.collab.signRequest.image]
+hint = "Upload a PNG or JPG image of your signature"
+
+[certSign.collab.signRequest.mode]
+move = "Move Signature"
+place = "Place Signature"
+title = "Sign or move mode"
+
+[certSign.collab.signRequest.modeTabs]
+draw = "Draw"
+image = "Upload"
+text = "Type"
+
+[certSign.collab.signRequest.placeSignature]
+message = "Click on the PDF to place your signature"
+title = "Place Signature"
+
+[certSign.collab.signRequest.preview]
+imageAlt = "Selected signature"
+missing = "No preview"
+textFallback = "Signature"
+
+[certSign.collab.signRequest.saved]
+defaultCanvasLabel = "Drawing signature"
+defaultImageLabel = "Uploaded signature"
+defaultLabel = "Signature"
+defaultTextLabel = "Typed signature"
+delete = "Delete signature"
+none = "No saved signatures"
+
+[certSign.collab.signRequest.signatureType]
+draw = "Draw"
+type = "Type"
+upload = "Upload"
+
+[certSign.collab.signRequest.steps]
+back = "Back"
+cancelPlacement = "Cancel Placement"
+certificate = "Certificate"
+clickMultipleTimes = "Click on the PDF multiple times to place signatures. Drag any signature to move or resize it."
+clickToPlace = "Click on the PDF where you would like your signature to appear."
+continue = "Continue to Certificate Selection"
+continueToPlacement = "Continue to Placement"
+continueToReview = "Continue to Review"
+createSignature = "Create Signature"
+invisible = "Invisible"
+location = "Location:"
+multipleSignatures = "{{count}} signatures will be applied to the PDF"
+oneSignature = "1 signature will be applied to the PDF"
+placeOnPdf = "Place on PDF"
+reason = "Reason:"
+reviewTitle = "Review Before Signing"
+signaturePlaced = "Signature placed on page {{page}}. You can adjust the position by clicking again or continue to review."
+visibility = "Visibility:"
+visible = "Visible"
+yourSignatures = "Your Signatures ({{count}})"
+
+[certSign.collab.signRequest.text]
+colorLabel = "Color"
+fontLabel = "Font"
+fontSizeLabel = "Size"
+fontSizePlaceholder = "16"
+label = "Signature Text"
+modalHint = "Enter your name, then click Continue to place it on the PDF."
+placeholder = "Enter your name..."
+
+[certSign.collab.userSelector]
+inviteUsers = "Add Users"
+loadError = "Failed to load users"
+noTeam = "No Team"
+noUsers = "No other users found."
+placeholder = "Select users..."
+
 [certSign.error]
 failed = "İmzalar işlenirken bir hata oluştu."
+
+[certSign.mobile]
+panelActions = "Actions"
+panelDocument = "Document"
+panelPeople = "People"
+
+[certSign.sessions]
+deleted = "Session deleted"
+fetchFailed = "Failed to load session details"
+finalized = "Session finalized"
+loaded = "Signed PDF loaded"
+pdfNotReady = "PDF Not Ready"
+pdfNotReadyDesc = "The signed PDF is being generated. Please try again in a moment."
 
 [certSign.sign]
 results = "İmzalanmış PDF"
@@ -2368,6 +2644,9 @@ title = "İzinleri Değiştir"
 
 [changePermissions.tooltip.warning]
 text = "Bu izinlerin değiştirilemez olmasını sağlamak için, sahip parolasını ayarlamak üzere Parola Ekle aracını kullanın."
+
+[cloudBadge]
+tooltip = "Bu işlem bulut kredilerinizi kullanacak"
 
 [colorPicker]
 title = "Renk seçin"
@@ -2709,9 +2988,11 @@ blackwhite = "Siyah & Beyaz"
 cbrDpi = "Görüntü oluşturma için DPI"
 cbrOptions = "CBR Seçenekleri"
 cbrOutputOptions = "PDF'den CBR'ye Dönüştürme Seçenekleri"
+cbrToPdf = "CBR → PDF"
 cbzDpi = "Görüntü oluşturma için DPI"
 cbzOptions = "CBZ'den PDF'e Seçenekleri"
 cbzOutputOptions = "PDF'den CBZ'ye Seçenekleri"
+cbzToPdf = "CBZ → PDF"
 color = "Renk"
 colorType = "Renk Türü"
 combineImages = "Görüntüleri Birleştir"
@@ -2729,13 +3010,16 @@ desc = "Farklı formatlar arasında dosya dönüştürün"
 downloadConverted = "Dönüştürülen Dosyayı İndir"
 downloadHtml = "PDF yerine ara HTML dosyasını indir"
 dpi = "DPI"
+ebookToPdf = "eBook → PDF"
 emailOptions = "E-postadan PDF'e Seçenekleri"
+emlToPdf = "E-posta → PDF"
 errorConversion = "Dosya dönüştürülürken bir hata oluştu."
 errorNoFiles = "Lütfen dönüştürmek için en az bir dosya seçin."
 errorNoFormat = "Lütfen hem kaynak hem de hedef biçimleri seçin."
 errorNotSupported = "{{from}} biçiminden {{to}} biçimine dönüştürme desteklenmiyor."
 fileFormat = "Dosya Biçimi"
 files = "Dosyalar"
+fileToPdf = "Office/Belge → PDF"
 fillPage = "Sayfayı Doldur"
 fitDocumentToPage = "Belgeyi sayfaya sığdır"
 fitOption = "Sığdırma Seçeneği"
@@ -2763,6 +3047,9 @@ pdfaFormat = "PDF/A biçimi"
 pdfaNote = "PDF/A-1b daha uyumludur, PDF/A-2b daha fazla özelliği destekler."
 pdfaOptions = "PDF/A Seçenekleri"
 pdfOptions = "PDF Seçenekleri"
+pdfToCbr = "PDF → CBR"
+pdfToCbz = "PDF → CBZ"
+pdfToEpub = "PDF → EPUB"
 pdfxDescription = "PDF/X, güvenilir baskı ve grafik alışverişi için ISO standartlı bir PDF alt kümesidir."
 pdfxDigitalSignatureWarning = "PDF dijital imza içeriyor. Bir sonraki adımda kaldırılacaktır."
 pptExt = "PowerPoint (.pptx)"
@@ -2777,6 +3064,7 @@ sourceFormatPlaceholder = "Kaynak biçim"
 strictMode = "Strict Mode"
 strictModeDesc = "Error if conversion is not perfect (uses VeraPDF verification)"
 svgPdfOptions = "SVG to PDF Options"
+svgToPdf = "SVG → PDF"
 svgVectorNote = "SVG files are rendered as vector graphics for crisp output at any resolution. Dimensions from the SVG determine the PDF page size."
 targetFormatPlaceholder = "Hedef biçim"
 textRtf = "Metin/RTF"
@@ -2786,15 +3074,6 @@ webOptions = "Web'den PDF'e Seçenekleri"
 wordDoc = "Word Belgesi"
 wordDocExt = "Word Belgesi (.docx)"
 zoomLevel = "Yakınlaştırma Düzeyi"
-cbrToPdf = "CBR → PDF"
-cbzToPdf = "CBZ → PDF"
-ebookToPdf = "eBook → PDF"
-emlToPdf = "E-posta → PDF"
-fileToPdf = "Office/Belge → PDF"
-pdfToCbr = "PDF → CBR"
-pdfToCbz = "PDF → CBZ"
-pdfToEpub = "PDF → EPUB"
-svgToPdf = "SVG → PDF"
 
 [convert.ebookOptions]
 ebookOptions = "eBook'tan PDF'ye Dönüştürme Seçenekleri"
@@ -2858,6 +3137,77 @@ description = "Bu çerezler, web sitesinin düzgün çalışabilmesi için gerek
 [cookieBanner.services]
 posthog = "PostHog Analytics"
 scarf = "Scarf Pixel"
+
+[credits]
+enableOverageBilling = "Aşım Faturalandırmasını Etkinleştir"
+maybeLater = "Belki sonra"
+upgrade = "Yükselt"
+
+[credits.insufficient]
+brief = "Yetersiz kredi. {{required}} krediye ihtiyacınız var ancak {{current}} var."
+freeTier = "10 kat daha fazla kredi ve sınırsız aşım faturalandırma için Takım'a yükseltin."
+managedMember = "Lütfen yardım için takım liderinizle iletişime geçin."
+message = "{{tool}} çalıştırmak için yeterli krediniz yok. Şu anda {{current}} krediniz var."
+messageWithAmount = "{{tool}} çalıştırmak için {{required}} krediye ihtiyacınız var, ancak yalnızca {{current}} var."
+teamMember = "Kredinizin asla bitmemesi için aşım faturalandırmayı etkinleştirin."
+title = "Yetersiz Kredi"
+
+[credits.modal]
+advancedMonitoring = "Gelişmiş izleme"
+allInOneWorkspace = "Tümü bir arada PDF çalışma alanı (görüntüleyici, araçlar ve ajan)"
+apiSandbox = "API sandbox"
+contactSales = "Satış ile iletişime geçin"
+creditsRemaining = "{{total}} içinden {{current}} kaldı"
+creditsThisMonth = "Aylık krediler"
+current = "Geçerli Plan"
+customPricing = "Özel"
+customSmartFolders = "Özel Akıllı Klasörler"
+dedicatedSupportSlas = "Özel destek ve SLA'lar"
+enterpriseSubscription = "Kurumsal"
+everythingInCredits = "Krediler'deki her şey ve fazlası:"
+everythingInFree = "Ücretsiz'deki her şey ve fazlası:"
+fasterThroughput = "10 kat daha hızlı işleme hızı"
+forRegularWork = "Düzenli PDF çalışmaları için:"
+freeTier = "Ücretsiz Katman"
+fullyPrivateFiles = "Tamamen özel dosyalar"
+largeFileProcessing = "Büyük dosya işleme"
+managedMemberMessage = "Takımınız aracılığıyla sınırsız kredi erişiminiz var. Yardıma ihtiyacınız olursa lütfen takım liderinizle iletişime geçin."
+managedMemberTitle = "Sınırsız Krediler"
+meteringBillingNote = "Aşım kredileri, Takım aboneliğinizle birlikte aylık olarak faturalandırılır. Kullanımınızı istediğiniz zaman hesap ayarlarınızdan takip edebilirsiniz."
+meteringExplanation = "Takım planınız ayda {{credits}} kredi içerir. Bittiğinde, aşım faturalandırma otomatik olarak ek krediler sağlar; böylece çalışmayı asla durdurmak zorunda kalmazsınız."
+meteringIncluded = "Takım ile ayda {{credits}} kredi dahil"
+meteringNeverRunOut = "Krediniz asla bitmesin"
+meteringNoCommitment = "Taahhüt yok, istediğiniz zaman iptal edin"
+meteringPayAsYouGo = "Kullandığın kadar öde"
+meteringPrice = "Ek krediler {{price}}/kredi"
+meteringTitle = "Kullandığın Kadar Öde Aşım Faturalandırması"
+monthlyCredits = "aylık krediler"
+orgWideAccess = "Kuruluş genelinde erişim kontrolleri"
+overage = "aşım"
+perMonth = "/ay"
+popular = "Popüler"
+premiumAiModels = "Premium AI modelleri"
+prioritySupport = "Öncelikli destek"
+privateDocCloud = "Özel Belge Bulutu"
+ragFineTuning = "RAG + ince ayar"
+secureApiAccess = "Güvenli API erişimi"
+selfHostLink = "Belgeleri ve planları inceleyin"
+selfHostPrompt = "Kendi sunucunuzda barındırmak mı istiyorsunuz?"
+standardThroughput = "Standart işleme hızı"
+subtitle = "10 kat kredi ve daha hızlı işleme için Takım'a yükseltin."
+subtitlePro = "Kredinizin asla bitmemesi için otomatik aşım faturalandırmayı etkinleştirin."
+teamLeaderOnly = "Yalnızca takım liderleri aşım faturalandırmayı etkinleştirebilir"
+teamSubscription = "Takım"
+titleExhausted = "Ücretsiz kredilerinizi kullandınız"
+titleExhaustedPro = "Kredileriniz tükendi"
+unlimitedApiAccess = "Sınırsız API erişimi"
+unlimitedMonthlyCredits = "Site Lisansı"
+unlimitedSeats = "Sınırsız kullanıcı"
+
+[credits.modal.features]
+everythingInCredits = "Krediler'deki her şey ve fazlası:"
+everythingInFree = "Ücretsiz'deki her şey ve fazlası:"
+forRegularWork = "Düzenli PDF çalışmaları için:"
 
 [crop]
 autoCrop = "Boşlukları otomatik kırp"
@@ -3175,10 +3525,14 @@ addFiles = "Dosya Ekle"
 [fileManager]
 active = "Aktif"
 addToUpload = "Yüklemeye Ekle"
+changesNotUploaded = "Changes not uploaded"
 clearAll = "Tümünü Temizle"
 clearSelection = "Seçimi Temizle"
 clickToUpload = "Dosya yüklemek için tıklayın"
 closeFile = "Dosyayı Kapat"
+cloudFile = "Cloud file"
+copyCreated = "Copy saved to this device."
+copyFailed = "Could not create a copy."
 delete = "Sil"
 deleteAll = "Tümünü Sil"
 deleteSelected = "Seçilenleri Sil"
@@ -3197,14 +3551,24 @@ fileSize = "Boyut"
 filesSelected = "dosya seçildi"
 filesStored = "dosya depolandı"
 fileVersion = "Sürüm"
+filterAll = "All"
+filterLocal = "Local"
+filterSharedByMe = "Shared by me"
+filterSharedWithMe = "Shared with me"
 googleDrive = "Google Drive"
 googleDriveNotAvailable = "Google Drive entegrasyonu kullanılamıyor"
 googleDriveShort = "Drive"
 hideHistory = "Geçmişi Gizle"
 lastModified = "Son Değiştirilme"
+lastSynced = "Last synced"
+leaveShare = "Remove from my list"
+leaveShareFailed = "Could not remove the shared file."
+leaveShareSuccess = "Removed from your shared list."
 loadingFiles = "Dosyalar yükleniyor..."
 loadingHistory = "Geçmiş Yükleniyor..."
 localFiles = "Yerel Dosyalar"
+localOnly = "Local only"
+makeCopy = "Make a copy"
 mobileShort = "Mobil"
 mobileUpload = "Mobil Yükleme"
 mobileUploadNotAvailable = "Mobil yükleme etkin değil"
@@ -3217,14 +3581,35 @@ openFile = "Dosya Aç"
 openFiles = "Dosyaları Aç"
 openInFileEditor = "Dosya Düzenleyicide Aç"
 openInPageEditor = "Sayfa Düzenleyicide Aç"
+owner = "Owner"
+ownerUnknown = "Unknown"
 recent = "Son"
 reloadFiles = "Dosyaları Yeniden Yükle"
+removeBoth = "Remove from both"
+removeFilePrompt = "This file is saved on this device and on your server. Where would you like to remove it from?"
+removeFileTitle = "Remove file"
+removeLocalOnly = "This device only"
+removeServerFailed = "Could not remove the file from the server."
+removeServerOnly = "Server only"
+removeServerOnlyPrompt = "This file is stored only on your server. Would you like to remove it from the server?"
+removeServerSuccess = "Removed from server."
+removeSharedPrompt = "This file is shared with you. You can remove it from this device or your shared list."
+removeSharedServerOnlyBlockedPrompt = "This file is shared with you and stored only on the server."
+removeSharedServerOnlyPrompt = "This file is shared with you and stored only on the server. Remove it from your list?"
 restore = "Geri Yükle"
 saveSelected = "Seçilenleri Kaydet"
 searchFiles = "Dosyalarda ara..."
 selectAll = "Tümünü Seç"
 selectedCount = "{{count}} seçildi"
 selectedFiles = "Seçilen Dosyalar"
+share = "Share"
+sharedByYou = "Shared by you"
+sharedEditNoticeBody = "You do not have edit rights to the server version of this file. Any edits you make will be saved as a local copy."
+sharedEditNoticeConfirm = "Got it"
+sharedEditNoticeTitle = "Read-only server copy"
+sharedWithYou = "Shared with you"
+shareSelected = "Share Selected"
+sharing = "Sharing"
 showAll = "Tümünü Göster"
 showHistory = "Geçmişi Göster"
 sortByDate = "Tarihe Göre Sırala"
@@ -3234,14 +3619,19 @@ storage = "Depolama"
 storageCleared = "Tarayıcı depolamayı temizledi. Dosyalar kaldırıldı. Lütfen yeniden yükleyin."
 storageError = "Depolama hatası oluştu"
 storageLow = "Depolama alanı azalıyor. Eski dosyaları kaldırmayı düşünün."
+storageState = "Storage"
 subtitle = "Araçlar arasında kolay erişim için depolamanıza dosya ekleyin"
 supportMessage = "Sınırsız kapasite için tarayıcı veritabanı depolaması tarafından desteklenir"
+synced = "Synced"
 title = "PDF Dosyaları Yükle"
 toolChain = "Uygulanan Araçlar"
 totalSelected = "Toplam Seçilen"
 unsupported = "Desteklenmiyor"
 unzip = "Zip'ten Çıkar"
+updateOnServer = "Update on Server"
 uploadError = "Bazı dosyalar yüklenemedi."
+uploadSelected = "Upload Selected"
+uploadToServer = "Upload to Server"
 
 [files]
 addFiles = "Dosya ekle"
@@ -3473,6 +3863,77 @@ javaScript = "JavaScript"
 layers = "Katmanlar"
 multimedia = "Multimedya"
 
+[groupSigning.steps]
+back = "Back"
+completed = "Completed"
+current = "Current"
+stepLabel = "Step {{number}}"
+
+[groupSigning.steps.configureDefaults]
+continue = "Continue to Review"
+invisible = "Signatures will be invisible (metadata only)"
+locationLabel = "Location:"
+preview = "Preview"
+reasonLabel = "Reason:"
+title = "Configure Signature Settings"
+visible = "Signatures will be visible on page {{page}}"
+
+[groupSigning.steps.review]
+document = "Document"
+dueDate = "Due Date (Optional)"
+dueDatePlaceholder = "Select due date..."
+invisible = "Invisible (metadata only)"
+location = "Location:"
+logo = "Logo:"
+logoHidden = "No logo"
+logoShown = "Stirling PDF logo shown"
+participantCount = "{{count}} participant(s) will sign in order"
+participants = "Participants"
+reason = "Reason:"
+send = "Send Signing Requests"
+signatureSettings = "Signature Settings"
+title = "Review Session Details"
+titleShort = "Review & Send"
+visibility = "Visibility:"
+visible = "Visible on page {{page}}"
+
+[groupSigning.steps.selectDocument]
+continue = "Continue to Participant Selection"
+noFile = "Please select a single PDF file from your active files to create a signing session."
+selectedFile = "Selected document"
+title = "Select Document"
+
+[groupSigning.steps.selectParticipants]
+continue = "Continue to Signature Settings"
+count = "{{count}} participant(s) selected"
+label = "Select participants"
+placeholder = "Choose participants to sign..."
+title = "Choose Participants"
+
+[groupSigning.tooltip]
+header = "About Group Signing"
+
+[groupSigning.tooltip.finalization]
+bullet1 = "All signatures are applied in the participant order you specified"
+bullet2 = "You can finalize with partial signatures if needed"
+bullet3 = "Once finalized, the session cannot be modified"
+description = "Once all participants have signed (or you choose to finalize early), you can generate the final signed PDF."
+title = "Finalization Process"
+
+[groupSigning.tooltip.roles]
+bullet1 = "Owner (you): Creates session, configures signature defaults, finalizes document"
+bullet2 = "Participants: Create their signature, choose certificate, place on PDF"
+bullet3 = "Participants cannot modify signature visibility, reason, or location settings"
+description = "You control the signature appearance settings for all participants."
+title = "Participant Roles"
+
+[groupSigning.tooltip.sequential]
+bullet1 = "First participant must sign before the second can access the document"
+bullet2 = "Ensures proper signing order for legal compliance"
+bullet3 = "You can reorder participants by dragging them in the list"
+description = "Participants sign documents in the order you specify. Each signer receives a notification when it is their turn."
+title = "Sequential Signing"
+
 [guestBanner]
 dismiss = "Afişi kapat"
 message = "Çalışmanızı kaydetmek, daha fazla özelliğe erişmek ve projeyi desteklemek için ücretsiz bir hesap oluşturun."
@@ -3535,10 +3996,6 @@ title = "Açıklama Ekle"
 desc = "PDF eylemlerini birbirine bağlayarak çok adımlı iş akışları oluşturun. Tekrarlayan görevler için idealdir."
 tags = "iş_akışı,sıralı,otomasyon"
 title = "Otomatikleştir"
-
-[home.formFill]
-desc = "PDF form alanlarını görsel bir düzenleyiciyle etkileşimli olarak doldurun"
-title = "Formu Doldur"
 
 [home.autoRename]
 desc = "Algılanan başlığına göre bir PDF dosyasını otomatik olarak yeniden adlandırır"
@@ -3634,6 +4091,10 @@ title = "Sayfaları Çıkar"
 desc = "PDF'ten tüm etkileşimli öğeleri ve formları kaldırır"
 tags = "basitleştir,kaldır,etkileşimli"
 title = "Düzleştir"
+
+[home.formFill]
+desc = "PDF form alanlarını görsel bir düzenleyiciyle etkileşimli olarak doldurun"
+title = "Formu Doldur"
 
 [home.getPdfInfo]
 desc = "PDF'ler hakkında mümkün olan her türlü bilgiyi toplar"
@@ -3785,11 +4246,6 @@ desc = "Çizim, metin veya resim ile PDF'e imza ekler"
 tags = "imza,imzala"
 title = "İmzala"
 
-[home.timestampPdf]
-desc = "PDF'nizin ne zaman var olduğunu kanıtlamak için bir RFC 3161 belge zaman damgası ekleyin"
-tags = "timestamp,RFC 3161,TSA,zaman damgası otoritesi,belge zaman damgası,mevcudiyet kanıtı,zaman damgası belirteci,güvenilir zaman damgası,imzayı zaman damgalama,noter onayı"
-title = "PDF'yi Zaman Damgala"
-
 [home.split]
 desc = "PDF'leri birden fazla belgeye ayırın"
 tags = "böl,ayır,parçala"
@@ -3809,6 +4265,11 @@ title = "PDF'yi Bölümlere Göre Böl"
 desc = "API dokümantasyonunu görüntüleyin ve uç noktaları test edin"
 tags = "API,dokümantasyon,test"
 title = "API Dokümantasyonu"
+
+[home.timestampPdf]
+desc = "PDF'nizin ne zaman var olduğunu kanıtlamak için bir RFC 3161 belge zaman damgası ekleyin"
+tags = "timestamp,RFC 3161,TSA,zaman damgası otoritesi,belge zaman damgası,mevcudiyet kanıtı,zaman damgası belirteci,güvenilir zaman damgası,imzayı zaman damgalama,noter onayı"
+title = "PDF'yi Zaman Damgala"
 
 [home.unlockPDFForms]
 desc = "Form alanlarını düzenlenebilir hâle getir."
@@ -3922,6 +4383,18 @@ nav = "Lisanslar"
 title = "3. Taraf Lisansları"
 version = "Sürüm"
 
+[localMode]
+toolUnavailable = "Bu araç bir hesap gerektirir. Kullanmak için Stirling Cloud'da oturum açın veya kendi barındırılan bir sunucuya bağlanın."
+
+[localMode.banner]
+message = "Tüm araçların kilidini açmak için oturum açın."
+signIn = "Oturum Aç"
+title = "Yerelde çalışıyor"
+
+[localMode.toolPicker]
+message = "Tüm araçların kilidini açmak için oturum açın."
+signIn = "Oturum Aç"
+
 [login]
 accountCreatedSuccess = "Hesap başarıyla oluşturuldu! Artık giriş yapabilirsiniz."
 alreadyLoggedIn = "Zaten şu cihazlarda oturum açılmış:"
@@ -3982,12 +4455,12 @@ sendResetLink = "Sıfırlama bağlantısı gönder"
 sessionExpired = "Oturumunuzun süresi doldu. Lütfen tekrar giriş yapın."
 signin = "Giriş Yap"
 signInAnonymously = "Misafir olarak kaydol"
-subtitle = "Stirling PDF'de yeniden oturum açın"
 signingIn = "Giriş yapılıyor..."
 signinTitle = "Lütfen giriş yapınız."
 signInWith = "Şununla giriş yap"
 signOut = "Çıkış Yap"
 ssoSignIn = "Tek Oturum Açma ile Giriş Yap"
+subtitle = "Stirling PDF'de yeniden oturum açın"
 title = "Giriş Yap"
 toManySessions = "Çok fazla aktif oturumunuz var"
 unexpectedError = "Beklenmeyen hata: {{message}}"
@@ -4301,15 +4774,6 @@ viewSwitcher = "PDF'lerinizi nasıl görüntülemek istediğinizi seçmek için 
 workbench = "Burası <strong>Çalışma Alanı</strong> - PDF'lerinizi görüntüleyip düzenlediğiniz ana alandır."
 wrapUp = "Her şey hazır! Uygulamanın ana alanlarını ve bunları nasıl kullanacağınızı öğrendiniz. Bu turu tekrar görmek istediğinizde istediğiniz zaman <strong>Yardım</strong> düğmesine tıklayın."
 
-[onboarding.freeTrial]
-afterTrialWithoutPayment = "Denemeniz bittiğinde ücretsiz katmanla devam edeceksiniz. Pro erişimini sürdürmek için bir ödeme yöntemi ekleyin."
-afterTrialWithPayment = "Deneme bittiğinde Pro aboneliğiniz otomatik olarak başlayacak."
-body = "Deneme süreniz boyunca Stirling PDF Pro özelliklerine tam erişiminiz var. Sınırsız dönüştürme, daha büyük dosya boyutları ve öncelikli işlemden yararlanın."
-daysRemaining = "{{days}} gün kaldı"
-daysRemainingSingular = "{{days}} gün kaldı"
-title = "30 Günlük Pro Denemeniz"
-trialEnds = "Deneme {{date}} tarihinde bitiyor"
-
 [onboarding.buttons]
 back = "Geri"
 download = "İndir →"
@@ -4322,6 +4786,15 @@ skipTheTour = "Turu atla"
 body = "Stirling, bir masaüstü uygulaması olarak en iyi şekilde çalışır. Çevrimdışı kullanabilir, belgelere daha hızlı erişebilir ve düzenlemeleri bilgisayarınızda yerel olarak yapabilirsiniz."
 title = "İndir"
 titleWithOs = "{{osLabel}} için indir"
+
+[onboarding.freeTrial]
+afterTrialWithoutPayment = "Denemeniz bittiğinde ücretsiz katmanla devam edeceksiniz. Pro erişimini sürdürmek için bir ödeme yöntemi ekleyin."
+afterTrialWithPayment = "Deneme bittiğinde Pro aboneliğiniz otomatik olarak başlayacak."
+body = "Deneme süreniz boyunca Stirling PDF Pro özelliklerine tam erişiminiz var. Sınırsız dönüştürme, daha büyük dosya boyutları ve öncelikli işlemden yararlanın."
+daysRemaining = "{{days}} gün kaldı"
+daysRemainingSingular = "{{days}} gün kaldı"
+title = "30 Günlük Pro Denemeniz"
+trialEnds = "Deneme {{date}} tarihinde bitiyor"
 
 [onboarding.planOverview]
 adminBodyLoginDisabled = "Oturum açma modunu etkinleştirdiğinizde kullanıcıları yönetebilir, ayarları yapılandırabilir ve sunucu sağlığını izleyebilirsiniz. Sunucunuzdaki ilk <strong>{{freeTierLimit}}</strong> kişi Stirling'i ücretsiz kullanır."
@@ -4458,106 +4931,6 @@ title = "Sayfa Düzenleyici"
 zoomIn = "Yakınlaştır"
 zoomOut = "Uzaklaştır"
 
-[viewer]
-cannotPreviewFile = "Dosya önizlenemiyor"
-dualPageView = "Çift Sayfa Görünümü"
-firstPage = "İlk Sayfa"
-lastPage = "Son Sayfa"
-nextPage = "Sonraki Sayfa"
-onlyPdfSupported = "Görüntüleyici yalnızca PDF dosyalarını destekler. Bu dosya farklı bir biçimde görünüyor."
-previousPage = "Önceki Sayfa"
-singlePageView = "Tek Sayfa Görünümü"
-unknownFile = "Bilinmeyen dosya"
-zoomIn = "Yakınlaştır"
-zoomOut = "Uzaklaştır"
-
-[viewer.attachments]
-title = "Ekler"
-searchPlaceholder = "Eklerde ara"
-noSupport = "Bu görüntüleyici için ek desteği mevcut değil."
-noDocument = "Eklerini görmek için bir PDF açın."
-loading = "Ekler yükleniyor..."
-empty = "Bu belgede ek yok"
-noMatch = "Aramanızla eşleşen ek yok"
-
-[viewer.comments]
-title = "Yorumlar"
-hint = "Yorum, Metin Ekle veya Metni Değiştir araçlarıyla yorum bırakın. Bunlar burada sayfaya göre görünecektir."
-placeholder = "Yorumunuzu yazın..."
-pageLabel = "Sayfa {{page}}"
-oneComment = "1 yorum"
-nComments = "{{count}} yorum"
-addCommentPlaceholder = "Yorum ekle..."
-addLink = "Bağlantı ekle"
-goToLink = "Bağlantıya git"
-addComment = "Yorum ekle"
-viewComment = "Yorumu görüntüle"
-addReplyPlaceholder = "Yanıt ekle..."
-saveReply = "Yanıtı kaydet"
-send = "Gönder"
-moreActions = "Diğer işlemler"
-typeComment = "Yorum"
-typeInsertText = "Metin Ekle"
-typeReplaceText = "Metni Değiştir"
-locateAnnotation = "Belgede konumlandır"
-deleteTitle = "Açıklamayı yorumlardan kaldır?"
-deleteDescription = "Bu açıklamaya bir yorum eklenmiş. Açıklamayı koruyup kenar çubuğundan yalnızca yorumu kaldırabilir veya hepsini silebilirsiniz."
-removeCommentOnly = "Yalnızca yorumu kaldır"
-deleteAnnotationAndComment = "Açıklamayı ve yorumu sil"
-
-[viewer.formBar]
-title = "Form Alanları"
-unsavedBadge = "Kaydedilmemiş"
-unsavedDesc = "Kaydedilmemiş değişiklikleriniz var"
-hasFieldsDesc = "Bu PDF doldurulabilir alanlar içeriyor"
-dismiss = "Kapat"
-apply = "Değişiklikleri Uygula"
-download = "PDF'yi İndir"
-
-[rightRail]
-closeSelected = "Seçilen Dosyaları Kapat"
-selectAll = "Tümünü Seç"
-deselectAll = "Seçimi Kaldır"
-selectByNumber = "Sayfa Numaralarına Göre Seç"
-deleteSelected = "Seçilen Sayfaları Sil"
-closePdf = "PDF'yi Kapat"
-exportAll = "PDF'yi Dışa Aktar"
-downloadSelected = "Seçilen Dosyaları İndir"
-annotations = "Açıklamalar"
-exportSelected = "Seçilen Sayfaları Dışa Aktar"
-formFill = "Formu Doldur"
-saveChanges = "Değişiklikleri Kaydet"
-toggleAttachments = "Ekleri Göster/Gizle"
-toggleTheme = "Temayı Değiştir"
-language = "Dil"
-toggleAnnotations = "Açıklamaların Görünürlüğünü Değiştir"
-search = "PDF Ara"
-panMode = "Kaydırma Modu"
-applyRedactionsFirst = "Önce karartmaları uygula"
-rotateLeft = "Sola Döndür"
-rotateRight = "Sağa Döndür"
-toggleSidebar = "Kenar Çubuğunu Aç/Kapat"
-toggleBookmarks = "Yer imlerini aç/kapat"
-toggleComments = "Yorumlar"
-print = "PDF'yi Yazdır"
-ruler = "Cetvel / Ölçüm"
-readAloud = "Sesli Oku"
-readAloudSpeed = "Hız"
-readAloudLanguage = "Dil"
-selectLanguage = "Dil seçin"
-draw = "Çiz"
-redact = "Karart"
-exitRedaction = "Karartma Modundan Çık"
-save = "Kaydet"
-downloadAll = "Tümünü İndir"
-saveAll = "Tümünü Kaydet"
-saveAs = "Farklı Kaydet"
-
-[textAlign]
-left = "Sol"
-center = "Orta"
-right = "Sağ"
-
 [pageExtracter]
 header = "Sayfaları Çıkar"
 placeholder = "(örneğin 1,2,8 veya 4,7,12-16 ya da 2n-1)"
@@ -4580,10 +4953,24 @@ tags = "birleştir,kompozit,tek-görünüm,düzenle"
 title = "Çoklu Sayfa Düzeni"
 top = "Üst Kenar Boşluğu"
 
-[pageLayout.mode]
-default = "Varsayılan"
-custom = "Özel"
-label = "Mod:"
+[pageLayout.advanced.tooltip.arrangement]
+bullet1 = "Satırlara Göre: Önce her satırı doldurur."
+bullet2 = "Sütunlara Göre: Önce her sütunu doldurur."
+text = "Sayfaların ızgarayı satır satır mı yoksa sütun sütun mu dolduracağını kontrol eder."
+title = "Sayfa Yerleşimi"
+
+[pageLayout.advanced.tooltip.header]
+title = "Gelişmiş Yerleşim Seçenekleri"
+
+[pageLayout.advanced.tooltip.orientation]
+text = "Nihai yaprak yönünü seçin. Dikey uzun içerikler için daha iyi çalışırken, yatay daha geniş düzenlere uygundur."
+title = "Yönlendirme"
+
+[pageLayout.advanced.tooltip.readingDirection]
+bullet1 = "LTR: Soldan sağa sıra."
+bullet2 = "RTL: Sağdan sola sıra."
+text = "Izgaradaki yatay sıralamayı belirler; soldan-sağa ve sağdan-sola belgeler için faydalıdır."
+title = "Okuma Yönü"
 
 [pageLayout.arrangement]
 byColumns = "Sütunlara Göre"
@@ -4598,100 +4985,86 @@ label = "Yerleşim Sırası:"
 
 [pageLayout.error]
 failed = "Çok sayfalı yerleşim oluşturulurken bir hata oluştu."
-outerVerticalMarginsTooLarge = "Üst/Alt kenar boşlukları bu sayfa boyutu için çok büyük."
-outerHorizontalMarginsTooLarge = "Sol/Sağ kenar boşlukları bu sayfa boyutu için çok büyük."
 innerMarginTooLarge = "Seçili yerleşim için iç kenar boşluğu çok büyük."
+outerHorizontalMarginsTooLarge = "Sol/Sağ kenar boşlukları bu sayfa boyutu için çok büyük."
+outerVerticalMarginsTooLarge = "Üst/Alt kenar boşlukları bu sayfa boyutu için çok büyük."
 
-[pageLayout.orientation]
-landscape = "Yatay"
-portrait = "Dikey"
-label = "Yönlendirme:"
-
-[pageLayout.readingDirection]
-ltr = "Soldan Sağa"
-rtl = "Sağdan Sola"
-label = "Okuma Yönü:"
-
-[pageLayout.tooltip.header]
-title = "Sayfa Yerleşimi Rehberi"
-
-[pageLayout.tooltip.overview]
-title = "Sayfa Yerleşimi nedir?"
-text = "Elden dağıtım için veya kağıt tasarrufu amacıyla birden çok sayfayı tek bir yaprağa sığdırın."
-
-[pageLayout.tooltip.mode]
-title = "Mod"
-text = "Izgaranın nasıl yapılandırılacağını seçin:"
-bullet1 = "Varsayılan: Bir hazır ayar seçin, ızgara otomatik hesaplanır."
-bullet2 = "Özel: Satır ve sütunları manuel ayarlayın."
-
-[pageLayout.tooltip.pagesPerSheet]
-title = "Kağıt Başına Sayfa (Varsayılan Mod)"
-text = "Kağıt başına kaç sayfa olacağını seçin (ör. 4 → 2×2, 9 → 3×3)."
-
-[pageLayout.tooltip.rowsCols]
-title = "Satırlar ve Sütunlar (Özel Mod)"
-text = "Kesin ızgara boyutlarını ayarlayın. Kağıt başına toplam sayfa = satır × sütun."
-
-[pageLayout.tooltip.orientation]
-title = "Yönlendirme"
-text = "Çıktı yaprağının yönünü ayarlar:"
-bullet1 = "Dikey: Eninden uzun."
-bullet2 = "Yatay: Boyundan geniş."
-
-[pageLayout.tooltip.arrangement]
-title = "Sayfa Yerleşimi"
-text = "Sayfaların ızgarayı doldurma sırasını kontrol eder:"
-bullet1 = "Satırlara Göre: Satır satır doldurur (soldan sağa veya sağdan sola)."
-bullet2 = "Sütunlara Göre: Yukarıdan aşağıya, sütun sütun doldurur."
-
-[pageLayout.tooltip.readingDirection]
-title = "Okuma Yönü"
-text = "Sayfaların yatay sırasını kontrol eder:"
-bullet1 = "LTR: Soldan sağa."
-bullet2 = "RTL: Sağdan sola."
-
-[pageLayout.tooltip.addBorder]
+[pageLayout.marginsBorders.tooltip.borders]
+text = "Yerleştirilen her sayfanın etrafına çizgiler çizmek için kenarlıkları etkinleştirin. Bu, görsel ayrım veya kırpma için yardımcı olabilir."
 title = "Kenarlık Ekle"
-text = "Her sayfa hücresinin etrafına kesim kılavuzları veya görsel ayrım için kenarlık çizgileri çizer."
+
+[pageLayout.marginsBorders.tooltip.borderWidth]
+text = "Kenarlık kalınlığı yalnızca kenarlıklar etkinleştirildiğinde uygulanır. Daha yüksek değerler daha kalın çizgiler üretir."
+title = "Kenarlık Kalınlığı"
 
 [pageLayout.marginsBorders.tooltip.header]
 title = "Kenar Boşlukları ve Kenarlıklar"
 
-[pageLayout.marginsBorders.tooltip.margins]
-title = "Kenar Boşlukları"
-text = "Tam yaprak çıktı etrafındaki boşluğu kontrol etmek için üst, alt, sol ve sağ kenar boşluklarını kullanın."
-
 [pageLayout.marginsBorders.tooltip.innerMargin]
-title = "İç Kenar Boşluğu"
 text = "İç kenar boşluğu, sayfa ızgarasındaki hücreler arasında boşluk ekleyerek ayrımı ve okunabilirliği artırır."
+title = "İç Kenar Boşluğu"
 
-[pageLayout.marginsBorders.tooltip.borders]
+[pageLayout.marginsBorders.tooltip.margins]
+text = "Tam yaprak çıktı etrafındaki boşluğu kontrol etmek için üst, alt, sol ve sağ kenar boşluklarını kullanın."
+title = "Kenar Boşlukları"
+
+[pageLayout.mode]
+custom = "Özel"
+default = "Varsayılan"
+label = "Mod:"
+
+[pageLayout.orientation]
+label = "Yönlendirme:"
+landscape = "Yatay"
+portrait = "Dikey"
+
+[pageLayout.readingDirection]
+label = "Okuma Yönü:"
+ltr = "Soldan Sağa"
+rtl = "Sağdan Sola"
+
+[pageLayout.tooltip.addBorder]
+text = "Her sayfa hücresinin etrafına kesim kılavuzları veya görsel ayrım için kenarlık çizgileri çizer."
 title = "Kenarlık Ekle"
-text = "Yerleştirilen her sayfanın etrafına çizgiler çizmek için kenarlıkları etkinleştirin. Bu, görsel ayrım veya kırpma için yardımcı olabilir."
 
-[pageLayout.marginsBorders.tooltip.borderWidth]
-title = "Kenarlık Kalınlığı"
-text = "Kenarlık kalınlığı yalnızca kenarlıklar etkinleştirildiğinde uygulanır. Daha yüksek değerler daha kalın çizgiler üretir."
-
-[pageLayout.advanced.tooltip.header]
-title = "Gelişmiş Yerleşim Seçenekleri"
-
-[pageLayout.advanced.tooltip.orientation]
-title = "Yönlendirme"
-text = "Nihai yaprak yönünü seçin. Dikey uzun içerikler için daha iyi çalışırken, yatay daha geniş düzenlere uygundur."
-
-[pageLayout.advanced.tooltip.arrangement]
+[pageLayout.tooltip.arrangement]
+bullet1 = "Satırlara Göre: Satır satır doldurur (soldan sağa veya sağdan sola)."
+bullet2 = "Sütunlara Göre: Yukarıdan aşağıya, sütun sütun doldurur."
+text = "Sayfaların ızgarayı doldurma sırasını kontrol eder:"
 title = "Sayfa Yerleşimi"
-text = "Sayfaların ızgarayı satır satır mı yoksa sütun sütun mu dolduracağını kontrol eder."
-bullet1 = "Satırlara Göre: Önce her satırı doldurur."
-bullet2 = "Sütunlara Göre: Önce her sütunu doldurur."
 
-[pageLayout.advanced.tooltip.readingDirection]
+[pageLayout.tooltip.header]
+title = "Sayfa Yerleşimi Rehberi"
+
+[pageLayout.tooltip.mode]
+bullet1 = "Varsayılan: Bir hazır ayar seçin, ızgara otomatik hesaplanır."
+bullet2 = "Özel: Satır ve sütunları manuel ayarlayın."
+text = "Izgaranın nasıl yapılandırılacağını seçin:"
+title = "Mod"
+
+[pageLayout.tooltip.orientation]
+bullet1 = "Dikey: Eninden uzun."
+bullet2 = "Yatay: Boyundan geniş."
+text = "Çıktı yaprağının yönünü ayarlar:"
+title = "Yönlendirme"
+
+[pageLayout.tooltip.overview]
+text = "Elden dağıtım için veya kağıt tasarrufu amacıyla birden çok sayfayı tek bir yaprağa sığdırın."
+title = "Sayfa Yerleşimi nedir?"
+
+[pageLayout.tooltip.pagesPerSheet]
+text = "Kağıt başına kaç sayfa olacağını seçin (ör. 4 → 2×2, 9 → 3×3)."
+title = "Kağıt Başına Sayfa (Varsayılan Mod)"
+
+[pageLayout.tooltip.readingDirection]
+bullet1 = "LTR: Soldan sağa."
+bullet2 = "RTL: Sağdan sola."
+text = "Sayfaların yatay sırasını kontrol eder:"
 title = "Okuma Yönü"
-text = "Izgaradaki yatay sıralamayı belirler; soldan-sağa ve sağdan-sola belgeler için faydalıdır."
-bullet1 = "LTR: Soldan sağa sıra."
-bullet2 = "RTL: Sağdan sola sıra."
+
+[pageLayout.tooltip.rowsCols]
+text = "Kesin ızgara boyutlarını ayarlayın. Kağıt başına toplam sayfa = satır × sütun."
+title = "Satırlar ve Sütunlar (Özel Mod)"
 
 [pageRemover]
 header = "PDF Sayfa silici"
@@ -4777,6 +5150,9 @@ title = "İpuçları"
 autoClose = "Bu pencere otomatik olarak kapanacaktır..."
 billingPeriod = "Faturalandırma Dönemi"
 canCloseWindow = "Bu pencereyi şimdi kapatabilirsiniz."
+checkoutInstructions = "Yeni açılan tarayıcı penceresinde satın almayı tamamlayın. Ödeme tamamlandıktan sonra buraya dönün ve faturalandırma bilgilerinizi yenilemek için aşağıdaki düğmeye tıklayın."
+checkoutOpened = "Ödeme Tarayıcıda Açıldı"
+closeLater = "Bunu Daha Sonra Yapacağım"
 emailInvalid = "Lütfen geçerli bir e-posta adresi girin"
 enterpriseNote = "Koltuklar ödeme adımında ayarlanabilir (1-1000)."
 error = "Ödeme Hatası"
@@ -4798,6 +5174,7 @@ perMonth = "/ay"
 perYear = "/yıl"
 preparing = "Ödeme hazırlanıyor..."
 redirecting = "Güvenli ödeme sayfasına yönlendiriliyor..."
+refreshBilling = "Ödemeyi Tamamladım - Faturalandırmayı Yenile"
 stripeNotConfigured = "Stripe Yapılandırılmadı"
 stripeNotConfiguredMessage = "Stripe ödeme entegrasyonu yapılandırılmadı. Lütfen yöneticinizle iletişime geçin."
 success = "Ödeme Başarılı!"
@@ -4809,10 +5186,6 @@ upgradeCompleteMessage = "Aboneliğiniz başarıyla yükseltildi. Mevcut lisans 
 upgradeSuccess = "Ödeme başarılı! Aboneliğiniz yükseltildi. Lisansınız sunucunuza güncellendi. Kısa süre içinde bir onay e-postası alacaksınız."
 upgradeTitle = "{{planName}} planına yükselt"
 yearly = "Yıllık"
-checkoutOpened = "Ödeme Tarayıcıda Açıldı"
-checkoutInstructions = "Yeni açılan tarayıcı penceresinde satın almayı tamamlayın. Ödeme tamamlandıktan sonra buraya dönün ve faturalandırma bilgilerinizi yenilemek için aşağıdaki düğmeye tıklayın."
-refreshBilling = "Ödemeyi Tamamladım - Faturalandırmayı Yenile"
-closeLater = "Bunu Daha Sonra Yapacağım"
 
 [payment.emailStage]
 continue = "Devam et"
@@ -5036,13 +5409,6 @@ prompt = "Tabloyu çıkarmak için sayfa seçin"
 submit = "Çıkart"
 title = "PDF'den CSV'ye"
 
-[PDFToXLSX]
-header = "PDF'den Excel'e"
-prompt = "Tabloları çıkarmak için sayfaları seçin"
-submit = "Dönüştür"
-title = "PDF'den Excel'e (XLSX)"
-tags = "e-tablo,excel,xlsx,tablo,çıkar,dönüştür"
-
 [PDFToHTML]
 credit = "Bu hizmet dosya dönüşümü için pdftohtml kullanır."
 header = "PDF'den HTML'e"
@@ -5141,6 +5507,13 @@ title = "PDF'den Word'e"
 [PDFToWord.selectText]
 1 = "Çıktı dosya formatı"
 
+[PDFToXLSX]
+header = "PDF'den Excel'e"
+prompt = "Tabloları çıkarmak için sayfaları seçin"
+submit = "Dönüştür"
+tags = "e-tablo,excel,xlsx,tablo,çıkar,dönüştür"
+title = "PDF'den Excel'e (XLSX)"
+
 [PDFToXML]
 credit = "Bu hizmet dosya dönüşümü için LibreOffice kullanır."
 header = "PDF'den XML'e"
@@ -5206,10 +5579,10 @@ manage = "Yönet"
 perMonth = "/ay"
 perSeat = "/koltuk"
 popular = "Popüler"
-selectPlan = "Plan Seç"
-selectCredits = "Kredi Miktarını Seçin"
-showComparison = "Tüm Özellikleri Karşılaştır"
 purchase = "Satın Al"
+selectCredits = "Kredi Miktarını Seçin"
+selectPlan = "Plan Seç"
+showComparison = "Tüm Özellikleri Karşılaştır"
 totalCost = "Toplam Maliyet"
 upgrade = "Yükselt"
 withServer = "+ Sunucu Planı"
@@ -5218,19 +5591,29 @@ withServer = "+ Sunucu Planı"
 subtitle = "Mevcut abonelik ayrıntılarınız"
 title = "Aktif Plan"
 
+[plan.api]
+large = "5.000 Kredi"
+medium = "1.000 Kredi"
+small = "500 Kredi"
+xsmall = "100 Kredi"
+
+[plan.apiPackages]
+subtitle = "Uygulamalarınız için API kredi satın alın"
+title = "API Kredi Paketleri"
+
 [plan.availablePlans]
-subtitle = "İhtiyaçlarınıza uygun planı seçin"
 loadError = "Plan fiyatları yüklenemedi. Varsayılan değerler kullanılıyor."
+subtitle = "İhtiyaçlarınıza uygun planı seçin"
 title = "Mevcut Planlar"
 
 [plan.enterprise]
-siteLicense = "Site Lisansı"
 highlight1 = "Özel fiyatlandırma"
 highlight2 = "Özel destek"
 highlight3 = "En yeni özellikler"
 name = "Kurumsal"
 requiresServer = "Sunucu gerektirir"
 requiresServerMessage = "Enterprise'a yükseltmeden önce lütfen önce Sunucu planına yükseltin."
+siteLicense = "Site Lisansı"
 
 [plan.feature]
 api = "API Erişimi"
@@ -5302,16 +5685,6 @@ successMessage = "Lisansınız başarıyla etkinleştirildi. Bu pencereyi şimdi
 name = "Takım"
 siteLicense = "Site Lisansı"
 
-[plan.api]
-large = "5.000 Kredi"
-medium = "1.000 Kredi"
-small = "500 Kredi"
-xsmall = "100 Kredi"
-
-[plan.apiPackages]
-subtitle = "Uygulamalarınız için API kredi satın alın"
-title = "API Kredi Paketleri"
-
 [plan.trial]
 badge = "Deneme"
 continueWithFree = "Ücretsiz ile Devam Et"
@@ -5326,77 +5699,6 @@ subscribeToPro = "Pro'ya Abone Ol"
 subscriptionScheduled = "Abonelik planlandı - {{date}} tarihinde başlar"
 title = "Ücretsiz Deneme Etkin"
 
-[credits]
-enableOverageBilling = "Aşım Faturalandırmasını Etkinleştir"
-maybeLater = "Belki sonra"
-upgrade = "Yükselt"
-
-[credits.modal]
-advancedMonitoring = "Gelişmiş izleme"
-allInOneWorkspace = "Tümü bir arada PDF çalışma alanı (görüntüleyici, araçlar ve ajan)"
-apiSandbox = "API sandbox"
-contactSales = "Satış ile iletişime geçin"
-creditsRemaining = "{{total}} içinden {{current}} kaldı"
-creditsThisMonth = "Aylık krediler"
-current = "Geçerli Plan"
-customPricing = "Özel"
-customSmartFolders = "Özel Akıllı Klasörler"
-dedicatedSupportSlas = "Özel destek ve SLA'lar"
-enterpriseSubscription = "Kurumsal"
-everythingInCredits = "Krediler'deki her şey ve fazlası:"
-everythingInFree = "Ücretsiz'deki her şey ve fazlası:"
-fasterThroughput = "10 kat daha hızlı işleme hızı"
-forRegularWork = "Düzenli PDF çalışmaları için:"
-freeTier = "Ücretsiz Katman"
-fullyPrivateFiles = "Tamamen özel dosyalar"
-largeFileProcessing = "Büyük dosya işleme"
-managedMemberMessage = "Takımınız aracılığıyla sınırsız kredi erişiminiz var. Yardıma ihtiyacınız olursa lütfen takım liderinizle iletişime geçin."
-managedMemberTitle = "Sınırsız Krediler"
-meteringBillingNote = "Aşım kredileri, Takım aboneliğinizle birlikte aylık olarak faturalandırılır. Kullanımınızı istediğiniz zaman hesap ayarlarınızdan takip edebilirsiniz."
-meteringExplanation = "Takım planınız ayda {{credits}} kredi içerir. Bittiğinde, aşım faturalandırma otomatik olarak ek krediler sağlar; böylece çalışmayı asla durdurmak zorunda kalmazsınız."
-meteringIncluded = "Takım ile ayda {{credits}} kredi dahil"
-meteringNoCommitment = "Taahhüt yok, istediğiniz zaman iptal edin"
-meteringNeverRunOut = "Krediniz asla bitmesin"
-meteringPayAsYouGo = "Kullandığın kadar öde"
-meteringPrice = "Ek krediler {{price}}/kredi"
-meteringTitle = "Kullandığın Kadar Öde Aşım Faturalandırması"
-monthlyCredits = "aylık krediler"
-orgWideAccess = "Kuruluş genelinde erişim kontrolleri"
-overage = "aşım"
-perMonth = "/ay"
-popular = "Popüler"
-premiumAiModels = "Premium AI modelleri"
-prioritySupport = "Öncelikli destek"
-privateDocCloud = "Özel Belge Bulutu"
-ragFineTuning = "RAG + ince ayar"
-secureApiAccess = "Güvenli API erişimi"
-selfHostLink = "Belgeleri ve planları inceleyin"
-selfHostPrompt = "Kendi sunucunuzda barındırmak mı istiyorsunuz?"
-standardThroughput = "Standart işleme hızı"
-subtitle = "10 kat kredi ve daha hızlı işleme için Takım'a yükseltin."
-subtitlePro = "Kredinizin asla bitmemesi için otomatik aşım faturalandırmayı etkinleştirin."
-teamLeaderOnly = "Yalnızca takım liderleri aşım faturalandırmayı etkinleştirebilir"
-teamSubscription = "Takım"
-titleExhausted = "Ücretsiz kredilerinizi kullandınız"
-titleExhaustedPro = "Kredileriniz tükendi"
-unlimitedApiAccess = "Sınırsız API erişimi"
-unlimitedMonthlyCredits = "Site Lisansı"
-unlimitedSeats = "Sınırsız kullanıcı"
-
-[credits.modal.features]
-everythingInCredits = "Krediler'deki her şey ve fazlası:"
-everythingInFree = "Ücretsiz'deki her şey ve fazlası:"
-forRegularWork = "Düzenli PDF çalışmaları için:"
-
-[credits.insufficient]
-brief = "Yetersiz kredi. {{required}} krediye ihtiyacınız var ancak {{current}} var."
-freeTier = "10 kat daha fazla kredi ve sınırsız aşım faturalandırma için Takım'a yükseltin."
-managedMember = "Lütfen yardım için takım liderinizle iletişime geçin."
-message = "{{tool}} çalıştırmak için yeterli krediniz yok. Şu anda {{current}} krediniz var."
-messageWithAmount = "{{tool}} çalıştırmak için {{required}} krediye ihtiyacınız var, ancak yalnızca {{current}} var."
-teamMember = "Kredinizin asla bitmemesi için aşım faturalandırmayı etkinleştirin."
-title = "Yetersiz Kredi"
-
 [printFile]
 header = "Dosyayı Yazıcıya Yazdır"
 submit = "Yazdır"
@@ -5406,21 +5708,274 @@ title = "Dosya Yazdır"
 1 = "Yazdırılacak Dosyayı Seçin"
 2 = "Yazıcı Adını Girin"
 
+[provider.googledrive]
+name = "Google Drive"
+scope = "Dosya İçe Aktarma"
+
+[provider.googledrive.apiKey]
+description = "Google Cloud Console'dan Google Picker API için Google API Anahtarı"
+label = "API Anahtarı"
+
+[provider.googledrive.appId]
+description = "Google Cloud Console'dan Google Drive Uygulama Kimliği"
+label = "Uygulama Kimliği"
+
+[provider.googledrive.clientId]
+description = "Google Cloud Console'dan Google OAuth 2.0 İstemci Kimliği"
+label = "İstemci Kimliği"
+
+[provider.googledrive.enabled]
+description = "Kullanıcıların doğrudan Google Drive'dan dosya içe aktarmasına izin ver"
+label = "Google Drive Dosya Seçiciyi Etkinleştir"
+
+[provider.oauth2.generic]
+name = "Genel OAuth2"
+scope = "SSO"
+
+[provider.oauth2.generic.autoCreateUser]
+description = "İlk OAuth2 oturum açışında kullanıcı hesaplarını otomatik olarak oluştur"
+label = "Kullanıcıları Otomatik Oluştur"
+
+[provider.oauth2.generic.blockRegistration]
+description = "OAuth2 üzerinden yeni kullanıcı kaydını engelle"
+label = "Kaydı Engelle"
+
+[provider.oauth2.generic.clientId]
+description = "Sağlayıcınızdan alınan OAuth2 istemci kimliği"
+label = "İstemci Kimliği"
+
+[provider.oauth2.generic.clientSecret]
+description = "Sağlayıcınızdan alınan OAuth2 istemci sırrı"
+label = "İstemci Sırrı"
+
+[provider.oauth2.generic.enabled]
+description = "Özel bir OAuth2 sağlayıcısı kullanarak kimlik doğrulamayı etkinleştirin"
+label = "Genel OAuth2'yi Etkinleştir"
+
+[provider.oauth2.generic.issuer]
+description = "OpenID Connect Keşfi'ni destekleyen sağlayıcı (/.well-known/openid-configuration)"
+label = "Veren URL'si"
+
+[provider.oauth2.generic.provider]
+description = "OAuth2 sağlayıcınızın adı (örn. Azure AD, Okta)"
+label = "Sağlayıcı Adı"
+
+[provider.oauth2.generic.scopes]
+description = "Virgülle ayrılmış OAuth2 kapsamları"
+label = "Kapsamlar"
+
+[provider.oauth2.generic.useAsUsername]
+description = "Kullanıcı adı olarak kullanılacak alan"
+label = "Kullanıcı Adı Olarak Kullan"
+
+[provider.oauth2.github]
+scope = "Oturum açma kimlik doğrulaması"
+
+[provider.oauth2.github.clientId]
+description = "GitHub Developer Settings'ten OAuth2 istemci kimliği"
+label = "İstemci Kimliği"
+
+[provider.oauth2.github.clientSecret]
+description = "GitHub Developer Settings'ten OAuth2 istemci sırrı"
+label = "İstemci Sırrı"
+
+[provider.oauth2.github.scopes]
+description = "Virgülle ayrılmış OAuth2 kapsamları"
+label = "Kapsamlar"
+
+[provider.oauth2.github.useAsUsername]
+description = "Kullanıcı adı olarak kullanılacak alan (email, login, name)"
+label = "Kullanıcı Adı Olarak Kullan"
+
+[provider.oauth2.google]
+scope = "Oturum açma kimlik doğrulaması"
+
+[provider.oauth2.google.clientId]
+description = "Google Cloud Console'dan OAuth2 istemci kimliği"
+label = "İstemci Kimliği"
+
+[provider.oauth2.google.clientSecret]
+description = "Google Cloud Console'dan OAuth2 istemci sırrı"
+label = "İstemci Sırrı"
+
+[provider.oauth2.google.scopes]
+description = "Virgülle ayrılmış OAuth2 kapsamları"
+label = "Kapsamlar"
+
+[provider.oauth2.google.useAsUsername]
+description = "Kullanıcı adı olarak kullanılacak alan (email, name, given_name, family_name)"
+label = "Kullanıcı Adı Olarak Kullan"
+
+[provider.oauth2.keycloak]
+scope = "SSO"
+
+[provider.oauth2.keycloak.clientId]
+description = "Keycloak'tan OAuth2 istemci kimliği"
+label = "İstemci Kimliği"
+
+[provider.oauth2.keycloak.clientSecret]
+description = "Keycloak'tan OAuth2 istemci sırrı"
+label = "İstemci Sırrı"
+
+[provider.oauth2.keycloak.issuer]
+description = "Keycloak realm'inin OpenID Connect Keşif uç noktasının URL'si"
+label = "Yayıncı URL'si"
+
+[provider.oauth2.keycloak.scopes]
+description = "Virgülle ayrılmış OAuth2 kapsamları"
+label = "Kapsamlar"
+
+[provider.oauth2.keycloak.useAsUsername]
+description = "Kullanıcı adı olarak kullanılacak alan (email, name, given_name, family_name, preferred_username)"
+label = "Kullanıcı Adı Olarak Kullan"
+
+[provider.saml2]
+name = "SAML2"
+scope = "SSO (SAML)"
+
+[provider.saml2.autoCreateUser]
+description = "İlk SAML2 oturum açışında kullanıcı hesaplarını otomatik olarak oluşturun"
+label = "Kullanıcıları Otomatik Oluştur"
+
+[provider.saml2.blockRegistration]
+description = "SAML2 üzerinden yeni kullanıcı kaydını engelle"
+label = "Kaydı Engelle"
+
+[provider.saml2.enabled]
+description = "SAML2 kimlik doğrulamasını etkinleştirin (yalnızca Kurumsal)"
+label = "SAML2'yi Etkinleştir"
+
+[provider.saml2.idpCert]
+description = "Sertifika yolu (örn. classpath:okta.cert)"
+label = "IDP Sertifikası"
+
+[provider.saml2.idpIssuer]
+description = "Sağlayıcınızın kimliği"
+label = "IDP Veren"
+
+[provider.saml2.idpMetadataUri]
+description = "Sağlayıcınızın meta verileri için URI"
+label = "IDP Meta Verisi URI'si"
+
+[provider.saml2.idpSingleLoginUrl]
+description = "SSO başlatma için URL"
+label = "IDP Tek Oturum Açma URL'si"
+
+[provider.saml2.idpSingleLogoutUrl]
+description = "SLO başlatma için URL"
+label = "IDP Tek Oturum Kapatma URL'si"
+
+[provider.saml2.privateKey]
+description = "Özel anahtar yolunuz"
+label = "Özel Anahtar"
+
+[provider.saml2.provider]
+description = "SAML2 sağlayıcınızın adı"
+label = "Sağlayıcı Adı"
+
+[provider.saml2.registrationId]
+description = "Hizmet Sağlayıcı (SP) uygulamanızın adı"
+label = "Kayıt Kimliği"
+
+[provider.saml2.spCert]
+description = "İmzalama sertifikanızın yolu"
+label = "SP Sertifikası"
+
+[provider.smtp]
+name = "SMTP Posta"
+scope = "E-posta Bildirimleri"
+
+[provider.smtp.enabled]
+description = "E-posta bildirimlerini ve SMTP işlevselliğini etkinleştirin"
+label = "Postayı Etkinleştir"
+
+[provider.smtp.from]
+description = "Gönderici olarak kullanılacak e-posta adresi"
+label = "Kimden Adresi"
+
+[provider.smtp.host]
+description = "SMTP sunucunuzun ana makine adı veya IP adresi"
+label = "SMTP Sunucusu"
+
+[provider.smtp.password]
+description = "SMTP kimlik doğrulaması için parola"
+label = "SMTP Parolası"
+
+[provider.smtp.port]
+description = "SMTP bağlantısı için bağlantı noktası numarası (genellikle 25, 465 veya 587)"
+label = "SMTP Bağlantı Noktası"
+
+[provider.smtp.username]
+description = "SMTP kimlik doğrulaması için kullanıcı adı"
+label = "SMTP Kullanıcı Adı"
+
 [quickAccess]
+access = "Access"
+accessAddPerson = "Add another person"
+accessBack = "Back"
+accessCopyLink = "Copy link"
+accessEmail = "Email Address"
+accessEmailPlaceholder = "name@company.com"
+accessFileLabel = "File"
+accessGeneral = "General Access"
+accessInviteTitle = "Invite People"
+accessOwner = "Owner"
+accessPanel = "Document access"
+accessPeople = "People with access"
+accessRemove = "Remove"
+accessRestricted = "Restricted"
+accessRestrictedHint = "Only people with access can open"
+accessRole = "Role"
+accessRoleCommenter = "Commenter"
+accessRoleEditor = "Editor"
+accessRoleViewer = "Viewer"
+accessSelectedFile = "Selected file"
+accessSendInvite = "Send Invite"
+accessTitle = "Document Access"
+accessYou = "You"
 account = "Hesap"
+activeSessions = "Active Sessions"
+activeTab = "Active"
 activity = "Etkinlik"
 adminSettings = "Admin Ayarları"
+allSessions = "All Sessions"
 allTools = "All Tools"
 automate = "Otomatik"
+back = "Back"
+certSign = "Certificate Sign"
+completedSessions = "Completed Sessions"
+completedTab = "Completed"
 config = "Ayarlar"
+createNew = "Create New Request"
+createSession = "Create Signing Request"
+dueDate = "Due date (optional)"
 files = "Dosyalar"
+filterDeclined = "Declined"
+filterMine = "Mine"
+filterOverdue = "Overdue"
+filterSigned = "Signed"
 help = "Yardım"
+newRequest = "New Request"
+noActiveSessions = "No pending sign requests or active sessions"
+noCompletedSessions = "No completed sessions"
+noFile = "No file selected"
 read = "Oku"
 reader = "Okuyucu"
+refresh = "Refresh"
+requestSignatures = "Request Signatures"
+searchDocuments = "Search documents…"
+selectedFile = "Selected file"
+selectSingleFileToRequest = "Select a single PDF file to request signatures"
+selectUsers = "Select users to sign"
+selectUsersPlaceholder = "Choose participants..."
+sendingRequest = "Sending..."
 settings = "Ayarlar"
 showMeAround = "Bana etrafı göster"
 sign = "İmzala"
+signatureRequests = "Signature Requests"
+signYourself = "Sign Yourself"
 tours = "Turlar"
+wetSign = "Add Signature"
 
 [quickAccess.helpMenu]
 adminTour = "Yönetici Turu"
@@ -5461,15 +6016,15 @@ title = "Sansürlenecek Kelimeler"
 failed = "PDF sansürlenirken bir hata oluştu."
 
 [redact.manual]
+activate = "Karartma Aracını Etkinleştir"
+active = "Karartma Modu Etkin"
 apply = "Uygula"
 applyChanges = "Değişiklikleri Uygula"
 applyRedactions = "Apply Redactions"
 applyWarning = "⚠️ Kalıcı uygulama, geri alınamaz ve altındaki veriler silinir"
 boxRedaction = "Kutu çizerek sansürleme"
-colourPicker = "Renk Seçici"
 colorLabel = "Karartma Rengi"
-active = "Karartma Modu Etkin"
-activate = "Karartma Aracını Etkinleştir"
+colourPicker = "Renk Seçici"
 controlsTitle = "Manuel Karartma Kontrolleri"
 convertPDFToImageLabel = "PDF'yi PDF-Image'a dönüştür (Kutunun arkasındaki metni kaldırmak için kullanılır)"
 export = "Dışa Aktar"
@@ -5865,6 +6420,45 @@ title = "Yüksek Kontrast"
 text = "PDF'deki tüm renkleri tamamen ters çevirerek negatif benzeri bir etki oluşturur. Düşük ışık koşullarında göz yorgunluğunu azaltmak veya belgelerin koyu mod sürümlerini oluşturmak için kullanışlıdır."
 title = "Tüm Renkleri Ters Çevir"
 
+[rightRail]
+annotations = "Açıklamalar"
+applyRedactionsFirst = "Önce karartmaları uygula"
+closePdf = "PDF'yi Kapat"
+closeSelected = "Seçilen Dosyaları Kapat"
+deleteSelected = "Seçilen Sayfaları Sil"
+deselectAll = "Seçimi Kaldır"
+downloadAll = "Tümünü İndir"
+downloadSelected = "Seçilen Dosyaları İndir"
+draw = "Çiz"
+exitRedaction = "Karartma Modundan Çık"
+exportAll = "PDF'yi Dışa Aktar"
+exportSelected = "Seçilen Sayfaları Dışa Aktar"
+formFill = "Formu Doldur"
+language = "Dil"
+panMode = "Kaydırma Modu"
+print = "PDF'yi Yazdır"
+readAloud = "Sesli Oku"
+readAloudLanguage = "Dil"
+readAloudSpeed = "Hız"
+redact = "Karart"
+rotateLeft = "Sola Döndür"
+rotateRight = "Sağa Döndür"
+ruler = "Cetvel / Ölçüm"
+save = "Kaydet"
+saveAll = "Tümünü Kaydet"
+saveAs = "Farklı Kaydet"
+saveChanges = "Değişiklikleri Kaydet"
+search = "PDF Ara"
+selectAll = "Tümünü Seç"
+selectByNumber = "Sayfa Numaralarına Göre Seç"
+selectLanguage = "Dil seçin"
+toggleAnnotations = "Açıklamaların Görünürlüğünü Değiştir"
+toggleAttachments = "Ekleri Göster/Gizle"
+toggleBookmarks = "Yer imlerini aç/kapat"
+toggleComments = "Yorumlar"
+toggleSidebar = "Kenar Çubuğunu Aç/Kapat"
+toggleTheme = "Temayı Değiştir"
+
 [rotate]
 rotateLeft = "Saat yönünün tersine döndür"
 rotateRight = "Saat yönünde döndür"
@@ -5887,32 +6481,6 @@ text = "PDF sayfalarınızı 90 derecelik artışlarla saat yönünde veya saat 
 
 [rotate.tooltip.header]
 title = "Döndürme Ayarları Genel Bakış"
-
-[timestampPdf]
-completed = "PDF başarıyla zaman damgalandı"
-desc = "Güvenilir bir Time Stamp Authority (TSA) sunucusu kullanarak PDF'nize bir RFC 3161 belge zaman damgası ekleyin."
-filenamePrefix = "zaman-damgalı"
-results = "Zaman Damgası Sonuçları"
-submit = "Zaman Damgası Uygula"
-title = "PDF'yi Zaman Damgala"
-
-[timestampPdf.error]
-failed = "PDF zaman damgalanırken bir hata oluştu."
-generic = "Zaman damgalama başarısız"
-
-[timestampPdf.files]
-placeholder = "Başlamak için ana görünümde bir PDF dosyası seçin"
-
-[timestampPdf.options]
-note = "Yalnızca belgenizin SHA-256 özeti TSA sunucusuna gönderilir; PDF dosyasının kendisi asla TSA sunucusuna gönderilmez."
-title = "Zaman Damgası Sunucusu (TSA)"
-
-[timestampPdf.options.tsaUrl]
-desc = "Güvenilir bir Zaman Damgası Otoritesi seçin"
-label = "Bir TSA sunucusu seçin"
-
-[timestampPdf.steps]
-settings = "Ayarlar"
 
 [sanitize]
 completed = "Temizleme başarıyla tamamlandı"
@@ -6050,11 +6618,44 @@ toolNotAvailableLocally = "Stirling-PDF sunucunuz çevrimdışı ve \"{{endpoint
 expired = "Oturumunuzun süresi doldu. Lütfen sayfayı yenileyip tekrar deneyin."
 refreshPage = "Sayfayı Yenile"
 
+[sessionManagement.tooltip]
+header = "Managing Signing Sessions"
+
+[sessionManagement.tooltip.addParticipants]
+bullet1 = "New participants added to the end of signing order"
+bullet2 = "Cannot add participants after session is finalized"
+bullet3 = "Each participant receives a notification when it's their turn"
+description = "You can add more participants to an active session at any time before finalization."
+title = "Adding Participants"
+
+[sessionManagement.tooltip.finalization]
+bullet1 = "<b>Full finalization</b>: All participants have signed"
+bullet2 = "<b>Partial finalization</b>: Some participants haven't signed yet"
+bullet3 = "Unsigned participants will be excluded from the final document"
+bullet4 = "Once finalized, you can load the signed PDF into active files"
+description = "Finalization combines all signatures into a single signed PDF. This action cannot be undone."
+title = "Session Finalization"
+
+[sessionManagement.tooltip.participantRemoval]
+bullet1 = "Cannot remove participants who have already signed"
+bullet2 = "Removed participants no longer receive notifications"
+bullet3 = "Signing order adjusts automatically"
+description = "Participants can be removed from sessions before they sign."
+title = "Removing Participants"
+
+[sessionManagement.tooltip.signatureOrder]
+bullet1 = "Each signature is applied sequentially to the PDF"
+bullet2 = "Later signers can see earlier signatures"
+bullet3 = "Critical for approval workflows and legal chains of custody"
+description = "The order you specify when creating the session determines who signs first."
+title = "Signature Order"
+
 [settings.configuration]
 advanced = "Gelişmiş"
 database = "Veritabanı"
 endpoints = "Uç Noktalar"
 features = "Özellikler"
+storageSharing = "File Storage & Sharing"
 systemSettings = "Sistem Ayarları"
 title = "Yapılandırma"
 
@@ -6070,70 +6671,6 @@ user = "Şu olarak oturum açıldı"
 local = "Yalnızca Yerel"
 saas = "Stirling Cloud"
 selfhosted = "Öz Barındırılan"
-
-[settings.planBilling]
-currentPlan = "Geçerli Plan"
-loading = "Faturalandırma bilgileri yükleniyor..."
-notAvailable = "Plan ve Faturalandırma yalnızca Stirling Cloud'a bağlıyken kullanılabilir (SaaS modu)."
-title = "Plan ve Faturalandırma"
-
-[settings.planBilling.billing]
-manageBilling = "Faturalandırmayı Yönet"
-nextBillingDate = "Sonraki faturalandırma tarihi"
-overageCost = "Geçerli aşım maliyeti: {{amount}} ({{credits}} kredi)"
-
-[settings.planBilling.credits]
-estimatedCost = "Tahmini maliyet: {{amount}}"
-freeTierInfo = "Ücretsiz plan ayda {{freeCredits}} kredi içerir. {{teamCredits}} kredi/ay ve kullandıkça öde aşım faturalandırma için Takım'a yükseltin."
-included = "{{count}} kredi/ay (dahil)"
-noOverage = "Bu ay aşım ücreti yok. Dahil olan {{count}} kredinizi kullanıyorsunuz."
-overage = "+ {{count}} aşım"
-overageInfo = "Aşım kredileri, kredi başına {{price}} üzerinden faturalandırılır. Yalnızca aylık hakkınızın ötesinde kullandıklarınız için ödeme yaparsınız."
-title = "Kredi Kullanımı"
-
-[settings.planBilling.errors]
-fetchFailed = "Faturalandırma verileri alınamadı"
-retry = "Yeniden dene"
-
-[settings.planBilling.status]
-active = "Aktif"
-canceled = "İptal edildi"
-pastDue = "Vadesi geçmiş"
-trial = "Deneme"
-
-[settings.planBilling.tier]
-enterprise = "Kurumsal"
-enterpriseDescription = "Özel kurumsal özellikler ve destek"
-free = "Ücretsiz"
-freeDescription = "Aylık 50 kredi"
-team = "Takım"
-teamBadge = "Takım"
-teamDescription = "Ayda 500 kredi dahil, kesintisiz hizmet için otomatik aşım faturalandırma"
-teamTooltipCredits = "Takım planı ayda {{credits}} kredi içerir."
-teamTooltipFineprint = "Dahil kredilerin ötesinde kullandıklarınız için ödeme yapın."
-teamTooltipOverage = "Kesintisiz hizmet için {{price}}/kredi üzerinden otomatik aşım faturalandırma."
-
-[settings.planBilling.team]
-managedByTeam = "Takım tarafından yönetiliyor"
-memberCount = "{{count}} takım üyesi"
-
-[settings.planBilling.trial]
-daysRemaining = "{{days}} gün kaldı"
-daysRemainingFull = "Denemeniz {{days}} gün içinde sona eriyor"
-endDate = "Bitiş: {{date}}"
-endsOn = "Deneme bitişi"
-title = "Ücretsiz Deneme Aktif"
-
-[settings.planBilling.upgrade]
-cta = "Takım'a Yükseltin"
-featureApi = "Otomasyon için API erişimi"
-featureCredits = "Ayda {{teamCredits}} kredi (Ücretsiz'de {{freeCredits}} yerine)"
-featureMembers = "Sınırsız takım üyesi"
-featureSupport = "Öncelikli destek"
-featureThroughput = "Daha hızlı işleme hızı"
-opensInBrowser = "Yükseltmeyi tamamlamak için tarayıcıda açılır"
-subtitle = "Takım'a yükseltme ile:"
-title = "Planınızı Yükseltin"
 
 [settings.developer]
 apiKeys = "API Anahtarları"
@@ -6217,6 +6754,70 @@ plan = "Plan"
 title = "Lisanslama ve Analitik"
 usageAnalytics = "Kullanım Analitiği"
 
+[settings.planBilling]
+currentPlan = "Geçerli Plan"
+loading = "Faturalandırma bilgileri yükleniyor..."
+notAvailable = "Plan ve Faturalandırma yalnızca Stirling Cloud'a bağlıyken kullanılabilir (SaaS modu)."
+title = "Plan ve Faturalandırma"
+
+[settings.planBilling.billing]
+manageBilling = "Faturalandırmayı Yönet"
+nextBillingDate = "Sonraki faturalandırma tarihi"
+overageCost = "Geçerli aşım maliyeti: {{amount}} ({{credits}} kredi)"
+
+[settings.planBilling.credits]
+estimatedCost = "Tahmini maliyet: {{amount}}"
+freeTierInfo = "Ücretsiz plan ayda {{freeCredits}} kredi içerir. {{teamCredits}} kredi/ay ve kullandıkça öde aşım faturalandırma için Takım'a yükseltin."
+included = "{{count}} kredi/ay (dahil)"
+noOverage = "Bu ay aşım ücreti yok. Dahil olan {{count}} kredinizi kullanıyorsunuz."
+overage = "+ {{count}} aşım"
+overageInfo = "Aşım kredileri, kredi başına {{price}} üzerinden faturalandırılır. Yalnızca aylık hakkınızın ötesinde kullandıklarınız için ödeme yaparsınız."
+title = "Kredi Kullanımı"
+
+[settings.planBilling.errors]
+fetchFailed = "Faturalandırma verileri alınamadı"
+retry = "Yeniden dene"
+
+[settings.planBilling.status]
+active = "Aktif"
+canceled = "İptal edildi"
+pastDue = "Vadesi geçmiş"
+trial = "Deneme"
+
+[settings.planBilling.team]
+managedByTeam = "Takım tarafından yönetiliyor"
+memberCount = "{{count}} takım üyesi"
+
+[settings.planBilling.tier]
+enterprise = "Kurumsal"
+enterpriseDescription = "Özel kurumsal özellikler ve destek"
+free = "Ücretsiz"
+freeDescription = "Aylık 50 kredi"
+team = "Takım"
+teamBadge = "Takım"
+teamDescription = "Ayda 500 kredi dahil, kesintisiz hizmet için otomatik aşım faturalandırma"
+teamTooltipCredits = "Takım planı ayda {{credits}} kredi içerir."
+teamTooltipFineprint = "Dahil kredilerin ötesinde kullandıklarınız için ödeme yapın."
+teamTooltipOverage = "Kesintisiz hizmet için {{price}}/kredi üzerinden otomatik aşım faturalandırma."
+
+[settings.planBilling.trial]
+daysRemaining = "{{days}} gün kaldı"
+daysRemainingFull = "Denemeniz {{days}} gün içinde sona eriyor"
+endDate = "Bitiş: {{date}}"
+endsOn = "Deneme bitişi"
+title = "Ücretsiz Deneme Aktif"
+
+[settings.planBilling.upgrade]
+cta = "Takım'a Yükseltin"
+featureApi = "Otomasyon için API erişimi"
+featureCredits = "Ayda {{teamCredits}} kredi (Ücretsiz'de {{freeCredits}} yerine)"
+featureMembers = "Sınırsız takım üyesi"
+featureSupport = "Öncelikli destek"
+featureThroughput = "Daha hızlı işleme hızı"
+opensInBrowser = "Yükseltmeyi tamamlamak için tarayıcıda açılır"
+subtitle = "Takım'a yükseltme ile:"
+title = "Planınızı Yükseltin"
+
 [settings.policiesPrivacy]
 legal = "Yasal"
 privacy = "Gizlilik"
@@ -6253,6 +6854,9 @@ security = "Güvenlik"
 telegram = "Telegram"
 title = "Güvenlik ve Kimlik Doğrulama"
 
+[settings.team]
+title = "Takım"
+
 [settings.tooltips]
 enableLoginFirst = "Önce oturum açma modunu etkinleştirin"
 requiresEnterprise = "Enterprise lisansı gerektirir"
@@ -6262,21 +6866,6 @@ people = "Kişiler"
 teams = "Ekipler"
 title = "Çalışma Alanı"
 
-[settings.team]
-title = "Takım"
-
-[localMode]
-toolUnavailable = "Bu araç bir hesap gerektirir. Kullanmak için Stirling Cloud'da oturum açın veya kendi barındırılan bir sunucuya bağlanın."
-
-[localMode.banner]
-message = "Tüm araçların kilidini açmak için oturum açın."
-signIn = "Oturum Aç"
-title = "Yerelde çalışıyor"
-
-[localMode.toolPicker]
-message = "Tüm araçların kilidini açmak için oturum açın."
-signIn = "Oturum Aç"
-
 [setup]
 description = "Stirling PDF'yi nasıl kullanmak istediğinizi seçerek başlayın"
 welcome = "Stirling PDF'ye hoş geldiniz"
@@ -6284,7 +6873,6 @@ welcome = "Stirling PDF'ye hoş geldiniz"
 [setup.login]
 connectingTo = "Bağlanılıyor:"
 hideInstructions = "Yönergeleri gizle"
-skipSignIn = "Oturum açmadan devam et"
 instructions = "Stirling PDF sunucunuzda oturum açmayı etkinleştirmek için:"
 instructionsEnvVar = "Ortam değişkenini ayarlayın:"
 instructionsOrYml = "Veya settings.yml içinde:"
@@ -6294,6 +6882,7 @@ orContinueWith = "Veya e-postayla devam edin"
 serverRequirement = "Not: Sunucuda oturum açma etkin olmalıdır."
 showInstructions = "Nasıl etkinleştirilir?"
 signInWith = "Şununla oturum aç"
+skipSignIn = "Oturum açmadan devam et"
 sso = "Tek Oturum Açma"
 submit = "Oturum Aç"
 subtitle = "Devam etmek için kimlik bilgilerinizi girin"
@@ -6529,6 +7118,46 @@ saved = "Kaydedildi"
 text = "Metin"
 title = "İmza Türü"
 
+[signatureSettings.tooltip]
+header = "Signature Appearance Settings"
+
+[signatureSettings.tooltip.location]
+bullet1 = "Examples: \"New York, USA\", \"London Office\", \"Remote\""
+bullet2 = "Not the same as page position"
+bullet3 = "May be required for certain legal jurisdictions"
+description = "Optional geographic location where the signature was applied. Stored in certificate metadata."
+title = "Signature Location"
+
+[signatureSettings.tooltip.logo]
+bullet1 = "Displayed alongside signature and text"
+bullet2 = "Supports PNG, JPG formats"
+bullet3 = "Enhances professional appearance"
+description = "Add a company logo to visible signatures for branding and authenticity."
+title = "Company Logo"
+
+[signatureSettings.tooltip.reason]
+bullet1 = "Examples: \"Approval\", \"Contract Agreement\", \"Review Complete\""
+bullet2 = "Visible in PDF signature properties"
+bullet3 = "Useful for audit trails and compliance"
+description = "Optional text explaining why the document is being signed. Stored in certificate metadata."
+title = "Signature Reason"
+
+[signatureSettings.tooltip.visibility]
+bullet1 = "<b>Visible</b>: Signature appears on PDF with custom appearance"
+bullet2 = "<b>Invisible</b>: Certificate embedded without visual mark"
+bullet3 = "Invisible signatures still provide cryptographic validation"
+description = "Controls whether the signature is visible on the document or embedded invisibly."
+title = "Signature Visibility"
+
+[signRequest]
+declined = "Sign request declined"
+fetchFailed = "Failed to load sign request"
+signed = "Document signed successfully"
+
+[signSession]
+created = "Signing request sent"
+createFailed = "Failed to create signing request"
+
 [signup]
 accountCreatedSuccessfully = "Hesap başarıyla oluşturuldu! Artık giriş yapabilirsiniz."
 alreadyHaveAccount = "Zaten bir hesabınız var mı? Giriş yapın"
@@ -6608,15 +7237,15 @@ desc = "Ayırıcı sayfalarla otomatik bölme"
 name = "Ayırıcı Sayfa"
 tooltip = "Taramada belgeler arasına QR kodlu ayırıcı sayfalar kullanın"
 
-[split.methods.byPoster]
-name = "Yazdırılabilir Parçalar"
-desc = "Büyük sayfaları yazdırılabilir boyutlara bölün"
-tooltip = "Aşırı büyük sayfaları standart kağıtta (A4, Letter vb.) yazdırmaya uygun daha küçük parçalara ayırın"
-
 [split.methods.byPages]
 desc = "Belirli sayfaları çıkar (1,3,5-10)"
 name = "Sayfa Numaraları"
 tooltip = "Virgülle ayrılmış sayfa numaraları veya tire ile aralıklar girin"
+
+[split.methods.byPoster]
+desc = "Büyük sayfaları yazdırılabilir boyutlara bölün"
+name = "Yazdırılabilir Parçalar"
+tooltip = "Aşırı büyük sayfaları standart kağıtta (A4, Letter vb.) yazdırmaya uygun daha küçük parçalara ayırın"
 
 [split.methods.bySections]
 desc = "Sayfaları ızgara bölümlerine ayır"
@@ -6644,27 +7273,27 @@ title = "Bölme Yönteminizi Seçin"
 text = "PDF belgenizi nasıl bölmek istediğinizi seçin. Her yöntem farklı kullanım durumları ve belge türleri için optimize edilmiştir."
 title = "Bölme Yöntemi Seçimi"
 
+[split.poster]
+rightToLeft = "Sağdan sola böl"
+
+[split.poster.pageSize]
+description = "Yazdırma için çıktı sayfalarının boyutu"
+label = "Hedef Sayfa Boyutu"
+
+[split.poster.xFactor]
+description = "Her sayfanın bölüneceği sütun sayısı"
+label = "Yatay Bölümler"
+
+[split.poster.yFactor]
+description = "Her sayfanın bölüneceği satır sayısı"
+label = "Dikey Bölümler"
+
 [split.settings]
 selectMethodFirst = "Lütfen önce bir bölme yöntemi seçin"
 
 [split.steps]
 chooseMethod = "Yöntem Seç"
 settings = "Ayarlar"
-
-[split.poster]
-rightToLeft = "Sağdan sola böl"
-
-[split.poster.pageSize]
-label = "Hedef Sayfa Boyutu"
-description = "Yazdırma için çıktı sayfalarının boyutu"
-
-[split.poster.xFactor]
-label = "Yatay Bölümler"
-description = "Her sayfanın bölüneceği sütun sayısı"
-
-[split.poster.yFactor]
-label = "Dikey Bölümler"
-description = "Her sayfanın bölüneceği satır sayısı"
 
 [split.tooltip.byChapters]
 bullet1 = "Yer İmi Düzeyi: Hangi düzeyde bölüneceği (1=üst düzey)"
@@ -6703,6 +7332,13 @@ bullet5 = "Ayırıcı sayfaların her iki yüzünü de tarıyorsanız Çift Yön
 text = "QR kodlu fiziksel ayırıcı sayfaları kullanarak taranan belgeleri otomatik olarak bölün. Birlikte taranan birden çok belgeyi işlemek için mükemmeldir."
 title = "Ayırıcı Sayfaya Göre Böl"
 
+[split.tooltip.byPages]
+bullet1 = "Tek bölme noktaları: 3,7 (3 ve 7. sayfalardan sonra böler)"
+bullet2 = "Aralık bölme noktaları: 3-8 (3. sayfadan önce ve 8. sayfadan sonra böler)"
+bullet3 = "Karışık: 2,5-10,15 (2'den sonra, 5'ten önce, 10'dan sonra ve 15'ten sonra böler)"
+text = "PDF'inizi belirli sayfa numaralarında bölün. 'n' kullanmak sayfa n'den sonra böler. 'n-m' kullanmak sayfa n'den önce ve m'den sonra böler."
+title = "Sayfa Numaralarında Böl"
+
 [split.tooltip.byPoster]
 bullet1 = "Hedef Sayfa Boyutu: Çıktı kağıt boyutunu seçin (A4, Letter vb.)"
 bullet2 = "Yatay/Dikey Bölümler: Bölme için ızgara boyutu"
@@ -6710,13 +7346,6 @@ bullet3 = "Sağdan Sola: RTL düzenleri için sütun sırasını ters çevirin"
 bullet4 = "Poster oluşturmak için parçaları yazdırıp birleştirin"
 text = "Büyük PDF sayfalarını, standart kağıt boyutlarına uygun daha küçük, yazdırılabilir parçalara bölün. Aşırı büyük sayfalardan poster baskıları oluşturmak için idealdir."
 title = "Poster Baskı için Böl"
-
-[split.tooltip.byPages]
-bullet1 = "Tek bölme noktaları: 3,7 (3 ve 7. sayfalardan sonra böler)"
-bullet2 = "Aralık bölme noktaları: 3-8 (3. sayfadan önce ve 8. sayfadan sonra böler)"
-bullet3 = "Karışık: 2,5-10,15 (2'den sonra, 5'ten önce, 10'dan sonra ve 15'ten sonra böler)"
-text = "PDF'inizi belirli sayfa numaralarında bölün. 'n' kullanmak sayfa n'den sonra böler. 'n-m' kullanmak sayfa n'den önce ve m'den sonra böler."
-title = "Sayfa Numaralarında Böl"
 
 [split.tooltip.bySections]
 bullet1 = "Yatay: Oluşturulacak satır sayısı"
@@ -6816,6 +7445,106 @@ storageQuotaExceeded = "Depolama kotası aşıldı. Daha fazla yüklemeden önce
 storageUsed = "Kullanılan Geçici Depolama"
 temporaryNotice = "Dosyalar tarayıcınızda geçici olarak depolanır ve otomatik olarak silinebilir"
 
+[storageShare]
+accessDenied = "You do not have access to this shared file. Ask the owner to share it with you."
+accessDeniedBody = "You do not have access to this file. Ask the owner to share it with you."
+accessDeniedTitle = "No access"
+accessed = "Accessed"
+accessFailed = "Unable to load activity."
+accessLimitedCommenter = "Comment access is coming soon. Ask the owner for editor access if you need to download."
+accessLimitedTitle = "Limited access"
+accessLimitedViewer = "This link is view-only. Ask the owner for editor access if you need to download."
+addUser = "Add"
+bulkDescription = "Create one link to share all selected files with signed-in users."
+bulkTitle = "Share selected files"
+commenterHint = "Commenting is coming soon."
+copied = "Link copied to clipboard"
+copy = "Copy"
+copyFailed = "Copy failed"
+copyLink = "Copy share link"
+createdAt = "Created"
+description = "Create a share link for this file. Signed-in users with the link can access it."
+download = "Download"
+downloaded = "Downloaded"
+downloadFailed = "Unable to download this file."
+downloadsCount = "Downloads: {{count}}"
+emailWarningBody = "This looks like an email address. If this person is not already a Stirling PDF user, they will not be able to access the file."
+emailWarningConfirm = "Share anyway"
+emailWarningTitle = "Email address"
+errorTitle = "Share failed"
+expiredBody = "This share link is invalid or has expired."
+expiredTitle = "Link expired"
+failure = "Unable to generate a share link. Please try again."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+generate = "Generate Link"
+generated = "Share link generated"
+goToLogin = "Go to login"
+hideActivity = "Hide activity"
+invalidUsername = "Enter a valid username or email address."
+lastAccessed = "Last accessed"
+linkAccessTitle = "Share link access"
+linkLabel = "Share link"
+linksDisabled = "Share links are disabled."
+linksDisabledBody = "Share links are disabled by your server settings."
+loadFailed = "Unable to open shared file."
+loading = "Loading share link..."
+loginPrompt = "Sign in to access this shared file."
+loginRequired = "Login required"
+manage = "Manage sharing"
+manageDescription = "Create and manage links to share this file."
+manageLoadFailed = "Unable to load share links."
+manageTitle = "Manage Sharing"
+noActivity = "No activity yet."
+noLinks = "No active share links yet."
+noSharedUsers = "No users have access yet."
+openInApp = "Open in Stirling PDF"
+ownerLabel = "Owner"
+ownerOnly = "Only the owner can manage sharing."
+ownerUnknown = "Unknown"
+removeLink = "Remove link"
+removeUser = "Remove"
+requiresLogin = "This shared file requires login."
+revoked = "Share link removed"
+revokeFailed = "Unable to remove the share link."
+roleCommenter = "Commenter"
+roleEditor = "Editor"
+roleLabel = "Role"
+roleViewer = "Viewer"
+selectSingleFile = "Select a single file to manage sharing."
+sharedUsersTitle = "Shared users"
+shareHeading = "Shared file"
+sharingDisabled = "Sharing is disabled."
+sharingDisabledBody = "Sharing has been disabled by your server settings."
+title = "Share File"
+titleDefault = "Shared file"
+tryAgain = "Please try again later."
+unknownUser = "Unknown user"
+userAdded = "User added to shared list."
+userAddFailed = "Unable to share with that user."
+usernameLabel = "Username or email"
+usernamePlaceholder = "Enter a username or email"
+userRemoved = "User removed from shared list."
+userRemoveFailed = "Unable to remove that user."
+viewActivity = "View activity"
+viewed = "Viewed"
+viewsCount = "Views: {{count}}"
+
+[storageUpload]
+bulkDescription = "This uploads the selected files to your server storage."
+bulkTitle = "Upload selected files"
+description = "This uploads the current file to server storage for your own access."
+errorTitle = "Upload failed"
+failure = "Upload failed. Please check your login and storage settings."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+hint = "Public links and access modes are controlled by your server settings."
+more = " +{{count}} more"
+success = "Uploaded to server"
+title = "Upload to Server"
+updateButton = "Update on Server"
+uploadButton = "Upload to Server"
+
 [subscription]
 cancelsOn = "{{date}} tarihinde iptal edilir"
 renewsOn = "{{date}} tarihinde yenilenir"
@@ -6859,8 +7588,116 @@ title = "API Dokümantasyonu"
 [tableExtraxt]
 tags = "CSV, Tablo Çıkarma, ayıklama, dönüştürme"
 
+[team]
+cancelInviteError = "Davet iptal edilemedi"
+confirmCancelInvite = "Bu daveti iptal etmek istediğinizden emin misiniz?"
+confirmLeave = "Bu takımdan ayrılmak istediğinizden emin misiniz?"
+confirmLeaveLeader = "Bir takım lideri olarak ayrılmanız, sizi takımdan kaldırır. Emin misiniz?"
+confirmRemove = "Bu üyeyi kaldırmak istediğinizden emin misiniz?"
+editName = "Takım adını düzenle"
+inviteCancelled = "Davet iptal edildi"
+inviteError = "Davet gönderilemedi"
+inviteSent = "Davet başarıyla gönderildi"
+leader = "Lider"
+leaveButton = "Takımdan Ayrıl"
+leaveError = "Takımdan ayrılamadı"
+leaveSuccess = "Takımdan başarıyla ayrıldınız"
+loading = "Takım bilgileri yükleniyor..."
+memberCount = "{{count}} üye"
+memberRemoved = "Üye başarıyla kaldırıldı"
+namePlaceholder = "Takım adını girin"
+personal = "Kişisel"
+removeError = "Üye kaldırılamadı"
+renameError = "Takım yeniden adlandırılamadı"
+renameSuccess = "Takım başarıyla yeniden adlandırıldı"
+
+[team.features]
+badge = "Takım Özellikleri"
+subtitle = "Takımınızla iş birliği yapın"
+title = "Takım İş Birliği"
+viewPlans = "Planları Görüntüle"
+
+[team.features.billing]
+description = "Faturalandırmayı ve abonelikleri yönetin"
+title = "Faturalandırma Yönetimi"
+
+[team.features.credits]
+description = "Tüm üyeler için paylaşılan kredi havuzu"
+title = "Paylaşılan Krediler"
+
+[team.features.dashboard]
+description = "Takım etkinliği ve kullanımı görüntüleyin"
+title = "Takım Panosu"
+
+[team.features.invite]
+description = "Takımınıza üye ekleyin"
+title = "Üye Davet Et"
+
+[team.invitationBanner]
+acceptButton = "Kabul Et"
+message = "sizi katılmaya davet etti"
+rejectButton = "Reddet"
+
+[team.invite]
+cancelLabel = "İptal"
+invalidEmail = "Geçersiz e-posta adresi"
+placeholder = "E-posta adresi girin"
+sendButton = "Davet Gönder"
+title = "Takım Üyesi Davet Et"
+
+[team.members]
+emailColumn = "E-posta"
+empty = "Henüz takım üyesi yok"
+nameColumn = "Ad"
+pending = "Beklemede"
+remove = "Kaldır"
+roleColumn = "Rol"
+title = "Takım Üyeleri"
+
+[team.upgrade]
+button = "Takım'a Yükseltin"
+description = "Takım iş birliği özelliklerinin kilidini açın"
+title = "Takım Planına Yükseltin"
+
+[textAlign]
+center = "Orta"
+left = "Sol"
+right = "Sağ"
+
 [theme]
 toggle = "Temayı Değiştir"
+
+[timestampPdf]
+completed = "PDF başarıyla zaman damgalandı"
+desc = "Güvenilir bir Time Stamp Authority (TSA) sunucusu kullanarak PDF'nize bir RFC 3161 belge zaman damgası ekleyin."
+filenamePrefix = "zaman-damgalı"
+results = "Zaman Damgası Sonuçları"
+submit = "Zaman Damgası Uygula"
+title = "PDF'yi Zaman Damgala"
+
+[timestampPdf.error]
+failed = "PDF zaman damgalanırken bir hata oluştu."
+generic = "Zaman damgalama başarısız"
+
+[timestampPdf.files]
+placeholder = "Başlamak için ana görünümde bir PDF dosyası seçin"
+
+[timestampPdf.options]
+note = "Yalnızca belgenizin SHA-256 özeti TSA sunucusuna gönderilir; PDF dosyasının kendisi asla TSA sunucusuna gönderilmez."
+title = "Zaman Damgası Sunucusu (TSA)"
+
+[timestampPdf.options.tsaUrl]
+desc = "Güvenilir bir Zaman Damgası Otoritesi seçin"
+label = "Bir TSA sunucusu seçin"
+
+[timestampPdf.steps]
+settings = "Ayarlar"
+
+[tool]
+endpointUnavailable = "Bu araç sunucunuzda kullanılamıyor."
+endpointUnavailableClickable = "Bu modda kullanılamaz. Oturum açmak için tıklayın."
+invalidParams = "Gerekli ayarları doldurun."
+noFiles = "Başlamak için bir dosya ekleyin."
 
 [toolPanel]
 alpha = "Alfa"
@@ -6920,12 +7757,6 @@ pageFormatting = "Sayfa Biçimlendirme"
 removal = "Kaldırma"
 signing = "İmzalama"
 verification = "Doğrulama"
-
-[tool]
-endpointUnavailable = "Bu araç sunucunuzda kullanılamıyor."
-endpointUnavailableClickable = "Bu modda kullanılamaz. Oturum açmak için tıklayın."
-invalidParams = "Gerekli ayarları doldurun."
-noFiles = "Başlamak için bir dosya ekleyin."
 
 [tools]
 noSearchResults = "Araç bulunamadı"
@@ -7145,6 +7976,66 @@ fileManager = "Dosya Yöneticisi"
 pageEditor = "Sayfa Düzenleyici"
 viewer = "Görüntüleyici"
 
+[viewer]
+cannotPreviewFile = "Dosya önizlenemiyor"
+disableColorFilter = "Disable Colour Filter"
+dualPageView = "Çift Sayfa Görünümü"
+enableDarkFilter = "Enable Dark Filter"
+enableSepiaFilter = "Enable Sepia Filter"
+firstPage = "İlk Sayfa"
+lastPage = "Son Sayfa"
+nextPage = "Sonraki Sayfa"
+onlyPdfSupported = "Görüntüleyici yalnızca PDF dosyalarını destekler. Bu dosya farklı bir biçimde görünüyor."
+previousPage = "Önceki Sayfa"
+resetZoom = "Reset zoom"
+singlePageView = "Tek Sayfa Görünümü"
+unknownFile = "Bilinmeyen dosya"
+zoomIn = "Yakınlaştır"
+zoomOut = "Uzaklaştır"
+
+[viewer.attachments]
+empty = "Bu belgede ek yok"
+loading = "Ekler yükleniyor..."
+noDocument = "Eklerini görmek için bir PDF açın."
+noMatch = "Aramanızla eşleşen ek yok"
+noSupport = "Bu görüntüleyici için ek desteği mevcut değil."
+searchPlaceholder = "Eklerde ara"
+title = "Ekler"
+
+[viewer.comments]
+addComment = "Yorum ekle"
+addCommentPlaceholder = "Yorum ekle..."
+addLink = "Bağlantı ekle"
+addReplyPlaceholder = "Yanıt ekle..."
+deleteAnnotationAndComment = "Açıklamayı ve yorumu sil"
+deleteDescription = "Bu açıklamaya bir yorum eklenmiş. Açıklamayı koruyup kenar çubuğundan yalnızca yorumu kaldırabilir veya hepsini silebilirsiniz."
+deleteTitle = "Açıklamayı yorumlardan kaldır?"
+goToLink = "Bağlantıya git"
+hint = "Yorum, Metin Ekle veya Metni Değiştir araçlarıyla yorum bırakın. Bunlar burada sayfaya göre görünecektir."
+locateAnnotation = "Belgede konumlandır"
+moreActions = "Diğer işlemler"
+nComments = "{{count}} yorum"
+oneComment = "1 yorum"
+pageLabel = "Sayfa {{page}}"
+placeholder = "Yorumunuzu yazın..."
+removeCommentOnly = "Yalnızca yorumu kaldır"
+saveReply = "Yanıtı kaydet"
+send = "Gönder"
+title = "Yorumlar"
+typeComment = "Yorum"
+typeInsertText = "Metin Ekle"
+typeReplaceText = "Metni Değiştir"
+viewComment = "Yorumu görüntüle"
+
+[viewer.formBar]
+apply = "Değişiklikleri Uygula"
+dismiss = "Kapat"
+download = "PDF'yi İndir"
+hasFieldsDesc = "Bu PDF doldurulabilir alanlar içeriyor"
+title = "Form Alanları"
+unsavedBadge = "Kaydedilmemiş"
+unsavedDesc = "Kaydedilmemiş değişiklikleriniz var"
+
 [viewPdf]
 header = "PDF Görüntüle"
 tags = "görüntüle,oku,açıklama ekle,metin,görüntü"
@@ -7323,6 +8214,30 @@ title = "Filigran Metni"
 [watermark.watermarkType]
 image = "Resim"
 text = "Metin"
+
+[wetSignature.tooltip]
+header = "Signature Creation Methods"
+
+[wetSignature.tooltip.draw]
+bullet1 = "Customize pen color and thickness"
+bullet2 = "Clear and redraw until satisfied"
+bullet3 = "Works on touch devices (tablets, phones)"
+description = "Create a handwritten signature using your mouse or touchscreen. Best for personal, authentic signatures."
+title = "Draw Signature"
+
+[wetSignature.tooltip.type]
+bullet1 = "Choose from multiple fonts"
+bullet2 = "Customize text size and color"
+bullet3 = "Perfect for standardized signatures"
+description = "Generate a signature from typed text. Fast and consistent, suitable for business documents."
+title = "Type Signature"
+
+[wetSignature.tooltip.upload]
+bullet1 = "Supports PNG, JPG, and other image formats"
+bullet2 = "Transparent backgrounds recommended for best results"
+bullet3 = "Image will be resized to fit signature area"
+description = "Upload a pre-created signature image. Ideal if you have a scanned signature or company logo."
+title = "Upload Signature Image"
 
 [workspace]
 title = "Çalışma Alanı"
@@ -7584,278 +8499,3 @@ cancel = "İptal"
 confirm = "Çıkart"
 message = "Bu ZIP {{count}} dosya içeriyor. Yine de çıkartılsın mı?"
 title = "Büyük ZIP Dosyası"
-
-[cloudBadge]
-tooltip = "Bu işlem bulut kredilerinizi kullanacak"
-
-[team]
-cancelInviteError = "Davet iptal edilemedi"
-confirmCancelInvite = "Bu daveti iptal etmek istediğinizden emin misiniz?"
-confirmLeave = "Bu takımdan ayrılmak istediğinizden emin misiniz?"
-confirmLeaveLeader = "Bir takım lideri olarak ayrılmanız, sizi takımdan kaldırır. Emin misiniz?"
-confirmRemove = "Bu üyeyi kaldırmak istediğinizden emin misiniz?"
-editName = "Takım adını düzenle"
-inviteCancelled = "Davet iptal edildi"
-inviteError = "Davet gönderilemedi"
-inviteSent = "Davet başarıyla gönderildi"
-leader = "Lider"
-leaveButton = "Takımdan Ayrıl"
-leaveError = "Takımdan ayrılamadı"
-leaveSuccess = "Takımdan başarıyla ayrıldınız"
-loading = "Takım bilgileri yükleniyor..."
-memberCount = "{{count}} üye"
-memberRemoved = "Üye başarıyla kaldırıldı"
-namePlaceholder = "Takım adını girin"
-personal = "Kişisel"
-removeError = "Üye kaldırılamadı"
-renameError = "Takım yeniden adlandırılamadı"
-renameSuccess = "Takım başarıyla yeniden adlandırıldı"
-
-[team.invitationBanner]
-message = "sizi katılmaya davet etti"
-acceptButton = "Kabul Et"
-rejectButton = "Reddet"
-
-[team.features]
-badge = "Takım Özellikleri"
-subtitle = "Takımınızla iş birliği yapın"
-title = "Takım İş Birliği"
-viewPlans = "Planları Görüntüle"
-
-[team.features.billing]
-description = "Faturalandırmayı ve abonelikleri yönetin"
-title = "Faturalandırma Yönetimi"
-
-[team.features.credits]
-description = "Tüm üyeler için paylaşılan kredi havuzu"
-title = "Paylaşılan Krediler"
-
-[team.features.dashboard]
-description = "Takım etkinliği ve kullanımı görüntüleyin"
-title = "Takım Panosu"
-
-[team.features.invite]
-description = "Takımınıza üye ekleyin"
-title = "Üye Davet Et"
-
-[team.invite]
-cancelLabel = "İptal"
-invalidEmail = "Geçersiz e-posta adresi"
-placeholder = "E-posta adresi girin"
-sendButton = "Davet Gönder"
-title = "Takım Üyesi Davet Et"
-
-[team.members]
-emailColumn = "E-posta"
-empty = "Henüz takım üyesi yok"
-nameColumn = "Ad"
-pending = "Beklemede"
-remove = "Kaldır"
-roleColumn = "Rol"
-title = "Takım Üyeleri"
-
-[team.upgrade]
-button = "Takım'a Yükseltin"
-description = "Takım iş birliği özelliklerinin kilidini açın"
-title = "Takım Planına Yükseltin"
-
-[provider.oauth2.google]
-scope = "Oturum açma kimlik doğrulaması"
-
-[provider.oauth2.google.clientId]
-label = "İstemci Kimliği"
-description = "Google Cloud Console'dan OAuth2 istemci kimliği"
-
-[provider.oauth2.google.clientSecret]
-label = "İstemci Sırrı"
-description = "Google Cloud Console'dan OAuth2 istemci sırrı"
-
-[provider.oauth2.google.scopes]
-label = "Kapsamlar"
-description = "Virgülle ayrılmış OAuth2 kapsamları"
-
-[provider.oauth2.google.useAsUsername]
-label = "Kullanıcı Adı Olarak Kullan"
-description = "Kullanıcı adı olarak kullanılacak alan (email, name, given_name, family_name)"
-
-[provider.oauth2.github]
-scope = "Oturum açma kimlik doğrulaması"
-
-[provider.oauth2.github.clientId]
-label = "İstemci Kimliği"
-description = "GitHub Developer Settings'ten OAuth2 istemci kimliği"
-
-[provider.oauth2.github.clientSecret]
-label = "İstemci Sırrı"
-description = "GitHub Developer Settings'ten OAuth2 istemci sırrı"
-
-[provider.oauth2.github.scopes]
-label = "Kapsamlar"
-description = "Virgülle ayrılmış OAuth2 kapsamları"
-
-[provider.oauth2.github.useAsUsername]
-label = "Kullanıcı Adı Olarak Kullan"
-description = "Kullanıcı adı olarak kullanılacak alan (email, login, name)"
-
-[provider.oauth2.keycloak]
-scope = "SSO"
-
-[provider.oauth2.keycloak.issuer]
-label = "Yayıncı URL'si"
-description = "Keycloak realm'inin OpenID Connect Keşif uç noktasının URL'si"
-
-[provider.oauth2.keycloak.clientId]
-label = "İstemci Kimliği"
-description = "Keycloak'tan OAuth2 istemci kimliği"
-
-[provider.oauth2.keycloak.clientSecret]
-label = "İstemci Sırrı"
-description = "Keycloak'tan OAuth2 istemci sırrı"
-
-[provider.oauth2.keycloak.scopes]
-label = "Kapsamlar"
-description = "Virgülle ayrılmış OAuth2 kapsamları"
-
-[provider.oauth2.keycloak.useAsUsername]
-label = "Kullanıcı Adı Olarak Kullan"
-description = "Kullanıcı adı olarak kullanılacak alan (email, name, given_name, family_name, preferred_username)"
-
-[provider.oauth2.generic]
-name = "Genel OAuth2"
-scope = "SSO"
-
-[provider.oauth2.generic.enabled]
-label = "Genel OAuth2'yi Etkinleştir"
-description = "Özel bir OAuth2 sağlayıcısı kullanarak kimlik doğrulamayı etkinleştirin"
-
-[provider.oauth2.generic.provider]
-label = "Sağlayıcı Adı"
-description = "OAuth2 sağlayıcınızın adı (örn. Azure AD, Okta)"
-
-[provider.oauth2.generic.issuer]
-label = "Veren URL'si"
-description = "OpenID Connect Keşfi'ni destekleyen sağlayıcı (/.well-known/openid-configuration)"
-
-[provider.oauth2.generic.clientId]
-label = "İstemci Kimliği"
-description = "Sağlayıcınızdan alınan OAuth2 istemci kimliği"
-
-[provider.oauth2.generic.clientSecret]
-label = "İstemci Sırrı"
-description = "Sağlayıcınızdan alınan OAuth2 istemci sırrı"
-
-[provider.oauth2.generic.scopes]
-label = "Kapsamlar"
-description = "Virgülle ayrılmış OAuth2 kapsamları"
-
-[provider.oauth2.generic.useAsUsername]
-label = "Kullanıcı Adı Olarak Kullan"
-description = "Kullanıcı adı olarak kullanılacak alan"
-
-[provider.oauth2.generic.autoCreateUser]
-label = "Kullanıcıları Otomatik Oluştur"
-description = "İlk OAuth2 oturum açışında kullanıcı hesaplarını otomatik olarak oluştur"
-
-[provider.oauth2.generic.blockRegistration]
-label = "Kaydı Engelle"
-description = "OAuth2 üzerinden yeni kullanıcı kaydını engelle"
-
-[provider.smtp]
-name = "SMTP Posta"
-scope = "E-posta Bildirimleri"
-
-[provider.smtp.enabled]
-label = "Postayı Etkinleştir"
-description = "E-posta bildirimlerini ve SMTP işlevselliğini etkinleştirin"
-
-[provider.smtp.host]
-label = "SMTP Sunucusu"
-description = "SMTP sunucunuzun ana makine adı veya IP adresi"
-
-[provider.smtp.port]
-label = "SMTP Bağlantı Noktası"
-description = "SMTP bağlantısı için bağlantı noktası numarası (genellikle 25, 465 veya 587)"
-
-[provider.smtp.username]
-label = "SMTP Kullanıcı Adı"
-description = "SMTP kimlik doğrulaması için kullanıcı adı"
-
-[provider.smtp.password]
-label = "SMTP Parolası"
-description = "SMTP kimlik doğrulaması için parola"
-
-[provider.smtp.from]
-label = "Kimden Adresi"
-description = "Gönderici olarak kullanılacak e-posta adresi"
-
-[provider.saml2]
-name = "SAML2"
-scope = "SSO (SAML)"
-
-[provider.saml2.enabled]
-label = "SAML2'yi Etkinleştir"
-description = "SAML2 kimlik doğrulamasını etkinleştirin (yalnızca Kurumsal)"
-
-[provider.saml2.provider]
-label = "Sağlayıcı Adı"
-description = "SAML2 sağlayıcınızın adı"
-
-[provider.saml2.registrationId]
-label = "Kayıt Kimliği"
-description = "Hizmet Sağlayıcı (SP) uygulamanızın adı"
-
-[provider.saml2.idpMetadataUri]
-label = "IDP Meta Verisi URI'si"
-description = "Sağlayıcınızın meta verileri için URI"
-
-[provider.saml2.idpSingleLoginUrl]
-label = "IDP Tek Oturum Açma URL'si"
-description = "SSO başlatma için URL"
-
-[provider.saml2.idpSingleLogoutUrl]
-label = "IDP Tek Oturum Kapatma URL'si"
-description = "SLO başlatma için URL"
-
-[provider.saml2.idpIssuer]
-label = "IDP Veren"
-description = "Sağlayıcınızın kimliği"
-
-[provider.saml2.idpCert]
-label = "IDP Sertifikası"
-description = "Sertifika yolu (örn. classpath:okta.cert)"
-
-[provider.saml2.privateKey]
-label = "Özel Anahtar"
-description = "Özel anahtar yolunuz"
-
-[provider.saml2.spCert]
-label = "SP Sertifikası"
-description = "İmzalama sertifikanızın yolu"
-
-[provider.saml2.autoCreateUser]
-label = "Kullanıcıları Otomatik Oluştur"
-description = "İlk SAML2 oturum açışında kullanıcı hesaplarını otomatik olarak oluşturun"
-
-[provider.saml2.blockRegistration]
-label = "Kaydı Engelle"
-description = "SAML2 üzerinden yeni kullanıcı kaydını engelle"
-
-[provider.googledrive]
-name = "Google Drive"
-scope = "Dosya İçe Aktarma"
-
-[provider.googledrive.enabled]
-label = "Google Drive Dosya Seçiciyi Etkinleştir"
-description = "Kullanıcıların doğrudan Google Drive'dan dosya içe aktarmasına izin ver"
-
-[provider.googledrive.clientId]
-label = "İstemci Kimliği"
-description = "Google Cloud Console'dan Google OAuth 2.0 İstemci Kimliği"
-
-[provider.googledrive.apiKey]
-label = "API Anahtarı"
-description = "Google Cloud Console'dan Google Picker API için Google API Anahtarı"
-
-[provider.googledrive.appId]
-label = "Uygulama Kimliği"
-description = "Google Cloud Console'dan Google Drive Uygulama Kimliği"

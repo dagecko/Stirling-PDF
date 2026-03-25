@@ -1,3 +1,4 @@
+accessInvite = "Invite"
 addToDoc = "Добавяне към документ"
 alphabet = "Азбука"
 apply = "Приложи"
@@ -13,16 +14,17 @@ chooseFile = "Изберете файл"
 close = "Затворете"
 color = "Цвят"
 comingSoon = "Очаквайте скоро"
+confirm = "Confirm"
 confirmClose = "Потвърди затваряне"
 confirmCloseCancel = "Отказ"
 confirmCloseConfirm = "Затвори файла"
-confirmCloseMessage = "Сигурни ли сте, че искате да затворите този файл?"
 confirmCloseDiscard = "Отхвърли промените и затвори"
+confirmCloseMessage = "Сигурни ли сте, че искате да затворите този файл?"
 confirmCloseSave = "Запази и затвори"
+confirmCloseSaveFailed = "Записано с грешки. Неуспешно записване на {{count}} файл{{plural}}."
+confirmCloseSaveFailedTitle = "Неуспешно записване"
 confirmCloseUnsaved = "Този файл има незаписани промени."
 confirmCloseUnsavedList = "Имате {{count}} файл{{plural}} с незаписани промени.\n\n{{fileList}}"
-confirmCloseSaveFailedTitle = "Неуспешно записване"
-confirmCloseSaveFailed = "Записано с грешки. Неуспешно записване на {{count}} файл{{plural}}."
 confirmPasswordErrorMessage = "Нова парола и Потвърждаване на новата парола трябва да съвпадат."
 custom = "Персонализиране..."
 customPosition = "Персонализирана позиция"
@@ -42,11 +44,12 @@ downloadComplete = "Свалянето завършено"
 downloadPdf = "Изтеглете PDF"
 downloadUnavailable = "Изтеглянето не е налично за този елемент"
 edit = "Редактиране"
+editSecret = "Редактирайте тази стойност"
 editYourNewFiles = "Редактирайте новия/новите си файлове"
 exportAndContinue = "Експортирай и продължи"
 false = "Невярно"
-fileSavedToDisk = "Файлът е записан на диска"
 fileNotSavedToDisk = "Не е записан на диска"
+fileSavedToDisk = "Файлът е записан на диска"
 fileSelected = "Избрано: {{filename}}"
 filesSelected = "избрани файлове"
 font = "Шрифт"
@@ -60,12 +63,15 @@ help = "Помощ"
 imgPrompt = "Изберете изображение(я)"
 incorrectPasswordMessage = "Текущата парола е неправилна."
 info = "Информация"
+insufficientCredits = "Недостатъчен брой кредити. Необходими: {{requiredCredits}}, Налични: {{currentBalance}}, Недостиг: {{shortfall}}"
 invalidPasswordMessage = "Паролата не трябва да е празна и не трябва да има интервали в началото или в края."
 invalidUndoData = "Не може да се отмени: невалидни данни за операцията"
 invalidUsernameMessage = "Невалидно потребителско име, потребителското име може да съдържа само букви, цифри и следните специални знаци @._+- или трябва да е валиден имейл адрес."
 joinDiscord = "Присъединете се към нашия Discord сървър"
 keepWorking = "Продължи работа"
 loading = "Зареждане на..."
+loadingCredits = "Проверка на кредитите..."
+loadingProStatus = "Проверка на състоянието на абонамента..."
 logOut = "Изход"
 marginTooltip = "Разстоянието между номера на страницата и ръба на страницата."
 moreOptions = "Още опции"
@@ -79,6 +85,7 @@ noFilesToUndo = "Не може да се отмени: няма обработе
 noOperationToUndo = "Няма операция за отмяна"
 notAuthenticatedMessage = "Потребителят не е автентикиран."
 nothingToUndo = "Няма какво да се отмени"
+noticeTopUpOrPlan = "Недостатъчно кредити. Моля, заредете още или надградете до план"
 noValidFiles = "Няма валидни файлове за обработка"
 oops = "Опаа!"
 openInViewer = "Отвори във визуализатора"
@@ -95,9 +102,9 @@ pendingRedactionsTitle = "Неприложени заличавания"
 pin = "Закачи файл (запазва активен след изпълнение на инструмента)"
 poweredBy = "Задвижван чрез"
 pro = "Pro"
-processTimeWarning = "Предупреждение: Този процес може да отнеме до минута в зависимост от размера на файла"
 processingComplete = "Вашият файл е готов."
 processingCompleteMultiple = "{{count}} файла са готови."
+processTimeWarning = "Предупреждение: Този процес може да отнеме до минута в зависимост от размера на файла"
 property = "Свойство"
 quickPosition = "Бърза позиция"
 red = "Червено"
@@ -107,7 +114,6 @@ save = "Съхранете"
 saveToBrowser = "Съхраняване в браузъра"
 saveUnavailable = "Записът не е наличен за този елемент"
 seeDockerHub = "Погледнете Docker Hub"
-editSecret = "Редактирайте тази стойност"
 selectFillter = "-- Изберете --"
 size = "Размер"
 sponsor = "Спонсор"
@@ -142,10 +148,6 @@ welcome = "Добре дошли"
 white = "Бяло"
 WorkInProgess = "Работата е в ход, може да не работи или да има грешки, моля, докладвайте за проблеми!"
 yes = "Да"
-insufficientCredits = "Недостатъчен брой кредити. Необходими: {{requiredCredits}}, Налични: {{currentBalance}}, Недостиг: {{shortfall}}"
-loadingCredits = "Проверка на кредитите..."
-loadingProStatus = "Проверка на състоянието на абонамента..."
-noticeTopUpOrPlan = "Недостатъчно кредити. Моля, заредете още или надградете до план"
 
 [account]
 accountSettings = "Настройки на акаунта"
@@ -849,6 +851,14 @@ title = "API крайни точки"
 userDefaults = "Стойности по подразбиране за предпочитанията на потребителя"
 userDefaultsDescription = "Задайте стойности по подразбиране за потребителските предпочитания. Потребителите могат да ги заменят в личните си настройки."
 
+[admin.settings.endpoints.defaultHideUnavailableConversions]
+description = "Премахване на деактивираните опции за конвертиране вместо показване в сиво"
+label = "Скриване на недостъпните преобразувания по подразбиране"
+
+[admin.settings.endpoints.defaultHideUnavailableTools]
+description = "Премахване на деактивираните инструменти вместо показване в сиво"
+label = "Скриване на недостъпните инструменти по подразбиране"
+
 [admin.settings.endpoints.groupsToRemove]
 description = "Изберете групи крайни точки за деактивиране"
 label = "Деактивирани групи крайни точки"
@@ -856,14 +866,6 @@ label = "Деактивирани групи крайни точки"
 [admin.settings.endpoints.toRemove]
 description = "Изберете отделни крайни точки за деактивиране"
 label = "Деактивирани крайни точки"
-
-[admin.settings.endpoints.defaultHideUnavailableTools]
-description = "Премахване на деактивираните инструменти вместо показване в сиво"
-label = "Скриване на недостъпните инструменти по подразбиране"
-
-[admin.settings.endpoints.defaultHideUnavailableConversions]
-description = "Премахване на деактивираните опции за конвертиране вместо показване в сиво"
-label = "Скриване на недостъпните преобразувания по подразбиране"
 
 [admin.settings.enterpriseRequired]
 message = "Необходим е Enterprise лиценз за достъп до {{featureName}}. Преглеждате демонстрационни данни за справка."
@@ -972,6 +974,10 @@ label = "Език по подразбиране"
 description = "Максимален размер на качване (напр. 100MB, 1GB)"
 label = "Ограничение за качване на файлове"
 
+[admin.settings.general.frontendUrl]
+description = "Базов URL за фронтенда (напр. https://pdf.example.com). Използва се за линкове за покана по имейл и мобилно качване чрез QR код. Оставете празно, за да се използва backend URL."
+label = "Frontend URL"
+
 [admin.settings.general.hideDisabledTools]
 description = "Скриване на деактивираните инструменти от интерфейса"
 label = "Скрий деактивираните инструменти"
@@ -983,10 +989,6 @@ label = "Скрий Google Drive"
 [admin.settings.general.hideDisabledTools.mobileScanner]
 description = "Скриване на бутона за мобилен QR скенер, когато не е активиран"
 label = "Скрий мобилния скенер"
-
-[admin.settings.general.frontendUrl]
-description = "Базов URL за фронтенда (напр. https://pdf.example.com). Използва се за линкове за покана по имейл и мобилно качване чрез QR код. Оставете празно, за да се използва backend URL."
-label = "Frontend URL"
 
 [admin.settings.general.homeDescription]
 description = "Текстът на описанието, показван на началната страница"
@@ -1167,9 +1169,25 @@ description = "Конфигурирайте удостоверяване, пов
 title = "Сигурност"
 
 [admin.settings.security.audit]
+hideDetails = "Скрий подробностите за нивата на одит"
 label = "Одитно регистриране"
 showDetails = "Покажи подробности за нивата на одит"
-hideDetails = "Скрий подробностите за нивата на одит"
+
+[admin.settings.security.audit.advancedOptions]
+description = "Следните опции увеличават времето за обработка и използването на памет. Активирайте само при действителна нужда."
+title = "Разширени опции"
+
+[admin.settings.security.audit.captureFileHash]
+description = "Извличане на SHA-256 хеш на качените PDF файлове за проверка на целостта. Независимо от нивото на одит."
+label = "Извличане на хеш на файла (SHA-256)"
+
+[admin.settings.security.audit.captureOperationResults]
+description = "Запис на върнатите стойности от методите. Не се препоръчва: значително увеличава обема на логовете и използването на диска."
+label = "Запис на резултатите от операциите"
+
+[admin.settings.security.audit.capturePdfAuthor]
+description = "Извличане на полето автор от PDF документите по време на обработка. Изисква парсване на PDF и увеличава латентността. Независимо от нивото на одит."
+label = "Извличане на метаданни за автора от PDF"
 
 [admin.settings.security.audit.enabled]
 description = "Проследявай действията на потребителите и системните събития за съответствие и мониторинг на сигурността"
@@ -1180,30 +1198,14 @@ description = "0=ИЗКЛ., 1=БАЗОВО, 2=СТАНДАРТНО, 3=ПОДРО
 label = "Ниво на одит"
 
 [admin.settings.security.audit.levelDetails]
-off = "Без одитно регистриране (освен критични събития по сигурността)"
 basic = "Операции с PDF файлове (компресиране, разделяне, сливане и др.) и промени в настройките. Записва: състояние на операцията (успех/неуспех), параметри на метода, време. Минимален обем на логовете."
+off = "Без одитно регистриране (освен критични събития по сигурността)"
 standard = "СЪБИТИЯТА ОТ BASIC плюс: вход/изход на потребители, промени по акаунти, общи GET заявки. Изключва непрекъснати polling извиквания (/auth/me, /app-config, /health и др.) за намаляване на шума в логовете. Подходящо за повечето внедрявания."
 verbose = "СЪБИТИЯТА ОТ STANDARD плюс: непрекъснати polling извиквания, всички GET заявки, детайлни времена. Внимание: висок обем на логовете и влияние върху производителността."
 
 [admin.settings.security.audit.retentionDays]
 description = "Брой дни за съхранение на одитни логове"
 label = "Съхранение на одит (дни)"
-
-[admin.settings.security.audit.advancedOptions]
-title = "Разширени опции"
-description = "Следните опции увеличават времето за обработка и използването на памет. Активирайте само при действителна нужда."
-
-[admin.settings.security.audit.captureFileHash]
-description = "Извличане на SHA-256 хеш на качените PDF файлове за проверка на целостта. Независимо от нивото на одит."
-label = "Извличане на хеш на файла (SHA-256)"
-
-[admin.settings.security.audit.capturePdfAuthor]
-description = "Извличане на полето автор от PDF документите по време на обработка. Изисква парсване на PDF и увеличава латентността. Независимо от нивото на одит."
-label = "Извличане на метаданни за автора от PDF"
-
-[admin.settings.security.audit.captureOperationResults]
-description = "Запис на върнатите стойности от методите. Не се препоръчва: значително увеличава обема на логовете и използването на диска."
-label = "Запис на резултатите от операциите"
 
 [admin.settings.security.csrfDisabled]
 description = "Деактивира защита срещу Cross-Site Request Forgery (не се препоръчва)"
@@ -1272,6 +1274,14 @@ label = "Първоначално потребителско име"
 [admin.settings.security.jwt]
 label = "JWT конфигурация"
 
+[admin.settings.security.jwt.allowedClockSkewSeconds]
+description = "Допустимо отклонение на времето между клиент/сървър по време на валидиране на токена (по подразбиране: 60 секунди)"
+label = "Допустимо часово отклонение (секунди)"
+
+[admin.settings.security.jwt.desktopTokenExpiryMinutes]
+description = "Време на живот на токена за достъп в минути за настолни клиенти. Настолните приложения се разпознават автоматично чрез User-Agent и получават по-дълги сесии за по-добро потребителско изживяване (по подразбиране: 43200 = 30 дни)"
+label = "Срок на валидност на настолния токен (минути)"
+
 [admin.settings.security.jwt.enableKeyCleanup]
 description = "Автоматично премахване на изтекли JWT ключове"
 label = "Активирай почистване на ключове"
@@ -1280,29 +1290,21 @@ label = "Активирай почистване на ключове"
 description = "Автоматично периодично завъртане на подписващите JWT ключове"
 label = "Активирай ротация на ключове"
 
-[admin.settings.security.jwt.tokenExpiryMinutes]
-description = "Време на живот на токена за достъп в минути за уеб клиенти (по подразбиране: 1440 = 24 часа)"
-label = "Срок на валидност на уеб токена (минути)"
-
-[admin.settings.security.jwt.desktopTokenExpiryMinutes]
-description = "Време на живот на токена за достъп в минути за настолни клиенти. Настолните приложения се разпознават автоматично чрез User-Agent и получават по-дълги сесии за по-добро потребителско изживяване (по подразбиране: 43200 = 30 дни)"
-label = "Срок на валидност на настолния токен (минути)"
-
-[admin.settings.security.jwt.allowedClockSkewSeconds]
-description = "Допустимо отклонение на времето между клиент/сървър по време на валидиране на токена (по подразбиране: 60 секунди)"
-label = "Допустимо часово отклонение (секунди)"
+[admin.settings.security.jwt.persistence]
+description = "Съхранявай JWT ключовете персистентно, за да преживеят рестартирането на сървъра"
+label = "Активирай персистентност на ключове"
 
 [admin.settings.security.jwt.refreshGraceMinutes]
 description = "Позволява обновяване на токена в рамките на толкова минути след изтичане на срока (по подразбиране: 15 минути, макс. 3 опита)"
 label = "Гратисен период за обновяване (минути)"
 
-[admin.settings.security.jwt.persistence]
-description = "Съхранявай JWT ключовете персистентно, за да преживеят рестартирането на сървъра"
-label = "Активирай персистентност на ключове"
-
 [admin.settings.security.jwt.secureCookie]
 description = "Изисквай HTTPS за JWT бисквитки (препоръчително за продукция)"
 label = "Сигурна бисквитка"
+
+[admin.settings.security.jwt.tokenExpiryMinutes]
+description = "Време на живот на токена за достъп в минути за уеб клиенти (по подразбиране: 1440 = 24 часа)"
+label = "Срок на валидност на уеб токена (минути)"
 
 [admin.settings.security.loginAttemptCount]
 description = "Максимален брой неуспешни опити за вход преди заключване на акаунта"
@@ -1330,6 +1332,34 @@ description = "Controls whether the application can be embedded in iframes"
 disabled = "Disabled (No X-Frame-Options header)"
 label = "X-Frame-Options"
 sameorigin = "Same Origin (Allow framing from same domain)"
+
+[admin.settings.storage]
+description = "Control server storage and sharing options."
+title = "File Storage & Sharing"
+
+[admin.settings.storage.enabled]
+description = "Allow users to store files on the server."
+label = "Enable Server File Storage"
+
+[admin.settings.storage.sharing.email]
+description = "Allow sharing with email addresses."
+label = "Enable Email Sharing"
+mailLink = "Configure Mail Settings"
+mailNote = "Requires mail configuration. "
+
+[admin.settings.storage.sharing.enabled]
+description = "Allow users to share stored files."
+label = "Enable Sharing"
+
+[admin.settings.storage.sharing.links]
+description = "Allow sharing via signed-in links."
+frontendUrlLink = "Configure in System Settings"
+frontendUrlNote = "Requires a Frontend URL. "
+label = "Enable Share Links"
+
+[admin.settings.storage.signing.enabled]
+description = "Allow users to create multi-participant document signing sessions. Requires server file storage to be enabled."
+label = "Enable Group Signing (Alpha)"
 
 [admin.settings.telegram]
 description = "Конфигурирайте свързването на Telegram бота, контрола на достъпа и поведението на обратната връзка."
@@ -1491,6 +1521,7 @@ settings = "Можете да промените настройките за а�
 title = "Искате ли да подобрите Stirling PDF?"
 
 [annotation]
+annotationStyle = "Стил на анотацията"
 applyChanges = "Прилагане на промените"
 backgroundColor = "Цвят на фона"
 borderOff = "Рамка: Изкл."
@@ -1500,6 +1531,8 @@ chooseColor = "Избор на цвят"
 circle = "Кръг"
 clearBackground = "Премахване на фона"
 color = "Цвят"
+comment = "Коментар"
+comments = "Коментари"
 contents = "Текст"
 delete = "Изтриване"
 desc = "Използвайте открояване, перо, текст и бележки. Промените остават активни — не е нужно сплескване."
@@ -1517,7 +1550,6 @@ editStampHint = "За да промените изображението, изт
 editSwitchToSelect = "Превключете към „Избор и редактиране“, за да редактирате тази анотация."
 editText = "Редактиране на текстово поле"
 editTextMarkup = "Редактиране на маркиран текст"
-annotationStyle = "Стил на анотацията"
 ellipse = "Елипса"
 exit = "Изход от режим за анотиране"
 fillColor = "Цвят на запълването"
@@ -1527,14 +1559,11 @@ freehandHighlighter = "Ръчно открояване"
 highlight = "Открояване"
 imagePreview = "Преглед"
 inkHighlighter = "Ръчно открояване"
+insertText = "Вмъкване на текст"
 line = "Линия"
 lineArrow = "Стрелка"
 noBackground = "Без фон"
 note = "Бележка"
-comment = "Коментар"
-comments = "Коментари"
-insertText = "Вмъкване на текст"
-replaceText = "Замяна на текст"
 noteIcon = "Икона на бележка"
 notesStamps = "Бележки и печати"
 opacity = "Непрозрачност"
@@ -1544,6 +1573,7 @@ polyline = "Полилиния"
 properties = "Свойства"
 rectangle = "Правоъгълник"
 redo = "Повторение"
+replaceText = "Замяна на текст"
 saveChanges = "Запазване на промените"
 saveFailed = "Неуспешно записване на копие"
 saveReady = "Готово за изтегляне"
@@ -1597,68 +1627,6 @@ goToSettings = "Към настройките за одит"
 notAvailable = "Системата за одит не е налична"
 notAvailableMessage = "Системата за одит не е конфигурирана или не е налична."
 
-[audit.error]
-title = "Грешка при зареждане на системата за одит"
-
-[audit.export]
-clearFilters = "Изчисти"
-description = "Експортирайте одитни събития във формат CSV или JSON. Използвайте филтри, за да ограничите експортираните данни."
-endDate = "Крайна дата"
-error = "Неуспешно експортиране на данни"
-exportButton = "Експортиране на данни"
-fieldAuthor = "Автор (от PDF)"
-fieldDate = "Дата"
-fieldDocumentName = "Име на документа"
-fieldFileHash = "Хеш на файла (SHA-256)"
-fieldIpAddress = "IP адрес"
-fieldOperationResults = "Резултати от операциите"
-fieldOutcome = "Резултат (успех/неуспех)"
-fieldTool = "Инструмент"
-fieldUsername = "Потребителско име"
-filterByType = "Филтриране по тип"
-filterByUser = "Филтриране по потребител"
-filters = "Филтри (по избор)"
-format = "Формат за експортиране"
-selectFields = "Изберете полета за включване"
-startDate = "Начална дата"
-title = "Експортиране на одитни данни"
-verboseRequired = "Изисква ниво VERBOSE на одита"
-
-[audit.systemStatus]
-autoRefresh = "Автоматично опресняване"
-autoRefreshLabel = "Автоматично опресняване на всеки 30 сек"
-captureBySettings = "Активирайте в настройките"
-capturedFields = "Записани полета"
-date = "Дата"
-days = "дни"
-disabled = "Изключено"
-documentName = "Име на документа"
-enabled = "Включено"
-fileHash = "Хеш на файла"
-level = "Ниво на одит"
-pdfAuthor = "Автор (PDF)"
-retention = "Период на съхранение"
-status = "Одитно логване"
-title = "Състояние на системата"
-tool = "Инструмент"
-totalEvents = "Общ брой събития"
-username = "Потребителско име"
-verboseOnly = "Само при VERBOSE"
-
-[audit.stats]
-activeUsers = "Активни потребители"
-attention = "Нужно е внимание"
-avgLatency = "Средна латентност"
-error = "Грешка при зареждане на статистиката"
-errorLoadingStats = "Неуспешно зареждане на статистиката"
-excellent = "Отлично"
-good = "Добро"
-noData = "Няма данни"
-successRate = "Процент на успеваемост"
-title = "Обобщение"
-totalEvents = "Общ брой събития"
-vsLastPeriod = "спрямо предходния период"
-
 [audit.charts]
 byTool = "Най-използвани инструменти"
 byType = "Събития по тип"
@@ -1671,6 +1639,27 @@ noData = "Няма данни за този период"
 overTime = "Събития във времето"
 title = "Одит табло"
 week = "Седмица"
+
+[audit.clearData]
+cancel = "Отказ"
+codeDoesNotMatch = "Кодът не съвпада"
+codePlaceholder = "Въведете кода тук"
+confirmationCode = "Код за потвърждение"
+confirmationRequired = "Изтриване на всички одитни данни"
+confirmMessage = "Това ще премахне трайно всички одитни логове. Въведете кода за потвърдение по-долу, за да продължите."
+confirmTitle = "Моля, потвърдете, че искате да изтриете"
+deleteButton = "Изтрий"
+enterCode = "Код за потвърждение"
+enterCodeBelow = "Въведете кода точно както е показан по-горе (с отчитане на малки/главни)"
+initiateDelete = "Изтрий всички данни"
+irreversible = "НЕОБРАТИМО"
+success = "Успех"
+successMessage = "Всички одитни данни бяха изчистени успешно"
+warning1 = "Това действие не може да бъде отменено"
+warning2 = "Изтриването на одитни данни ще премахне трайно всички исторически одитни логове, включително събития по сигурността, потребителски дейности и файлови операции от базата данни."
+
+[audit.error]
+title = "Грешка при зареждане на системата за одит"
 
 [audit.events]
 actions = "Действия"
@@ -1698,40 +1687,81 @@ type = "Тип"
 user = "Потребител"
 viewDetails = "Преглед на подробности"
 
+[audit.export]
+clearFilters = "Изчисти"
+description = "Експортирайте одитни събития във формат CSV или JSON. Използвайте филтри, за да ограничите експортираните данни."
+endDate = "Крайна дата"
+error = "Неуспешно експортиране на данни"
+exportButton = "Експортиране на данни"
+fieldAuthor = "Автор (от PDF)"
+fieldDate = "Дата"
+fieldDocumentName = "Име на документа"
+fieldFileHash = "Хеш на файла (SHA-256)"
+fieldIpAddress = "IP адрес"
+fieldOperationResults = "Резултати от операциите"
+fieldOutcome = "Резултат (успех/неуспех)"
+fieldTool = "Инструмент"
+fieldUsername = "Потребителско име"
+filterByType = "Филтриране по тип"
+filterByUser = "Филтриране по потребител"
+filters = "Филтри (по избор)"
+format = "Формат за експортиране"
+selectFields = "Изберете полета за включване"
+startDate = "Начална дата"
+title = "Експортиране на одитни данни"
+verboseRequired = "Изисква ниво VERBOSE на одита"
+
 [audit.filters]
 allOutcomes = "Всички"
 failureOnly = "Само неуспехи"
-last7Days = "Последните 7 дни"
 last30Days = "Последните 30 дни"
+last7Days = "Последните 7 дни"
 outcomeFilter = "Резултат"
 quickPresets = "Бързи филтри"
 successOnly = "Само успехи"
 thisMonth = "Този месец"
 today = "Днес"
 
+[audit.stats]
+activeUsers = "Активни потребители"
+attention = "Нужно е внимание"
+avgLatency = "Средна латентност"
+error = "Грешка при зареждане на статистиката"
+errorLoadingStats = "Неуспешно зареждане на статистиката"
+excellent = "Отлично"
+good = "Добро"
+noData = "Няма данни"
+successRate = "Процент на успеваемост"
+title = "Обобщение"
+totalEvents = "Общ брой събития"
+vsLastPeriod = "спрямо предходния период"
+
+[audit.systemStatus]
+autoRefresh = "Автоматично опресняване"
+autoRefreshLabel = "Автоматично опресняване на всеки 30 сек"
+captureBySettings = "Активирайте в настройките"
+capturedFields = "Записани полета"
+date = "Дата"
+days = "дни"
+disabled = "Изключено"
+documentName = "Име на документа"
+enabled = "Включено"
+fileHash = "Хеш на файла"
+level = "Ниво на одит"
+pdfAuthor = "Автор (PDF)"
+retention = "Период на съхранение"
+status = "Одитно логване"
+title = "Състояние на системата"
+tool = "Инструмент"
+totalEvents = "Общ брой събития"
+username = "Потребителско име"
+verboseOnly = "Само при VERBOSE"
+
 [audit.tabs]
 clearData = "Изчистване на данни"
 dashboard = "Табло"
 events = "Одит събития"
 export = "Експорт"
-
-[audit.clearData]
-cancel = "Отказ"
-codeDoesNotMatch = "Кодът не съвпада"
-codePlaceholder = "Въведете кода тук"
-confirmationCode = "Код за потвърждение"
-confirmationRequired = "Изтриване на всички одитни данни"
-confirmMessage = "Това ще премахне трайно всички одитни логове. Въведете кода за потвърдение по-долу, за да продължите."
-confirmTitle = "Моля, потвърдете, че искате да изтриете"
-deleteButton = "Изтрий"
-enterCode = "Код за потвърждение"
-enterCodeBelow = "Въведете кода точно както е показан по-горе (с отчитане на малки/главни)"
-initiateDelete = "Изтрий всички данни"
-irreversible = "НЕОБРАТИМО"
-success = "Успех"
-successMessage = "Всички одитни данни бяха изчистени успешно"
-warning1 = "Това действие не може да бъде отменено"
-warning2 = "Изтриването на одитни данни ще премахне трайно всички исторически одитни логове, включително събития по сигурността, потребителски дейности и файлови операции от базата данни."
 
 [auth]
 accessDenied = "Достъпът е отказан"
@@ -2058,29 +2088,69 @@ keywords = "Ключови думи: odd, even"
 numbers = "Числа/диапазони: 5, 10-20"
 progressions = "Прогресии: 3n, 4n+1"
 
+[certificateChoice.tooltip]
+header = "Certificate Types"
+
+[certificateChoice.tooltip.organization]
+bullet1 = "Managed by system administrators"
+bullet2 = "Shared across authorized users"
+bullet3 = "Represents company identity, not individual"
+bullet4 = "Best for: Official documents, team signatures"
+description = "A shared certificate provided by your organization. Used for company-wide signing authority."
+title = "Organization Certificate"
+
+[certificateChoice.tooltip.personal]
+bullet1 = "Generated automatically on first use"
+bullet2 = "Tied to your user account"
+bullet3 = "Cannot be shared with other users"
+bullet4 = "Best for: Personal documents, individual accountability"
+description = "An auto-generated certificate unique to your user account. Suitable for individual signatures."
+title = "Personal Certificate"
+
+[certificateChoice.tooltip.upload]
+bullet1 = "Requires P12/PFX file and password"
+bullet2 = "Can be issued by external Certificate Authorities"
+bullet3 = "Higher trust level for legal documents"
+bullet4 = "Best for: Legally binding contracts, external validation"
+description = "Use your own PKCS#12 certificate file. Provides full control over certificate properties."
+title = "Upload Custom P12"
+
 [certSign]
+allSigned = "All participants have signed. Ready to finalize."
+awaitingSignatures = "Awaiting signatures"
 chooseCertificate = "Изберете файл със сертификат"
 chooseJksFile = "Изберете JKS файл"
 chooseP12File = "Изберете PKCS12 файл"
 choosePfxFile = "Изберете PFX файл"
 choosePrivateKey = "Изберете файл с частен ключ"
+declined = "Declined"
+fetchFailed = "Failed to load signing data"
 filenamePrefix = "подписан"
+finalized = "Finalized"
 location = "Местоположение"
 logoTitle = "Лого"
 name = "Име"
 noLogo = "Без лого"
+notified = "Pending"
 pageNumber = "Номер на страница"
+partialNote = "You can finalize early with current signatures. Unsigned participants will be excluded."
 password = "Въведете вашата парола за Keystore за ключове или частен ключ (ако има):"
 passwordOptional = "Оставете празно, ако няма парола"
+pending = "Pending"
+readyToFinalize = "Ready to finalize"
 reason = "Причина"
 serverCertMessage = "Използва се сървърен сертификат — не са необходими файлове или парола"
 showLogo = "Покажи лого"
+signatureProgress = "{{signedCount}}/{{totalCount}} signatures"
+signed = "Signed"
 tags = "удостоверяване,PEM,P12,официален,шифроване"
 title = "Подписване със сертификат"
+viewed = "Viewed"
 
 [certSign.appearance]
 invisible = "Невидим"
 stepTitle = "Външен вид на подписа"
+visibility = "Visibility"
 visible = "Видим"
 
 [certSign.appearance.options]
@@ -2129,8 +2199,214 @@ title = "Кой вариант да използвам?"
 [certSign.certTypeStep]
 stepTitle = "Формат на сертификата"
 
+[certSign.collab.addParticipants]
+add = "Add {{count}} Participant(s)"
+back = "Back"
+configureSignatures = "Configure Signature Settings"
+continue = "Continue to Signature Settings"
+reasonHelp = "Pre-set a signing reason for these participants (optional, they can override when signing)"
+reasonPlaceholder = "e.g. Approval, Review..."
+selectUsers = "Select Users"
+
+[certSign.collab.finalize]
+button = "Finalize and Load Signed PDF"
+early = "Finalize with Current Signatures"
+
+[certSign.collab.sessionCreation]
+includeSummaryPage = "Include Signature Summary Page"
+includeSummaryPageHelp = "A summary page will be added at the end with all signature metadata. The digital certificate signature boxes on individual pages will be suppressed (wet signatures are unaffected)."
+
+[certSign.collab.sessionDetail]
+addButton = "Add Participants"
+addParticipants = "Add Participants"
+addParticipantsError = "Failed to add participants"
+backToList = "Back to Sessions"
+deleteConfirm = "Are you sure? This cannot be undone."
+deleted = "Session deleted"
+deleteError = "Failed to delete session"
+deleteSession = "Delete Session"
+dueDate = "Due Date"
+finalizeError = "Failed to finalize session"
+loadPdfError = "Failed to load signed PDF"
+loadSignedPdf = "Load Signed PDF into Active Files"
+messageLabel = "Message"
+noAdditionalInfo = "No additional information"
+owner = "Owner"
+participantRemoved = "Participant removed"
+participants = "Participants"
+participantsAdded = "Participants added successfully"
+removeParticipant = "Remove"
+removeParticipantError = "Failed to remove participant"
+selectUsers = "Select users..."
+sessionInfo = "Session Info"
+workbenchTitle = "Session Management"
+
+[certSign.collab.sessionList]
+active = "Active"
+finalized = "Finalized"
+
+[certSign.collab.signatureSettings]
+description = "Configure how signatures will appear for all participants"
+title = "Signature Appearance"
+
+[certSign.collab.signRequest]
+addedToFiles = "Document added to active files"
+addSignature = "Add Your Signature"
+addToFiles = "Add to Active Files"
+advancedSettings = "Advanced Settings"
+backToList = "Back to Sign Requests"
+certificateChoice = "Select a certificate to sign with"
+changeSignature = "Change signature"
+clearSignature = "Clear Signature"
+completeAndSign = "Complete & Sign"
+createNewSignature = "Create New Signature"
+decline = "Decline Request"
+declineButton = "Decline"
+deleteSelected = "Delete selected signature"
+drawSignature = "Draw your signature below"
+dueDate = "Due Date"
+fileTooLarge = "File size must be less than 5MB"
+fontFamily = "Font Family"
+fontSize = "Font Size: {{size}}px"
+fontSizePlaceholder = "Size"
+from = "From"
+invalidCertFile = "Please select a P12 or PFX certificate file"
+invalidFileType = "Please select an image file"
+location = "Location (Optional)"
+locationPlaceholder = "Where are you signing from?"
+message = "Message"
+noCertificate = "Please select a certificate file"
+noSignatures = "Please place at least one signature on the PDF"
+p12File = "P12/PFX Certificate File"
+password = "Certificate Password"
+passwordPlaceholder = "Enter password..."
+penColor = "Pen Color"
+penSize = "Pen Size: {{size}}px"
+placementActive = "Click PDF to place"
+placeSignatureButton = "Place Signature on PDF"
+reason = "Reason (Optional)"
+reasonPlaceholder = "Why are you signing?"
+removeCertFile = "Remove File"
+removeImage = "Remove Image"
+savedSignatures = "Saved Signatures"
+selectFile = "Select Image File"
+selectSignatureTitle = "Select or Create Signature"
+signatureInfo = "These settings are configured by the document owner"
+signaturePlaced = "Signature placed on page"
+signatureSettings = "Signature Settings"
+signatureText = "Signature Text"
+signatureTextPlaceholder = "Enter your name..."
+signatureTypeLabel = "Signature Type"
+signButton = "Sign Document"
+signingTitle = "Signing"
+textColor = "Text Color"
+typeSignature = "Type your name to create a signature"
+uploadCert = "Custom Certificate"
+uploadCertDesc = "Use your own P12/PFX certificate"
+uploadSignature = "Upload your signature image"
+usePersonalCert = "Personal Certificate"
+usePersonalCertDesc = "Auto-generated for your account"
+useServerCert = "Organization Certificate"
+useServerCertDesc = "Shared organization certificate"
+workbenchTitle = "Sign Request"
+
+[certSign.collab.signRequest.canvas]
+colorPickerTitle = "Choose stroke colour"
+continue = "Continue"
+
+[certSign.collab.signRequest.certModal]
+description = "You have placed {{count}} signature(s). Choose your certificate to complete signing."
+sign = "Sign Document"
+title = "Configure Certificate"
+
+[certSign.collab.signRequest.image]
+hint = "Upload a PNG or JPG image of your signature"
+
+[certSign.collab.signRequest.mode]
+move = "Move Signature"
+place = "Place Signature"
+title = "Sign or move mode"
+
+[certSign.collab.signRequest.modeTabs]
+draw = "Draw"
+image = "Upload"
+text = "Type"
+
+[certSign.collab.signRequest.placeSignature]
+message = "Click on the PDF to place your signature"
+title = "Place Signature"
+
+[certSign.collab.signRequest.preview]
+imageAlt = "Selected signature"
+missing = "No preview"
+textFallback = "Signature"
+
+[certSign.collab.signRequest.saved]
+defaultCanvasLabel = "Drawing signature"
+defaultImageLabel = "Uploaded signature"
+defaultLabel = "Signature"
+defaultTextLabel = "Typed signature"
+delete = "Delete signature"
+none = "No saved signatures"
+
+[certSign.collab.signRequest.signatureType]
+draw = "Draw"
+type = "Type"
+upload = "Upload"
+
+[certSign.collab.signRequest.steps]
+back = "Back"
+cancelPlacement = "Cancel Placement"
+certificate = "Certificate"
+clickMultipleTimes = "Click on the PDF multiple times to place signatures. Drag any signature to move or resize it."
+clickToPlace = "Click on the PDF where you would like your signature to appear."
+continue = "Continue to Certificate Selection"
+continueToPlacement = "Continue to Placement"
+continueToReview = "Continue to Review"
+createSignature = "Create Signature"
+invisible = "Invisible"
+location = "Location:"
+multipleSignatures = "{{count}} signatures will be applied to the PDF"
+oneSignature = "1 signature will be applied to the PDF"
+placeOnPdf = "Place on PDF"
+reason = "Reason:"
+reviewTitle = "Review Before Signing"
+signaturePlaced = "Signature placed on page {{page}}. You can adjust the position by clicking again or continue to review."
+visibility = "Visibility:"
+visible = "Visible"
+yourSignatures = "Your Signatures ({{count}})"
+
+[certSign.collab.signRequest.text]
+colorLabel = "Color"
+fontLabel = "Font"
+fontSizeLabel = "Size"
+fontSizePlaceholder = "16"
+label = "Signature Text"
+modalHint = "Enter your name, then click Continue to place it on the PDF."
+placeholder = "Enter your name..."
+
+[certSign.collab.userSelector]
+inviteUsers = "Add Users"
+loadError = "Failed to load users"
+noTeam = "No Team"
+noUsers = "No other users found."
+placeholder = "Select users..."
+
 [certSign.error]
 failed = "Възникна грешка при обработката на подписите."
+
+[certSign.mobile]
+panelActions = "Actions"
+panelDocument = "Document"
+panelPeople = "People"
+
+[certSign.sessions]
+deleted = "Session deleted"
+fetchFailed = "Failed to load session details"
+finalized = "Session finalized"
+loaded = "Signed PDF loaded"
+pdfNotReady = "PDF Not Ready"
+pdfNotReadyDesc = "The signed PDF is being generated. Please try again in a moment."
 
 [certSign.sign]
 results = "Подписан PDF"
@@ -2368,6 +2644,9 @@ title = "Промяна на правата"
 
 [changePermissions.tooltip.warning]
 text = "За да направите тези разрешения непроменяеми, използвайте инструмента „Добавяне на парола“, за да зададете парола на собственика."
+
+[cloudBadge]
+tooltip = "Тази операция ще използва вашите облачни кредити"
 
 [colorPicker]
 title = "Изберете цвят"
@@ -2709,9 +2988,11 @@ blackwhite = "Черно-бяло"
 cbrDpi = "DPI за рендериране на изображения"
 cbrOptions = "Опции за CBR"
 cbrOutputOptions = "Опции за PDF към CBR"
+cbrToPdf = "CBR → PDF"
 cbzDpi = "DPI за изобразяване на изображение"
 cbzOptions = "Опции за CBZ към PDF"
 cbzOutputOptions = "Опции за PDF към CBZ"
+cbzToPdf = "CBZ → PDF"
 color = "Цвят"
 colorType = "Тип цвят"
 combineImages = "Комбиниране на изображения"
@@ -2729,13 +3010,16 @@ desc = "Конвертирайте файлове между различни ф
 downloadConverted = "Изтегляне на конвертирания файл"
 downloadHtml = "Изтегляне на междинния HTML файл вместо PDF"
 dpi = "DPI"
+ebookToPdf = "Електронна книга → PDF"
 emailOptions = "Опции за Имейл към PDF"
+emlToPdf = "Имейл → PDF"
 errorConversion = "Възникна грешка при конвертиране на файла."
 errorNoFiles = "Моля, изберете поне един файл за конвертиране."
 errorNoFormat = "Моля, изберете и изходен, и целеви формат."
 errorNotSupported = "Конвертиране от {{from}} към {{to}} не се поддържа."
 fileFormat = "Файлов формат"
 files = "Файлове"
+fileToPdf = "Офис/Документ → PDF"
 fillPage = "Попълване на страница"
 fitDocumentToPage = "Напасни документа към страницата"
 fitOption = "Опция за напасване"
@@ -2763,6 +3047,9 @@ pdfaFormat = "Формат PDF/A"
 pdfaNote = "PDF/A-1b е по-съвместим, PDF/A-2b поддържа повече функции."
 pdfaOptions = "Опции за PDF/A"
 pdfOptions = "Опции за PDF"
+pdfToCbr = "PDF → CBR"
+pdfToCbz = "PDF → CBZ"
+pdfToEpub = "PDF → EPUB"
 pdfxDescription = "PDF/X е подмножество на PDF по стандарта ISO за надежден печат и обмен на графики."
 pdfxDigitalSignatureWarning = "PDF файлът съдържа цифров подпис. Той ще бъде премахнат на следващата стъпка."
 pptExt = "PowerPoint (.pptx)"
@@ -2777,6 +3064,7 @@ sourceFormatPlaceholder = "Изходен формат"
 strictMode = "Strict Mode"
 strictModeDesc = "Error if conversion is not perfect (uses VeraPDF verification)"
 svgPdfOptions = "SVG to PDF Options"
+svgToPdf = "SVG → PDF"
 svgVectorNote = "SVG files are rendered as vector graphics for crisp output at any resolution. Dimensions from the SVG determine the PDF page size."
 targetFormatPlaceholder = "Целеви формат"
 textRtf = "Текст/RTF"
@@ -2786,15 +3074,6 @@ webOptions = "Опции за Уеб към PDF"
 wordDoc = "Word документ"
 wordDocExt = "Word документ (.docx)"
 zoomLevel = "Ниво на мащабиране"
-cbrToPdf = "CBR → PDF"
-cbzToPdf = "CBZ → PDF"
-ebookToPdf = "Електронна книга → PDF"
-emlToPdf = "Имейл → PDF"
-fileToPdf = "Офис/Документ → PDF"
-pdfToCbr = "PDF → CBR"
-pdfToCbz = "PDF → CBZ"
-pdfToEpub = "PDF → EPUB"
-svgToPdf = "SVG → PDF"
 
 [convert.ebookOptions]
 ebookOptions = "Опции за eBook към PDF"
@@ -2858,6 +3137,77 @@ description = "These cookies are essential for the website to function properly.
 [cookieBanner.services]
 posthog = "PostHog Analytics"
 scarf = "Scarf Pixel"
+
+[credits]
+enableOverageBilling = "Активирай таксуване за надвишаване"
+maybeLater = "Може би по-късно"
+upgrade = "Надгради"
+
+[credits.insufficient]
+brief = "Недостатъчно кредити. Нужни са {{required}} кредита, но имате {{current}}."
+freeTier = "Надградете до Team за 10x повече кредити и неограничено таксуване за надвишаване."
+managedMember = "Моля, свържете се с лидера на екипа за съдействие."
+message = "Нямате достатъчно кредити, за да стартирате {{tool}}. В момента имате {{current}} кредита."
+messageWithAmount = "Нужни са {{required}} кредита, за да стартирате {{tool}}, но имате само {{current}}."
+teamMember = "Активирайте таксуване за надвишаване, за да не оставате без кредити."
+title = "Недостатъчно кредити"
+
+[credits.modal]
+advancedMonitoring = "Разширено наблюдение"
+allInOneWorkspace = "Всичко-в-едно работно място за PDF (преглед, инструменти и агент)"
+apiSandbox = "API sandbox"
+contactSales = "Свържете се с отдел продажби"
+creditsRemaining = "Остават {{current}} от {{total}}"
+creditsThisMonth = "Месечни кредити"
+current = "Текущ план"
+customPricing = "Персонализиран"
+customSmartFolders = "Персонализирани интелигентни папки"
+dedicatedSupportSlas = "Специализирана поддръжка и SLA"
+enterpriseSubscription = "Enterprise"
+everythingInCredits = "Всичко от Credits, плюс:"
+everythingInFree = "Всичко от Free, плюс:"
+fasterThroughput = "10x по-висока пропускателност"
+forRegularWork = "За регулярна работа с PDF:"
+freeTier = "Безплатен план"
+fullyPrivateFiles = "Напълно частни файлове"
+largeFileProcessing = "Обработка на големи файлове"
+managedMemberMessage = "Имате неограничен достъп до кредити чрез вашия екип. Ако имате нужда от съдействие, моля, свържете се с лидера на екипа."
+managedMemberTitle = "Неограничени кредити"
+meteringBillingNote = "Кредитите за надвишаване се таксуват месечно заедно с вашия абонамент Team. Следете използването по всяко време в настройките на акаунта."
+meteringExplanation = "Вашият план Team включва {{credits}} кредита на месец. Когато свършат, таксуването за надвишаване автоматично осигурява допълнителни кредити, за да не спирате работа."
+meteringIncluded = "{{credits}} кредита/месец включени с Team"
+meteringNeverRunOut = "Никога не оставате без кредити"
+meteringNoCommitment = "Без ангажимент, можете да прекратите по всяко време"
+meteringPayAsYouGo = "Плащате само за използваното"
+meteringPrice = "Допълнителни кредити по {{price}}/кредит"
+meteringTitle = "Таксуване за надвишаване според използваното"
+monthlyCredits = "месечни кредити"
+orgWideAccess = "Контроли за достъп на ниво организация"
+overage = "надвишаване"
+perMonth = "/месец"
+popular = "Популярно"
+premiumAiModels = "Премиум AI модели"
+prioritySupport = "Приоритетна поддръжка"
+privateDocCloud = "Частен облак за документи"
+ragFineTuning = "RAG + фина настройка"
+secureApiAccess = "Сигурен достъп до API"
+selfHostLink = "Прегледайте документацията и плановете"
+selfHostPrompt = "Искате ли самостоятелно хостване?"
+standardThroughput = "Стандартна пропускателност"
+subtitle = "Надградете до Team за 10x повече кредити и по-бърза обработка."
+subtitlePro = "Активирайте автоматично таксуване за надвишаване, за да не оставате без кредити."
+teamLeaderOnly = "Само лидерите на екипи могат да активират таксуването за надвишаване"
+teamSubscription = "Team"
+titleExhausted = "Използвахте безплатните си кредити"
+titleExhaustedPro = "Нямате повече кредити"
+unlimitedApiAccess = "Неограничен достъп до API"
+unlimitedMonthlyCredits = "Лиценз за сайт"
+unlimitedSeats = "Неограничени места"
+
+[credits.modal.features]
+everythingInCredits = "Всичко от Credits, плюс:"
+everythingInFree = "Всичко от Free, плюс:"
+forRegularWork = "За регулярна работа с PDF:"
 
 [crop]
 autoCrop = "Автоматично изрязване на бели полета"
@@ -3175,10 +3525,14 @@ addFiles = "Добави файлове"
 [fileManager]
 active = "Активен"
 addToUpload = "Добави към качването"
+changesNotUploaded = "Changes not uploaded"
 clearAll = "Изчисти всички"
 clearSelection = "Изчисти избора"
 clickToUpload = "Кликнете, за да качите файлове"
 closeFile = "Затвори файла"
+cloudFile = "Cloud file"
+copyCreated = "Copy saved to this device."
+copyFailed = "Could not create a copy."
 delete = "Изтрий"
 deleteAll = "Изтрий всички"
 deleteSelected = "Изтриване на избраното"
@@ -3197,14 +3551,24 @@ fileSize = "Размер"
 filesSelected = "избрани файлове"
 filesStored = "съхранени файлове"
 fileVersion = "Версия"
+filterAll = "All"
+filterLocal = "Local"
+filterSharedByMe = "Shared by me"
+filterSharedWithMe = "Shared with me"
 googleDrive = "Google Drive"
 googleDriveNotAvailable = "Интеграцията с Google Drive не е налична"
 googleDriveShort = "Drive"
 hideHistory = "Скрий история"
 lastModified = "Последна промяна"
+lastSynced = "Last synced"
+leaveShare = "Remove from my list"
+leaveShareFailed = "Could not remove the shared file."
+leaveShareSuccess = "Removed from your shared list."
 loadingFiles = "Зареждане на файлове..."
 loadingHistory = "Зареждане на историята..."
 localFiles = "Локални файлове"
+localOnly = "Local only"
+makeCopy = "Make a copy"
 mobileShort = "Мобилно"
 mobileUpload = "Качване от мобилно устройство"
 mobileUploadNotAvailable = "Качването от мобилно не е активирано"
@@ -3217,14 +3581,35 @@ openFile = "Отвори файл"
 openFiles = "Отвори файлове"
 openInFileEditor = "Отвори във файловия редактор"
 openInPageEditor = "Отвори в редактора на страници"
+owner = "Owner"
+ownerUnknown = "Unknown"
 recent = "Последни"
 reloadFiles = "Презареди файловете"
+removeBoth = "Remove from both"
+removeFilePrompt = "This file is saved on this device and on your server. Where would you like to remove it from?"
+removeFileTitle = "Remove file"
+removeLocalOnly = "This device only"
+removeServerFailed = "Could not remove the file from the server."
+removeServerOnly = "Server only"
+removeServerOnlyPrompt = "This file is stored only on your server. Would you like to remove it from the server?"
+removeServerSuccess = "Removed from server."
+removeSharedPrompt = "This file is shared with you. You can remove it from this device or your shared list."
+removeSharedServerOnlyBlockedPrompt = "This file is shared with you and stored only on the server."
+removeSharedServerOnlyPrompt = "This file is shared with you and stored only on the server. Remove it from your list?"
 restore = "Възстанови"
 saveSelected = "Запази избраните"
 searchFiles = "Търсене на файлове..."
 selectAll = "Изберете всички"
 selectedCount = "{{count}} избрани"
 selectedFiles = "Избрани файлове"
+share = "Share"
+sharedByYou = "Shared by you"
+sharedEditNoticeBody = "You do not have edit rights to the server version of this file. Any edits you make will be saved as a local copy."
+sharedEditNoticeConfirm = "Got it"
+sharedEditNoticeTitle = "Read-only server copy"
+sharedWithYou = "Shared with you"
+shareSelected = "Share Selected"
+sharing = "Sharing"
 showAll = "Покажи всички"
 showHistory = "Покажи история"
 sortByDate = "Сортирай по дата"
@@ -3234,14 +3619,19 @@ storage = "Хранилище"
 storageCleared = "Браузърът изчисти хранилището. Файловете бяха премахнати. Моля, качете отново."
 storageError = "Възникна грешка в хранилището"
 storageLow = "Хранилището е на привършване. Помислете да премахнете стари файлове."
+storageState = "Storage"
 subtitle = "Добавете файлове към вашето хранилище за лесен достъп през инструментите"
 supportMessage = "Използва базата данни на браузъра за неограничен капацитет"
+synced = "Synced"
 title = "Качване на PDF файлове"
 toolChain = "Приложени инструменти"
 totalSelected = "Общо избрани"
 unsupported = "Неподдържано"
 unzip = "Разархивирай"
+updateOnServer = "Update on Server"
 uploadError = "Неуспешно качване на някои файлове."
+uploadSelected = "Upload Selected"
+uploadToServer = "Upload to Server"
 
 [files]
 addFiles = "Добавяне на файлове"
@@ -3473,6 +3863,77 @@ javaScript = "JavaScript"
 layers = "Слоеве"
 multimedia = "Мултимедия"
 
+[groupSigning.steps]
+back = "Back"
+completed = "Completed"
+current = "Current"
+stepLabel = "Step {{number}}"
+
+[groupSigning.steps.configureDefaults]
+continue = "Continue to Review"
+invisible = "Signatures will be invisible (metadata only)"
+locationLabel = "Location:"
+preview = "Preview"
+reasonLabel = "Reason:"
+title = "Configure Signature Settings"
+visible = "Signatures will be visible on page {{page}}"
+
+[groupSigning.steps.review]
+document = "Document"
+dueDate = "Due Date (Optional)"
+dueDatePlaceholder = "Select due date..."
+invisible = "Invisible (metadata only)"
+location = "Location:"
+logo = "Logo:"
+logoHidden = "No logo"
+logoShown = "Stirling PDF logo shown"
+participantCount = "{{count}} participant(s) will sign in order"
+participants = "Participants"
+reason = "Reason:"
+send = "Send Signing Requests"
+signatureSettings = "Signature Settings"
+title = "Review Session Details"
+titleShort = "Review & Send"
+visibility = "Visibility:"
+visible = "Visible on page {{page}}"
+
+[groupSigning.steps.selectDocument]
+continue = "Continue to Participant Selection"
+noFile = "Please select a single PDF file from your active files to create a signing session."
+selectedFile = "Selected document"
+title = "Select Document"
+
+[groupSigning.steps.selectParticipants]
+continue = "Continue to Signature Settings"
+count = "{{count}} participant(s) selected"
+label = "Select participants"
+placeholder = "Choose participants to sign..."
+title = "Choose Participants"
+
+[groupSigning.tooltip]
+header = "About Group Signing"
+
+[groupSigning.tooltip.finalization]
+bullet1 = "All signatures are applied in the participant order you specified"
+bullet2 = "You can finalize with partial signatures if needed"
+bullet3 = "Once finalized, the session cannot be modified"
+description = "Once all participants have signed (or you choose to finalize early), you can generate the final signed PDF."
+title = "Finalization Process"
+
+[groupSigning.tooltip.roles]
+bullet1 = "Owner (you): Creates session, configures signature defaults, finalizes document"
+bullet2 = "Participants: Create their signature, choose certificate, place on PDF"
+bullet3 = "Participants cannot modify signature visibility, reason, or location settings"
+description = "You control the signature appearance settings for all participants."
+title = "Participant Roles"
+
+[groupSigning.tooltip.sequential]
+bullet1 = "First participant must sign before the second can access the document"
+bullet2 = "Ensures proper signing order for legal compliance"
+bullet3 = "You can reorder participants by dragging them in the list"
+description = "Participants sign documents in the order you specify. Each signer receives a notification when it is their turn."
+title = "Sequential Signing"
+
 [guestBanner]
 dismiss = "Скрий банера"
 message = "Създайте безплатен акаунт, за да запазвате работата си, да получите достъп до повече функции и да подкрепите проекта."
@@ -3535,10 +3996,6 @@ title = "Анотиране"
 desc = "Създавайте многостъпкови работни процеси чрез свързване на PDF действия. Идеално за повтарящи се задачи."
 tags = "работен процес,последователност,автоматизация"
 title = "Автоматизация"
-
-[home.formFill]
-desc = "Интерактивно попълване на полета във PDF формуляри с визуален редактор"
-title = "Попълване на формуляр"
 
 [home.autoRename]
 desc = "Автоматично преименува PDF файл според откритото му заглавие"
@@ -3634,6 +4091,10 @@ title = "Извличане на страници"
 desc = "Премахнете всички интерактивни елементи и формуляри от PDF"
 tags = "опростяване,премахване,интерактивни"
 title = "Изравняване"
+
+[home.formFill]
+desc = "Интерактивно попълване на полета във PDF формуляри с визуален редактор"
+title = "Попълване на формуляр"
 
 [home.getPdfInfo]
 desc = "Взима всяка възможна информация от PDF файлове"
@@ -3785,11 +4246,6 @@ desc = "Добавя подпис към PDF чрез рисунка, текст
 tags = "подпис,автограф"
 title = "Подпишете"
 
-[home.timestampPdf]
-desc = "Добавете времеви печат по RFC 3161 към документа, за да докажете кога вашият PDF е съществувал"
-tags = "времеви печат,RFC 3161,TSA,орган за времеви печати,времеви печат на документ,доказателство за съществуване,токен за времеви печат,доверен времеви печат,подпис с времеви печат,нотариална заверка"
-title = "Времеви печат на PDF"
-
 [home.split]
 desc = "Разделяне на PDF файлове на множество документи"
 tags = "разделяне,отделяне,разбиване"
@@ -3809,6 +4265,11 @@ title = "Разделяне на PDF по секции"
 desc = "Преглед на API документация и тестване на крайни точки"
 tags = "API,документация,тест"
 title = "Документация на API"
+
+[home.timestampPdf]
+desc = "Добавете времеви печат по RFC 3161 към документа, за да докажете кога вашият PDF е съществувал"
+tags = "времеви печат,RFC 3161,TSA,орган за времеви печати,времеви печат на документ,доказателство за съществуване,токен за времеви печат,доверен времеви печат,подпис с времеви печат,нотариална заверка"
+title = "Времеви печат на PDF"
 
 [home.unlockPDFForms]
 desc = "Премахване на свойството само за четене от полетата на формуляри в PDF документ."
@@ -3922,6 +4383,18 @@ nav = "Лицензи"
 title = "Лицензи на трети страни"
 version = "Версия"
 
+[localMode]
+toolUnavailable = "Този инструмент изисква акаунт. Влезте в Stirling Cloud или се свържете със самостоятелно хостван сървър, за да го използвате."
+
+[localMode.banner]
+message = "Влезте, за да отключите всички инструменти."
+signIn = "Вход"
+title = "Работа локално"
+
+[localMode.toolPicker]
+message = "Влезте, за да отключите всички инструменти."
+signIn = "Вход"
+
 [login]
 accountCreatedSuccess = "Акаунтът е създаден успешно! Сега можете да влезете."
 alreadyLoggedIn = "Вече сте влезли в"
@@ -3982,12 +4455,12 @@ sendResetLink = "Изпращане на линк за нулиране"
 sessionExpired = "Сесията ви е изтекла. Моля, влезте отново."
 signin = "Впишете се"
 signInAnonymously = "Влез като гост"
-subtitle = "Влезте отново в Stirling PDF"
 signingIn = "Влизане..."
 signinTitle = "Моля впишете се"
 signInWith = "Вход с"
 signOut = "Изход"
 ssoSignIn = "Влизане чрез еднократно влизане"
+subtitle = "Влезте отново в Stirling PDF"
 title = "Вход"
 toManySessions = "Имате твърде много активни сесии"
 unexpectedError = "Неочаквана грешка: {{message}}"
@@ -4301,15 +4774,6 @@ viewSwitcher = "Използвайте тези контроли, за да из
 workbench = "Това е <strong>Работната зона</strong> – основната област, където преглеждате и редактирате вашите PDF файлове."
 wrapUp = "Готови сте! Научихте за основните области на приложението и как да ги използвате. Кликнете бутона <strong>Помощ</strong> по всяко време, за да видите обиколката отново."
 
-[onboarding.freeTrial]
-afterTrialWithoutPayment = "След края на пробния период ще продължите с безплатния ни план. Добавете начин на плащане, за да запазите достъпа до Pro."
-afterTrialWithPayment = "Вашият Pro абонамент ще започне автоматично след края на пробния период."
-body = "По време на пробния период имате пълен достъп до функциите на Stirling PDF Pro. Насладете се на неограничени конверсии, по-големи размери на файлове и приоритетна обработка."
-daysRemaining = "Остават {{days}} дни"
-daysRemainingSingular = "Остава {{days}} ден"
-title = "Вашият 30-дневен Pro пробен период"
-trialEnds = "Пробният период завършва на {{date}}"
-
 [onboarding.buttons]
 back = "Назад"
 download = "Изтегли →"
@@ -4322,6 +4786,15 @@ skipTheTour = "Пропусни обиколката"
 body = "Stirling работи най-добре като десктоп приложение. Можете да го ползвате офлайн, да отваряте документите по-бързо и да правите промени локално на компютъра си."
 title = "Изтегляне"
 titleWithOs = "Изтегляне за {{osLabel}}"
+
+[onboarding.freeTrial]
+afterTrialWithoutPayment = "След края на пробния период ще продължите с безплатния ни план. Добавете начин на плащане, за да запазите достъпа до Pro."
+afterTrialWithPayment = "Вашият Pro абонамент ще започне автоматично след края на пробния период."
+body = "По време на пробния период имате пълен достъп до функциите на Stirling PDF Pro. Насладете се на неограничени конверсии, по-големи размери на файлове и приоритетна обработка."
+daysRemaining = "Остават {{days}} дни"
+daysRemainingSingular = "Остава {{days}} ден"
+title = "Вашият 30-дневен Pro пробен период"
+trialEnds = "Пробният период завършва на {{date}}"
 
 [onboarding.planOverview]
 adminBodyLoginDisabled = "След като активирате режим вход, ще можете да управлявате потребители, да конфигурирате настройки и да следите състоянието на сървъра. Първите <strong>{{freeTierLimit}}</strong> души на вашия сървър използват Stirling безплатно."
@@ -4458,106 +4931,6 @@ title = "Редактор на страници"
 zoomIn = "Увеличи"
 zoomOut = "Намали"
 
-[viewer]
-cannotPreviewFile = "Не може да се визуализира файлът"
-dualPageView = "Изглед: две страници"
-firstPage = "Първа страница"
-lastPage = "Последна страница"
-nextPage = "Следваща страница"
-onlyPdfSupported = "Прегледачът поддържа само PDF файлове. Този файл изглежда е в друг формат."
-previousPage = "Предишна страница"
-singlePageView = "Изглед: една страница"
-unknownFile = "Непознат файл"
-zoomIn = "Увеличи"
-zoomOut = "Намали"
-
-[viewer.attachments]
-title = "Прикачени файлове"
-searchPlaceholder = "Търсене в прикачените файлове"
-noSupport = "Поддръжката на прикачени файлове не е налична за този визуализатор."
-noDocument = "Отворете PDF, за да видите прикачените му файлове."
-loading = "Зареждане на прикачени файлове..."
-empty = "В този документ няма прикачени файлове"
-noMatch = "Няма прикачени файлове, отговарящи на търсенето ви"
-
-[viewer.comments]
-title = "Коментари"
-hint = "Добавяйте коментари с инструментите Коментар, Вмъкване на текст или Замяна на текст. Те ще се показват тук по страници."
-placeholder = "Въведете коментара си..."
-pageLabel = "Страница {{page}}"
-oneComment = "1 коментар"
-nComments = "{{count}} коментара"
-addCommentPlaceholder = "Добавяне на коментар..."
-addLink = "Добавяне на връзка"
-goToLink = "Към връзката"
-addComment = "Добавяне на коментар"
-viewComment = "Преглед на коментар"
-addReplyPlaceholder = "Добавяне на отговор..."
-saveReply = "Запис на отговора"
-send = "Изпращане"
-moreActions = "Още действия"
-typeComment = "Коментар"
-typeInsertText = "Вмъкване на текст"
-typeReplaceText = "Замяна на текст"
-locateAnnotation = "Намиране в документа"
-deleteTitle = "Да се премахне ли анотацията от коментарите?"
-deleteDescription = "Тази анотация има прикачен коментар. Можете да премахнете само коментара от страничната лента и да запазите анотацията или да изтриете всичко."
-removeCommentOnly = "Премахване само на коментара"
-deleteAnnotationAndComment = "Изтриване на анотация и коментар"
-
-[viewer.formBar]
-title = "Полета на формуляра"
-unsavedBadge = "Незаписани"
-unsavedDesc = "Имате незаписани промени"
-hasFieldsDesc = "Този PDF съдържа попълваеми полета"
-dismiss = "Отхвърли"
-apply = "Приложи промените"
-download = "Изтегли PDF"
-
-[rightRail]
-closeSelected = "Затвори избраните файлове"
-selectAll = "Изберете всички"
-deselectAll = "Отмяна на избора на всички"
-selectByNumber = "Избор по номера на страници"
-deleteSelected = "Изтрий избраните страници"
-closePdf = "Затвори PDF"
-exportAll = "Експорт на PDF"
-downloadSelected = "Изтегли избраните файлове"
-annotations = "Анотации"
-exportSelected = "Експорт на избраните страници"
-formFill = "Попълване на формуляр"
-saveChanges = "Запази промените"
-toggleAttachments = "Превключване на прикачени файлове"
-toggleTheme = "Превключи тема"
-language = "Език"
-toggleAnnotations = "Показване/скриване на анотациите"
-search = "Търсене в PDF"
-panMode = "Режим на придвижване"
-applyRedactionsFirst = "Първо приложете заличаванията"
-rotateLeft = "Завърти наляво"
-rotateRight = "Завърти надясно"
-toggleSidebar = "Показване/скриване на страничната лента"
-toggleBookmarks = "Превключи отметките"
-toggleComments = "Коментари"
-print = "Печат на PDF"
-ruler = "Линийка / Измерване"
-readAloud = "Четене на глас"
-readAloudSpeed = "Скорост"
-readAloudLanguage = "Език"
-selectLanguage = "Изберете език"
-draw = "Рисуване"
-redact = "Заличаване"
-exitRedaction = "Изход от режим на заличаване"
-save = "Запази"
-downloadAll = "Изтегли всички"
-saveAll = "Запази всички"
-saveAs = "Запазване като"
-
-[textAlign]
-left = "Ляво"
-center = "Център"
-right = "Дясно"
-
 [pageExtracter]
 header = "Извличане на страници"
 placeholder = "(напр. 1,2,8 или 4,7,12-16 или 2n-1)"
@@ -4580,10 +4953,24 @@ tags = "сливане,комбиниран,единичен изглед,орг
 title = "Многостранично оформление"
 top = "Горен отстъп"
 
-[pageLayout.mode]
-default = "По подразбиране"
-custom = "Персонализиран"
-label = "Режим:"
+[pageLayout.advanced.tooltip.arrangement]
+bullet1 = "По редове: Първо се запълва всеки ред."
+bullet2 = "По колони: Първо се запълва всяка колона."
+text = "Определя дали страниците запълват мрежата по редове или по колони."
+title = "Подредба на страници"
+
+[pageLayout.advanced.tooltip.header]
+title = "Разширени опции за оформление"
+
+[pageLayout.advanced.tooltip.orientation]
+text = "Изберете ориентацията на крайния лист. Вертикалната е по-подходяща за високо съдържание, а хоризонталната — за по-широки оформления."
+title = "Ориентация"
+
+[pageLayout.advanced.tooltip.readingDirection]
+bullet1 = "LTR: Ред отляво надясно."
+bullet2 = "RTL: Ред отдясно наляво."
+text = "Задава хоризонталното подреждане в мрежата; полезно за стандарти отляво надясно и отдясно наляво."
+title = "Посока на четене"
 
 [pageLayout.arrangement]
 byColumns = "По колони"
@@ -4598,100 +4985,86 @@ label = "Подредба на страницата:"
 
 [pageLayout.error]
 failed = "Възникна грешка при създаване на многопейджовото разположение."
-outerVerticalMarginsTooLarge = "Горният/долният отстъп са твърде големи за този размер страница."
-outerHorizontalMarginsTooLarge = "Левият/десният отстъп са твърде големи за този размер страница."
 innerMarginTooLarge = "Вътрешният отстъп е твърде голям за избраната подредба."
+outerHorizontalMarginsTooLarge = "Левият/десният отстъп са твърде големи за този размер страница."
+outerVerticalMarginsTooLarge = "Горният/долният отстъп са твърде големи за този размер страница."
 
-[pageLayout.orientation]
-landscape = "Хоризонтална"
-portrait = "Вертикална"
-label = "Ориентация:"
-
-[pageLayout.readingDirection]
-ltr = "Отляво надясно"
-rtl = "Отдясно наляво"
-label = "Посока на четене:"
-
-[pageLayout.tooltip.header]
-title = "Ръководство за оформление на страница"
-
-[pageLayout.tooltip.overview]
-title = "Какво е оформление на страница?"
-text = "Поберете няколко страници на един лист за раздаване или за пестене на хартия."
-
-[pageLayout.tooltip.mode]
-title = "Режим"
-text = "Изберете как да бъде конфигурирана мрежата:"
-bullet1 = "По подразбиране: Изберете готова настройка и мрежата се изчислява автоматично."
-bullet2 = "Персонализиран: Задайте редове и колони ръчно."
-
-[pageLayout.tooltip.pagesPerSheet]
-title = "Страници на лист (режим по подразбиране)"
-text = "Изберете колко страници на лист (напр. 4 → 2×2, 9 → 3×3)."
-
-[pageLayout.tooltip.rowsCols]
-title = "Редове и колони (персонализиран режим)"
-text = "Задайте точните размери на мрежата. Общо страници на лист = редове × колони."
-
-[pageLayout.tooltip.orientation]
-title = "Ориентация"
-text = "Задава ориентацията на изходния лист:"
-bullet1 = "Вертикална: По-висока от широка."
-bullet2 = "Хоризонтална: По-широка от висока."
-
-[pageLayout.tooltip.arrangement]
-title = "Подредба на страници"
-text = "Контролира реда, по който страниците запълват мрежата:"
-bullet1 = "По редове: Запълване ред по ред (отляво надясно или отдясно наляво)."
-bullet2 = "По колони: Запълване отгоре надолу, колона по колона."
-
-[pageLayout.tooltip.readingDirection]
-title = "Посока на четене"
-text = "Определя хоризонталния ред на страниците:"
-bullet1 = "LTR: Отляво надясно."
-bullet2 = "RTL: Отдясно наляво."
-
-[pageLayout.tooltip.addBorder]
+[pageLayout.marginsBorders.tooltip.borders]
+text = "Активирайте рамки, за да се чертаят линии около всяка поставена страница. Това помага за визуално разделяне или изрязване."
 title = "Добавяне на рамки"
-text = "Чертае линии на рамки около всяка клетка на страницата за ръководство при изрязване или визуално разграничаване."
+
+[pageLayout.marginsBorders.tooltip.borderWidth]
+text = "Дебелината на рамката се прилага само когато рамките са активирани. По-високите стойности създават по-дебели линии."
+title = "Дебелина на рамката"
 
 [pageLayout.marginsBorders.tooltip.header]
 title = "Отстъпи и рамки"
 
-[pageLayout.marginsBorders.tooltip.margins]
-title = "Отстъпи"
-text = "Използвайте горен, долен, ляв и десен отстъп, за да контролирате отстоянията около целия изходен лист."
-
 [pageLayout.marginsBorders.tooltip.innerMargin]
-title = "Вътрешен отстъп"
 text = "Вътрешният отстъп добавя разстояние между клетките в мрежата на страницата за по-добро разграничаване и четимост."
+title = "Вътрешен отстъп"
 
-[pageLayout.marginsBorders.tooltip.borders]
+[pageLayout.marginsBorders.tooltip.margins]
+text = "Използвайте горен, долен, ляв и десен отстъп, за да контролирате отстоянията около целия изходен лист."
+title = "Отстъпи"
+
+[pageLayout.mode]
+custom = "Персонализиран"
+default = "По подразбиране"
+label = "Режим:"
+
+[pageLayout.orientation]
+label = "Ориентация:"
+landscape = "Хоризонтална"
+portrait = "Вертикална"
+
+[pageLayout.readingDirection]
+label = "Посока на четене:"
+ltr = "Отляво надясно"
+rtl = "Отдясно наляво"
+
+[pageLayout.tooltip.addBorder]
+text = "Чертае линии на рамки около всяка клетка на страницата за ръководство при изрязване или визуално разграничаване."
 title = "Добавяне на рамки"
-text = "Активирайте рамки, за да се чертаят линии около всяка поставена страница. Това помага за визуално разделяне или изрязване."
 
-[pageLayout.marginsBorders.tooltip.borderWidth]
-title = "Дебелина на рамката"
-text = "Дебелината на рамката се прилага само когато рамките са активирани. По-високите стойности създават по-дебели линии."
-
-[pageLayout.advanced.tooltip.header]
-title = "Разширени опции за оформление"
-
-[pageLayout.advanced.tooltip.orientation]
-title = "Ориентация"
-text = "Изберете ориентацията на крайния лист. Вертикалната е по-подходяща за високо съдържание, а хоризонталната — за по-широки оформления."
-
-[pageLayout.advanced.tooltip.arrangement]
+[pageLayout.tooltip.arrangement]
+bullet1 = "По редове: Запълване ред по ред (отляво надясно или отдясно наляво)."
+bullet2 = "По колони: Запълване отгоре надолу, колона по колона."
+text = "Контролира реда, по който страниците запълват мрежата:"
 title = "Подредба на страници"
-text = "Определя дали страниците запълват мрежата по редове или по колони."
-bullet1 = "По редове: Първо се запълва всеки ред."
-bullet2 = "По колони: Първо се запълва всяка колона."
 
-[pageLayout.advanced.tooltip.readingDirection]
+[pageLayout.tooltip.header]
+title = "Ръководство за оформление на страница"
+
+[pageLayout.tooltip.mode]
+bullet1 = "По подразбиране: Изберете готова настройка и мрежата се изчислява автоматично."
+bullet2 = "Персонализиран: Задайте редове и колони ръчно."
+text = "Изберете как да бъде конфигурирана мрежата:"
+title = "Режим"
+
+[pageLayout.tooltip.orientation]
+bullet1 = "Вертикална: По-висока от широка."
+bullet2 = "Хоризонтална: По-широка от висока."
+text = "Задава ориентацията на изходния лист:"
+title = "Ориентация"
+
+[pageLayout.tooltip.overview]
+text = "Поберете няколко страници на един лист за раздаване или за пестене на хартия."
+title = "Какво е оформление на страница?"
+
+[pageLayout.tooltip.pagesPerSheet]
+text = "Изберете колко страници на лист (напр. 4 → 2×2, 9 → 3×3)."
+title = "Страници на лист (режим по подразбиране)"
+
+[pageLayout.tooltip.readingDirection]
+bullet1 = "LTR: Отляво надясно."
+bullet2 = "RTL: Отдясно наляво."
+text = "Определя хоризонталния ред на страниците:"
 title = "Посока на четене"
-text = "Задава хоризонталното подреждане в мрежата; полезно за стандарти отляво надясно и отдясно наляво."
-bullet1 = "LTR: Ред отляво надясно."
-bullet2 = "RTL: Ред отдясно наляво."
+
+[pageLayout.tooltip.rowsCols]
+text = "Задайте точните размери на мрежата. Общо страници на лист = редове × колони."
+title = "Редове и колони (персонализиран режим)"
 
 [pageRemover]
 header = "Премахване на PDF страници"
@@ -4777,6 +5150,9 @@ title = "Съвети"
 autoClose = "Този прозорец ще се затвори автоматично..."
 billingPeriod = "Период на фактуриране"
 canCloseWindow = "Можете да затворите този прозорец."
+checkoutInstructions = "Завършете покупката в прозореца на браузъра, който току-що се отвори. След като плащането приключи, върнете се тук и щракнете върху бутона по-долу, за да опресните информацията за фактуриране."
+checkoutOpened = "Плащането е отворено в браузър"
+closeLater = "Ще го направя по-късно"
 emailInvalid = "Моля, въведете валиден имейл адрес"
 enterpriseNote = "Местата могат да се коригират при плащане (1–1000)."
 error = "Грешка при плащане"
@@ -4798,6 +5174,7 @@ perMonth = "/месец"
 perYear = "/година"
 preparing = "Подготвя се плащането ви..."
 redirecting = "Пренасочване към защитено плащане..."
+refreshBilling = "Приключих плащането – опресни фактурирането"
 stripeNotConfigured = "Stripe не е конфигуриран"
 stripeNotConfiguredMessage = "Интеграцията за плащания със Stripe не е конфигурирана. Моля, свържете се с вашия администратор."
 success = "Плащането е успешно!"
@@ -4809,10 +5186,6 @@ upgradeCompleteMessage = "Абонаментът ви беше надграде�
 upgradeSuccess = "Плащането е успешно! Абонаментът ви е надграден. Лицензът е обновен на вашия сървър. Скоро ще получите потвърждение по имейл."
 upgradeTitle = "Надградете до {{planName}}"
 yearly = "Годишно"
-checkoutOpened = "Плащането е отворено в браузър"
-checkoutInstructions = "Завършете покупката в прозореца на браузъра, който току-що се отвори. След като плащането приключи, върнете се тук и щракнете върху бутона по-долу, за да опресните информацията за фактуриране."
-refreshBilling = "Приключих плащането – опресни фактурирането"
-closeLater = "Ще го направя по-късно"
 
 [payment.emailStage]
 continue = "Продължи"
@@ -5036,13 +5409,6 @@ prompt = "Изберете страница за извличане на таб�
 submit = "Преобразуване"
 title = "PDF към CSV"
 
-[PDFToXLSX]
-header = "PDF към Excel"
-prompt = "Изберете страници за извличане на таблици"
-submit = "Конвертирай"
-title = "PDF към Excel (XLSX)"
-tags = "електронна таблица,excel,xlsx,таблица,извличане,конвертиране"
-
 [PDFToHTML]
 credit = "Тази услуга използва pdftohtml за преобразуване на файлове."
 header = "PDF към HTML"
@@ -5141,6 +5507,13 @@ title = "PDF към Word"
 [PDFToWord.selectText]
 1 = "Изходен файлов формат"
 
+[PDFToXLSX]
+header = "PDF към Excel"
+prompt = "Изберете страници за извличане на таблици"
+submit = "Конвертирай"
+tags = "електронна таблица,excel,xlsx,таблица,извличане,конвертиране"
+title = "PDF към Excel (XLSX)"
+
 [PDFToXML]
 credit = "Тази услуга използва LibreOffice за преобразуване на файлове."
 header = "PDF към XML"
@@ -5206,10 +5579,10 @@ manage = "Управление"
 perMonth = "/месец"
 perSeat = "/място"
 popular = "Популярен"
-selectPlan = "Избери план"
-selectCredits = "Изберете брой кредити"
-showComparison = "Сравни всички функции"
 purchase = "Покупка"
+selectCredits = "Изберете брой кредити"
+selectPlan = "Избери план"
+showComparison = "Сравни всички функции"
 totalCost = "Обща цена"
 upgrade = "Надгради"
 withServer = "+ Server план"
@@ -5218,19 +5591,29 @@ withServer = "+ Server план"
 subtitle = "Детайли за текущия ви абонамент"
 title = "Активен план"
 
+[plan.api]
+large = "5 000 кредита"
+medium = "1 000 кредита"
+small = "500 кредита"
+xsmall = "100 кредита"
+
+[plan.apiPackages]
+subtitle = "Закупете API кредити за вашите приложения"
+title = "Пакети с API кредити"
+
 [plan.availablePlans]
-subtitle = "Изберете план, който отговаря на нуждите ви"
 loadError = "Неуспешно зареждане на цените на плановете. Използват се стойности по подразбиране."
+subtitle = "Изберете план, който отговаря на нуждите ви"
 title = "Налични планове"
 
 [plan.enterprise]
-siteLicense = "Лиценз за сайт"
 highlight1 = "Персонализирано ценообразуване"
 highlight2 = "Специализирана поддръжка"
 highlight3 = "Най-нови функции"
 name = "Enterprise"
 requiresServer = "Изисква Server"
 requiresServerMessage = "Моля, първо надградете до Server плана, преди да преминете към Enterprise."
+siteLicense = "Лиценз за сайт"
 
 [plan.feature]
 api = "Достъп до API"
@@ -5302,16 +5685,6 @@ successMessage = "Лицензът ви беше активиран успешн
 name = "Team"
 siteLicense = "Лиценз за сайт"
 
-[plan.api]
-large = "5 000 кредита"
-medium = "1 000 кредита"
-small = "500 кредита"
-xsmall = "100 кредита"
-
-[plan.apiPackages]
-subtitle = "Закупете API кредити за вашите приложения"
-title = "Пакети с API кредити"
-
 [plan.trial]
 badge = "Пробен период"
 continueWithFree = "Продължаване с безплатния план"
@@ -5326,77 +5699,6 @@ subscribeToPro = "Абонирайте се за Pro"
 subscriptionScheduled = "Абонаментът е планиран — започва на {{date}}"
 title = "Активен безплатен пробен период"
 
-[credits]
-enableOverageBilling = "Активирай таксуване за надвишаване"
-maybeLater = "Може би по-късно"
-upgrade = "Надгради"
-
-[credits.modal]
-advancedMonitoring = "Разширено наблюдение"
-allInOneWorkspace = "Всичко-в-едно работно място за PDF (преглед, инструменти и агент)"
-apiSandbox = "API sandbox"
-contactSales = "Свържете се с отдел продажби"
-creditsRemaining = "Остават {{current}} от {{total}}"
-creditsThisMonth = "Месечни кредити"
-current = "Текущ план"
-customPricing = "Персонализиран"
-customSmartFolders = "Персонализирани интелигентни папки"
-dedicatedSupportSlas = "Специализирана поддръжка и SLA"
-enterpriseSubscription = "Enterprise"
-everythingInCredits = "Всичко от Credits, плюс:"
-everythingInFree = "Всичко от Free, плюс:"
-fasterThroughput = "10x по-висока пропускателност"
-forRegularWork = "За регулярна работа с PDF:"
-freeTier = "Безплатен план"
-fullyPrivateFiles = "Напълно частни файлове"
-largeFileProcessing = "Обработка на големи файлове"
-managedMemberMessage = "Имате неограничен достъп до кредити чрез вашия екип. Ако имате нужда от съдействие, моля, свържете се с лидера на екипа."
-managedMemberTitle = "Неограничени кредити"
-meteringBillingNote = "Кредитите за надвишаване се таксуват месечно заедно с вашия абонамент Team. Следете използването по всяко време в настройките на акаунта."
-meteringExplanation = "Вашият план Team включва {{credits}} кредита на месец. Когато свършат, таксуването за надвишаване автоматично осигурява допълнителни кредити, за да не спирате работа."
-meteringIncluded = "{{credits}} кредита/месец включени с Team"
-meteringNoCommitment = "Без ангажимент, можете да прекратите по всяко време"
-meteringNeverRunOut = "Никога не оставате без кредити"
-meteringPayAsYouGo = "Плащате само за използваното"
-meteringPrice = "Допълнителни кредити по {{price}}/кредит"
-meteringTitle = "Таксуване за надвишаване според използваното"
-monthlyCredits = "месечни кредити"
-orgWideAccess = "Контроли за достъп на ниво организация"
-overage = "надвишаване"
-perMonth = "/месец"
-popular = "Популярно"
-premiumAiModels = "Премиум AI модели"
-prioritySupport = "Приоритетна поддръжка"
-privateDocCloud = "Частен облак за документи"
-ragFineTuning = "RAG + фина настройка"
-secureApiAccess = "Сигурен достъп до API"
-selfHostLink = "Прегледайте документацията и плановете"
-selfHostPrompt = "Искате ли самостоятелно хостване?"
-standardThroughput = "Стандартна пропускателност"
-subtitle = "Надградете до Team за 10x повече кредити и по-бърза обработка."
-subtitlePro = "Активирайте автоматично таксуване за надвишаване, за да не оставате без кредити."
-teamLeaderOnly = "Само лидерите на екипи могат да активират таксуването за надвишаване"
-teamSubscription = "Team"
-titleExhausted = "Използвахте безплатните си кредити"
-titleExhaustedPro = "Нямате повече кредити"
-unlimitedApiAccess = "Неограничен достъп до API"
-unlimitedMonthlyCredits = "Лиценз за сайт"
-unlimitedSeats = "Неограничени места"
-
-[credits.modal.features]
-everythingInCredits = "Всичко от Credits, плюс:"
-everythingInFree = "Всичко от Free, плюс:"
-forRegularWork = "За регулярна работа с PDF:"
-
-[credits.insufficient]
-brief = "Недостатъчно кредити. Нужни са {{required}} кредита, но имате {{current}}."
-freeTier = "Надградете до Team за 10x повече кредити и неограничено таксуване за надвишаване."
-managedMember = "Моля, свържете се с лидера на екипа за съдействие."
-message = "Нямате достатъчно кредити, за да стартирате {{tool}}. В момента имате {{current}} кредита."
-messageWithAmount = "Нужни са {{required}} кредита, за да стартирате {{tool}}, но имате само {{current}}."
-teamMember = "Активирайте таксуване за надвишаване, за да не оставате без кредити."
-title = "Недостатъчно кредити"
-
 [printFile]
 header = "Печат на файл на принтер"
 submit = "Печат"
@@ -5406,21 +5708,274 @@ title = "Печат на файл"
 1 = "Изберете файл за печат"
 2 = "Въведете име на принтер"
 
+[provider.googledrive]
+name = "Google Drive"
+scope = "Импорт на файлове"
+
+[provider.googledrive.apiKey]
+description = "Google API Key за Google Picker API от Google Cloud Console"
+label = "API Key"
+
+[provider.googledrive.appId]
+description = "Google Drive App ID от Google Cloud Console"
+label = "App ID"
+
+[provider.googledrive.clientId]
+description = "Google OAuth 2.0 Client ID от Google Cloud Console"
+label = "Client ID"
+
+[provider.googledrive.enabled]
+description = "Позволете на потребителите да импортират файлове директно от Google Drive"
+label = "Активирай Google Drive File Picker"
+
+[provider.oauth2.generic]
+name = "Generic OAuth2"
+scope = "SSO"
+
+[provider.oauth2.generic.autoCreateUser]
+description = "Автоматично създаване на потребителски акаунти при първо OAuth2 влизане"
+label = "Автоматично създаване на потребители"
+
+[provider.oauth2.generic.blockRegistration]
+description = "Предотвратяване на нова регистрация на потребители чрез OAuth2"
+label = "Блокирай регистрацията"
+
+[provider.oauth2.generic.clientId]
+description = "OAuth2 Client ID от вашия доставчик"
+label = "Client ID"
+
+[provider.oauth2.generic.clientSecret]
+description = "OAuth2 Client Secret от вашия доставчик"
+label = "Client Secret"
+
+[provider.oauth2.generic.enabled]
+description = "Активиране на удостоверяване чрез персонализиран OAuth2 доставчик"
+label = "Активирай Generic OAuth2"
+
+[provider.oauth2.generic.issuer]
+description = "Доставчик, който поддържа OpenID Connect Discovery (/.well-known/openid-configuration)"
+label = "Issuer URL"
+
+[provider.oauth2.generic.provider]
+description = "Името на вашия OAuth2 доставчик (напр. Azure AD, Okta)"
+label = "Име на доставчика"
+
+[provider.oauth2.generic.scopes]
+description = "OAuth2 scopes, разделени със запетаи"
+label = "Scopes"
+
+[provider.oauth2.generic.useAsUsername]
+description = "Поле за използване като потребителско име"
+label = "Използвай като потребителско име"
+
+[provider.oauth2.github]
+scope = "Удостоверяване при влизане"
+
+[provider.oauth2.github.clientId]
+description = "OAuth2 Client ID от GitHub Developer Settings"
+label = "Client ID"
+
+[provider.oauth2.github.clientSecret]
+description = "OAuth2 Client Secret от GitHub Developer Settings"
+label = "Client Secret"
+
+[provider.oauth2.github.scopes]
+description = "OAuth2 scopes, разделени със запетаи"
+label = "Scopes"
+
+[provider.oauth2.github.useAsUsername]
+description = "Поле за използване като потребителско име (email, login, name)"
+label = "Използвай като потребителско име"
+
+[provider.oauth2.google]
+scope = "Удостоверяване при влизане"
+
+[provider.oauth2.google.clientId]
+description = "OAuth2 Client ID от Google Cloud Console"
+label = "Client ID"
+
+[provider.oauth2.google.clientSecret]
+description = "OAuth2 Client Secret от Google Cloud Console"
+label = "Client Secret"
+
+[provider.oauth2.google.scopes]
+description = "OAuth2 scopes, разделени със запетаи"
+label = "Scopes"
+
+[provider.oauth2.google.useAsUsername]
+description = "Поле за използване като потребителско име (email, name, given_name, family_name)"
+label = "Използвай като потребителско име"
+
+[provider.oauth2.keycloak]
+scope = "SSO"
+
+[provider.oauth2.keycloak.clientId]
+description = "OAuth2 Client ID от Keycloak"
+label = "Client ID"
+
+[provider.oauth2.keycloak.clientSecret]
+description = "OAuth2 Client Secret от Keycloak"
+label = "Client Secret"
+
+[provider.oauth2.keycloak.issuer]
+description = "URL на OpenID Connect Discovery endpoint на realm в Keycloak"
+label = "Issuer URL"
+
+[provider.oauth2.keycloak.scopes]
+description = "OAuth2 scopes, разделени със запетаи"
+label = "Scopes"
+
+[provider.oauth2.keycloak.useAsUsername]
+description = "Поле за използване като потребителско име (email, name, given_name, family_name, preferred_username)"
+label = "Използвай като потребителско име"
+
+[provider.saml2]
+name = "SAML2"
+scope = "SSO (SAML)"
+
+[provider.saml2.autoCreateUser]
+description = "Автоматично създаване на потребителски акаунти при първо SAML2 влизане"
+label = "Автоматично създаване на потребители"
+
+[provider.saml2.blockRegistration]
+description = "Предотвратяване на нова регистрация на потребители чрез SAML2"
+label = "Блокирай регистрацията"
+
+[provider.saml2.enabled]
+description = "Активиране на SAML2 удостоверяване (само за Enterprise)"
+label = "Активирай SAML2"
+
+[provider.saml2.idpCert]
+description = "Път до сертификата (напр. classpath:okta.cert)"
+label = "IDP Certificate"
+
+[provider.saml2.idpIssuer]
+description = "ID на вашия доставчик"
+label = "IDP Issuer"
+
+[provider.saml2.idpMetadataUri]
+description = "URI на метаданните на вашия доставчик"
+label = "IDP Metadata URI"
+
+[provider.saml2.idpSingleLoginUrl]
+description = "URL за иницииране на SSO"
+label = "IDP Single Login URL"
+
+[provider.saml2.idpSingleLogoutUrl]
+description = "URL за иницииране на SLO"
+label = "IDP Single Logout URL"
+
+[provider.saml2.privateKey]
+description = "Път до вашия частен ключ"
+label = "Private Key"
+
+[provider.saml2.provider]
+description = "Името на вашия SAML2 доставчик"
+label = "Име на доставчика"
+
+[provider.saml2.registrationId]
+description = "Името на вашето Service Provider (SP) приложение"
+label = "Registration ID"
+
+[provider.saml2.spCert]
+description = "Път до вашия подписващ сертификат"
+label = "SP Certificate"
+
+[provider.smtp]
+name = "SMTP поща"
+scope = "Известия по имейл"
+
+[provider.smtp.enabled]
+description = "Активиране на имейл известия и SMTP функционалност"
+label = "Активирай пощата"
+
+[provider.smtp.from]
+description = "Имейл адресът, който да се използва като подател"
+label = "Адрес на подателя"
+
+[provider.smtp.host]
+description = "Името на хоста или IP адресът на вашия SMTP сървър"
+label = "SMTP хост"
+
+[provider.smtp.password]
+description = "Парола за SMTP удостоверяване"
+label = "SMTP парола"
+
+[provider.smtp.port]
+description = "Номерът на порта за SMTP връзка (обичайно 25, 465 или 587)"
+label = "SMTP порт"
+
+[provider.smtp.username]
+description = "Потребителско име за SMTP удостоверяване"
+label = "SMTP потребителско име"
+
 [quickAccess]
+access = "Access"
+accessAddPerson = "Add another person"
+accessBack = "Back"
+accessCopyLink = "Copy link"
+accessEmail = "Email Address"
+accessEmailPlaceholder = "name@company.com"
+accessFileLabel = "File"
+accessGeneral = "General Access"
+accessInviteTitle = "Invite People"
+accessOwner = "Owner"
+accessPanel = "Document access"
+accessPeople = "People with access"
+accessRemove = "Remove"
+accessRestricted = "Restricted"
+accessRestrictedHint = "Only people with access can open"
+accessRole = "Role"
+accessRoleCommenter = "Commenter"
+accessRoleEditor = "Editor"
+accessRoleViewer = "Viewer"
+accessSelectedFile = "Selected file"
+accessSendInvite = "Send Invite"
+accessTitle = "Document Access"
+accessYou = "You"
 account = "Акаунт"
+activeSessions = "Active Sessions"
+activeTab = "Active"
 activity = "Дейност"
 adminSettings = "Админ опции"
+allSessions = "All Sessions"
 allTools = "All Tools"
 automate = "Авто"
+back = "Back"
+certSign = "Certificate Sign"
+completedSessions = "Completed Sessions"
+completedTab = "Completed"
 config = "Конфиг"
+createNew = "Create New Request"
+createSession = "Create Signing Request"
+dueDate = "Due date (optional)"
 files = "Файлове"
+filterDeclined = "Declined"
+filterMine = "Mine"
+filterOverdue = "Overdue"
+filterSigned = "Signed"
 help = "Помощ"
+newRequest = "New Request"
+noActiveSessions = "No pending sign requests or active sessions"
+noCompletedSessions = "No completed sessions"
+noFile = "No file selected"
 read = "Четене"
 reader = "Четец"
+refresh = "Refresh"
+requestSignatures = "Request Signatures"
+searchDocuments = "Search documents…"
+selectedFile = "Selected file"
+selectSingleFileToRequest = "Select a single PDF file to request signatures"
+selectUsers = "Select users to sign"
+selectUsersPlaceholder = "Choose participants..."
+sendingRequest = "Sending..."
 settings = "Опции"
 showMeAround = "Покажете ми наоколо"
 sign = "Подпис"
+signatureRequests = "Signature Requests"
+signYourself = "Sign Yourself"
 tours = "Турове"
+wetSign = "Add Signature"
 
 [quickAccess.helpMenu]
 adminTour = "Обиколка за админи"
@@ -5461,15 +6016,15 @@ title = "Думи за заличаване"
 failed = "Възникна грешка при заличаването на PDF."
 
 [redact.manual]
+activate = "Активирай инструмента за заличаване"
+active = "Активен режим на заличаване"
 apply = "Прилагане"
 applyChanges = "Приложи промените"
 applyRedactions = "Apply Redactions"
 applyWarning = "⚠️ Постоянно прилагане, не може да се отмени и данните отдолу ще бъдат изтрити"
 boxRedaction = "Заличаване чрез рисуване на поле"
-colourPicker = "Избор на цвят"
 colorLabel = "Цвят на заличаването"
-active = "Активен режим на заличаване"
-activate = "Активирай инструмента за заличаване"
+colourPicker = "Избор на цвят"
 controlsTitle = "Ръчни контроли за заличаване"
 convertPDFToImageLabel = "Конвертиране на PDF в PDF-Image (за премахване на текст зад полето)"
 export = "Експорт"
@@ -5865,6 +6420,45 @@ title = "Висок контраст"
 text = "Пълно инвертиране на всички цветове в PDF, създавайки ефект като негатив. Полезно за тъмен режим на документи или намаляване на напрежението на очите при слаба светлина."
 title = "Инвертирай всички цветове"
 
+[rightRail]
+annotations = "Анотации"
+applyRedactionsFirst = "Първо приложете заличаванията"
+closePdf = "Затвори PDF"
+closeSelected = "Затвори избраните файлове"
+deleteSelected = "Изтрий избраните страници"
+deselectAll = "Отмяна на избора на всички"
+downloadAll = "Изтегли всички"
+downloadSelected = "Изтегли избраните файлове"
+draw = "Рисуване"
+exitRedaction = "Изход от режим на заличаване"
+exportAll = "Експорт на PDF"
+exportSelected = "Експорт на избраните страници"
+formFill = "Попълване на формуляр"
+language = "Език"
+panMode = "Режим на придвижване"
+print = "Печат на PDF"
+readAloud = "Четене на глас"
+readAloudLanguage = "Език"
+readAloudSpeed = "Скорост"
+redact = "Заличаване"
+rotateLeft = "Завърти наляво"
+rotateRight = "Завърти надясно"
+ruler = "Линийка / Измерване"
+save = "Запази"
+saveAll = "Запази всички"
+saveAs = "Запазване като"
+saveChanges = "Запази промените"
+search = "Търсене в PDF"
+selectAll = "Изберете всички"
+selectByNumber = "Избор по номера на страници"
+selectLanguage = "Изберете език"
+toggleAnnotations = "Показване/скриване на анотациите"
+toggleAttachments = "Превключване на прикачени файлове"
+toggleBookmarks = "Превключи отметките"
+toggleComments = "Коментари"
+toggleSidebar = "Показване/скриване на страничната лента"
+toggleTheme = "Превключи тема"
+
 [rotate]
 rotateLeft = "Завъртане обратно на часовниковата стрелка"
 rotateRight = "Завъртане по часовниковата стрелка"
@@ -5887,32 +6481,6 @@ text = "Завъртете страниците на вашия PDF по или 
 
 [rotate.tooltip.header]
 title = "Преглед на настройките за завъртане"
-
-[timestampPdf]
-completed = "Времевият печат е приложен успешно към PDF"
-desc = "Добавете времеви печат по RFC 3161 към PDF с помощта на надежден сървър на орган за времеви печати (TSA)."
-filenamePrefix = "timestamped"
-results = "Резултати от времевия печат"
-submit = "Прилагане на времеви печат"
-title = "Времеви печат на PDF"
-
-[timestampPdf.error]
-failed = "Възникна грешка при прилагане на времевия печат към PDF."
-generic = "Неуспешен времеви печат"
-
-[timestampPdf.files]
-placeholder = "Изберете PDF файл в основния изглед, за да започнете"
-
-[timestampPdf.options]
-note = "Към сървъра на TSA се изпраща само SHA-256 хеш на вашия документ; самият PDF файл никога не се изпраща."
-title = "Сървър за времеви печати (TSA)"
-
-[timestampPdf.options.tsaUrl]
-desc = "Изберете доверен орган за времеви печати"
-label = "Изберете TSA сървър"
-
-[timestampPdf.steps]
-settings = "Настройки"
 
 [sanitize]
 completed = "Санирането завърши успешно"
@@ -6050,11 +6618,44 @@ toolNotAvailableLocally = "Вашият Stirling-PDF сървър е офлай�
 expired = "Вашата сесия е изтекла. Моля, опреснете страницата и опитайте отново."
 refreshPage = "Презареждане на страницата"
 
+[sessionManagement.tooltip]
+header = "Managing Signing Sessions"
+
+[sessionManagement.tooltip.addParticipants]
+bullet1 = "New participants added to the end of signing order"
+bullet2 = "Cannot add participants after session is finalized"
+bullet3 = "Each participant receives a notification when it's their turn"
+description = "You can add more participants to an active session at any time before finalization."
+title = "Adding Participants"
+
+[sessionManagement.tooltip.finalization]
+bullet1 = "<b>Full finalization</b>: All participants have signed"
+bullet2 = "<b>Partial finalization</b>: Some participants haven't signed yet"
+bullet3 = "Unsigned participants will be excluded from the final document"
+bullet4 = "Once finalized, you can load the signed PDF into active files"
+description = "Finalization combines all signatures into a single signed PDF. This action cannot be undone."
+title = "Session Finalization"
+
+[sessionManagement.tooltip.participantRemoval]
+bullet1 = "Cannot remove participants who have already signed"
+bullet2 = "Removed participants no longer receive notifications"
+bullet3 = "Signing order adjusts automatically"
+description = "Participants can be removed from sessions before they sign."
+title = "Removing Participants"
+
+[sessionManagement.tooltip.signatureOrder]
+bullet1 = "Each signature is applied sequentially to the PDF"
+bullet2 = "Later signers can see earlier signatures"
+bullet3 = "Critical for approval workflows and legal chains of custody"
+description = "The order you specify when creating the session determines who signs first."
+title = "Signature Order"
+
 [settings.configuration]
 advanced = "Разширени"
 database = "База данни"
 endpoints = "Крайни точки"
 features = "Функции"
+storageSharing = "File Storage & Sharing"
 systemSettings = "Системни настройки"
 title = "Конфигурация"
 
@@ -6070,70 +6671,6 @@ user = "Влезли сте като"
 local = "Само локално"
 saas = "Stirling Cloud"
 selfhosted = "Самостоятелно хостван"
-
-[settings.planBilling]
-currentPlan = "Текущ план"
-loading = "Зареждане на информация за фактуриране..."
-notAvailable = "План и фактуриране са налични само при свързване към Stirling Cloud (SaaS режим)."
-title = "План и фактуриране"
-
-[settings.planBilling.billing]
-manageBilling = "Управление на фактурирането"
-nextBillingDate = "Следваща дата на фактуриране"
-overageCost = "Текуща цена за надвишаване: {{amount}} ({{credits}} кредита)"
-
-[settings.planBilling.credits]
-estimatedCost = "Ориентировъчна цена: {{amount}}"
-freeTierInfo = "Безплатният план включва {{freeCredits}} кредита на месец. Надградете до Team за {{teamCredits}} кредита/месец и таксуване за надвишаване според използваното."
-included = "{{count}} кредита/месец (включени)"
-noOverage = "Няма такси за надвишаване този месец. Използвате включените си {{count}} кредита."
-overage = "+ {{count}} надвишаване"
-overageInfo = "Кредитите за надвишаване се таксуват по {{price}} за кредит. Плащате само за използваното над месечната ви квота."
-title = "Използване на кредити"
-
-[settings.planBilling.errors]
-fetchFailed = "Неуспешно извличане на данни за фактуриране"
-retry = "Опитай отново"
-
-[settings.planBilling.status]
-active = "Активен"
-canceled = "Отменен"
-pastDue = "Просрочен"
-trial = "Пробен"
-
-[settings.planBilling.tier]
-enterprise = "Enterprise"
-enterpriseDescription = "Персонализирани корпоративни функции и поддръжка"
-free = "Free"
-freeDescription = "50 кредита на месец"
-team = "Team"
-teamBadge = "Team"
-teamDescription = "Включени 500 кредита/месец, автоматично таксуване за надвишаване за непрекъсната услуга"
-teamTooltipCredits = "Планът Team включва {{credits}} кредита/месец."
-teamTooltipFineprint = "Плащате само за използваното над включените кредити."
-teamTooltipOverage = "Автоматично таксуване за надвишаване по {{price}}/кредит гарантира непрекъсната услуга."
-
-[settings.planBilling.team]
-managedByTeam = "Управлява се от екип"
-memberCount = "{{count}} членове на екипа"
-
-[settings.planBilling.trial]
-daysRemaining = "Остават {{days}} дни"
-daysRemainingFull = "Пробният ви период изтича след {{days}} дни"
-endDate = "Изтича на: {{date}}"
-endsOn = "Край на пробния период"
-title = "Активен безплатен пробен период"
-
-[settings.planBilling.upgrade]
-cta = "Надградете до Team"
-featureApi = "API достъп за автоматизация"
-featureCredits = "{{teamCredits}} кредита на месец (срещу {{freeCredits}} при Free)"
-featureMembers = "Неограничен брой членове на екипа"
-featureSupport = "Приоритетна поддръжка"
-featureThroughput = "По-бърза пропускателност на обработката"
-opensInBrowser = "Отваря се в браузър за завършване на надграждането"
-subtitle = "Надградете до Team за:"
-title = "Надградете своя план"
 
 [settings.developer]
 apiKeys = "API ключове"
@@ -6217,6 +6754,70 @@ plan = "План"
 title = "Лицензиране и аналитика"
 usageAnalytics = "Аналитика на използването"
 
+[settings.planBilling]
+currentPlan = "Текущ план"
+loading = "Зареждане на информация за фактуриране..."
+notAvailable = "План и фактуриране са налични само при свързване към Stirling Cloud (SaaS режим)."
+title = "План и фактуриране"
+
+[settings.planBilling.billing]
+manageBilling = "Управление на фактурирането"
+nextBillingDate = "Следваща дата на фактуриране"
+overageCost = "Текуща цена за надвишаване: {{amount}} ({{credits}} кредита)"
+
+[settings.planBilling.credits]
+estimatedCost = "Ориентировъчна цена: {{amount}}"
+freeTierInfo = "Безплатният план включва {{freeCredits}} кредита на месец. Надградете до Team за {{teamCredits}} кредита/месец и таксуване за надвишаване според използваното."
+included = "{{count}} кредита/месец (включени)"
+noOverage = "Няма такси за надвишаване този месец. Използвате включените си {{count}} кредита."
+overage = "+ {{count}} надвишаване"
+overageInfo = "Кредитите за надвишаване се таксуват по {{price}} за кредит. Плащате само за използваното над месечната ви квота."
+title = "Използване на кредити"
+
+[settings.planBilling.errors]
+fetchFailed = "Неуспешно извличане на данни за фактуриране"
+retry = "Опитай отново"
+
+[settings.planBilling.status]
+active = "Активен"
+canceled = "Отменен"
+pastDue = "Просрочен"
+trial = "Пробен"
+
+[settings.planBilling.team]
+managedByTeam = "Управлява се от екип"
+memberCount = "{{count}} членове на екипа"
+
+[settings.planBilling.tier]
+enterprise = "Enterprise"
+enterpriseDescription = "Персонализирани корпоративни функции и поддръжка"
+free = "Free"
+freeDescription = "50 кредита на месец"
+team = "Team"
+teamBadge = "Team"
+teamDescription = "Включени 500 кредита/месец, автоматично таксуване за надвишаване за непрекъсната услуга"
+teamTooltipCredits = "Планът Team включва {{credits}} кредита/месец."
+teamTooltipFineprint = "Плащате само за използваното над включените кредити."
+teamTooltipOverage = "Автоматично таксуване за надвишаване по {{price}}/кредит гарантира непрекъсната услуга."
+
+[settings.planBilling.trial]
+daysRemaining = "Остават {{days}} дни"
+daysRemainingFull = "Пробният ви период изтича след {{days}} дни"
+endDate = "Изтича на: {{date}}"
+endsOn = "Край на пробния период"
+title = "Активен безплатен пробен период"
+
+[settings.planBilling.upgrade]
+cta = "Надградете до Team"
+featureApi = "API достъп за автоматизация"
+featureCredits = "{{teamCredits}} кредита на месец (срещу {{freeCredits}} при Free)"
+featureMembers = "Неограничен брой членове на екипа"
+featureSupport = "Приоритетна поддръжка"
+featureThroughput = "По-бърза пропускателност на обработката"
+opensInBrowser = "Отваря се в браузър за завършване на надграждането"
+subtitle = "Надградете до Team за:"
+title = "Надградете своя план"
+
 [settings.policiesPrivacy]
 legal = "Правни"
 privacy = "Поверителност"
@@ -6253,6 +6854,9 @@ security = "Сигурност"
 telegram = "Telegram"
 title = "Сигурност и удостоверяване"
 
+[settings.team]
+title = "Team"
+
 [settings.tooltips]
 enableLoginFirst = "Първо активирайте режим за вход"
 requiresEnterprise = "Изисква Enterprise лиценз"
@@ -6262,21 +6866,6 @@ people = "Хора"
 teams = "Екипи"
 title = "Работно пространство"
 
-[settings.team]
-title = "Team"
-
-[localMode]
-toolUnavailable = "Този инструмент изисква акаунт. Влезте в Stirling Cloud или се свържете със самостоятелно хостван сървър, за да го използвате."
-
-[localMode.banner]
-message = "Влезте, за да отключите всички инструменти."
-signIn = "Вход"
-title = "Работа локално"
-
-[localMode.toolPicker]
-message = "Влезте, за да отключите всички инструменти."
-signIn = "Вход"
-
 [setup]
 description = "Започнете, като изберете как искате да използвате Stirling PDF"
 welcome = "Добре дошли в Stirling PDF"
@@ -6284,7 +6873,6 @@ welcome = "Добре дошли в Stirling PDF"
 [setup.login]
 connectingTo = "Свързване към:"
 hideInstructions = "Скрий инструкциите"
-skipSignIn = "Продължаване без влизане"
 instructions = "За да активирате вход на вашия Stirling PDF сървър:"
 instructionsEnvVar = "Задайте променливата на средата:"
 instructionsOrYml = "Или в settings.yml:"
@@ -6294,6 +6882,7 @@ orContinueWith = "Или продължете с имейл"
 serverRequirement = "Забележка: Сървърът трябва да има активиран вход."
 showInstructions = "Как да се активира?"
 signInWith = "Вписване с"
+skipSignIn = "Продължаване без влизане"
 sso = "Единно вписване"
 submit = "Вход"
 subtitle = "Въведете данните си, за да продължите"
@@ -6529,6 +7118,46 @@ saved = "Запазени"
 text = "Текст"
 title = "Тип подпис"
 
+[signatureSettings.tooltip]
+header = "Signature Appearance Settings"
+
+[signatureSettings.tooltip.location]
+bullet1 = "Examples: \"New York, USA\", \"London Office\", \"Remote\""
+bullet2 = "Not the same as page position"
+bullet3 = "May be required for certain legal jurisdictions"
+description = "Optional geographic location where the signature was applied. Stored in certificate metadata."
+title = "Signature Location"
+
+[signatureSettings.tooltip.logo]
+bullet1 = "Displayed alongside signature and text"
+bullet2 = "Supports PNG, JPG formats"
+bullet3 = "Enhances professional appearance"
+description = "Add a company logo to visible signatures for branding and authenticity."
+title = "Company Logo"
+
+[signatureSettings.tooltip.reason]
+bullet1 = "Examples: \"Approval\", \"Contract Agreement\", \"Review Complete\""
+bullet2 = "Visible in PDF signature properties"
+bullet3 = "Useful for audit trails and compliance"
+description = "Optional text explaining why the document is being signed. Stored in certificate metadata."
+title = "Signature Reason"
+
+[signatureSettings.tooltip.visibility]
+bullet1 = "<b>Visible</b>: Signature appears on PDF with custom appearance"
+bullet2 = "<b>Invisible</b>: Certificate embedded without visual mark"
+bullet3 = "Invisible signatures still provide cryptographic validation"
+description = "Controls whether the signature is visible on the document or embedded invisibly."
+title = "Signature Visibility"
+
+[signRequest]
+declined = "Sign request declined"
+fetchFailed = "Failed to load sign request"
+signed = "Document signed successfully"
+
+[signSession]
+created = "Signing request sent"
+createFailed = "Failed to create signing request"
+
 [signup]
 accountCreatedSuccessfully = "Акаунтът е създаден успешно! Сега можете да влезете."
 alreadyHaveAccount = "Вече имате акаунт? Вход"
@@ -6608,15 +7237,15 @@ desc = "Авто-разделяне с разделителни листове"
 name = "Разделител на страници"
 tooltip = "Използвайте QR разделителни листове между документи при сканиране"
 
-[split.methods.byPoster]
-name = "Части за печат"
-desc = "Разделяне на големи страници на размери за печат"
-tooltip = "Разделете твърде големи страници на по-малки части, подходящи за печат на стандартна хартия (A4, Letter и др.)"
-
 [split.methods.byPages]
 desc = "Извличане на конкретни страници (1,3,5-10)"
 name = "Номера на страници"
 tooltip = "Въведете номера на страници, разделени със запетаи, или диапазони с тирета"
+
+[split.methods.byPoster]
+desc = "Разделяне на големи страници на размери за печат"
+name = "Части за печат"
+tooltip = "Разделете твърде големи страници на по-малки части, подходящи за печат на стандартна хартия (A4, Letter и др.)"
 
 [split.methods.bySections]
 desc = "Разделяне на страници на секции от мрежа"
@@ -6644,27 +7273,27 @@ title = "Изберете вашия метод за разделяне"
 text = "Изберете как искате да разделите своя PDF документ. Всеки метод е оптимизиран за различни случаи и типове документи."
 title = "Избор на метод за разделяне"
 
+[split.poster]
+rightToLeft = "Разделяне отдясно наляво"
+
+[split.poster.pageSize]
+description = "Размер на изходните страници за печат"
+label = "Целеви размер на страница"
+
+[split.poster.xFactor]
+description = "Брой колони, на които да се раздели всяка страница"
+label = "Хоризонтални деления"
+
+[split.poster.yFactor]
+description = "Брой редове, на които да се раздели всяка страница"
+label = "Вертикални деления"
+
 [split.settings]
 selectMethodFirst = "Моля, първо изберете метод за разделяне"
 
 [split.steps]
 chooseMethod = "Избор на метод"
 settings = "Настройки"
-
-[split.poster]
-rightToLeft = "Разделяне отдясно наляво"
-
-[split.poster.pageSize]
-label = "Целеви размер на страница"
-description = "Размер на изходните страници за печат"
-
-[split.poster.xFactor]
-label = "Хоризонтални деления"
-description = "Брой колони, на които да се раздели всяка страница"
-
-[split.poster.yFactor]
-label = "Вертикални деления"
-description = "Брой редове, на които да се раздели всяка страница"
 
 [split.tooltip.byChapters]
 bullet1 = "Ниво на отметките: На кое ниво да се разделя (1=горно ниво)"
@@ -6703,6 +7332,13 @@ bullet5 = "Активирайте двустранен режим, ако ска
 text = "Автоматично разделяйте сканирани документи с физически разделителни листове с QR кодове. Перфектно за обработка на множество документи, сканирани заедно."
 title = "Разделяне с разделител на страници"
 
+[split.tooltip.byPages]
+bullet1 = "Единични точки на разделяне: 3,7 (разделя след страници 3 и 7)"
+bullet2 = "Диапазон: 3-8 (разделя преди страница 3 и след страница 8)"
+bullet3 = "Смесено: 2,5-10,15 (разделя след страница 2, преди страница 5, след страница 10 и след страница 15)"
+text = "Разделете вашия PDF на конкретни номера на страници. Използването на 'n' разделя след страница n. Използването на 'n-m' разделя преди страница n и след страница m."
+title = "Разделяне по номера на страници"
+
 [split.tooltip.byPoster]
 bullet1 = "Целеви размер на страница: Изберете размер на изходната хартия (A4, Letter и др.)"
 bullet2 = "Хоризонтални/вертикални деления: Размер на мрежата за разделяне"
@@ -6710,13 +7346,6 @@ bullet3 = "Отдясно наляво: Обърнат ред на колони�
 bullet4 = "Отпечатайте и сглобете частите, за да създадете вашия плакат"
 text = "Разделете големи PDF страници на по-малки части за печат, подходящи за стандартни размери хартия. Идеално за създаване на плакати от страници с голям размер."
 title = "Разделяне за печат на плакат"
-
-[split.tooltip.byPages]
-bullet1 = "Единични точки на разделяне: 3,7 (разделя след страници 3 и 7)"
-bullet2 = "Диапазон: 3-8 (разделя преди страница 3 и след страница 8)"
-bullet3 = "Смесено: 2,5-10,15 (разделя след страница 2, преди страница 5, след страница 10 и след страница 15)"
-text = "Разделете вашия PDF на конкретни номера на страници. Използването на 'n' разделя след страница n. Използването на 'n-m' разделя преди страница n и след страница m."
-title = "Разделяне по номера на страници"
 
 [split.tooltip.bySections]
 bullet1 = "Хоризонтално: Брой редове за създаване"
@@ -6816,6 +7445,106 @@ storageQuotaExceeded = "Квотата на хранилището е надви
 storageUsed = "Използвано временно хранилище"
 temporaryNotice = "Файловете се съхраняват временно във вашия браузър и може да бъдат изчистени автоматично"
 
+[storageShare]
+accessDenied = "You do not have access to this shared file. Ask the owner to share it with you."
+accessDeniedBody = "You do not have access to this file. Ask the owner to share it with you."
+accessDeniedTitle = "No access"
+accessed = "Accessed"
+accessFailed = "Unable to load activity."
+accessLimitedCommenter = "Comment access is coming soon. Ask the owner for editor access if you need to download."
+accessLimitedTitle = "Limited access"
+accessLimitedViewer = "This link is view-only. Ask the owner for editor access if you need to download."
+addUser = "Add"
+bulkDescription = "Create one link to share all selected files with signed-in users."
+bulkTitle = "Share selected files"
+commenterHint = "Commenting is coming soon."
+copied = "Link copied to clipboard"
+copy = "Copy"
+copyFailed = "Copy failed"
+copyLink = "Copy share link"
+createdAt = "Created"
+description = "Create a share link for this file. Signed-in users with the link can access it."
+download = "Download"
+downloaded = "Downloaded"
+downloadFailed = "Unable to download this file."
+downloadsCount = "Downloads: {{count}}"
+emailWarningBody = "This looks like an email address. If this person is not already a Stirling PDF user, they will not be able to access the file."
+emailWarningConfirm = "Share anyway"
+emailWarningTitle = "Email address"
+errorTitle = "Share failed"
+expiredBody = "This share link is invalid or has expired."
+expiredTitle = "Link expired"
+failure = "Unable to generate a share link. Please try again."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+generate = "Generate Link"
+generated = "Share link generated"
+goToLogin = "Go to login"
+hideActivity = "Hide activity"
+invalidUsername = "Enter a valid username or email address."
+lastAccessed = "Last accessed"
+linkAccessTitle = "Share link access"
+linkLabel = "Share link"
+linksDisabled = "Share links are disabled."
+linksDisabledBody = "Share links are disabled by your server settings."
+loadFailed = "Unable to open shared file."
+loading = "Loading share link..."
+loginPrompt = "Sign in to access this shared file."
+loginRequired = "Login required"
+manage = "Manage sharing"
+manageDescription = "Create and manage links to share this file."
+manageLoadFailed = "Unable to load share links."
+manageTitle = "Manage Sharing"
+noActivity = "No activity yet."
+noLinks = "No active share links yet."
+noSharedUsers = "No users have access yet."
+openInApp = "Open in Stirling PDF"
+ownerLabel = "Owner"
+ownerOnly = "Only the owner can manage sharing."
+ownerUnknown = "Unknown"
+removeLink = "Remove link"
+removeUser = "Remove"
+requiresLogin = "This shared file requires login."
+revoked = "Share link removed"
+revokeFailed = "Unable to remove the share link."
+roleCommenter = "Commenter"
+roleEditor = "Editor"
+roleLabel = "Role"
+roleViewer = "Viewer"
+selectSingleFile = "Select a single file to manage sharing."
+sharedUsersTitle = "Shared users"
+shareHeading = "Shared file"
+sharingDisabled = "Sharing is disabled."
+sharingDisabledBody = "Sharing has been disabled by your server settings."
+title = "Share File"
+titleDefault = "Shared file"
+tryAgain = "Please try again later."
+unknownUser = "Unknown user"
+userAdded = "User added to shared list."
+userAddFailed = "Unable to share with that user."
+usernameLabel = "Username or email"
+usernamePlaceholder = "Enter a username or email"
+userRemoved = "User removed from shared list."
+userRemoveFailed = "Unable to remove that user."
+viewActivity = "View activity"
+viewed = "Viewed"
+viewsCount = "Views: {{count}}"
+
+[storageUpload]
+bulkDescription = "This uploads the selected files to your server storage."
+bulkTitle = "Upload selected files"
+description = "This uploads the current file to server storage for your own access."
+errorTitle = "Upload failed"
+failure = "Upload failed. Please check your login and storage settings."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+hint = "Public links and access modes are controlled by your server settings."
+more = " +{{count}} more"
+success = "Uploaded to server"
+title = "Upload to Server"
+updateButton = "Update on Server"
+uploadButton = "Upload to Server"
+
 [subscription]
 cancelsOn = "Отменя се на {{date}}"
 renewsOn = "Подновява се на {{date}}"
@@ -6859,8 +7588,116 @@ title = "API документация"
 [tableExtraxt]
 tags = "CSV,извличане на таблица,извличане,конвертиране"
 
+[team]
+cancelInviteError = "Неуспешно анулиране на поканата"
+confirmCancelInvite = "Сигурни ли сте, че искате да анулирате тази покана?"
+confirmLeave = "Сигурни ли сте, че искате да напуснете този екип?"
+confirmLeaveLeader = "Като лидер на екипа, напускането ще ви премахне от екипа. Сигурни ли сте?"
+confirmRemove = "Сигурни ли сте, че искате да премахнете този член?"
+editName = "Редактиране на името на екипа"
+inviteCancelled = "Поканата е анулирана"
+inviteError = "Неуспешно изпращане на поканата"
+inviteSent = "Поканата е изпратена успешно"
+leader = "Лидер"
+leaveButton = "Напусни екипа"
+leaveError = "Неуспешно напускане на екипа"
+leaveSuccess = "Успешно напуснахте екипа"
+loading = "Зареждане на информация за екипа..."
+memberCount = "{{count}} членове"
+memberRemoved = "Членът беше премахнат успешно"
+namePlaceholder = "Въведете име на екипа"
+personal = "Личен"
+removeError = "Неуспешно премахване на член"
+renameError = "Неуспешно преименуване на екипа"
+renameSuccess = "Екипът беше преименуван успешно"
+
+[team.features]
+badge = "Функции за екипи"
+subtitle = "Сътрудничете с вашия екип"
+title = "Екипна работа"
+viewPlans = "Вижте плановете"
+
+[team.features.billing]
+description = "Управление на фактуриране и абонаменти"
+title = "Управление на фактуриране"
+
+[team.features.credits]
+description = "Споделен пул от кредити за всички членове"
+title = "Споделени кредити"
+
+[team.features.dashboard]
+description = "Преглед на активността и използването на екипа"
+title = "Табло на екипа"
+
+[team.features.invite]
+description = "Добавяйте членове към екипа си"
+title = "Поканете членове"
+
+[team.invitationBanner]
+acceptButton = "Приеми"
+message = "ви покани да се присъедините"
+rejectButton = "Откажи"
+
+[team.invite]
+cancelLabel = "Отказ"
+invalidEmail = "Невалиден имейл адрес"
+placeholder = "Въведете имейл адрес"
+sendButton = "Изпрати покана"
+title = "Покани член на екипа"
+
+[team.members]
+emailColumn = "Имейл"
+empty = "Все още няма членове на екипа"
+nameColumn = "Име"
+pending = "Чакащо"
+remove = "Премахни"
+roleColumn = "Роля"
+title = "Членове на екипа"
+
+[team.upgrade]
+button = "Надградете до Team"
+description = "Отключете функциите за екипна работа"
+title = "Надградете до план Team"
+
+[textAlign]
+center = "Център"
+left = "Ляво"
+right = "Дясно"
+
 [theme]
 toggle = "Превключи тема"
+
+[timestampPdf]
+completed = "Времевият печат е приложен успешно към PDF"
+desc = "Добавете времеви печат по RFC 3161 към PDF с помощта на надежден сървър на орган за времеви печати (TSA)."
+filenamePrefix = "timestamped"
+results = "Резултати от времевия печат"
+submit = "Прилагане на времеви печат"
+title = "Времеви печат на PDF"
+
+[timestampPdf.error]
+failed = "Възникна грешка при прилагане на времевия печат към PDF."
+generic = "Неуспешен времеви печат"
+
+[timestampPdf.files]
+placeholder = "Изберете PDF файл в основния изглед, за да започнете"
+
+[timestampPdf.options]
+note = "Към сървъра на TSA се изпраща само SHA-256 хеш на вашия документ; самият PDF файл никога не се изпраща."
+title = "Сървър за времеви печати (TSA)"
+
+[timestampPdf.options.tsaUrl]
+desc = "Изберете доверен орган за времеви печати"
+label = "Изберете TSA сървър"
+
+[timestampPdf.steps]
+settings = "Настройки"
+
+[tool]
+endpointUnavailable = "Този инструмент не е наличен на вашия сървър."
+endpointUnavailableClickable = "Недостъпен в този режим. Щракнете, за да влезете."
+invalidParams = "Попълнете необходимите настройки."
+noFiles = "Добавете файл, за да започнете."
 
 [toolPanel]
 alpha = "Алфа"
@@ -6920,12 +7757,6 @@ pageFormatting = "Форматиране на страници"
 removal = "Премахване"
 signing = "Подписване"
 verification = "Проверка"
-
-[tool]
-endpointUnavailable = "Този инструмент не е наличен на вашия сървър."
-endpointUnavailableClickable = "Недостъпен в този режим. Щракнете, за да влезете."
-invalidParams = "Попълнете необходимите настройки."
-noFiles = "Добавете файл, за да започнете."
 
 [tools]
 noSearchResults = "Няма намерени инструменти"
@@ -7145,6 +7976,66 @@ fileManager = "Файлов мениджър"
 pageEditor = "Редактор на страници"
 viewer = "Преглед"
 
+[viewer]
+cannotPreviewFile = "Не може да се визуализира файлът"
+disableColorFilter = "Disable Colour Filter"
+dualPageView = "Изглед: две страници"
+enableDarkFilter = "Enable Dark Filter"
+enableSepiaFilter = "Enable Sepia Filter"
+firstPage = "Първа страница"
+lastPage = "Последна страница"
+nextPage = "Следваща страница"
+onlyPdfSupported = "Прегледачът поддържа само PDF файлове. Този файл изглежда е в друг формат."
+previousPage = "Предишна страница"
+resetZoom = "Reset zoom"
+singlePageView = "Изглед: една страница"
+unknownFile = "Непознат файл"
+zoomIn = "Увеличи"
+zoomOut = "Намали"
+
+[viewer.attachments]
+empty = "В този документ няма прикачени файлове"
+loading = "Зареждане на прикачени файлове..."
+noDocument = "Отворете PDF, за да видите прикачените му файлове."
+noMatch = "Няма прикачени файлове, отговарящи на търсенето ви"
+noSupport = "Поддръжката на прикачени файлове не е налична за този визуализатор."
+searchPlaceholder = "Търсене в прикачените файлове"
+title = "Прикачени файлове"
+
+[viewer.comments]
+addComment = "Добавяне на коментар"
+addCommentPlaceholder = "Добавяне на коментар..."
+addLink = "Добавяне на връзка"
+addReplyPlaceholder = "Добавяне на отговор..."
+deleteAnnotationAndComment = "Изтриване на анотация и коментар"
+deleteDescription = "Тази анотация има прикачен коментар. Можете да премахнете само коментара от страничната лента и да запазите анотацията или да изтриете всичко."
+deleteTitle = "Да се премахне ли анотацията от коментарите?"
+goToLink = "Към връзката"
+hint = "Добавяйте коментари с инструментите Коментар, Вмъкване на текст или Замяна на текст. Те ще се показват тук по страници."
+locateAnnotation = "Намиране в документа"
+moreActions = "Още действия"
+nComments = "{{count}} коментара"
+oneComment = "1 коментар"
+pageLabel = "Страница {{page}}"
+placeholder = "Въведете коментара си..."
+removeCommentOnly = "Премахване само на коментара"
+saveReply = "Запис на отговора"
+send = "Изпращане"
+title = "Коментари"
+typeComment = "Коментар"
+typeInsertText = "Вмъкване на текст"
+typeReplaceText = "Замяна на текст"
+viewComment = "Преглед на коментар"
+
+[viewer.formBar]
+apply = "Приложи промените"
+dismiss = "Отхвърли"
+download = "Изтегли PDF"
+hasFieldsDesc = "Този PDF съдържа попълваеми полета"
+title = "Полета на формуляра"
+unsavedBadge = "Незаписани"
+unsavedDesc = "Имате незаписани промени"
+
 [viewPdf]
 header = "Преглед на PDF"
 tags = "преглед,четене,анотиране,текст,изображение"
@@ -7323,6 +8214,30 @@ title = "Текст на водния знак"
 [watermark.watermarkType]
 image = "Изображение"
 text = "Текст"
+
+[wetSignature.tooltip]
+header = "Signature Creation Methods"
+
+[wetSignature.tooltip.draw]
+bullet1 = "Customize pen color and thickness"
+bullet2 = "Clear and redraw until satisfied"
+bullet3 = "Works on touch devices (tablets, phones)"
+description = "Create a handwritten signature using your mouse or touchscreen. Best for personal, authentic signatures."
+title = "Draw Signature"
+
+[wetSignature.tooltip.type]
+bullet1 = "Choose from multiple fonts"
+bullet2 = "Customize text size and color"
+bullet3 = "Perfect for standardized signatures"
+description = "Generate a signature from typed text. Fast and consistent, suitable for business documents."
+title = "Type Signature"
+
+[wetSignature.tooltip.upload]
+bullet1 = "Supports PNG, JPG, and other image formats"
+bullet2 = "Transparent backgrounds recommended for best results"
+bullet3 = "Image will be resized to fit signature area"
+description = "Upload a pre-created signature image. Ideal if you have a scanned signature or company logo."
+title = "Upload Signature Image"
 
 [workspace]
 title = "Работно пространство"
@@ -7584,278 +8499,3 @@ cancel = "Отказ"
 confirm = "Извлечи"
 message = "Този ZIP съдържа {{count}} файла. Да се извлече въпреки това?"
 title = "Голям ZIP файл"
-
-[cloudBadge]
-tooltip = "Тази операция ще използва вашите облачни кредити"
-
-[team]
-cancelInviteError = "Неуспешно анулиране на поканата"
-confirmCancelInvite = "Сигурни ли сте, че искате да анулирате тази покана?"
-confirmLeave = "Сигурни ли сте, че искате да напуснете този екип?"
-confirmLeaveLeader = "Като лидер на екипа, напускането ще ви премахне от екипа. Сигурни ли сте?"
-confirmRemove = "Сигурни ли сте, че искате да премахнете този член?"
-editName = "Редактиране на името на екипа"
-inviteCancelled = "Поканата е анулирана"
-inviteError = "Неуспешно изпращане на поканата"
-inviteSent = "Поканата е изпратена успешно"
-leader = "Лидер"
-leaveButton = "Напусни екипа"
-leaveError = "Неуспешно напускане на екипа"
-leaveSuccess = "Успешно напуснахте екипа"
-loading = "Зареждане на информация за екипа..."
-memberCount = "{{count}} членове"
-memberRemoved = "Членът беше премахнат успешно"
-namePlaceholder = "Въведете име на екипа"
-personal = "Личен"
-removeError = "Неуспешно премахване на член"
-renameError = "Неуспешно преименуване на екипа"
-renameSuccess = "Екипът беше преименуван успешно"
-
-[team.invitationBanner]
-message = "ви покани да се присъедините"
-acceptButton = "Приеми"
-rejectButton = "Откажи"
-
-[team.features]
-badge = "Функции за екипи"
-subtitle = "Сътрудничете с вашия екип"
-title = "Екипна работа"
-viewPlans = "Вижте плановете"
-
-[team.features.billing]
-description = "Управление на фактуриране и абонаменти"
-title = "Управление на фактуриране"
-
-[team.features.credits]
-description = "Споделен пул от кредити за всички членове"
-title = "Споделени кредити"
-
-[team.features.dashboard]
-description = "Преглед на активността и използването на екипа"
-title = "Табло на екипа"
-
-[team.features.invite]
-description = "Добавяйте членове към екипа си"
-title = "Поканете членове"
-
-[team.invite]
-cancelLabel = "Отказ"
-invalidEmail = "Невалиден имейл адрес"
-placeholder = "Въведете имейл адрес"
-sendButton = "Изпрати покана"
-title = "Покани член на екипа"
-
-[team.members]
-emailColumn = "Имейл"
-empty = "Все още няма членове на екипа"
-nameColumn = "Име"
-pending = "Чакащо"
-remove = "Премахни"
-roleColumn = "Роля"
-title = "Членове на екипа"
-
-[team.upgrade]
-button = "Надградете до Team"
-description = "Отключете функциите за екипна работа"
-title = "Надградете до план Team"
-
-[provider.oauth2.google]
-scope = "Удостоверяване при влизане"
-
-[provider.oauth2.google.clientId]
-label = "Client ID"
-description = "OAuth2 Client ID от Google Cloud Console"
-
-[provider.oauth2.google.clientSecret]
-label = "Client Secret"
-description = "OAuth2 Client Secret от Google Cloud Console"
-
-[provider.oauth2.google.scopes]
-label = "Scopes"
-description = "OAuth2 scopes, разделени със запетаи"
-
-[provider.oauth2.google.useAsUsername]
-label = "Използвай като потребителско име"
-description = "Поле за използване като потребителско име (email, name, given_name, family_name)"
-
-[provider.oauth2.github]
-scope = "Удостоверяване при влизане"
-
-[provider.oauth2.github.clientId]
-label = "Client ID"
-description = "OAuth2 Client ID от GitHub Developer Settings"
-
-[provider.oauth2.github.clientSecret]
-label = "Client Secret"
-description = "OAuth2 Client Secret от GitHub Developer Settings"
-
-[provider.oauth2.github.scopes]
-label = "Scopes"
-description = "OAuth2 scopes, разделени със запетаи"
-
-[provider.oauth2.github.useAsUsername]
-label = "Използвай като потребителско име"
-description = "Поле за използване като потребителско име (email, login, name)"
-
-[provider.oauth2.keycloak]
-scope = "SSO"
-
-[provider.oauth2.keycloak.issuer]
-label = "Issuer URL"
-description = "URL на OpenID Connect Discovery endpoint на realm в Keycloak"
-
-[provider.oauth2.keycloak.clientId]
-label = "Client ID"
-description = "OAuth2 Client ID от Keycloak"
-
-[provider.oauth2.keycloak.clientSecret]
-label = "Client Secret"
-description = "OAuth2 Client Secret от Keycloak"
-
-[provider.oauth2.keycloak.scopes]
-label = "Scopes"
-description = "OAuth2 scopes, разделени със запетаи"
-
-[provider.oauth2.keycloak.useAsUsername]
-label = "Използвай като потребителско име"
-description = "Поле за използване като потребителско име (email, name, given_name, family_name, preferred_username)"
-
-[provider.oauth2.generic]
-name = "Generic OAuth2"
-scope = "SSO"
-
-[provider.oauth2.generic.enabled]
-label = "Активирай Generic OAuth2"
-description = "Активиране на удостоверяване чрез персонализиран OAuth2 доставчик"
-
-[provider.oauth2.generic.provider]
-label = "Име на доставчика"
-description = "Името на вашия OAuth2 доставчик (напр. Azure AD, Okta)"
-
-[provider.oauth2.generic.issuer]
-label = "Issuer URL"
-description = "Доставчик, който поддържа OpenID Connect Discovery (/.well-known/openid-configuration)"
-
-[provider.oauth2.generic.clientId]
-label = "Client ID"
-description = "OAuth2 Client ID от вашия доставчик"
-
-[provider.oauth2.generic.clientSecret]
-label = "Client Secret"
-description = "OAuth2 Client Secret от вашия доставчик"
-
-[provider.oauth2.generic.scopes]
-label = "Scopes"
-description = "OAuth2 scopes, разделени със запетаи"
-
-[provider.oauth2.generic.useAsUsername]
-label = "Използвай като потребителско име"
-description = "Поле за използване като потребителско име"
-
-[provider.oauth2.generic.autoCreateUser]
-label = "Автоматично създаване на потребители"
-description = "Автоматично създаване на потребителски акаунти при първо OAuth2 влизане"
-
-[provider.oauth2.generic.blockRegistration]
-label = "Блокирай регистрацията"
-description = "Предотвратяване на нова регистрация на потребители чрез OAuth2"
-
-[provider.smtp]
-name = "SMTP поща"
-scope = "Известия по имейл"
-
-[provider.smtp.enabled]
-label = "Активирай пощата"
-description = "Активиране на имейл известия и SMTP функционалност"
-
-[provider.smtp.host]
-label = "SMTP хост"
-description = "Името на хоста или IP адресът на вашия SMTP сървър"
-
-[provider.smtp.port]
-label = "SMTP порт"
-description = "Номерът на порта за SMTP връзка (обичайно 25, 465 или 587)"
-
-[provider.smtp.username]
-label = "SMTP потребителско име"
-description = "Потребителско име за SMTP удостоверяване"
-
-[provider.smtp.password]
-label = "SMTP парола"
-description = "Парола за SMTP удостоверяване"
-
-[provider.smtp.from]
-label = "Адрес на подателя"
-description = "Имейл адресът, който да се използва като подател"
-
-[provider.saml2]
-name = "SAML2"
-scope = "SSO (SAML)"
-
-[provider.saml2.enabled]
-label = "Активирай SAML2"
-description = "Активиране на SAML2 удостоверяване (само за Enterprise)"
-
-[provider.saml2.provider]
-label = "Име на доставчика"
-description = "Името на вашия SAML2 доставчик"
-
-[provider.saml2.registrationId]
-label = "Registration ID"
-description = "Името на вашето Service Provider (SP) приложение"
-
-[provider.saml2.idpMetadataUri]
-label = "IDP Metadata URI"
-description = "URI на метаданните на вашия доставчик"
-
-[provider.saml2.idpSingleLoginUrl]
-label = "IDP Single Login URL"
-description = "URL за иницииране на SSO"
-
-[provider.saml2.idpSingleLogoutUrl]
-label = "IDP Single Logout URL"
-description = "URL за иницииране на SLO"
-
-[provider.saml2.idpIssuer]
-label = "IDP Issuer"
-description = "ID на вашия доставчик"
-
-[provider.saml2.idpCert]
-label = "IDP Certificate"
-description = "Път до сертификата (напр. classpath:okta.cert)"
-
-[provider.saml2.privateKey]
-label = "Private Key"
-description = "Път до вашия частен ключ"
-
-[provider.saml2.spCert]
-label = "SP Certificate"
-description = "Път до вашия подписващ сертификат"
-
-[provider.saml2.autoCreateUser]
-label = "Автоматично създаване на потребители"
-description = "Автоматично създаване на потребителски акаунти при първо SAML2 влизане"
-
-[provider.saml2.blockRegistration]
-label = "Блокирай регистрацията"
-description = "Предотвратяване на нова регистрация на потребители чрез SAML2"
-
-[provider.googledrive]
-name = "Google Drive"
-scope = "Импорт на файлове"
-
-[provider.googledrive.enabled]
-label = "Активирай Google Drive File Picker"
-description = "Позволете на потребителите да импортират файлове директно от Google Drive"
-
-[provider.googledrive.clientId]
-label = "Client ID"
-description = "Google OAuth 2.0 Client ID от Google Cloud Console"
-
-[provider.googledrive.apiKey]
-label = "API Key"
-description = "Google API Key за Google Picker API от Google Cloud Console"
-
-[provider.googledrive.appId]
-label = "App ID"
-description = "Google Drive App ID от Google Cloud Console"

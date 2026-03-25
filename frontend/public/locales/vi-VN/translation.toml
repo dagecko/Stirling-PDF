@@ -1,3 +1,4 @@
+accessInvite = "Invite"
 addToDoc = "Thêm vào tài liệu"
 alphabet = "Bảng chữ cái"
 apply = "Áp dụng"
@@ -13,16 +14,17 @@ chooseFile = "Chọn tệp"
 close = "Đóng"
 color = "Màu sắc"
 comingSoon = "Sắp ra mắt"
+confirm = "Confirm"
 confirmClose = "Xác nhận đóng"
 confirmCloseCancel = "Hủy"
 confirmCloseConfirm = "Đóng tệp"
-confirmCloseMessage = "Bạn có chắc muốn đóng tệp này không?"
 confirmCloseDiscard = "Bỏ các thay đổi và đóng"
+confirmCloseMessage = "Bạn có chắc muốn đóng tệp này không?"
 confirmCloseSave = "Lưu và đóng"
+confirmCloseSaveFailed = "Đã lưu nhưng có lỗi. {{count}} tệp{{plural}} không thể lưu."
+confirmCloseSaveFailedTitle = "Lưu không thành công"
 confirmCloseUnsaved = "Tệp này có các thay đổi chưa được lưu."
 confirmCloseUnsavedList = "Bạn có {{count}} tệp{{plural}} có thay đổi chưa được lưu.\n\n{{fileList}}"
-confirmCloseSaveFailedTitle = "Lưu không thành công"
-confirmCloseSaveFailed = "Đã lưu nhưng có lỗi. {{count}} tệp{{plural}} không thể lưu."
 confirmPasswordErrorMessage = "Mật khẩu mới và Xác nhận mật khẩu mới phải khớp nhau."
 custom = "Tùy chỉnh..."
 customPosition = "Vị trí tùy chỉnh"
@@ -42,11 +44,12 @@ downloadComplete = "Tải xuống hoàn tất"
 downloadPdf = "Tải xuống PDF"
 downloadUnavailable = "Không thể tải xuống mục này"
 edit = "Chỉnh sửa"
+editSecret = "Chỉnh sửa giá trị này"
 editYourNewFiles = "Chỉnh sửa tệp mới của bạn"
 exportAndContinue = "Xuất và tiếp tục"
 false = "Sai"
-fileSavedToDisk = "Tệp đã được lưu vào ổ đĩa"
 fileNotSavedToDisk = "Chưa lưu vào ổ đĩa"
+fileSavedToDisk = "Tệp đã được lưu vào ổ đĩa"
 fileSelected = "Đã chọn: {{filename}}"
 filesSelected = "tệp đã chọn"
 font = "Phông chữ"
@@ -60,12 +63,15 @@ help = "Trợ giúp"
 imgPrompt = "Chọn (các) hình ảnh"
 incorrectPasswordMessage = "Mật khẩu hiện tại không chính xác."
 info = "Thông tin"
+insufficientCredits = "Không đủ tín dụng. Cần: {{requiredCredits}}, Hiện có: {{currentBalance}}, Thiếu hụt: {{shortfall}}"
 invalidPasswordMessage = "Mật khẩu không được để trống và không được có khoảng trắng ở đầu hoặc cuối."
 invalidUndoData = "Không thể hoàn tác: dữ liệu thao tác không hợp lệ"
 invalidUsernameMessage = "Tên người dùng không hợp lệ, tên người dùng chỉ có thể chứa chữ cái, số và các ký tự đặc biệt sau @._+- hoặc phải là một địa chỉ email hợp lệ."
 joinDiscord = "Tham gia máy chủ Discord của chúng tôi"
 keepWorking = "Tiếp tục làm việc"
 loading = "Đang tải..."
+loadingCredits = "Đang kiểm tra tín dụng..."
+loadingProStatus = "Đang kiểm tra trạng thái đăng ký..."
 logOut = "Đăng xuất"
 marginTooltip = "Khoảng cách giữa số trang và mép trang."
 moreOptions = "Tùy chọn khác"
@@ -79,6 +85,7 @@ noFilesToUndo = "Không thể hoàn tác: không có tệp nào được xử l�
 noOperationToUndo = "Không có thao tác để hoàn tác"
 notAuthenticatedMessage = "Người dùng chưa được xác thực."
 nothingToUndo = "Không có gì để hoàn tác"
+noticeTopUpOrPlan = "Không đủ tín dụng, vui lòng nạp thêm hoặc nâng cấp lên một gói"
 noValidFiles = "Không có tệp hợp lệ để xử lý"
 oops = "Rất tiếc!"
 openInViewer = "Mở trong Trình xem"
@@ -95,9 +102,9 @@ pendingRedactionsTitle = "Bôi đen chưa áp dụng"
 pin = "Ghim tệp (giữ hoạt động sau khi chạy công cụ)"
 poweredBy = "Được hỗ trợ bởi"
 pro = "Pro"
-processTimeWarning = "Cảnh báo: Quá trình này có thể mất đến một phút tùy thuộc vào kích thước tệp"
 processingComplete = "Tệp của bạn đã sẵn sàng."
 processingCompleteMultiple = "{{count}} tệp đã sẵn sàng."
+processTimeWarning = "Cảnh báo: Quá trình này có thể mất đến một phút tùy thuộc vào kích thước tệp"
 property = "Thuộc tính"
 quickPosition = "Vị trí nhanh"
 red = "Đỏ"
@@ -107,7 +114,6 @@ save = "Lưu"
 saveToBrowser = "Lưu vào trình duyệt"
 saveUnavailable = "Không thể lưu mục này"
 seeDockerHub = "Xem Docker Hub"
-editSecret = "Chỉnh sửa giá trị này"
 selectFillter = "-- Chọn --"
 size = "Kích thước"
 sponsor = "Nhà tài trợ"
@@ -142,10 +148,6 @@ welcome = "Chào mừng"
 white = "Trắng"
 WorkInProgess = "Đang trong quá trình phát triển, Có thể không hoạt động hoặc có lỗi, Vui lòng báo cáo mọi vấn đề!"
 yes = "Có"
-insufficientCredits = "Không đủ tín dụng. Cần: {{requiredCredits}}, Hiện có: {{currentBalance}}, Thiếu hụt: {{shortfall}}"
-loadingCredits = "Đang kiểm tra tín dụng..."
-loadingProStatus = "Đang kiểm tra trạng thái đăng ký..."
-noticeTopUpOrPlan = "Không đủ tín dụng, vui lòng nạp thêm hoặc nâng cấp lên một gói"
 
 [account]
 accountSettings = "Cài đặt tài khoản"
@@ -849,6 +851,14 @@ title = "Endpoint API"
 userDefaults = "Mặc định tùy chọn người dùng"
 userDefaultsDescription = "Đặt các giá trị mặc định cho tùy chọn người dùng. Người dùng có thể ghi đè chúng trong cài đặt cá nhân."
 
+[admin.settings.endpoints.defaultHideUnavailableConversions]
+description = "Loại bỏ các tùy chọn chuyển đổi bị vô hiệu hóa thay vì hiển thị chúng dưới dạng mờ"
+label = "Ẩn các chuyển đổi không khả dụng theo mặc định"
+
+[admin.settings.endpoints.defaultHideUnavailableTools]
+description = "Loại bỏ các công cụ bị vô hiệu hóa thay vì hiển thị chúng dưới dạng mờ"
+label = "Ẩn các công cụ không khả dụng theo mặc định"
+
 [admin.settings.endpoints.groupsToRemove]
 description = "Chọn các nhóm endpoint để tắt"
 label = "Nhóm endpoint đã tắt"
@@ -856,14 +866,6 @@ label = "Nhóm endpoint đã tắt"
 [admin.settings.endpoints.toRemove]
 description = "Chọn các endpoint riêng lẻ để tắt"
 label = "Endpoint đã tắt"
-
-[admin.settings.endpoints.defaultHideUnavailableTools]
-description = "Loại bỏ các công cụ bị vô hiệu hóa thay vì hiển thị chúng dưới dạng mờ"
-label = "Ẩn các công cụ không khả dụng theo mặc định"
-
-[admin.settings.endpoints.defaultHideUnavailableConversions]
-description = "Loại bỏ các tùy chọn chuyển đổi bị vô hiệu hóa thay vì hiển thị chúng dưới dạng mờ"
-label = "Ẩn các chuyển đổi không khả dụng theo mặc định"
 
 [admin.settings.enterpriseRequired]
 message = "Yêu cầu giấy phép Enterprise để truy cập {{featureName}}. Bạn đang xem dữ liệu demo để tham khảo."
@@ -972,6 +974,10 @@ label = "Ngôn ngữ mặc định"
 description = "Kích thước tải lên tối đa (ví dụ: 100MB, 1GB)"
 label = "Giới hạn tải lên tệp"
 
+[admin.settings.general.frontendUrl]
+description = "URL gốc cho frontend (vd., https://pdf.example.com). Dùng cho liên kết mời qua email và tải lên bằng mã QR trên di động. Để trống để dùng URL backend."
+label = "URL Frontend"
+
 [admin.settings.general.hideDisabledTools]
 description = "Ẩn các công cụ bị vô hiệu hóa khỏi giao diện"
 label = "Ẩn công cụ bị vô hiệu hóa"
@@ -983,10 +989,6 @@ label = "Ẩn Google Drive"
 [admin.settings.general.hideDisabledTools.mobileScanner]
 description = "Ẩn nút quét QR trên di động khi chưa bật"
 label = "Ẩn Trình quét di động"
-
-[admin.settings.general.frontendUrl]
-description = "URL gốc cho frontend (vd., https://pdf.example.com). Dùng cho liên kết mời qua email và tải lên bằng mã QR trên di động. Để trống để dùng URL backend."
-label = "URL Frontend"
 
 [admin.settings.general.homeDescription]
 description = "Văn bản mô tả hiển thị trên trang chủ"
@@ -1167,9 +1169,25 @@ description = "Cấu hình xác thực, hành vi đăng nhập và chính sách 
 title = "Bảo mật"
 
 [admin.settings.security.audit]
+hideDetails = "Ẩn chi tiết mức kiểm toán"
 label = "Ghi nhật ký kiểm toán"
 showDetails = "Hiển thị chi tiết mức kiểm toán"
-hideDetails = "Ẩn chi tiết mức kiểm toán"
+
+[admin.settings.security.audit.advancedOptions]
+description = "Các tùy chọn sau sẽ tăng thời gian xử lý và sử dụng bộ nhớ. Chỉ bật khi thực sự cần thiết."
+title = "Tùy chọn nâng cao"
+
+[admin.settings.security.audit.captureFileHash]
+description = "Trích xuất mã băm SHA-256 của các tệp PDF tải lên để xác minh tính toàn vẹn. Độc lập với mức kiểm toán."
+label = "Ghi nhận mã băm tệp (SHA-256)"
+
+[admin.settings.security.audit.captureOperationResults]
+description = "Ghi nhận giá trị trả về của phương thức. Không khuyến nghị: làm tăng đáng kể lượng log và dung lượng đĩa."
+label = "Ghi nhận kết quả thao tác"
+
+[admin.settings.security.audit.capturePdfAuthor]
+description = "Trích xuất trường tác giả từ tài liệu PDF trong quá trình xử lý. Yêu cầu phân tích PDF, tăng độ trễ. Độc lập với mức kiểm toán."
+label = "Ghi nhận metadata Tác giả PDF"
 
 [admin.settings.security.audit.enabled]
 description = "Theo dõi hành động người dùng và sự kiện hệ thống cho mục đích tuân thủ và giám sát bảo mật"
@@ -1180,30 +1198,14 @@ description = "0=TẮT, 1=CƠ BẢN, 2=TIÊU CHUẨN, 3=CHI TIẾT"
 label = "Mức kiểm toán"
 
 [admin.settings.security.audit.levelDetails]
-off = "Không ghi nhật ký kiểm toán (trừ các sự kiện bảo mật quan trọng)"
 basic = "Thao tác tệp PDF (nén, tách, gộp, v.v.) và thay đổi cài đặt. Ghi nhận: trạng thái thao tác (thành công/thất bại), tham số phương thức, thời gian. Lượng log tối thiểu."
+off = "Không ghi nhật ký kiểm toán (trừ các sự kiện bảo mật quan trọng)"
 standard = "Sự kiện BASIC cộng thêm: đăng nhập/đăng xuất người dùng, thay đổi tài khoản, yêu cầu GET chung. Loại trừ các cuộc gọi thăm dò liên tục (/auth/me, /app-config, /health, v.v.) để giảm nhiễu log. Phù hợp cho hầu hết triển khai."
 verbose = "Sự kiện STANDARD cộng thêm: các cuộc gọi thăm dò liên tục, tất cả yêu cầu GET, chi tiết thời gian. Cảnh báo: lượng log lớn và ảnh hưởng hiệu năng."
 
 [admin.settings.security.audit.retentionDays]
 description = "Số ngày lưu trữ nhật ký kiểm toán"
 label = "Giữ nhật ký (ngày)"
-
-[admin.settings.security.audit.advancedOptions]
-title = "Tùy chọn nâng cao"
-description = "Các tùy chọn sau sẽ tăng thời gian xử lý và sử dụng bộ nhớ. Chỉ bật khi thực sự cần thiết."
-
-[admin.settings.security.audit.captureFileHash]
-description = "Trích xuất mã băm SHA-256 của các tệp PDF tải lên để xác minh tính toàn vẹn. Độc lập với mức kiểm toán."
-label = "Ghi nhận mã băm tệp (SHA-256)"
-
-[admin.settings.security.audit.capturePdfAuthor]
-description = "Trích xuất trường tác giả từ tài liệu PDF trong quá trình xử lý. Yêu cầu phân tích PDF, tăng độ trễ. Độc lập với mức kiểm toán."
-label = "Ghi nhận metadata Tác giả PDF"
-
-[admin.settings.security.audit.captureOperationResults]
-description = "Ghi nhận giá trị trả về của phương thức. Không khuyến nghị: làm tăng đáng kể lượng log và dung lượng đĩa."
-label = "Ghi nhận kết quả thao tác"
 
 [admin.settings.security.csrfDisabled]
 description = "Tắt bảo vệ Cross-Site Request Forgery (không khuyến nghị)"
@@ -1272,6 +1274,14 @@ label = "Tên người dùng ban đầu"
 [admin.settings.security.jwt]
 label = "Cấu hình JWT"
 
+[admin.settings.security.jwt.allowedClockSkewSeconds]
+description = "Dung sai đối với độ lệch thời gian giữa máy khách/máy chủ trong quá trình xác thực token (mặc định: 60 giây)"
+label = "Dung sai độ lệch đồng hồ (giây)"
+
+[admin.settings.security.jwt.desktopTokenExpiryMinutes]
+description = "Thời hạn token truy cập tính theo phút cho máy khách máy tính để bàn. Ứng dụng desktop được tự động phát hiện qua User-Agent và nhận phiên lâu hơn để có UX tốt hơn (mặc định: 43200 = 30 ngày)"
+label = "Thời hạn Token Máy tính để bàn (phút)"
+
 [admin.settings.security.jwt.enableKeyCleanup]
 description = "Tự động xóa khóa JWT đã hết hạn"
 label = "Bật dọn dẹp khóa"
@@ -1280,29 +1290,21 @@ label = "Bật dọn dẹp khóa"
 description = "Tự động xoay vòng khóa ký JWT định kỳ"
 label = "Bật xoay vòng khóa"
 
-[admin.settings.security.jwt.tokenExpiryMinutes]
-description = "Thời hạn token truy cập tính theo phút cho máy khách web (mặc định: 1440 = 24 giờ)"
-label = "Thời hạn Token Web (phút)"
-
-[admin.settings.security.jwt.desktopTokenExpiryMinutes]
-description = "Thời hạn token truy cập tính theo phút cho máy khách máy tính để bàn. Ứng dụng desktop được tự động phát hiện qua User-Agent và nhận phiên lâu hơn để có UX tốt hơn (mặc định: 43200 = 30 ngày)"
-label = "Thời hạn Token Máy tính để bàn (phút)"
-
-[admin.settings.security.jwt.allowedClockSkewSeconds]
-description = "Dung sai đối với độ lệch thời gian giữa máy khách/máy chủ trong quá trình xác thực token (mặc định: 60 giây)"
-label = "Dung sai độ lệch đồng hồ (giây)"
+[admin.settings.security.jwt.persistence]
+description = "Lưu trữ khóa JWT bền vững để tồn tại qua lần khởi động lại máy chủ"
+label = "Bật lưu trữ khóa"
 
 [admin.settings.security.jwt.refreshGraceMinutes]
 description = "Cho phép làm mới token trong số phút này sau khi hết hạn (mặc định: 15 phút, tối đa 3 lần thử)"
 label = "Khoảng ân hạn làm mới (phút)"
 
-[admin.settings.security.jwt.persistence]
-description = "Lưu trữ khóa JWT bền vững để tồn tại qua lần khởi động lại máy chủ"
-label = "Bật lưu trữ khóa"
-
 [admin.settings.security.jwt.secureCookie]
 description = "Yêu cầu HTTPS cho cookie JWT (khuyến nghị cho môi trường sản xuất)"
 label = "Cookie an toàn"
+
+[admin.settings.security.jwt.tokenExpiryMinutes]
+description = "Thời hạn token truy cập tính theo phút cho máy khách web (mặc định: 1440 = 24 giờ)"
+label = "Thời hạn Token Web (phút)"
 
 [admin.settings.security.loginAttemptCount]
 description = "Số lần đăng nhập thất bại tối đa trước khi khóa tài khoản"
@@ -1330,6 +1332,34 @@ description = "Controls whether the application can be embedded in iframes"
 disabled = "Disabled (No X-Frame-Options header)"
 label = "X-Frame-Options"
 sameorigin = "Same Origin (Allow framing from same domain)"
+
+[admin.settings.storage]
+description = "Control server storage and sharing options."
+title = "File Storage & Sharing"
+
+[admin.settings.storage.enabled]
+description = "Allow users to store files on the server."
+label = "Enable Server File Storage"
+
+[admin.settings.storage.sharing.email]
+description = "Allow sharing with email addresses."
+label = "Enable Email Sharing"
+mailLink = "Configure Mail Settings"
+mailNote = "Requires mail configuration. "
+
+[admin.settings.storage.sharing.enabled]
+description = "Allow users to share stored files."
+label = "Enable Sharing"
+
+[admin.settings.storage.sharing.links]
+description = "Allow sharing via signed-in links."
+frontendUrlLink = "Configure in System Settings"
+frontendUrlNote = "Requires a Frontend URL. "
+label = "Enable Share Links"
+
+[admin.settings.storage.signing.enabled]
+description = "Allow users to create multi-participant document signing sessions. Requires server file storage to be enabled."
+label = "Enable Group Signing (Alpha)"
 
 [admin.settings.telegram]
 description = "Cấu hình kết nối bot Telegram, kiểm soát truy cập và hành vi phản hồi."
@@ -1491,6 +1521,7 @@ settings = "Bạn có thể thay đổi cài đặt phân tích trong tệp conf
 title = "Bạn muốn giúp cải thiện Stirling PDF không?"
 
 [annotation]
+annotationStyle = "Kiểu chú thích"
 applyChanges = "Áp dụng thay đổi"
 backgroundColor = "Màu nền"
 borderOff = "Viền: Tắt"
@@ -1500,6 +1531,8 @@ chooseColor = "Chọn màu"
 circle = "Hình tròn"
 clearBackground = "Xóa nền"
 color = "Màu"
+comment = "Bình luận"
+comments = "Bình luận"
 contents = "Văn bản"
 delete = "Xóa"
 desc = "Dùng tô sáng, bút, văn bản và ghi chú. Thay đổi được giữ nguyên trực tiếp—không cần làm phẳng."
@@ -1517,7 +1550,6 @@ editStampHint = "Để đổi hình ảnh, hãy xóa dấu này và thêm dấu 
 editSwitchToSelect = "Chuyển sang Chọn & Chỉnh sửa để chỉnh sửa chú thích này."
 editText = "Chỉnh sửa Hộp văn bản"
 editTextMarkup = "Chỉnh sửa Đánh dấu văn bản"
-annotationStyle = "Kiểu chú thích"
 ellipse = "Hình elip"
 exit = "Thoát chế độ chú thích"
 fillColor = "Màu tô"
@@ -1527,14 +1559,11 @@ freehandHighlighter = "Bút tô sáng tự do"
 highlight = "Tô sáng"
 imagePreview = "Xem trước"
 inkHighlighter = "Bút tô sáng tự do"
+insertText = "Chèn văn bản"
 line = "Đường thẳng"
 lineArrow = "Mũi tên"
 noBackground = "Không nền"
 note = "Ghi chú"
-comment = "Bình luận"
-comments = "Bình luận"
-insertText = "Chèn văn bản"
-replaceText = "Thay thế văn bản"
 noteIcon = "Biểu tượng ghi chú"
 notesStamps = "Ghi chú & Dấu"
 opacity = "Độ mờ"
@@ -1544,6 +1573,7 @@ polyline = "Đa tuyến"
 properties = "Thuộc tính"
 rectangle = "Hình chữ nhật"
 redo = "Làm lại"
+replaceText = "Thay thế văn bản"
 saveChanges = "Lưu thay đổi"
 saveFailed = "Không thể lưu bản sao"
 saveReady = "Sẵn sàng tải xuống"
@@ -1597,68 +1627,6 @@ goToSettings = "Đi tới cài đặt kiểm toán"
 notAvailable = "Hệ thống kiểm toán không khả dụng"
 notAvailableMessage = "Hệ thống kiểm toán chưa được cấu hình hoặc không khả dụng."
 
-[audit.error]
-title = "Lỗi khi tải hệ thống kiểm toán"
-
-[audit.export]
-clearFilters = "Xóa"
-description = "Xuất sự kiện kiểm toán sang định dạng CSV hoặc JSON. Dùng bộ lọc để giới hạn dữ liệu xuất."
-endDate = "Ngày kết thúc"
-error = "Không thể xuất dữ liệu"
-exportButton = "Xuất dữ liệu"
-fieldAuthor = "Tác giả (từ PDF)"
-fieldDate = "Ngày"
-fieldDocumentName = "Tên tài liệu"
-fieldFileHash = "Mã băm tệp (SHA-256)"
-fieldIpAddress = "Địa chỉ IP"
-fieldOperationResults = "Kết quả thao tác"
-fieldOutcome = "Kết quả (Thành công/Thất bại)"
-fieldTool = "Công cụ"
-fieldUsername = "Tên người dùng"
-filterByType = "Lọc theo loại"
-filterByUser = "Lọc theo người dùng"
-filters = "Bộ lọc (Tùy chọn)"
-format = "Định dạng xuất"
-selectFields = "Chọn trường để bao gồm"
-startDate = "Ngày bắt đầu"
-title = "Xuất dữ liệu kiểm toán"
-verboseRequired = "Yêu cầu mức kiểm toán VERBOSE"
-
-[audit.systemStatus]
-autoRefresh = "Tự động làm mới"
-autoRefreshLabel = "Tự động làm mới mỗi 30 giây"
-captureBySettings = "Bật trong cài đặt"
-capturedFields = "Trường đã ghi nhận"
-date = "Ngày"
-days = "ngày"
-disabled = "Đã tắt"
-documentName = "Tên tài liệu"
-enabled = "Đã bật"
-fileHash = "Mã băm tệp"
-level = "Mức kiểm toán"
-pdfAuthor = "Tác giả PDF"
-retention = "Thời gian lưu trữ"
-status = "Ghi nhật ký kiểm toán"
-title = "Trạng thái hệ thống"
-tool = "Công cụ"
-totalEvents = "Tổng số sự kiện"
-username = "Tên người dùng"
-verboseOnly = "Chỉ VERBOSE"
-
-[audit.stats]
-activeUsers = "Người dùng hoạt động"
-attention = "Cần chú ý"
-avgLatency = "Độ trễ trung bình"
-error = "Lỗi tải thống kê"
-errorLoadingStats = "Không tải được thống kê"
-excellent = "Xuất sắc"
-good = "Tốt"
-noData = "N/A"
-successRate = "Tỷ lệ thành công"
-title = "Tổng quan"
-totalEvents = "Tổng số sự kiện"
-vsLastPeriod = "so với kỳ trước"
-
 [audit.charts]
 byTool = "Công cụ được dùng nhiều nhất"
 byType = "Sự kiện theo loại"
@@ -1671,6 +1639,27 @@ noData = "Không có dữ liệu cho giai đoạn này"
 overTime = "Sự kiện theo thời gian"
 title = "Bảng điều khiển kiểm toán"
 week = "Tuần"
+
+[audit.clearData]
+cancel = "Hủy"
+codeDoesNotMatch = "Mã không khớp"
+codePlaceholder = "Nhập mã tại đây"
+confirmationCode = "Mã xác nhận"
+confirmationRequired = "Xóa toàn bộ dữ liệu kiểm toán"
+confirmMessage = "Thao tác này sẽ xóa vĩnh viễn tất cả nhật ký kiểm toán. Nhập mã xác nhận bên dưới để tiếp tục."
+confirmTitle = "Vui lòng xác nhận bạn muốn xóa"
+deleteButton = "Xóa"
+enterCode = "Mã xác nhận"
+enterCodeBelow = "Nhập mã chính xác như hiển thị ở trên (phân biệt chữ hoa/thường)"
+initiateDelete = "Xóa toàn bộ dữ liệu"
+irreversible = "KHÔNG THỂ HOÀN TÁC"
+success = "Thành công"
+successMessage = "Đã xóa thành công toàn bộ dữ liệu kiểm toán"
+warning1 = "Hành động này không thể hoàn tác"
+warning2 = "Xóa dữ liệu kiểm toán sẽ loại bỏ vĩnh viễn tất cả nhật ký kiểm toán lịch sử, bao gồm sự kiện bảo mật, hoạt động người dùng và thao tác tệp khỏi cơ sở dữ liệu."
+
+[audit.error]
+title = "Lỗi khi tải hệ thống kiểm toán"
 
 [audit.events]
 actions = "Hành động"
@@ -1698,40 +1687,81 @@ type = "Loại"
 user = "Người dùng"
 viewDetails = "Xem chi tiết"
 
+[audit.export]
+clearFilters = "Xóa"
+description = "Xuất sự kiện kiểm toán sang định dạng CSV hoặc JSON. Dùng bộ lọc để giới hạn dữ liệu xuất."
+endDate = "Ngày kết thúc"
+error = "Không thể xuất dữ liệu"
+exportButton = "Xuất dữ liệu"
+fieldAuthor = "Tác giả (từ PDF)"
+fieldDate = "Ngày"
+fieldDocumentName = "Tên tài liệu"
+fieldFileHash = "Mã băm tệp (SHA-256)"
+fieldIpAddress = "Địa chỉ IP"
+fieldOperationResults = "Kết quả thao tác"
+fieldOutcome = "Kết quả (Thành công/Thất bại)"
+fieldTool = "Công cụ"
+fieldUsername = "Tên người dùng"
+filterByType = "Lọc theo loại"
+filterByUser = "Lọc theo người dùng"
+filters = "Bộ lọc (Tùy chọn)"
+format = "Định dạng xuất"
+selectFields = "Chọn trường để bao gồm"
+startDate = "Ngày bắt đầu"
+title = "Xuất dữ liệu kiểm toán"
+verboseRequired = "Yêu cầu mức kiểm toán VERBOSE"
+
 [audit.filters]
 allOutcomes = "Tất cả"
 failureOnly = "Chỉ thất bại"
-last7Days = "7 ngày qua"
 last30Days = "30 ngày qua"
+last7Days = "7 ngày qua"
 outcomeFilter = "Kết quả"
 quickPresets = "Bộ lọc nhanh"
 successOnly = "Chỉ thành công"
 thisMonth = "Tháng này"
 today = "Hôm nay"
 
+[audit.stats]
+activeUsers = "Người dùng hoạt động"
+attention = "Cần chú ý"
+avgLatency = "Độ trễ trung bình"
+error = "Lỗi tải thống kê"
+errorLoadingStats = "Không tải được thống kê"
+excellent = "Xuất sắc"
+good = "Tốt"
+noData = "N/A"
+successRate = "Tỷ lệ thành công"
+title = "Tổng quan"
+totalEvents = "Tổng số sự kiện"
+vsLastPeriod = "so với kỳ trước"
+
+[audit.systemStatus]
+autoRefresh = "Tự động làm mới"
+autoRefreshLabel = "Tự động làm mới mỗi 30 giây"
+captureBySettings = "Bật trong cài đặt"
+capturedFields = "Trường đã ghi nhận"
+date = "Ngày"
+days = "ngày"
+disabled = "Đã tắt"
+documentName = "Tên tài liệu"
+enabled = "Đã bật"
+fileHash = "Mã băm tệp"
+level = "Mức kiểm toán"
+pdfAuthor = "Tác giả PDF"
+retention = "Thời gian lưu trữ"
+status = "Ghi nhật ký kiểm toán"
+title = "Trạng thái hệ thống"
+tool = "Công cụ"
+totalEvents = "Tổng số sự kiện"
+username = "Tên người dùng"
+verboseOnly = "Chỉ VERBOSE"
+
 [audit.tabs]
 clearData = "Xóa dữ liệu"
 dashboard = "Bảng điều khiển"
 events = "Sự kiện kiểm toán"
 export = "Xuất"
-
-[audit.clearData]
-cancel = "Hủy"
-codeDoesNotMatch = "Mã không khớp"
-codePlaceholder = "Nhập mã tại đây"
-confirmationCode = "Mã xác nhận"
-confirmationRequired = "Xóa toàn bộ dữ liệu kiểm toán"
-confirmMessage = "Thao tác này sẽ xóa vĩnh viễn tất cả nhật ký kiểm toán. Nhập mã xác nhận bên dưới để tiếp tục."
-confirmTitle = "Vui lòng xác nhận bạn muốn xóa"
-deleteButton = "Xóa"
-enterCode = "Mã xác nhận"
-enterCodeBelow = "Nhập mã chính xác như hiển thị ở trên (phân biệt chữ hoa/thường)"
-initiateDelete = "Xóa toàn bộ dữ liệu"
-irreversible = "KHÔNG THỂ HOÀN TÁC"
-success = "Thành công"
-successMessage = "Đã xóa thành công toàn bộ dữ liệu kiểm toán"
-warning1 = "Hành động này không thể hoàn tác"
-warning2 = "Xóa dữ liệu kiểm toán sẽ loại bỏ vĩnh viễn tất cả nhật ký kiểm toán lịch sử, bao gồm sự kiện bảo mật, hoạt động người dùng và thao tác tệp khỏi cơ sở dữ liệu."
 
 [auth]
 accessDenied = "Từ chối truy cập"
@@ -2058,29 +2088,69 @@ keywords = "Từ khóa: odd, even"
 numbers = "Số/khoảng: 5, 10-20"
 progressions = "Cấp số: 3n, 4n+1"
 
+[certificateChoice.tooltip]
+header = "Certificate Types"
+
+[certificateChoice.tooltip.organization]
+bullet1 = "Managed by system administrators"
+bullet2 = "Shared across authorized users"
+bullet3 = "Represents company identity, not individual"
+bullet4 = "Best for: Official documents, team signatures"
+description = "A shared certificate provided by your organization. Used for company-wide signing authority."
+title = "Organization Certificate"
+
+[certificateChoice.tooltip.personal]
+bullet1 = "Generated automatically on first use"
+bullet2 = "Tied to your user account"
+bullet3 = "Cannot be shared with other users"
+bullet4 = "Best for: Personal documents, individual accountability"
+description = "An auto-generated certificate unique to your user account. Suitable for individual signatures."
+title = "Personal Certificate"
+
+[certificateChoice.tooltip.upload]
+bullet1 = "Requires P12/PFX file and password"
+bullet2 = "Can be issued by external Certificate Authorities"
+bullet3 = "Higher trust level for legal documents"
+bullet4 = "Best for: Legally binding contracts, external validation"
+description = "Use your own PKCS#12 certificate file. Provides full control over certificate properties."
+title = "Upload Custom P12"
+
 [certSign]
+allSigned = "All participants have signed. Ready to finalize."
+awaitingSignatures = "Awaiting signatures"
 chooseCertificate = "Chọn tệp chứng chỉ"
 chooseJksFile = "Chọn tệp JKS"
 chooseP12File = "Chọn tệp PKCS12"
 choosePfxFile = "Chọn tệp PFX"
 choosePrivateKey = "Chọn tệp khóa riêng"
+declined = "Declined"
+fetchFailed = "Failed to load signing data"
 filenamePrefix = "signed"
+finalized = "Finalized"
 location = "Vị trí"
 logoTitle = "Logo"
 name = "Tên"
 noLogo = "Không logo"
+notified = "Pending"
 pageNumber = "Số trang"
+partialNote = "You can finalize early with current signatures. Unsigned participants will be excluded."
 password = "Nhập mật khẩu Keystore hoặc Private Key của bạn (Nếu có):"
 passwordOptional = "Để trống nếu không có mật khẩu"
+pending = "Pending"
+readyToFinalize = "Ready to finalize"
 reason = "Lý do"
 serverCertMessage = "Dùng chứng chỉ máy chủ - không cần tệp hoặc mật khẩu"
 showLogo = "Hiển thị logo"
+signatureProgress = "{{signedCount}}/{{totalCount}} signatures"
+signed = "Signed"
 tags = "xác thực,PEM,P12,chính thức,mã hóa"
 title = "Ký bằng chứng chỉ"
+viewed = "Viewed"
 
 [certSign.appearance]
 invisible = "Ẩn"
 stepTitle = "Hiển thị chữ ký"
+visibility = "Visibility"
 visible = "Hiển thị"
 
 [certSign.appearance.options]
@@ -2129,8 +2199,214 @@ title = "Nên dùng tùy chọn nào?"
 [certSign.certTypeStep]
 stepTitle = "Định dạng chứng chỉ"
 
+[certSign.collab.addParticipants]
+add = "Add {{count}} Participant(s)"
+back = "Back"
+configureSignatures = "Configure Signature Settings"
+continue = "Continue to Signature Settings"
+reasonHelp = "Pre-set a signing reason for these participants (optional, they can override when signing)"
+reasonPlaceholder = "e.g. Approval, Review..."
+selectUsers = "Select Users"
+
+[certSign.collab.finalize]
+button = "Finalize and Load Signed PDF"
+early = "Finalize with Current Signatures"
+
+[certSign.collab.sessionCreation]
+includeSummaryPage = "Include Signature Summary Page"
+includeSummaryPageHelp = "A summary page will be added at the end with all signature metadata. The digital certificate signature boxes on individual pages will be suppressed (wet signatures are unaffected)."
+
+[certSign.collab.sessionDetail]
+addButton = "Add Participants"
+addParticipants = "Add Participants"
+addParticipantsError = "Failed to add participants"
+backToList = "Back to Sessions"
+deleteConfirm = "Are you sure? This cannot be undone."
+deleted = "Session deleted"
+deleteError = "Failed to delete session"
+deleteSession = "Delete Session"
+dueDate = "Due Date"
+finalizeError = "Failed to finalize session"
+loadPdfError = "Failed to load signed PDF"
+loadSignedPdf = "Load Signed PDF into Active Files"
+messageLabel = "Message"
+noAdditionalInfo = "No additional information"
+owner = "Owner"
+participantRemoved = "Participant removed"
+participants = "Participants"
+participantsAdded = "Participants added successfully"
+removeParticipant = "Remove"
+removeParticipantError = "Failed to remove participant"
+selectUsers = "Select users..."
+sessionInfo = "Session Info"
+workbenchTitle = "Session Management"
+
+[certSign.collab.sessionList]
+active = "Active"
+finalized = "Finalized"
+
+[certSign.collab.signatureSettings]
+description = "Configure how signatures will appear for all participants"
+title = "Signature Appearance"
+
+[certSign.collab.signRequest]
+addedToFiles = "Document added to active files"
+addSignature = "Add Your Signature"
+addToFiles = "Add to Active Files"
+advancedSettings = "Advanced Settings"
+backToList = "Back to Sign Requests"
+certificateChoice = "Select a certificate to sign with"
+changeSignature = "Change signature"
+clearSignature = "Clear Signature"
+completeAndSign = "Complete & Sign"
+createNewSignature = "Create New Signature"
+decline = "Decline Request"
+declineButton = "Decline"
+deleteSelected = "Delete selected signature"
+drawSignature = "Draw your signature below"
+dueDate = "Due Date"
+fileTooLarge = "File size must be less than 5MB"
+fontFamily = "Font Family"
+fontSize = "Font Size: {{size}}px"
+fontSizePlaceholder = "Size"
+from = "From"
+invalidCertFile = "Please select a P12 or PFX certificate file"
+invalidFileType = "Please select an image file"
+location = "Location (Optional)"
+locationPlaceholder = "Where are you signing from?"
+message = "Message"
+noCertificate = "Please select a certificate file"
+noSignatures = "Please place at least one signature on the PDF"
+p12File = "P12/PFX Certificate File"
+password = "Certificate Password"
+passwordPlaceholder = "Enter password..."
+penColor = "Pen Color"
+penSize = "Pen Size: {{size}}px"
+placementActive = "Click PDF to place"
+placeSignatureButton = "Place Signature on PDF"
+reason = "Reason (Optional)"
+reasonPlaceholder = "Why are you signing?"
+removeCertFile = "Remove File"
+removeImage = "Remove Image"
+savedSignatures = "Saved Signatures"
+selectFile = "Select Image File"
+selectSignatureTitle = "Select or Create Signature"
+signatureInfo = "These settings are configured by the document owner"
+signaturePlaced = "Signature placed on page"
+signatureSettings = "Signature Settings"
+signatureText = "Signature Text"
+signatureTextPlaceholder = "Enter your name..."
+signatureTypeLabel = "Signature Type"
+signButton = "Sign Document"
+signingTitle = "Signing"
+textColor = "Text Color"
+typeSignature = "Type your name to create a signature"
+uploadCert = "Custom Certificate"
+uploadCertDesc = "Use your own P12/PFX certificate"
+uploadSignature = "Upload your signature image"
+usePersonalCert = "Personal Certificate"
+usePersonalCertDesc = "Auto-generated for your account"
+useServerCert = "Organization Certificate"
+useServerCertDesc = "Shared organization certificate"
+workbenchTitle = "Sign Request"
+
+[certSign.collab.signRequest.canvas]
+colorPickerTitle = "Choose stroke colour"
+continue = "Continue"
+
+[certSign.collab.signRequest.certModal]
+description = "You have placed {{count}} signature(s). Choose your certificate to complete signing."
+sign = "Sign Document"
+title = "Configure Certificate"
+
+[certSign.collab.signRequest.image]
+hint = "Upload a PNG or JPG image of your signature"
+
+[certSign.collab.signRequest.mode]
+move = "Move Signature"
+place = "Place Signature"
+title = "Sign or move mode"
+
+[certSign.collab.signRequest.modeTabs]
+draw = "Draw"
+image = "Upload"
+text = "Type"
+
+[certSign.collab.signRequest.placeSignature]
+message = "Click on the PDF to place your signature"
+title = "Place Signature"
+
+[certSign.collab.signRequest.preview]
+imageAlt = "Selected signature"
+missing = "No preview"
+textFallback = "Signature"
+
+[certSign.collab.signRequest.saved]
+defaultCanvasLabel = "Drawing signature"
+defaultImageLabel = "Uploaded signature"
+defaultLabel = "Signature"
+defaultTextLabel = "Typed signature"
+delete = "Delete signature"
+none = "No saved signatures"
+
+[certSign.collab.signRequest.signatureType]
+draw = "Draw"
+type = "Type"
+upload = "Upload"
+
+[certSign.collab.signRequest.steps]
+back = "Back"
+cancelPlacement = "Cancel Placement"
+certificate = "Certificate"
+clickMultipleTimes = "Click on the PDF multiple times to place signatures. Drag any signature to move or resize it."
+clickToPlace = "Click on the PDF where you would like your signature to appear."
+continue = "Continue to Certificate Selection"
+continueToPlacement = "Continue to Placement"
+continueToReview = "Continue to Review"
+createSignature = "Create Signature"
+invisible = "Invisible"
+location = "Location:"
+multipleSignatures = "{{count}} signatures will be applied to the PDF"
+oneSignature = "1 signature will be applied to the PDF"
+placeOnPdf = "Place on PDF"
+reason = "Reason:"
+reviewTitle = "Review Before Signing"
+signaturePlaced = "Signature placed on page {{page}}. You can adjust the position by clicking again or continue to review."
+visibility = "Visibility:"
+visible = "Visible"
+yourSignatures = "Your Signatures ({{count}})"
+
+[certSign.collab.signRequest.text]
+colorLabel = "Color"
+fontLabel = "Font"
+fontSizeLabel = "Size"
+fontSizePlaceholder = "16"
+label = "Signature Text"
+modalHint = "Enter your name, then click Continue to place it on the PDF."
+placeholder = "Enter your name..."
+
+[certSign.collab.userSelector]
+inviteUsers = "Add Users"
+loadError = "Failed to load users"
+noTeam = "No Team"
+noUsers = "No other users found."
+placeholder = "Select users..."
+
 [certSign.error]
 failed = "Đã xảy ra lỗi khi xử lý chữ ký."
+
+[certSign.mobile]
+panelActions = "Actions"
+panelDocument = "Document"
+panelPeople = "People"
+
+[certSign.sessions]
+deleted = "Session deleted"
+fetchFailed = "Failed to load session details"
+finalized = "Session finalized"
+loaded = "Signed PDF loaded"
+pdfNotReady = "PDF Not Ready"
+pdfNotReadyDesc = "The signed PDF is being generated. Please try again in a moment."
 
 [certSign.sign]
 results = "PDF đã ký"
@@ -2368,6 +2644,9 @@ title = "Thay đổi quyền"
 
 [changePermissions.tooltip.warning]
 text = "Để các quyền này không bị thay đổi, hãy dùng công cụ Thêm mật khẩu để đặt mật khẩu chủ sở hữu."
+
+[cloudBadge]
+tooltip = "Thao tác này sẽ sử dụng tín dụng đám mây của bạn"
 
 [colorPicker]
 title = "Chọn màu"
@@ -2709,9 +2988,11 @@ blackwhite = "Đen & Trắng"
 cbrDpi = "DPI cho kết xuất hình ảnh"
 cbrOptions = "Tùy chọn CBR"
 cbrOutputOptions = "Tùy chọn PDF sang CBR"
+cbrToPdf = "CBR → PDF"
 cbzDpi = "DPI cho kết xuất ảnh"
 cbzOptions = "Tùy chọn CBZ sang PDF"
 cbzOutputOptions = "Tùy chọn PDF sang CBZ"
+cbzToPdf = "CBZ → PDF"
 color = "Màu sắc"
 colorType = "Loại màu"
 combineImages = "Kết hợp ảnh"
@@ -2729,13 +3010,16 @@ desc = "Chuyển đổi tệp giữa các định dạng khác nhau"
 downloadConverted = "Tải tệp đã chuyển đổi"
 downloadHtml = "Tải xuống tệp HTML trung gian thay vì PDF"
 dpi = "DPI"
+ebookToPdf = "eBook → PDF"
 emailOptions = "Tùy chọn Email sang PDF"
+emlToPdf = "Email → PDF"
 errorConversion = "Đã xảy ra lỗi khi chuyển đổi tệp."
 errorNoFiles = "Vui lòng chọn ít nhất một tệp để chuyển đổi."
 errorNoFormat = "Vui lòng chọn cả định dạng nguồn và đích."
 errorNotSupported = "Không hỗ trợ chuyển đổi từ {{from}} sang {{to}}."
 fileFormat = "Định dạng tệp"
 files = "Tệp"
+fileToPdf = "Office/Document → PDF"
 fillPage = "Lấp đầy trang"
 fitDocumentToPage = "Căn tài liệu vừa trang"
 fitOption = "Tùy chọn vừa trang"
@@ -2763,6 +3047,9 @@ pdfaFormat = "Định dạng PDF/A"
 pdfaNote = "PDF/A-1b tương thích hơn, PDF/A-2b hỗ trợ nhiều tính năng hơn."
 pdfaOptions = "Tùy chọn PDF/A"
 pdfOptions = "Tùy chọn PDF"
+pdfToCbr = "PDF → CBR"
+pdfToCbz = "PDF → CBZ"
+pdfToEpub = "PDF → EPUB"
 pdfxDescription = "PDF/X là một tập hợp con tiêu chuẩn ISO của PDF dành cho in ấn và trao đổi đồ họa đáng tin cậy."
 pdfxDigitalSignatureWarning = "PDF chứa chữ ký số. Chữ ký này sẽ bị xóa ở bước tiếp theo."
 pptExt = "PowerPoint (.pptx)"
@@ -2777,6 +3064,7 @@ sourceFormatPlaceholder = "Định dạng nguồn"
 strictMode = "Strict Mode"
 strictModeDesc = "Error if conversion is not perfect (uses VeraPDF verification)"
 svgPdfOptions = "SVG to PDF Options"
+svgToPdf = "SVG → PDF"
 svgVectorNote = "SVG files are rendered as vector graphics for crisp output at any resolution. Dimensions from the SVG determine the PDF page size."
 targetFormatPlaceholder = "Định dạng đích"
 textRtf = "Văn bản/RTF"
@@ -2786,15 +3074,6 @@ webOptions = "Tùy chọn Web sang PDF"
 wordDoc = "Tài liệu Word"
 wordDocExt = "Tài liệu Word (.docx)"
 zoomLevel = "Mức thu phóng"
-cbrToPdf = "CBR → PDF"
-cbzToPdf = "CBZ → PDF"
-ebookToPdf = "eBook → PDF"
-emlToPdf = "Email → PDF"
-fileToPdf = "Office/Document → PDF"
-pdfToCbr = "PDF → CBR"
-pdfToCbz = "PDF → CBZ"
-pdfToEpub = "PDF → EPUB"
-svgToPdf = "SVG → PDF"
 
 [convert.ebookOptions]
 ebookOptions = "Tùy chọn eBook sang PDF"
@@ -2858,6 +3137,77 @@ description = "These cookies are essential for the website to function properly.
 [cookieBanner.services]
 posthog = "PostHog Analytics"
 scarf = "Scarf Pixel"
+
+[credits]
+enableOverageBilling = "Bật tính phí vượt mức"
+maybeLater = "Để sau"
+upgrade = "Nâng cấp"
+
+[credits.insufficient]
+brief = "Tín dụng không đủ. Bạn cần {{required}} tín dụng nhưng chỉ có {{current}}."
+freeTier = "Nâng cấp lên Team để có tín dụng gấp 10 lần và tính phí vượt mức không giới hạn."
+managedMember = "Vui lòng liên hệ trưởng nhóm để được hỗ trợ."
+message = "Bạn không có đủ tín dụng để chạy {{tool}}. Hiện bạn có {{current}} tín dụng."
+messageWithAmount = "Bạn cần {{required}} tín dụng để chạy {{tool}}, nhưng bạn chỉ có {{current}}."
+teamMember = "Bật tính phí vượt mức để không bao giờ hết tín dụng."
+title = "Tín dụng không đủ"
+
+[credits.modal]
+advancedMonitoring = "Giám sát nâng cao"
+allInOneWorkspace = "Không gian làm việc PDF tất cả trong một (viewer, tools & agent)"
+apiSandbox = "API sandbox"
+contactSales = "Liên hệ bộ phận kinh doanh"
+creditsRemaining = "Còn lại {{current}} trên {{total}}"
+creditsThisMonth = "Tín dụng hàng tháng"
+current = "Gói hiện tại"
+customPricing = "Tùy chỉnh"
+customSmartFolders = "Thư mục thông minh tùy chỉnh"
+dedicatedSupportSlas = "Hỗ trợ riêng & SLA"
+enterpriseSubscription = "Enterprise"
+everythingInCredits = "Bao gồm mọi thứ trong Credits, cộng thêm:"
+everythingInFree = "Bao gồm mọi thứ trong Free, cộng thêm:"
+fasterThroughput = "Tốc độ xử lý nhanh gấp 10 lần"
+forRegularWork = "Dành cho công việc PDF thường xuyên:"
+freeTier = "Bậc Free"
+fullyPrivateFiles = "Tệp hoàn toàn riêng tư"
+largeFileProcessing = "Xử lý tệp lớn"
+managedMemberMessage = "Bạn có quyền truy cập tín dụng không giới hạn thông qua nhóm của mình. Nếu cần hỗ trợ, vui lòng liên hệ trưởng nhóm."
+managedMemberTitle = "Tín dụng không giới hạn"
+meteringBillingNote = "Tín dụng vượt mức sẽ được tính phí hàng tháng cùng với gói Team của bạn. Theo dõi mức sử dụng bất cứ lúc nào trong cài đặt tài khoản."
+meteringExplanation = "Gói Team của bạn bao gồm {{credits}} tín dụng mỗi tháng. Khi dùng hết, tính phí vượt mức sẽ tự động cung cấp thêm tín dụng để bạn không bao giờ phải dừng công việc."
+meteringIncluded = "Bao gồm {{credits}} tín dụng/tháng với Team"
+meteringNeverRunOut = "Không bao giờ hết tín dụng"
+meteringNoCommitment = "Không cam kết, có thể hủy bất cứ lúc nào"
+meteringPayAsYouGo = "Chỉ trả cho phần bạn dùng"
+meteringPrice = "Tín dụng bổ sung với giá {{price}}/tín dụng"
+meteringTitle = "Tính phí vượt mức theo mức sử dụng"
+monthlyCredits = "tín dụng hàng tháng"
+orgWideAccess = "Kiểm soát truy cập toàn tổ chức"
+overage = "vượt mức"
+perMonth = "/tháng"
+popular = "Phổ biến"
+premiumAiModels = "Mô hình AI cao cấp"
+prioritySupport = "Hỗ trợ ưu tiên"
+privateDocCloud = "Đám mây tài liệu riêng tư"
+ragFineTuning = "RAG + fine-tuning"
+secureApiAccess = "Truy cập API an toàn"
+selfHostLink = "Xem tài liệu và các gói"
+selfHostPrompt = "Muốn tự triển khai?"
+standardThroughput = "Tốc độ xử lý tiêu chuẩn"
+subtitle = "Nâng cấp lên Team để có lượng tín dụng gấp 10 lần và xử lý nhanh hơn."
+subtitlePro = "Bật tính phí vượt mức tự động để không bao giờ hết tín dụng."
+teamLeaderOnly = "Chỉ trưởng nhóm mới có thể bật tính phí vượt mức"
+teamSubscription = "Team"
+titleExhausted = "Bạn đã dùng hết tín dụng miễn phí"
+titleExhaustedPro = "Bạn đã hết tín dụng"
+unlimitedApiAccess = "Truy cập API không giới hạn"
+unlimitedMonthlyCredits = "Giấy phép theo site"
+unlimitedSeats = "Số ghế không giới hạn"
+
+[credits.modal.features]
+everythingInCredits = "Bao gồm mọi thứ trong Credits, cộng thêm:"
+everythingInFree = "Bao gồm mọi thứ trong Free, cộng thêm:"
+forRegularWork = "Dành cho công việc PDF thường xuyên:"
 
 [crop]
 autoCrop = "Tự động cắt khoảng trắng"
@@ -3175,10 +3525,14 @@ addFiles = "Thêm tệp"
 [fileManager]
 active = "Hoạt động"
 addToUpload = "Thêm vào tải lên"
+changesNotUploaded = "Changes not uploaded"
 clearAll = "Xóa tất cả"
 clearSelection = "Xóa lựa chọn"
 clickToUpload = "Nhấp để tải tệp lên"
 closeFile = "Đóng tệp"
+cloudFile = "Cloud file"
+copyCreated = "Copy saved to this device."
+copyFailed = "Could not create a copy."
 delete = "Xóa"
 deleteAll = "Xóa tất cả"
 deleteSelected = "Xóa mục đã chọn"
@@ -3197,14 +3551,24 @@ fileSize = "Kích thước"
 filesSelected = "tệp đã chọn"
 filesStored = "tệp đã lưu"
 fileVersion = "Phiên bản"
+filterAll = "All"
+filterLocal = "Local"
+filterSharedByMe = "Shared by me"
+filterSharedWithMe = "Shared with me"
 googleDrive = "Google Drive"
 googleDriveNotAvailable = "Tích hợp Google Drive không khả dụng"
 googleDriveShort = "Drive"
 hideHistory = "Ẩn lịch sử"
 lastModified = "Sửa đổi lần cuối"
+lastSynced = "Last synced"
+leaveShare = "Remove from my list"
+leaveShareFailed = "Could not remove the shared file."
+leaveShareSuccess = "Removed from your shared list."
 loadingFiles = "Đang tải tệp..."
 loadingHistory = "Đang tải lịch sử..."
 localFiles = "Tệp cục bộ"
+localOnly = "Local only"
+makeCopy = "Make a copy"
 mobileShort = "Di động"
 mobileUpload = "Tải lên từ di động"
 mobileUploadNotAvailable = "Tải lên từ di động chưa được bật"
@@ -3217,14 +3581,35 @@ openFile = "Mở tệp"
 openFiles = "Mở các tệp"
 openInFileEditor = "Mở trong Trình chỉnh sửa tệp"
 openInPageEditor = "Mở trong Trình chỉnh sửa trang"
+owner = "Owner"
+ownerUnknown = "Unknown"
 recent = "Gần đây"
 reloadFiles = "Tải lại tệp"
+removeBoth = "Remove from both"
+removeFilePrompt = "This file is saved on this device and on your server. Where would you like to remove it from?"
+removeFileTitle = "Remove file"
+removeLocalOnly = "This device only"
+removeServerFailed = "Could not remove the file from the server."
+removeServerOnly = "Server only"
+removeServerOnlyPrompt = "This file is stored only on your server. Would you like to remove it from the server?"
+removeServerSuccess = "Removed from server."
+removeSharedPrompt = "This file is shared with you. You can remove it from this device or your shared list."
+removeSharedServerOnlyBlockedPrompt = "This file is shared with you and stored only on the server."
+removeSharedServerOnlyPrompt = "This file is shared with you and stored only on the server. Remove it from your list?"
 restore = "Khôi phục"
 saveSelected = "Lưu mục đã chọn"
 searchFiles = "Tìm tệp..."
 selectAll = "Chọn tất cả"
 selectedCount = "{{count}} đã chọn"
 selectedFiles = "Các tệp đã chọn"
+share = "Share"
+sharedByYou = "Shared by you"
+sharedEditNoticeBody = "You do not have edit rights to the server version of this file. Any edits you make will be saved as a local copy."
+sharedEditNoticeConfirm = "Got it"
+sharedEditNoticeTitle = "Read-only server copy"
+sharedWithYou = "Shared with you"
+shareSelected = "Share Selected"
+sharing = "Sharing"
 showAll = "Hiện tất cả"
 showHistory = "Hiện lịch sử"
 sortByDate = "Sắp xếp theo ngày"
@@ -3234,14 +3619,19 @@ storage = "Lưu trữ"
 storageCleared = "Trình duyệt đã xóa lưu trữ. Các tệp đã bị loại bỏ. Vui lòng tải lên lại."
 storageError = "Đã xảy ra lỗi lưu trữ"
 storageLow = "Dung lượng lưu trữ sắp hết. Hãy cân nhắc xóa các tệp cũ."
+storageState = "Storage"
 subtitle = "Thêm tệp vào lưu trữ của bạn để dễ dàng truy cập trên các công cụ"
 supportMessage = "Được hỗ trợ bởi lưu trữ cơ sở dữ liệu trình duyệt cho dung lượng không giới hạn"
+synced = "Synced"
 title = "Tải tệp PDF lên"
 toolChain = "Công cụ đã áp dụng"
 totalSelected = "Tổng đã chọn"
 unsupported = "Không được hỗ trợ"
 unzip = "Giải nén"
+updateOnServer = "Update on Server"
 uploadError = "Không thể tải lên một số tệp."
+uploadSelected = "Upload Selected"
+uploadToServer = "Upload to Server"
 
 [files]
 addFiles = "Thêm tệp"
@@ -3473,6 +3863,77 @@ javaScript = "JavaScript"
 layers = "Lớp"
 multimedia = "Đa phương tiện"
 
+[groupSigning.steps]
+back = "Back"
+completed = "Completed"
+current = "Current"
+stepLabel = "Step {{number}}"
+
+[groupSigning.steps.configureDefaults]
+continue = "Continue to Review"
+invisible = "Signatures will be invisible (metadata only)"
+locationLabel = "Location:"
+preview = "Preview"
+reasonLabel = "Reason:"
+title = "Configure Signature Settings"
+visible = "Signatures will be visible on page {{page}}"
+
+[groupSigning.steps.review]
+document = "Document"
+dueDate = "Due Date (Optional)"
+dueDatePlaceholder = "Select due date..."
+invisible = "Invisible (metadata only)"
+location = "Location:"
+logo = "Logo:"
+logoHidden = "No logo"
+logoShown = "Stirling PDF logo shown"
+participantCount = "{{count}} participant(s) will sign in order"
+participants = "Participants"
+reason = "Reason:"
+send = "Send Signing Requests"
+signatureSettings = "Signature Settings"
+title = "Review Session Details"
+titleShort = "Review & Send"
+visibility = "Visibility:"
+visible = "Visible on page {{page}}"
+
+[groupSigning.steps.selectDocument]
+continue = "Continue to Participant Selection"
+noFile = "Please select a single PDF file from your active files to create a signing session."
+selectedFile = "Selected document"
+title = "Select Document"
+
+[groupSigning.steps.selectParticipants]
+continue = "Continue to Signature Settings"
+count = "{{count}} participant(s) selected"
+label = "Select participants"
+placeholder = "Choose participants to sign..."
+title = "Choose Participants"
+
+[groupSigning.tooltip]
+header = "About Group Signing"
+
+[groupSigning.tooltip.finalization]
+bullet1 = "All signatures are applied in the participant order you specified"
+bullet2 = "You can finalize with partial signatures if needed"
+bullet3 = "Once finalized, the session cannot be modified"
+description = "Once all participants have signed (or you choose to finalize early), you can generate the final signed PDF."
+title = "Finalization Process"
+
+[groupSigning.tooltip.roles]
+bullet1 = "Owner (you): Creates session, configures signature defaults, finalizes document"
+bullet2 = "Participants: Create their signature, choose certificate, place on PDF"
+bullet3 = "Participants cannot modify signature visibility, reason, or location settings"
+description = "You control the signature appearance settings for all participants."
+title = "Participant Roles"
+
+[groupSigning.tooltip.sequential]
+bullet1 = "First participant must sign before the second can access the document"
+bullet2 = "Ensures proper signing order for legal compliance"
+bullet3 = "You can reorder participants by dragging them in the list"
+description = "Participants sign documents in the order you specify. Each signer receives a notification when it is their turn."
+title = "Sequential Signing"
+
 [guestBanner]
 dismiss = "Ẩn banner"
 message = "Tạo tài khoản miễn phí để lưu công việc, truy cập nhiều tính năng hơn và ủng hộ dự án."
@@ -3535,10 +3996,6 @@ title = "Chú thích"
 desc = "Xây dựng quy trình nhiều bước bằng cách xâu chuỗi các thao tác PDF. Lý tưởng cho các tác vụ lặp lại."
 tags = "quy trình,trình tự,tự động hóa"
 title = "Tự động hóa"
-
-[home.formFill]
-desc = "Điền các trường biểu mẫu PDF một cách tương tác bằng trình chỉnh sửa trực quan"
-title = "Điền biểu mẫu"
 
 [home.autoRename]
 desc = "Tự động đổi tên tệp PDF dựa trên tiêu đề được phát hiện"
@@ -3634,6 +4091,10 @@ title = "Trích xuất trang"
 desc = "Xóa tất cả các phần tử tương tác và biểu mẫu từ PDF"
 tags = "làm phẳng,loại bỏ,tương tác"
 title = "Làm phẳng"
+
+[home.formFill]
+desc = "Điền các trường biểu mẫu PDF một cách tương tác bằng trình chỉnh sửa trực quan"
+title = "Điền biểu mẫu"
 
 [home.getPdfInfo]
 desc = "Lấy bất kỳ và tất cả thông tin có thể về PDF"
@@ -3785,11 +4246,6 @@ desc = "Thêm chữ ký vào PDF bằng cách vẽ, văn bản hoặc hình ản
 tags = "chữ ký,chữ ký tay"
 title = "Ký"
 
-[home.timestampPdf]
-desc = "Thêm dấu thời gian tài liệu theo RFC 3161 để chứng minh thời điểm PDF của bạn tồn tại"
-tags = "dấu thời gian,RFC 3161,TSA,cơ quan dấu thời gian,dấu thời gian tài liệu,bằng chứng tồn tại,mã thông báo dấu thời gian,dấu thời gian tin cậy,ký dấu thời gian,công chứng"
-title = "Đóng dấu thời gian PDF"
-
 [home.split]
 desc = "Tách PDF thành nhiều tài liệu"
 tags = "chia,tách,phân tách"
@@ -3809,6 +4265,11 @@ title = "Chia PDF theo phần"
 desc = "Xem tài liệu API và kiểm thử điểm cuối"
 tags = "API,tài liệu,kiểm thử"
 title = "Tài liệu API"
+
+[home.timestampPdf]
+desc = "Thêm dấu thời gian tài liệu theo RFC 3161 để chứng minh thời điểm PDF của bạn tồn tại"
+tags = "dấu thời gian,RFC 3161,TSA,cơ quan dấu thời gian,dấu thời gian tài liệu,bằng chứng tồn tại,mã thông báo dấu thời gian,dấu thời gian tin cậy,ký dấu thời gian,công chứng"
+title = "Đóng dấu thời gian PDF"
 
 [home.unlockPDFForms]
 desc = "Gỡ thuộc tính chỉ đọc của các trường biểu mẫu trong tài liệu PDF."
@@ -3922,6 +4383,18 @@ nav = "Giấy phép"
 title = "Giấy phép bên thứ 3"
 version = "Phiên bản"
 
+[localMode]
+toolUnavailable = "Công cụ này cần có tài khoản. Đăng nhập vào Stirling Cloud hoặc kết nối với máy chủ tự lưu trữ để sử dụng."
+
+[localMode.banner]
+message = "Đăng nhập để mở khóa tất cả công cụ."
+signIn = "Đăng nhập"
+title = "Đang chạy cục bộ"
+
+[localMode.toolPicker]
+message = "Đăng nhập để mở khóa tất cả công cụ."
+signIn = "Đăng nhập"
+
 [login]
 accountCreatedSuccess = "Tạo tài khoản thành công! Bạn có thể đăng nhập."
 alreadyLoggedIn = "Bạn đã đăng nhập vào"
@@ -3982,12 +4455,12 @@ sendResetLink = "Gửi liên kết đặt lại"
 sessionExpired = "Phiên của bạn đã hết hạn. Vui lòng đăng nhập lại."
 signin = "Đăng nhập"
 signInAnonymously = "Đăng nhập với tư cách Khách"
-subtitle = "Đăng nhập lại vào Stirling PDF"
 signingIn = "Đang đăng nhập..."
 signinTitle = "Vui lòng đăng nhập"
 signInWith = "Đăng nhập với"
 signOut = "Đăng xuất"
 ssoSignIn = "Đăng nhập qua Single Sign-on"
+subtitle = "Đăng nhập lại vào Stirling PDF"
 title = "Đăng nhập"
 toManySessions = "Bạn có quá nhiều phiên hoạt động"
 unexpectedError = "Lỗi không mong muốn: {{message}}"
@@ -4301,15 +4774,6 @@ viewSwitcher = "Dùng các điều khiển này để chọn cách bạn muốn 
 workbench = "Đây là <strong>Bàn làm việc</strong> - khu vực chính nơi bạn xem và chỉnh sửa PDF."
 wrapUp = "Bạn đã sẵn sàng! Bạn đã biết về các khu vực chính của ứng dụng và cách sử dụng chúng. Nhấp nút <strong>Trợ giúp</strong> bất cứ lúc nào để xem lại chuyến tham quan này."
 
-[onboarding.freeTrial]
-afterTrialWithoutPayment = "Sau khi kết thúc dùng thử, bạn sẽ tiếp tục với bậc miễn phí của chúng tôi. Thêm phương thức thanh toán để giữ quyền truy cập Pro."
-afterTrialWithPayment = "Gói Pro của bạn sẽ tự động bắt đầu khi dùng thử kết thúc."
-body = "Bạn có toàn quyền truy cập tính năng Pro của Stirling PDF trong thời gian dùng thử. Tận hưởng chuyển đổi không giới hạn, kích thước tệp lớn hơn và xử lý ưu tiên."
-daysRemaining = "Còn {{days}} ngày"
-daysRemainingSingular = "Còn {{days}} ngày"
-title = "Dùng thử Pro 30 ngày của bạn"
-trialEnds = "Dùng thử kết thúc vào {{date}}"
-
 [onboarding.buttons]
 back = "Quay lại"
 download = "Tải xuống →"
@@ -4322,6 +4786,15 @@ skipTheTour = "Bỏ qua hướng dẫn"
 body = "Stirling hoạt động tốt nhất như ứng dụng desktop. Bạn có thể dùng offline, truy cập tài liệu nhanh hơn và chỉnh sửa trực tiếp trên máy."
 title = "Tải xuống"
 titleWithOs = "Tải cho {{osLabel}}"
+
+[onboarding.freeTrial]
+afterTrialWithoutPayment = "Sau khi kết thúc dùng thử, bạn sẽ tiếp tục với bậc miễn phí của chúng tôi. Thêm phương thức thanh toán để giữ quyền truy cập Pro."
+afterTrialWithPayment = "Gói Pro của bạn sẽ tự động bắt đầu khi dùng thử kết thúc."
+body = "Bạn có toàn quyền truy cập tính năng Pro của Stirling PDF trong thời gian dùng thử. Tận hưởng chuyển đổi không giới hạn, kích thước tệp lớn hơn và xử lý ưu tiên."
+daysRemaining = "Còn {{days}} ngày"
+daysRemainingSingular = "Còn {{days}} ngày"
+title = "Dùng thử Pro 30 ngày của bạn"
+trialEnds = "Dùng thử kết thúc vào {{date}}"
 
 [onboarding.planOverview]
 adminBodyLoginDisabled = "Khi bật chế độ đăng nhập, bạn có thể quản lý người dùng, cấu hình cài đặt và theo dõi tình trạng server. <strong>{{freeTierLimit}}</strong> người đầu tiên trên server của bạn được dùng Stirling miễn phí."
@@ -4458,106 +4931,6 @@ title = "Trình chỉnh sửa trang"
 zoomIn = "Phóng to"
 zoomOut = "Thu nhỏ"
 
-[viewer]
-cannotPreviewFile = "Không thể xem trước tệp"
-dualPageView = "Chế độ xem hai trang"
-firstPage = "Trang đầu"
-lastPage = "Trang cuối"
-nextPage = "Trang tiếp"
-onlyPdfSupported = "Trình xem chỉ hỗ trợ tệp PDF. Tệp này có vẻ là định dạng khác."
-previousPage = "Trang trước"
-singlePageView = "Chế độ xem trang đơn"
-unknownFile = "Tệp không xác định"
-zoomIn = "Phóng to"
-zoomOut = "Thu nhỏ"
-
-[viewer.attachments]
-title = "Tệp đính kèm"
-searchPlaceholder = "Tìm kiếm tệp đính kèm"
-noSupport = "Trình xem này không hỗ trợ tệp đính kèm."
-noDocument = "Mở một PDF để xem các tệp đính kèm của nó."
-loading = "Đang tải tệp đính kèm..."
-empty = "Không có tệp đính kèm trong tài liệu này"
-noMatch = "Không có tệp đính kèm nào khớp với tìm kiếm của bạn"
-
-[viewer.comments]
-title = "Bình luận"
-hint = "Đặt bình luận bằng các công cụ Bình luận, Chèn văn bản hoặc Thay thế văn bản. Chúng sẽ xuất hiện tại đây theo từng trang."
-placeholder = "Nhập bình luận của bạn..."
-pageLabel = "Trang {{page}}"
-oneComment = "1 bình luận"
-nComments = "{{count}} bình luận"
-addCommentPlaceholder = "Thêm bình luận..."
-addLink = "Thêm liên kết"
-goToLink = "Đi tới liên kết"
-addComment = "Thêm bình luận"
-viewComment = "Xem bình luận"
-addReplyPlaceholder = "Thêm trả lời..."
-saveReply = "Lưu trả lời"
-send = "Gửi"
-moreActions = "Thao tác khác"
-typeComment = "Bình luận"
-typeInsertText = "Chèn văn bản"
-typeReplaceText = "Thay thế văn bản"
-locateAnnotation = "Định vị trong tài liệu"
-deleteTitle = "Gỡ chú thích khỏi phần bình luận?"
-deleteDescription = "Chú thích này có kèm một bình luận. Bạn có thể chỉ gỡ bình luận khỏi thanh bên và giữ lại chú thích, hoặc xóa tất cả."
-removeCommentOnly = "Chỉ gỡ bình luận"
-deleteAnnotationAndComment = "Xóa chú thích & bình luận"
-
-[viewer.formBar]
-title = "Trường biểu mẫu"
-unsavedBadge = "Chưa lưu"
-unsavedDesc = "Bạn có các thay đổi chưa được lưu"
-hasFieldsDesc = "PDF này chứa các trường có thể điền"
-dismiss = "Bỏ qua"
-apply = "Áp dụng thay đổi"
-download = "Tải xuống PDF"
-
-[rightRail]
-closeSelected = "Đóng các tệp đã chọn"
-selectAll = "Chọn tất cả"
-deselectAll = "Bỏ chọn tất cả"
-selectByNumber = "Chọn theo số trang"
-deleteSelected = "Xóa các trang đã chọn"
-closePdf = "Đóng PDF"
-exportAll = "Xuất PDF"
-downloadSelected = "Tải xuống các tệp đã chọn"
-annotations = "Chú thích"
-exportSelected = "Xuất các trang đã chọn"
-formFill = "Điền biểu mẫu"
-saveChanges = "Lưu thay đổi"
-toggleAttachments = "Bật/Tắt tệp đính kèm"
-toggleTheme = "Chuyển đổi chủ đề"
-language = "Ngôn ngữ"
-toggleAnnotations = "Chuyển đổi hiển thị chú thích"
-search = "Tìm kiếm PDF"
-panMode = "Chế độ kéo"
-applyRedactionsFirst = "Áp dụng bôi đen trước"
-rotateLeft = "Xoay trái"
-rotateRight = "Xoay phải"
-toggleSidebar = "Chuyển đổi thanh bên"
-toggleBookmarks = "Bật/tắt dấu trang"
-toggleComments = "Bình luận"
-print = "In PDF"
-ruler = "Thước / Đo"
-readAloud = "Đọc thành tiếng"
-readAloudSpeed = "Tốc độ"
-readAloudLanguage = "Ngôn ngữ"
-selectLanguage = "Chọn ngôn ngữ"
-draw = "Vẽ"
-redact = "Bôi đen"
-exitRedaction = "Thoát chế độ bôi đen"
-save = "Lưu"
-downloadAll = "Tải xuống tất cả"
-saveAll = "Lưu tất cả"
-saveAs = "Lưu dưới dạng"
-
-[textAlign]
-left = "Trái"
-center = "Giữa"
-right = "Phải"
-
 [pageExtracter]
 header = "Trích xuất trang"
 placeholder = "(ví dụ: 1,2,8 hoặc 4,7,12-16 hoặc 2n-1)"
@@ -4580,10 +4953,24 @@ tags = "ghép,tổng hợp,xem đơn,sắp xếp"
 title = "Bố cục nhiều trang"
 top = "Lề trên"
 
-[pageLayout.mode]
-default = "Mặc định"
-custom = "Tùy chỉnh"
-label = "Chế độ:"
+[pageLayout.advanced.tooltip.arrangement]
+bullet1 = "Theo hàng: Lấp đầy mỗi hàng trước."
+bullet2 = "Theo cột: Lấp đầy mỗi cột trước."
+text = "Điều khiển việc các trang lấp đầy lưới theo từng hàng hay từng cột."
+title = "Sắp xếp trang"
+
+[pageLayout.advanced.tooltip.header]
+title = "Tùy chọn bố cục nâng cao"
+
+[pageLayout.advanced.tooltip.orientation]
+text = "Chọn hướng cuối cùng của tờ. Dọc phù hợp hơn cho nội dung cao, trong khi ngang phù hợp với bố cục rộng."
+title = "Định hướng"
+
+[pageLayout.advanced.tooltip.readingDirection]
+bullet1 = "LTR: Thứ tự trái sang phải."
+bullet2 = "RTL: Thứ tự phải sang trái."
+text = "Đặt thứ tự theo chiều ngang trong lưới, hữu ích cho quy ước tài liệu trái-sang-phải và phải-sang-trái."
+title = "Hướng đọc"
 
 [pageLayout.arrangement]
 byColumns = "Theo cột"
@@ -4598,100 +4985,86 @@ label = "Sắp xếp trang:"
 
 [pageLayout.error]
 failed = "Đã xảy ra lỗi khi tạo bố cục nhiều trang."
-outerVerticalMarginsTooLarge = "Lề Trên/Dưới quá lớn so với kích thước trang này."
-outerHorizontalMarginsTooLarge = "Lề Trái/Phải quá lớn so với kích thước trang này."
 innerMarginTooLarge = "Lề trong quá lớn cho bố cục đã chọn."
+outerHorizontalMarginsTooLarge = "Lề Trái/Phải quá lớn so với kích thước trang này."
+outerVerticalMarginsTooLarge = "Lề Trên/Dưới quá lớn so với kích thước trang này."
 
-[pageLayout.orientation]
-landscape = "Ngang"
-portrait = "Dọc"
-label = "Định hướng:"
-
-[pageLayout.readingDirection]
-ltr = "Trái sang phải"
-rtl = "Phải sang trái"
-label = "Hướng đọc:"
-
-[pageLayout.tooltip.header]
-title = "Hướng dẫn bố cục trang"
-
-[pageLayout.tooltip.overview]
-title = "Bố cục trang là gì?"
-text = "Ghép nhiều trang vào một tờ để phát tay hoặc tiết kiệm giấy."
-
-[pageLayout.tooltip.mode]
-title = "Chế độ"
-text = "Chọn cách cấu hình lưới:"
-bullet1 = "Mặc định: Chọn thiết lập sẵn và lưới sẽ được tính tự động."
-bullet2 = "Tùy chỉnh: Đặt số hàng và cột thủ công."
-
-[pageLayout.tooltip.pagesPerSheet]
-title = "Số trang mỗi tờ (Chế độ mặc định)"
-text = "Chọn bao nhiêu trang mỗi tờ (ví dụ: 4 → 2×2, 9 → 3×3)."
-
-[pageLayout.tooltip.rowsCols]
-title = "Hàng & Cột (Chế độ tùy chỉnh)"
-text = "Đặt kích thước lưới chính xác. Tổng số trang mỗi tờ = hàng × cột."
-
-[pageLayout.tooltip.orientation]
-title = "Định hướng"
-text = "Đặt định hướng tờ đầu ra:"
-bullet1 = "Dọc: Cao hơn rộng."
-bullet2 = "Ngang: Rộng hơn cao."
-
-[pageLayout.tooltip.arrangement]
-title = "Sắp xếp trang"
-text = "Điều khiển thứ tự các trang lấp đầy lưới:"
-bullet1 = "Theo hàng: Lấp đầy từng hàng (trái sang phải hoặc phải sang trái)."
-bullet2 = "Theo cột: Lấp đầy từ trên xuống, theo từng cột."
-
-[pageLayout.tooltip.readingDirection]
-title = "Hướng đọc"
-text = "Điều khiển thứ tự ngang của các trang:"
-bullet1 = "LTR: Trái sang phải."
-bullet2 = "RTL: Phải sang trái."
-
-[pageLayout.tooltip.addBorder]
+[pageLayout.marginsBorders.tooltip.borders]
+text = "Bật đường viền để vẽ đường bao quanh mỗi trang được đặt. Điều này giúp tách biệt trực quan hoặc xén."
 title = "Thêm đường viền"
-text = "Vẽ đường viền quanh mỗi ô trang để hỗ trợ cắt hoặc tách biệt trực quan."
+
+[pageLayout.marginsBorders.tooltip.borderWidth]
+text = "Độ dày đường viền chỉ áp dụng khi đã bật đường viền. Giá trị cao hơn cho đường kẻ dày hơn."
+title = "Độ dày đường viền"
 
 [pageLayout.marginsBorders.tooltip.header]
 title = "Lề và đường viền"
 
-[pageLayout.marginsBorders.tooltip.margins]
-title = "Lề"
-text = "Dùng lề trên, dưới, trái và phải để kiểm soát khoảng cách xung quanh toàn bộ tờ xuất."
-
 [pageLayout.marginsBorders.tooltip.innerMargin]
-title = "Lề trong"
 text = "Lề trong thêm khoảng cách giữa các ô trong lưới trang để cải thiện tách biệt và khả năng đọc."
+title = "Lề trong"
 
-[pageLayout.marginsBorders.tooltip.borders]
+[pageLayout.marginsBorders.tooltip.margins]
+text = "Dùng lề trên, dưới, trái và phải để kiểm soát khoảng cách xung quanh toàn bộ tờ xuất."
+title = "Lề"
+
+[pageLayout.mode]
+custom = "Tùy chỉnh"
+default = "Mặc định"
+label = "Chế độ:"
+
+[pageLayout.orientation]
+label = "Định hướng:"
+landscape = "Ngang"
+portrait = "Dọc"
+
+[pageLayout.readingDirection]
+label = "Hướng đọc:"
+ltr = "Trái sang phải"
+rtl = "Phải sang trái"
+
+[pageLayout.tooltip.addBorder]
+text = "Vẽ đường viền quanh mỗi ô trang để hỗ trợ cắt hoặc tách biệt trực quan."
 title = "Thêm đường viền"
-text = "Bật đường viền để vẽ đường bao quanh mỗi trang được đặt. Điều này giúp tách biệt trực quan hoặc xén."
 
-[pageLayout.marginsBorders.tooltip.borderWidth]
-title = "Độ dày đường viền"
-text = "Độ dày đường viền chỉ áp dụng khi đã bật đường viền. Giá trị cao hơn cho đường kẻ dày hơn."
-
-[pageLayout.advanced.tooltip.header]
-title = "Tùy chọn bố cục nâng cao"
-
-[pageLayout.advanced.tooltip.orientation]
-title = "Định hướng"
-text = "Chọn hướng cuối cùng của tờ. Dọc phù hợp hơn cho nội dung cao, trong khi ngang phù hợp với bố cục rộng."
-
-[pageLayout.advanced.tooltip.arrangement]
+[pageLayout.tooltip.arrangement]
+bullet1 = "Theo hàng: Lấp đầy từng hàng (trái sang phải hoặc phải sang trái)."
+bullet2 = "Theo cột: Lấp đầy từ trên xuống, theo từng cột."
+text = "Điều khiển thứ tự các trang lấp đầy lưới:"
 title = "Sắp xếp trang"
-text = "Điều khiển việc các trang lấp đầy lưới theo từng hàng hay từng cột."
-bullet1 = "Theo hàng: Lấp đầy mỗi hàng trước."
-bullet2 = "Theo cột: Lấp đầy mỗi cột trước."
 
-[pageLayout.advanced.tooltip.readingDirection]
+[pageLayout.tooltip.header]
+title = "Hướng dẫn bố cục trang"
+
+[pageLayout.tooltip.mode]
+bullet1 = "Mặc định: Chọn thiết lập sẵn và lưới sẽ được tính tự động."
+bullet2 = "Tùy chỉnh: Đặt số hàng và cột thủ công."
+text = "Chọn cách cấu hình lưới:"
+title = "Chế độ"
+
+[pageLayout.tooltip.orientation]
+bullet1 = "Dọc: Cao hơn rộng."
+bullet2 = "Ngang: Rộng hơn cao."
+text = "Đặt định hướng tờ đầu ra:"
+title = "Định hướng"
+
+[pageLayout.tooltip.overview]
+text = "Ghép nhiều trang vào một tờ để phát tay hoặc tiết kiệm giấy."
+title = "Bố cục trang là gì?"
+
+[pageLayout.tooltip.pagesPerSheet]
+text = "Chọn bao nhiêu trang mỗi tờ (ví dụ: 4 → 2×2, 9 → 3×3)."
+title = "Số trang mỗi tờ (Chế độ mặc định)"
+
+[pageLayout.tooltip.readingDirection]
+bullet1 = "LTR: Trái sang phải."
+bullet2 = "RTL: Phải sang trái."
+text = "Điều khiển thứ tự ngang của các trang:"
 title = "Hướng đọc"
-text = "Đặt thứ tự theo chiều ngang trong lưới, hữu ích cho quy ước tài liệu trái-sang-phải và phải-sang-trái."
-bullet1 = "LTR: Thứ tự trái sang phải."
-bullet2 = "RTL: Thứ tự phải sang trái."
+
+[pageLayout.tooltip.rowsCols]
+text = "Đặt kích thước lưới chính xác. Tổng số trang mỗi tờ = hàng × cột."
+title = "Hàng & Cột (Chế độ tùy chỉnh)"
 
 [pageRemover]
 header = "Xóa trang PDF"
@@ -4777,6 +5150,9 @@ title = "Mẹo"
 autoClose = "Cửa sổ này sẽ tự động đóng..."
 billingPeriod = "Chu kỳ thanh toán"
 canCloseWindow = "Bạn có thể đóng cửa sổ này."
+checkoutInstructions = "Hoàn tất mua hàng trong cửa sổ trình duyệt vừa mở. Sau khi thanh toán xong, quay lại đây và nhấp nút bên dưới để làm mới thông tin thanh toán của bạn."
+checkoutOpened = "Trang thanh toán đã mở trong trình duyệt"
+closeLater = "Để sau"
 emailInvalid = "Vui lòng nhập địa chỉ email hợp lệ"
 enterpriseNote = "Có thể điều chỉnh số ghế khi thanh toán (1-1000)."
 error = "Lỗi thanh toán"
@@ -4798,6 +5174,7 @@ perMonth = "/tháng"
 perYear = "/năm"
 preparing = "Đang chuẩn bị thanh toán của bạn..."
 redirecting = "Đang chuyển đến trang thanh toán an toàn..."
+refreshBilling = "Tôi đã hoàn tất thanh toán - Làm mới thông tin thanh toán"
 stripeNotConfigured = "Chưa cấu hình Stripe"
 stripeNotConfiguredMessage = "Tích hợp thanh toán Stripe chưa được cấu hình. Vui lòng liên hệ quản trị viên."
 success = "Thanh toán thành công!"
@@ -4809,10 +5186,6 @@ upgradeCompleteMessage = "Gói đăng ký của bạn đã nâng cấp thành c�
 upgradeSuccess = "Thanh toán thành công! Gói của bạn đã được nâng cấp. Giấy phép trên server đã được cập nhật. Bạn sẽ sớm nhận email xác nhận."
 upgradeTitle = "Nâng cấp lên {{planName}}"
 yearly = "Theo năm"
-checkoutOpened = "Trang thanh toán đã mở trong trình duyệt"
-checkoutInstructions = "Hoàn tất mua hàng trong cửa sổ trình duyệt vừa mở. Sau khi thanh toán xong, quay lại đây và nhấp nút bên dưới để làm mới thông tin thanh toán của bạn."
-refreshBilling = "Tôi đã hoàn tất thanh toán - Làm mới thông tin thanh toán"
-closeLater = "Để sau"
 
 [payment.emailStage]
 continue = "Tiếp tục"
@@ -5036,13 +5409,6 @@ prompt = "Chọn trang để trích xuất bảng"
 submit = "Trích xuất"
 title = "PDF sang CSV"
 
-[PDFToXLSX]
-header = "PDF sang Excel"
-prompt = "Chọn trang để trích xuất bảng"
-submit = "Chuyển đổi"
-title = "PDF sang Excel (XLSX)"
-tags = "bảng tính,excel,xlsx,bảng,trích xuất,chuyển đổi"
-
 [PDFToHTML]
 credit = "Dịch vụ này sử dụng pdftohtml để chuyển đổi tệp."
 header = "PDF sang HTML"
@@ -5141,6 +5507,13 @@ title = "PDF sang Word"
 [PDFToWord.selectText]
 1 = "Định dạng tệp đầu ra"
 
+[PDFToXLSX]
+header = "PDF sang Excel"
+prompt = "Chọn trang để trích xuất bảng"
+submit = "Chuyển đổi"
+tags = "bảng tính,excel,xlsx,bảng,trích xuất,chuyển đổi"
+title = "PDF sang Excel (XLSX)"
+
 [PDFToXML]
 credit = "Dịch vụ này sử dụng LibreOffice để chuyển đổi tệp."
 header = "PDF sang XML"
@@ -5206,10 +5579,10 @@ manage = "Quản lý"
 perMonth = "/tháng"
 perSeat = "/ghế"
 popular = "Phổ biến"
-selectPlan = "Chọn gói"
-selectCredits = "Chọn số lượng tín dụng"
-showComparison = "So sánh tất cả tính năng"
 purchase = "Mua"
+selectCredits = "Chọn số lượng tín dụng"
+selectPlan = "Chọn gói"
+showComparison = "So sánh tất cả tính năng"
 totalCost = "Tổng chi phí"
 upgrade = "Nâng cấp"
 withServer = "+ Gói Server"
@@ -5218,19 +5591,29 @@ withServer = "+ Gói Server"
 subtitle = "Chi tiết đăng ký hiện tại của bạn"
 title = "Gói đang hoạt động"
 
+[plan.api]
+large = "5,000 Tín dụng"
+medium = "1,000 Tín dụng"
+small = "500 Tín dụng"
+xsmall = "100 Tín dụng"
+
+[plan.apiPackages]
+subtitle = "Mua tín dụng API cho ứng dụng của bạn"
+title = "Gói tín dụng API"
+
 [plan.availablePlans]
-subtitle = "Chọn gói phù hợp với nhu cầu của bạn"
 loadError = "Không thể tải giá gói. Sử dụng giá trị mặc định."
+subtitle = "Chọn gói phù hợp với nhu cầu của bạn"
 title = "Các gói khả dụng"
 
 [plan.enterprise]
-siteLicense = "Giấy phép theo site"
 highlight1 = "Giá tùy chỉnh"
 highlight2 = "Hỗ trợ chuyên trách"
 highlight3 = "Tính năng mới nhất"
 name = "Enterprise"
 requiresServer = "Cần Server"
 requiresServerMessage = "Vui lòng nâng cấp lên gói Server trước khi nâng cấp lên Enterprise."
+siteLicense = "Giấy phép theo site"
 
 [plan.feature]
 api = "Quyền truy cập API"
@@ -5302,16 +5685,6 @@ successMessage = "Giấy phép của bạn đã được kích hoạt thành cô
 name = "Team"
 siteLicense = "Giấy phép theo site"
 
-[plan.api]
-large = "5,000 Tín dụng"
-medium = "1,000 Tín dụng"
-small = "500 Tín dụng"
-xsmall = "100 Tín dụng"
-
-[plan.apiPackages]
-subtitle = "Mua tín dụng API cho ứng dụng của bạn"
-title = "Gói tín dụng API"
-
 [plan.trial]
 badge = "Dùng thử"
 continueWithFree = "Tiếp tục với bậc miễn phí"
@@ -5326,77 +5699,6 @@ subscribeToPro = "Đăng ký Pro"
 subscriptionScheduled = "Đã lên lịch đăng ký - bắt đầu {{date}}"
 title = "Dùng thử miễn phí đang hoạt động"
 
-[credits]
-enableOverageBilling = "Bật tính phí vượt mức"
-maybeLater = "Để sau"
-upgrade = "Nâng cấp"
-
-[credits.modal]
-advancedMonitoring = "Giám sát nâng cao"
-allInOneWorkspace = "Không gian làm việc PDF tất cả trong một (viewer, tools & agent)"
-apiSandbox = "API sandbox"
-contactSales = "Liên hệ bộ phận kinh doanh"
-creditsRemaining = "Còn lại {{current}} trên {{total}}"
-creditsThisMonth = "Tín dụng hàng tháng"
-current = "Gói hiện tại"
-customPricing = "Tùy chỉnh"
-customSmartFolders = "Thư mục thông minh tùy chỉnh"
-dedicatedSupportSlas = "Hỗ trợ riêng & SLA"
-enterpriseSubscription = "Enterprise"
-everythingInCredits = "Bao gồm mọi thứ trong Credits, cộng thêm:"
-everythingInFree = "Bao gồm mọi thứ trong Free, cộng thêm:"
-fasterThroughput = "Tốc độ xử lý nhanh gấp 10 lần"
-forRegularWork = "Dành cho công việc PDF thường xuyên:"
-freeTier = "Bậc Free"
-fullyPrivateFiles = "Tệp hoàn toàn riêng tư"
-largeFileProcessing = "Xử lý tệp lớn"
-managedMemberMessage = "Bạn có quyền truy cập tín dụng không giới hạn thông qua nhóm của mình. Nếu cần hỗ trợ, vui lòng liên hệ trưởng nhóm."
-managedMemberTitle = "Tín dụng không giới hạn"
-meteringBillingNote = "Tín dụng vượt mức sẽ được tính phí hàng tháng cùng với gói Team của bạn. Theo dõi mức sử dụng bất cứ lúc nào trong cài đặt tài khoản."
-meteringExplanation = "Gói Team của bạn bao gồm {{credits}} tín dụng mỗi tháng. Khi dùng hết, tính phí vượt mức sẽ tự động cung cấp thêm tín dụng để bạn không bao giờ phải dừng công việc."
-meteringIncluded = "Bao gồm {{credits}} tín dụng/tháng với Team"
-meteringNoCommitment = "Không cam kết, có thể hủy bất cứ lúc nào"
-meteringNeverRunOut = "Không bao giờ hết tín dụng"
-meteringPayAsYouGo = "Chỉ trả cho phần bạn dùng"
-meteringPrice = "Tín dụng bổ sung với giá {{price}}/tín dụng"
-meteringTitle = "Tính phí vượt mức theo mức sử dụng"
-monthlyCredits = "tín dụng hàng tháng"
-orgWideAccess = "Kiểm soát truy cập toàn tổ chức"
-overage = "vượt mức"
-perMonth = "/tháng"
-popular = "Phổ biến"
-premiumAiModels = "Mô hình AI cao cấp"
-prioritySupport = "Hỗ trợ ưu tiên"
-privateDocCloud = "Đám mây tài liệu riêng tư"
-ragFineTuning = "RAG + fine-tuning"
-secureApiAccess = "Truy cập API an toàn"
-selfHostLink = "Xem tài liệu và các gói"
-selfHostPrompt = "Muốn tự triển khai?"
-standardThroughput = "Tốc độ xử lý tiêu chuẩn"
-subtitle = "Nâng cấp lên Team để có lượng tín dụng gấp 10 lần và xử lý nhanh hơn."
-subtitlePro = "Bật tính phí vượt mức tự động để không bao giờ hết tín dụng."
-teamLeaderOnly = "Chỉ trưởng nhóm mới có thể bật tính phí vượt mức"
-teamSubscription = "Team"
-titleExhausted = "Bạn đã dùng hết tín dụng miễn phí"
-titleExhaustedPro = "Bạn đã hết tín dụng"
-unlimitedApiAccess = "Truy cập API không giới hạn"
-unlimitedMonthlyCredits = "Giấy phép theo site"
-unlimitedSeats = "Số ghế không giới hạn"
-
-[credits.modal.features]
-everythingInCredits = "Bao gồm mọi thứ trong Credits, cộng thêm:"
-everythingInFree = "Bao gồm mọi thứ trong Free, cộng thêm:"
-forRegularWork = "Dành cho công việc PDF thường xuyên:"
-
-[credits.insufficient]
-brief = "Tín dụng không đủ. Bạn cần {{required}} tín dụng nhưng chỉ có {{current}}."
-freeTier = "Nâng cấp lên Team để có tín dụng gấp 10 lần và tính phí vượt mức không giới hạn."
-managedMember = "Vui lòng liên hệ trưởng nhóm để được hỗ trợ."
-message = "Bạn không có đủ tín dụng để chạy {{tool}}. Hiện bạn có {{current}} tín dụng."
-messageWithAmount = "Bạn cần {{required}} tín dụng để chạy {{tool}}, nhưng bạn chỉ có {{current}}."
-teamMember = "Bật tính phí vượt mức để không bao giờ hết tín dụng."
-title = "Tín dụng không đủ"
-
 [printFile]
 header = "In tệp vào máy in"
 submit = "In"
@@ -5406,21 +5708,274 @@ title = "In tệp"
 1 = "Chọn tệp để in"
 2 = "Nhập tên máy in"
 
+[provider.googledrive]
+name = "Google Drive"
+scope = "Nhập tệp"
+
+[provider.googledrive.apiKey]
+description = "Google API Key cho Google Picker API từ Google Cloud Console"
+label = "API Key"
+
+[provider.googledrive.appId]
+description = "Google Drive App ID từ Google Cloud Console"
+label = "App ID"
+
+[provider.googledrive.clientId]
+description = "Google OAuth 2.0 Client ID từ Google Cloud Console"
+label = "Client ID"
+
+[provider.googledrive.enabled]
+description = "Cho phép người dùng nhập tệp trực tiếp từ Google Drive"
+label = "Bật bộ chọn tệp Google Drive"
+
+[provider.oauth2.generic]
+name = "OAuth2 Tổng quát"
+scope = "SSO"
+
+[provider.oauth2.generic.autoCreateUser]
+description = "Tự động tạo tài khoản người dùng khi đăng nhập OAuth2 lần đầu"
+label = "Tự động tạo người dùng"
+
+[provider.oauth2.generic.blockRegistration]
+description = "Ngăn người dùng mới đăng ký qua OAuth2"
+label = "Chặn đăng ký"
+
+[provider.oauth2.generic.clientId]
+description = "OAuth2 Client ID từ nhà cung cấp của bạn"
+label = "Client ID"
+
+[provider.oauth2.generic.clientSecret]
+description = "OAuth2 client secret từ nhà cung cấp của bạn"
+label = "Client Secret"
+
+[provider.oauth2.generic.enabled]
+description = "Bật xác thực bằng nhà cung cấp OAuth2 tùy chỉnh"
+label = "Bật OAuth2 Tổng quát"
+
+[provider.oauth2.generic.issuer]
+description = "Nhà cung cấp hỗ trợ OpenID Connect Discovery (/.well-known/openid-configuration)"
+label = "Issuer URL"
+
+[provider.oauth2.generic.provider]
+description = "Tên nhà cung cấp OAuth2 của bạn (ví dụ: Azure AD, Okta)"
+label = "Tên nhà cung cấp"
+
+[provider.oauth2.generic.scopes]
+description = "Danh sách scope OAuth2, phân tách bằng dấu phẩy"
+label = "Scopes"
+
+[provider.oauth2.generic.useAsUsername]
+description = "Trường dùng làm tên người dùng"
+label = "Dùng làm Tên người dùng"
+
+[provider.oauth2.github]
+scope = "Xác thực đăng nhập"
+
+[provider.oauth2.github.clientId]
+description = "OAuth2 Client ID từ GitHub Developer Settings"
+label = "Client ID"
+
+[provider.oauth2.github.clientSecret]
+description = "OAuth2 client secret từ GitHub Developer Settings"
+label = "Client Secret"
+
+[provider.oauth2.github.scopes]
+description = "Danh sách scope OAuth2, phân tách bằng dấu phẩy"
+label = "Scopes"
+
+[provider.oauth2.github.useAsUsername]
+description = "Trường dùng làm tên người dùng (email, login, name)"
+label = "Dùng làm Tên người dùng"
+
+[provider.oauth2.google]
+scope = "Xác thực đăng nhập"
+
+[provider.oauth2.google.clientId]
+description = "OAuth2 Client ID từ Google Cloud Console"
+label = "Client ID"
+
+[provider.oauth2.google.clientSecret]
+description = "OAuth2 client secret từ Google Cloud Console"
+label = "Client Secret"
+
+[provider.oauth2.google.scopes]
+description = "Danh sách scope OAuth2, phân tách bằng dấu phẩy"
+label = "Scopes"
+
+[provider.oauth2.google.useAsUsername]
+description = "Trường dùng làm tên người dùng (email, name, given_name, family_name)"
+label = "Dùng làm Tên người dùng"
+
+[provider.oauth2.keycloak]
+scope = "SSO"
+
+[provider.oauth2.keycloak.clientId]
+description = "OAuth2 Client ID từ Keycloak"
+label = "Client ID"
+
+[provider.oauth2.keycloak.clientSecret]
+description = "OAuth2 client secret từ Keycloak"
+label = "Client Secret"
+
+[provider.oauth2.keycloak.issuer]
+description = "URL endpoint OpenID Connect Discovery của realm Keycloak"
+label = "Issuer URL"
+
+[provider.oauth2.keycloak.scopes]
+description = "Danh sách scope OAuth2, phân tách bằng dấu phẩy"
+label = "Scopes"
+
+[provider.oauth2.keycloak.useAsUsername]
+description = "Trường dùng làm tên người dùng (email, name, given_name, family_name, preferred_username)"
+label = "Dùng làm Tên người dùng"
+
+[provider.saml2]
+name = "SAML2"
+scope = "SSO (SAML)"
+
+[provider.saml2.autoCreateUser]
+description = "Tự động tạo tài khoản người dùng khi đăng nhập SAML2 lần đầu"
+label = "Tự động tạo người dùng"
+
+[provider.saml2.blockRegistration]
+description = "Ngăn người dùng mới đăng ký qua SAML2"
+label = "Chặn đăng ký"
+
+[provider.saml2.enabled]
+description = "Bật xác thực SAML2 (chỉ dành cho Enterprise)"
+label = "Bật SAML2"
+
+[provider.saml2.idpCert]
+description = "Đường dẫn chứng chỉ (ví dụ: classpath:okta.cert)"
+label = "Chứng chỉ IDP"
+
+[provider.saml2.idpIssuer]
+description = "ID của nhà cung cấp của bạn"
+label = "IDP Issuer"
+
+[provider.saml2.idpMetadataUri]
+description = "URI metadata của nhà cung cấp của bạn"
+label = "IDP Metadata URI"
+
+[provider.saml2.idpSingleLoginUrl]
+description = "URL để khởi tạo SSO"
+label = "IDP Single Login URL"
+
+[provider.saml2.idpSingleLogoutUrl]
+description = "URL để khởi tạo SLO"
+label = "IDP Single Logout URL"
+
+[provider.saml2.privateKey]
+description = "Đường dẫn khóa riêng của bạn"
+label = "Khóa riêng"
+
+[provider.saml2.provider]
+description = "Tên nhà cung cấp SAML2 của bạn"
+label = "Tên nhà cung cấp"
+
+[provider.saml2.registrationId]
+description = "Tên ứng dụng Service Provider (SP) của bạn"
+label = "Registration ID"
+
+[provider.saml2.spCert]
+description = "Đường dẫn chứng chỉ ký của bạn"
+label = "Chứng chỉ SP"
+
+[provider.smtp]
+name = "SMTP Mail"
+scope = "Thông báo email"
+
+[provider.smtp.enabled]
+description = "Bật thông báo email và chức năng SMTP"
+label = "Bật Email"
+
+[provider.smtp.from]
+description = "Địa chỉ email dùng làm người gửi"
+label = "Địa chỉ người gửi"
+
+[provider.smtp.host]
+description = "Tên máy chủ hoặc địa chỉ IP của máy chủ SMTP của bạn"
+label = "SMTP Host"
+
+[provider.smtp.password]
+description = "Mật khẩu để xác thực SMTP"
+label = "SMTP Password"
+
+[provider.smtp.port]
+description = "Cổng kết nối SMTP (thường là 25, 465 hoặc 587)"
+label = "SMTP Port"
+
+[provider.smtp.username]
+description = "Tên người dùng để xác thực SMTP"
+label = "SMTP Username"
+
 [quickAccess]
+access = "Access"
+accessAddPerson = "Add another person"
+accessBack = "Back"
+accessCopyLink = "Copy link"
+accessEmail = "Email Address"
+accessEmailPlaceholder = "name@company.com"
+accessFileLabel = "File"
+accessGeneral = "General Access"
+accessInviteTitle = "Invite People"
+accessOwner = "Owner"
+accessPanel = "Document access"
+accessPeople = "People with access"
+accessRemove = "Remove"
+accessRestricted = "Restricted"
+accessRestrictedHint = "Only people with access can open"
+accessRole = "Role"
+accessRoleCommenter = "Commenter"
+accessRoleEditor = "Editor"
+accessRoleViewer = "Viewer"
+accessSelectedFile = "Selected file"
+accessSendInvite = "Send Invite"
+accessTitle = "Document Access"
+accessYou = "You"
 account = "Tài khoản"
+activeSessions = "Active Sessions"
+activeTab = "Active"
 activity = "Hoạt động"
 adminSettings = "Cài đặt quản trị"
+allSessions = "All Sessions"
 allTools = "All Tools"
 automate = "Tự động hóa"
+back = "Back"
+certSign = "Certificate Sign"
+completedSessions = "Completed Sessions"
+completedTab = "Completed"
 config = "Cấu hình"
+createNew = "Create New Request"
+createSession = "Create Signing Request"
+dueDate = "Due date (optional)"
 files = "Tệp"
+filterDeclined = "Declined"
+filterMine = "Mine"
+filterOverdue = "Overdue"
+filterSigned = "Signed"
 help = "Trợ giúp"
+newRequest = "New Request"
+noActiveSessions = "No pending sign requests or active sessions"
+noCompletedSessions = "No completed sessions"
+noFile = "No file selected"
 read = "Đọc"
 reader = "Trình đọc"
+refresh = "Refresh"
+requestSignatures = "Request Signatures"
+searchDocuments = "Search documents…"
+selectedFile = "Selected file"
+selectSingleFileToRequest = "Select a single PDF file to request signatures"
+selectUsers = "Select users to sign"
+selectUsersPlaceholder = "Choose participants..."
+sendingRequest = "Sending..."
 settings = "Cài đặt"
 showMeAround = "Dẫn tôi tham quan"
 sign = "Ký"
+signatureRequests = "Signature Requests"
+signYourself = "Sign Yourself"
 tours = "Hướng dẫn"
+wetSign = "Add Signature"
 
 [quickAccess.helpMenu]
 adminTour = "Hướng dẫn quản trị"
@@ -5461,15 +6016,15 @@ title = "Từ cần che"
 failed = "Đã xảy ra lỗi khi che thông tin trong PDF."
 
 [redact.manual]
+activate = "Kích hoạt công cụ che"
+active = "Chế độ che đang bật"
 apply = "Áp dụng"
 applyChanges = "Áp dụng thay đổi"
 applyRedactions = "Apply Redactions"
 applyWarning = "⚠️ Áp dụng vĩnh viễn, không thể hoàn tác và dữ liệu bên dưới sẽ bị xóa"
 boxRedaction = "Vẽ hộp để che"
-colourPicker = "Bộ chọn màu"
 colorLabel = "Màu che"
-active = "Chế độ che đang bật"
-activate = "Kích hoạt công cụ che"
+colourPicker = "Bộ chọn màu"
 controlsTitle = "Điều khiển bôi đen thủ công"
 convertPDFToImageLabel = "Chuyển PDF thành PDF-Image (Dùng để xóa văn bản phía sau hộp)"
 export = "Xuất"
@@ -5865,6 +6420,45 @@ title = "Tương phản cao"
 text = "Đảo hoàn toàn tất cả màu trong PDF, tạo hiệu ứng giống âm bản. Hữu ích để tạo phiên bản chế độ tối hoặc giảm mỏi mắt trong điều kiện thiếu sáng."
 title = "Đảo tất cả màu"
 
+[rightRail]
+annotations = "Chú thích"
+applyRedactionsFirst = "Áp dụng bôi đen trước"
+closePdf = "Đóng PDF"
+closeSelected = "Đóng các tệp đã chọn"
+deleteSelected = "Xóa các trang đã chọn"
+deselectAll = "Bỏ chọn tất cả"
+downloadAll = "Tải xuống tất cả"
+downloadSelected = "Tải xuống các tệp đã chọn"
+draw = "Vẽ"
+exitRedaction = "Thoát chế độ bôi đen"
+exportAll = "Xuất PDF"
+exportSelected = "Xuất các trang đã chọn"
+formFill = "Điền biểu mẫu"
+language = "Ngôn ngữ"
+panMode = "Chế độ kéo"
+print = "In PDF"
+readAloud = "Đọc thành tiếng"
+readAloudLanguage = "Ngôn ngữ"
+readAloudSpeed = "Tốc độ"
+redact = "Bôi đen"
+rotateLeft = "Xoay trái"
+rotateRight = "Xoay phải"
+ruler = "Thước / Đo"
+save = "Lưu"
+saveAll = "Lưu tất cả"
+saveAs = "Lưu dưới dạng"
+saveChanges = "Lưu thay đổi"
+search = "Tìm kiếm PDF"
+selectAll = "Chọn tất cả"
+selectByNumber = "Chọn theo số trang"
+selectLanguage = "Chọn ngôn ngữ"
+toggleAnnotations = "Chuyển đổi hiển thị chú thích"
+toggleAttachments = "Bật/Tắt tệp đính kèm"
+toggleBookmarks = "Bật/tắt dấu trang"
+toggleComments = "Bình luận"
+toggleSidebar = "Chuyển đổi thanh bên"
+toggleTheme = "Chuyển đổi chủ đề"
+
 [rotate]
 rotateLeft = "Xoay ngược chiều kim đồng hồ"
 rotateRight = "Xoay theo chiều kim đồng hồ"
@@ -5887,32 +6481,6 @@ text = "Xoay các trang PDF theo chiều kim đồng hồ hoặc ngược chiề
 
 [rotate.tooltip.header]
 title = "Tổng quan cài đặt xoay"
-
-[timestampPdf]
-completed = "Đã đóng dấu thời gian cho PDF thành công"
-desc = "Thêm dấu thời gian tài liệu theo RFC 3161 vào PDF của bạn bằng máy chủ Time Stamp Authority (TSA) đáng tin cậy."
-filenamePrefix = "timestamped"
-results = "Kết quả dấu thời gian"
-submit = "Áp dụng dấu thời gian"
-title = "Đóng dấu thời gian PDF"
-
-[timestampPdf.error]
-failed = "Đã xảy ra lỗi khi đóng dấu thời gian cho PDF."
-generic = "Đóng dấu thời gian không thành công"
-
-[timestampPdf.files]
-placeholder = "Chọn một tệp PDF trong màn hình chính để bắt đầu"
-
-[timestampPdf.options]
-note = "Chỉ có băm SHA-256 của tài liệu của bạn được gửi đến máy chủ TSA; chính tệp PDF sẽ không bao giờ được gửi tới máy chủ TSA."
-title = "Máy chủ dấu thời gian (TSA)"
-
-[timestampPdf.options.tsaUrl]
-desc = "Chọn Cơ quan Dấu thời gian đáng tin cậy"
-label = "Chọn máy chủ TSA"
-
-[timestampPdf.steps]
-settings = "Cài đặt"
 
 [sanitize]
 completed = "Làm sạch thành công"
@@ -6050,11 +6618,44 @@ toolNotAvailableLocally = "Máy chủ Stirling-PDF của bạn đang ngoại tuy
 expired = "Phiên của bạn đã hết hạn. Vui lòng làm mới trang và thử lại."
 refreshPage = "Làm mới trang"
 
+[sessionManagement.tooltip]
+header = "Managing Signing Sessions"
+
+[sessionManagement.tooltip.addParticipants]
+bullet1 = "New participants added to the end of signing order"
+bullet2 = "Cannot add participants after session is finalized"
+bullet3 = "Each participant receives a notification when it's their turn"
+description = "You can add more participants to an active session at any time before finalization."
+title = "Adding Participants"
+
+[sessionManagement.tooltip.finalization]
+bullet1 = "<b>Full finalization</b>: All participants have signed"
+bullet2 = "<b>Partial finalization</b>: Some participants haven't signed yet"
+bullet3 = "Unsigned participants will be excluded from the final document"
+bullet4 = "Once finalized, you can load the signed PDF into active files"
+description = "Finalization combines all signatures into a single signed PDF. This action cannot be undone."
+title = "Session Finalization"
+
+[sessionManagement.tooltip.participantRemoval]
+bullet1 = "Cannot remove participants who have already signed"
+bullet2 = "Removed participants no longer receive notifications"
+bullet3 = "Signing order adjusts automatically"
+description = "Participants can be removed from sessions before they sign."
+title = "Removing Participants"
+
+[sessionManagement.tooltip.signatureOrder]
+bullet1 = "Each signature is applied sequentially to the PDF"
+bullet2 = "Later signers can see earlier signatures"
+bullet3 = "Critical for approval workflows and legal chains of custody"
+description = "The order you specify when creating the session determines who signs first."
+title = "Signature Order"
+
 [settings.configuration]
 advanced = "Nâng cao"
 database = "Cơ sở dữ liệu"
 endpoints = "Endpoints"
 features = "Tính năng"
+storageSharing = "File Storage & Sharing"
 systemSettings = "Cài đặt hệ thống"
 title = "Cấu hình"
 
@@ -6070,70 +6671,6 @@ user = "Đăng nhập với tư cách"
 local = "Chỉ cục bộ"
 saas = "Stirling Cloud"
 selfhosted = "Tự lưu trữ"
-
-[settings.planBilling]
-currentPlan = "Gói hiện tại"
-loading = "Đang tải thông tin thanh toán..."
-notAvailable = "Gói & Thanh toán chỉ khả dụng khi kết nối với Stirling Cloud (chế độ SaaS)."
-title = "Gói & Thanh toán"
-
-[settings.planBilling.billing]
-manageBilling = "Quản lý thanh toán"
-nextBillingDate = "Ngày thanh toán tiếp theo"
-overageCost = "Chi phí vượt mức hiện tại: {{amount}} ({{credits}} tín dụng)"
-
-[settings.planBilling.credits]
-estimatedCost = "Chi phí ước tính: {{amount}}"
-freeTierInfo = "Gói Free bao gồm {{freeCredits}} tín dụng mỗi tháng. Nâng cấp lên Team để có {{teamCredits}} tín dụng/tháng và tính phí vượt mức trả theo mức dùng."
-included = "{{count}} tín dụng/tháng (đã bao gồm)"
-noOverage = "Tháng này không có phí vượt mức. Bạn đang dùng {{count}} tín dụng đã bao gồm."
-overage = "+ {{count}} vượt mức"
-overageInfo = "Tín dụng vượt mức được tính phí {{price}} mỗi tín dụng. Bạn chỉ trả cho phần vượt quá hạn mức hàng tháng."
-title = "Mức sử dụng tín dụng"
-
-[settings.planBilling.errors]
-fetchFailed = "Không thể lấy dữ liệu thanh toán"
-retry = "Thử lại"
-
-[settings.planBilling.status]
-active = "Đang hoạt động"
-canceled = "Đã hủy"
-pastDue = "Quá hạn"
-trial = "Dùng thử"
-
-[settings.planBilling.tier]
-enterprise = "Enterprise"
-enterpriseDescription = "Tính năng và hỗ trợ doanh nghiệp tùy chỉnh"
-free = "Free"
-freeDescription = "50 tín dụng mỗi tháng"
-team = "Team"
-teamBadge = "Team"
-teamDescription = "Bao gồm 500 tín dụng/tháng, tính phí vượt mức tự động để dịch vụ không gián đoạn"
-teamTooltipCredits = "Gói Team bao gồm {{credits}} tín dụng/tháng."
-teamTooltipFineprint = "Chỉ trả cho phần dùng vượt quá tín dụng bao gồm."
-teamTooltipOverage = "Tính phí vượt mức tự động {{price}}/tín dụng đảm bảo dịch vụ không gián đoạn."
-
-[settings.planBilling.team]
-managedByTeam = "Được quản lý bởi nhóm"
-memberCount = "{{count}} thành viên nhóm"
-
-[settings.planBilling.trial]
-daysRemaining = "Còn {{days}} ngày"
-daysRemainingFull = "Bản dùng thử của bạn kết thúc sau {{days}} ngày"
-endDate = "Hết hạn: {{date}}"
-endsOn = "Kết thúc dùng thử"
-title = "Đang dùng thử miễn phí"
-
-[settings.planBilling.upgrade]
-cta = "Nâng cấp lên Team"
-featureApi = "Truy cập API để tự động hóa"
-featureCredits = "{{teamCredits}} tín dụng mỗi tháng (so với {{freeCredits}} của Free)"
-featureMembers = "Thành viên nhóm không giới hạn"
-featureSupport = "Hỗ trợ ưu tiên"
-featureThroughput = "Tốc độ xử lý nhanh hơn"
-opensInBrowser = "Mở trong trình duyệt để hoàn tất nâng cấp"
-subtitle = "Nâng cấp lên Team để có:"
-title = "Nâng cấp gói của bạn"
 
 [settings.developer]
 apiKeys = "API Keys"
@@ -6217,6 +6754,70 @@ plan = "Gói"
 title = "Giấy phép & Phân tích"
 usageAnalytics = "Phân tích sử dụng"
 
+[settings.planBilling]
+currentPlan = "Gói hiện tại"
+loading = "Đang tải thông tin thanh toán..."
+notAvailable = "Gói & Thanh toán chỉ khả dụng khi kết nối với Stirling Cloud (chế độ SaaS)."
+title = "Gói & Thanh toán"
+
+[settings.planBilling.billing]
+manageBilling = "Quản lý thanh toán"
+nextBillingDate = "Ngày thanh toán tiếp theo"
+overageCost = "Chi phí vượt mức hiện tại: {{amount}} ({{credits}} tín dụng)"
+
+[settings.planBilling.credits]
+estimatedCost = "Chi phí ước tính: {{amount}}"
+freeTierInfo = "Gói Free bao gồm {{freeCredits}} tín dụng mỗi tháng. Nâng cấp lên Team để có {{teamCredits}} tín dụng/tháng và tính phí vượt mức trả theo mức dùng."
+included = "{{count}} tín dụng/tháng (đã bao gồm)"
+noOverage = "Tháng này không có phí vượt mức. Bạn đang dùng {{count}} tín dụng đã bao gồm."
+overage = "+ {{count}} vượt mức"
+overageInfo = "Tín dụng vượt mức được tính phí {{price}} mỗi tín dụng. Bạn chỉ trả cho phần vượt quá hạn mức hàng tháng."
+title = "Mức sử dụng tín dụng"
+
+[settings.planBilling.errors]
+fetchFailed = "Không thể lấy dữ liệu thanh toán"
+retry = "Thử lại"
+
+[settings.planBilling.status]
+active = "Đang hoạt động"
+canceled = "Đã hủy"
+pastDue = "Quá hạn"
+trial = "Dùng thử"
+
+[settings.planBilling.team]
+managedByTeam = "Được quản lý bởi nhóm"
+memberCount = "{{count}} thành viên nhóm"
+
+[settings.planBilling.tier]
+enterprise = "Enterprise"
+enterpriseDescription = "Tính năng và hỗ trợ doanh nghiệp tùy chỉnh"
+free = "Free"
+freeDescription = "50 tín dụng mỗi tháng"
+team = "Team"
+teamBadge = "Team"
+teamDescription = "Bao gồm 500 tín dụng/tháng, tính phí vượt mức tự động để dịch vụ không gián đoạn"
+teamTooltipCredits = "Gói Team bao gồm {{credits}} tín dụng/tháng."
+teamTooltipFineprint = "Chỉ trả cho phần dùng vượt quá tín dụng bao gồm."
+teamTooltipOverage = "Tính phí vượt mức tự động {{price}}/tín dụng đảm bảo dịch vụ không gián đoạn."
+
+[settings.planBilling.trial]
+daysRemaining = "Còn {{days}} ngày"
+daysRemainingFull = "Bản dùng thử của bạn kết thúc sau {{days}} ngày"
+endDate = "Hết hạn: {{date}}"
+endsOn = "Kết thúc dùng thử"
+title = "Đang dùng thử miễn phí"
+
+[settings.planBilling.upgrade]
+cta = "Nâng cấp lên Team"
+featureApi = "Truy cập API để tự động hóa"
+featureCredits = "{{teamCredits}} tín dụng mỗi tháng (so với {{freeCredits}} của Free)"
+featureMembers = "Thành viên nhóm không giới hạn"
+featureSupport = "Hỗ trợ ưu tiên"
+featureThroughput = "Tốc độ xử lý nhanh hơn"
+opensInBrowser = "Mở trong trình duyệt để hoàn tất nâng cấp"
+subtitle = "Nâng cấp lên Team để có:"
+title = "Nâng cấp gói của bạn"
+
 [settings.policiesPrivacy]
 legal = "Pháp lý"
 privacy = "Quyền riêng tư"
@@ -6253,6 +6854,9 @@ security = "Bảo mật"
 telegram = "Telegram"
 title = "Bảo mật & Xác thực"
 
+[settings.team]
+title = "Nhóm"
+
 [settings.tooltips]
 enableLoginFirst = "Bật chế độ đăng nhập trước"
 requiresEnterprise = "Yêu cầu giấy phép Enterprise"
@@ -6262,21 +6866,6 @@ people = "Thành viên"
 teams = "Nhóm"
 title = "Không gian làm việc"
 
-[settings.team]
-title = "Nhóm"
-
-[localMode]
-toolUnavailable = "Công cụ này cần có tài khoản. Đăng nhập vào Stirling Cloud hoặc kết nối với máy chủ tự lưu trữ để sử dụng."
-
-[localMode.banner]
-message = "Đăng nhập để mở khóa tất cả công cụ."
-signIn = "Đăng nhập"
-title = "Đang chạy cục bộ"
-
-[localMode.toolPicker]
-message = "Đăng nhập để mở khóa tất cả công cụ."
-signIn = "Đăng nhập"
-
 [setup]
 description = "Bắt đầu bằng cách chọn cách bạn muốn sử dụng Stirling PDF"
 welcome = "Chào mừng đến với Stirling PDF"
@@ -6284,7 +6873,6 @@ welcome = "Chào mừng đến với Stirling PDF"
 [setup.login]
 connectingTo = "Đang kết nối đến:"
 hideInstructions = "Ẩn hướng dẫn"
-skipSignIn = "Tiếp tục mà không cần đăng nhập"
 instructions = "Để bật đăng nhập trên máy chủ Stirling PDF của bạn:"
 instructionsEnvVar = "Đặt biến môi trường:"
 instructionsOrYml = "Hoặc trong settings.yml:"
@@ -6294,6 +6882,7 @@ orContinueWith = "Hoặc tiếp tục bằng email"
 serverRequirement = "Lưu ý: Máy chủ phải bật đăng nhập."
 showInstructions = "Cách bật?"
 signInWith = "Đăng nhập với"
+skipSignIn = "Tiếp tục mà không cần đăng nhập"
 sso = "Single Sign-On"
 submit = "Đăng nhập"
 subtitle = "Nhập thông tin đăng nhập để tiếp tục"
@@ -6529,6 +7118,46 @@ saved = "Đã lưu"
 text = "Văn bản"
 title = "Loại chữ ký"
 
+[signatureSettings.tooltip]
+header = "Signature Appearance Settings"
+
+[signatureSettings.tooltip.location]
+bullet1 = "Examples: \"New York, USA\", \"London Office\", \"Remote\""
+bullet2 = "Not the same as page position"
+bullet3 = "May be required for certain legal jurisdictions"
+description = "Optional geographic location where the signature was applied. Stored in certificate metadata."
+title = "Signature Location"
+
+[signatureSettings.tooltip.logo]
+bullet1 = "Displayed alongside signature and text"
+bullet2 = "Supports PNG, JPG formats"
+bullet3 = "Enhances professional appearance"
+description = "Add a company logo to visible signatures for branding and authenticity."
+title = "Company Logo"
+
+[signatureSettings.tooltip.reason]
+bullet1 = "Examples: \"Approval\", \"Contract Agreement\", \"Review Complete\""
+bullet2 = "Visible in PDF signature properties"
+bullet3 = "Useful for audit trails and compliance"
+description = "Optional text explaining why the document is being signed. Stored in certificate metadata."
+title = "Signature Reason"
+
+[signatureSettings.tooltip.visibility]
+bullet1 = "<b>Visible</b>: Signature appears on PDF with custom appearance"
+bullet2 = "<b>Invisible</b>: Certificate embedded without visual mark"
+bullet3 = "Invisible signatures still provide cryptographic validation"
+description = "Controls whether the signature is visible on the document or embedded invisibly."
+title = "Signature Visibility"
+
+[signRequest]
+declined = "Sign request declined"
+fetchFailed = "Failed to load sign request"
+signed = "Document signed successfully"
+
+[signSession]
+created = "Signing request sent"
+createFailed = "Failed to create signing request"
+
 [signup]
 accountCreatedSuccessfully = "Tạo tài khoản thành công! Bạn có thể đăng nhập ngay bây giờ."
 alreadyHaveAccount = "Đã có tài khoản? Đăng nhập"
@@ -6608,15 +7237,15 @@ desc = "Tự động chia bằng tờ phân cách"
 name = "Trang phân cách"
 tooltip = "Dùng tờ phân cách QR giữa các tài liệu khi quét"
 
-[split.methods.byPoster]
-name = "Phần in được"
-desc = "Chia các trang lớn thành kích thước có thể in"
-tooltip = "Chia các trang quá khổ thành các phần nhỏ phù hợp để in trên giấy tiêu chuẩn (A4, Letter, v.v.)"
-
 [split.methods.byPages]
 desc = "Trích xuất các trang cụ thể (1,3,5-10)"
 name = "Số trang"
 tooltip = "Nhập số trang, phân tách bằng dấu phẩy hoặc khoảng bằng dấu gạch ngang"
+
+[split.methods.byPoster]
+desc = "Chia các trang lớn thành kích thước có thể in"
+name = "Phần in được"
+tooltip = "Chia các trang quá khổ thành các phần nhỏ phù hợp để in trên giấy tiêu chuẩn (A4, Letter, v.v.)"
 
 [split.methods.bySections]
 desc = "Chia trang thành các ô lưới"
@@ -6644,27 +7273,27 @@ title = "Chọn phương thức chia của bạn"
 text = "Chọn cách bạn muốn chia tài liệu PDF. Mỗi phương thức được tối ưu cho trường hợp sử dụng và loại tài liệu khác nhau."
 title = "Chọn phương thức chia"
 
+[split.poster]
+rightToLeft = "Chia từ phải sang trái"
+
+[split.poster.pageSize]
+description = "Kích thước trang đầu ra để in"
+label = "Kích thước trang đích"
+
+[split.poster.xFactor]
+description = "Số cột để chia mỗi trang"
+label = "Số cột"
+
+[split.poster.yFactor]
+description = "Số hàng để chia mỗi trang"
+label = "Số hàng"
+
 [split.settings]
 selectMethodFirst = "Vui lòng chọn một phương thức chia trước"
 
 [split.steps]
 chooseMethod = "Chọn phương thức"
 settings = "Cài đặt"
-
-[split.poster]
-rightToLeft = "Chia từ phải sang trái"
-
-[split.poster.pageSize]
-label = "Kích thước trang đích"
-description = "Kích thước trang đầu ra để in"
-
-[split.poster.xFactor]
-label = "Số cột"
-description = "Số cột để chia mỗi trang"
-
-[split.poster.yFactor]
-label = "Số hàng"
-description = "Số hàng để chia mỗi trang"
 
 [split.tooltip.byChapters]
 bullet1 = "Cấp dấu trang: Cấp sẽ dùng để chia (1=bậc cao nhất)"
@@ -6703,6 +7332,13 @@ bullet5 = "Bật Chế độ in hai mặt nếu quét cả hai mặt của tờ 
 text = "Tự động chia tài liệu đã quét bằng các tờ phân cách vật lý có mã QR. Hoàn hảo khi xử lý nhiều tài liệu quét chung."
 title = "Chia theo trang phân cách"
 
+[split.tooltip.byPages]
+bullet1 = "Điểm chia đơn: 3,7 (chia sau trang 3 và 7)"
+bullet2 = "Điểm chia theo khoảng: 3-8 (chia trước trang 3 và sau trang 8)"
+bullet3 = "Kết hợp: 2,5-10,15 (chia sau trang 2, trước trang 5, sau trang 10 và sau trang 15)"
+text = "Chia PDF tại các số trang cụ thể. Dùng 'n' để chia sau trang n. Dùng 'n-m' để chia trước trang n và sau trang m."
+title = "Chia tại số trang"
+
 [split.tooltip.byPoster]
 bullet1 = "Kích thước trang đích: Chọn cỡ giấy đầu ra (A4, Letter, v.v.)"
 bullet2 = "Phân chia ngang/dọc: Kích thước lưới để chia"
@@ -6710,13 +7346,6 @@ bullet3 = "Phải sang Trái: Đảo thứ tự cột cho bố cục RTL"
 bullet4 = "In và ghép các mảnh để tạo poster"
 text = "Chia các trang PDF lớn thành các phần nhỏ có thể in phù hợp với cỡ giấy tiêu chuẩn. Hoàn hảo để tạo bản in poster từ các trang quá khổ."
 title = "Chia cho in poster"
-
-[split.tooltip.byPages]
-bullet1 = "Điểm chia đơn: 3,7 (chia sau trang 3 và 7)"
-bullet2 = "Điểm chia theo khoảng: 3-8 (chia trước trang 3 và sau trang 8)"
-bullet3 = "Kết hợp: 2,5-10,15 (chia sau trang 2, trước trang 5, sau trang 10 và sau trang 15)"
-text = "Chia PDF tại các số trang cụ thể. Dùng 'n' để chia sau trang n. Dùng 'n-m' để chia trước trang n và sau trang m."
-title = "Chia tại số trang"
 
 [split.tooltip.bySections]
 bullet1 = "Ngang: Số hàng cần tạo"
@@ -6816,6 +7445,106 @@ storageQuotaExceeded = "Vượt hạn mức lưu trữ. Vui lòng xóa bớt tr�
 storageUsed = "Dung lượng lưu trữ tạm thời đã dùng"
 temporaryNotice = "Tệp được lưu tạm thời trong trình duyệt và có thể bị xóa tự động"
 
+[storageShare]
+accessDenied = "You do not have access to this shared file. Ask the owner to share it with you."
+accessDeniedBody = "You do not have access to this file. Ask the owner to share it with you."
+accessDeniedTitle = "No access"
+accessed = "Accessed"
+accessFailed = "Unable to load activity."
+accessLimitedCommenter = "Comment access is coming soon. Ask the owner for editor access if you need to download."
+accessLimitedTitle = "Limited access"
+accessLimitedViewer = "This link is view-only. Ask the owner for editor access if you need to download."
+addUser = "Add"
+bulkDescription = "Create one link to share all selected files with signed-in users."
+bulkTitle = "Share selected files"
+commenterHint = "Commenting is coming soon."
+copied = "Link copied to clipboard"
+copy = "Copy"
+copyFailed = "Copy failed"
+copyLink = "Copy share link"
+createdAt = "Created"
+description = "Create a share link for this file. Signed-in users with the link can access it."
+download = "Download"
+downloaded = "Downloaded"
+downloadFailed = "Unable to download this file."
+downloadsCount = "Downloads: {{count}}"
+emailWarningBody = "This looks like an email address. If this person is not already a Stirling PDF user, they will not be able to access the file."
+emailWarningConfirm = "Share anyway"
+emailWarningTitle = "Email address"
+errorTitle = "Share failed"
+expiredBody = "This share link is invalid or has expired."
+expiredTitle = "Link expired"
+failure = "Unable to generate a share link. Please try again."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+generate = "Generate Link"
+generated = "Share link generated"
+goToLogin = "Go to login"
+hideActivity = "Hide activity"
+invalidUsername = "Enter a valid username or email address."
+lastAccessed = "Last accessed"
+linkAccessTitle = "Share link access"
+linkLabel = "Share link"
+linksDisabled = "Share links are disabled."
+linksDisabledBody = "Share links are disabled by your server settings."
+loadFailed = "Unable to open shared file."
+loading = "Loading share link..."
+loginPrompt = "Sign in to access this shared file."
+loginRequired = "Login required"
+manage = "Manage sharing"
+manageDescription = "Create and manage links to share this file."
+manageLoadFailed = "Unable to load share links."
+manageTitle = "Manage Sharing"
+noActivity = "No activity yet."
+noLinks = "No active share links yet."
+noSharedUsers = "No users have access yet."
+openInApp = "Open in Stirling PDF"
+ownerLabel = "Owner"
+ownerOnly = "Only the owner can manage sharing."
+ownerUnknown = "Unknown"
+removeLink = "Remove link"
+removeUser = "Remove"
+requiresLogin = "This shared file requires login."
+revoked = "Share link removed"
+revokeFailed = "Unable to remove the share link."
+roleCommenter = "Commenter"
+roleEditor = "Editor"
+roleLabel = "Role"
+roleViewer = "Viewer"
+selectSingleFile = "Select a single file to manage sharing."
+sharedUsersTitle = "Shared users"
+shareHeading = "Shared file"
+sharingDisabled = "Sharing is disabled."
+sharingDisabledBody = "Sharing has been disabled by your server settings."
+title = "Share File"
+titleDefault = "Shared file"
+tryAgain = "Please try again later."
+unknownUser = "Unknown user"
+userAdded = "User added to shared list."
+userAddFailed = "Unable to share with that user."
+usernameLabel = "Username or email"
+usernamePlaceholder = "Enter a username or email"
+userRemoved = "User removed from shared list."
+userRemoveFailed = "Unable to remove that user."
+viewActivity = "View activity"
+viewed = "Viewed"
+viewsCount = "Views: {{count}}"
+
+[storageUpload]
+bulkDescription = "This uploads the selected files to your server storage."
+bulkTitle = "Upload selected files"
+description = "This uploads the current file to server storage for your own access."
+errorTitle = "Upload failed"
+failure = "Upload failed. Please check your login and storage settings."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+hint = "Public links and access modes are controlled by your server settings."
+more = " +{{count}} more"
+success = "Uploaded to server"
+title = "Upload to Server"
+updateButton = "Update on Server"
+uploadButton = "Upload to Server"
+
 [subscription]
 cancelsOn = "Sẽ hủy vào {{date}}"
 renewsOn = "Gia hạn vào {{date}}"
@@ -6859,8 +7588,116 @@ title = "Tài liệu API"
 [tableExtraxt]
 tags = "CSV,Trích xuất bảng,trích xuất,chuyển đổi"
 
+[team]
+cancelInviteError = "Không hủy được lời mời"
+confirmCancelInvite = "Bạn có chắc muốn hủy lời mời này?"
+confirmLeave = "Bạn có chắc muốn rời nhóm này?"
+confirmLeaveLeader = "Là trưởng nhóm, rời đi sẽ xóa bạn khỏi nhóm. Bạn có chắc không?"
+confirmRemove = "Bạn có chắc muốn xóa thành viên này?"
+editName = "Chỉnh sửa tên nhóm"
+inviteCancelled = "Đã hủy lời mời"
+inviteError = "Gửi lời mời không thành công"
+inviteSent = "Đã gửi lời mời thành công"
+leader = "Trưởng nhóm"
+leaveButton = "Rời nhóm"
+leaveError = "Rời nhóm không thành công"
+leaveSuccess = "Đã rời nhóm thành công"
+loading = "Đang tải thông tin nhóm..."
+memberCount = "{{count}} thành viên"
+memberRemoved = "Đã xóa thành viên thành công"
+namePlaceholder = "Nhập tên nhóm"
+personal = "Cá nhân"
+removeError = "Xóa thành viên không thành công"
+renameError = "Đổi tên nhóm không thành công"
+renameSuccess = "Đã đổi tên nhóm thành công"
+
+[team.features]
+badge = "Tính năng Team"
+subtitle = "Cộng tác với nhóm của bạn"
+title = "Cộng tác theo nhóm"
+viewPlans = "Xem các gói"
+
+[team.features.billing]
+description = "Quản lý thanh toán và đăng ký"
+title = "Quản lý thanh toán"
+
+[team.features.credits]
+description = "Kho tín dụng dùng chung cho tất cả thành viên"
+title = "Tín dụng dùng chung"
+
+[team.features.dashboard]
+description = "Xem hoạt động và mức sử dụng của nhóm"
+title = "Bảng điều khiển nhóm"
+
+[team.features.invite]
+description = "Thêm thành viên vào nhóm của bạn"
+title = "Mời thành viên"
+
+[team.invitationBanner]
+acceptButton = "Chấp nhận"
+message = "đã mời bạn tham gia"
+rejectButton = "Từ chối"
+
+[team.invite]
+cancelLabel = "Hủy"
+invalidEmail = "Địa chỉ email không hợp lệ"
+placeholder = "Nhập địa chỉ email"
+sendButton = "Gửi lời mời"
+title = "Mời thành viên nhóm"
+
+[team.members]
+emailColumn = "Email"
+empty = "Chưa có thành viên nhóm"
+nameColumn = "Tên"
+pending = "Đang chờ"
+remove = "Xóa"
+roleColumn = "Vai trò"
+title = "Thành viên nhóm"
+
+[team.upgrade]
+button = "Nâng cấp lên Team"
+description = "Mở khóa tính năng cộng tác nhóm"
+title = "Nâng cấp lên gói Team"
+
+[textAlign]
+center = "Giữa"
+left = "Trái"
+right = "Phải"
+
 [theme]
 toggle = "Chuyển đổi chủ đề"
+
+[timestampPdf]
+completed = "Đã đóng dấu thời gian cho PDF thành công"
+desc = "Thêm dấu thời gian tài liệu theo RFC 3161 vào PDF của bạn bằng máy chủ Time Stamp Authority (TSA) đáng tin cậy."
+filenamePrefix = "timestamped"
+results = "Kết quả dấu thời gian"
+submit = "Áp dụng dấu thời gian"
+title = "Đóng dấu thời gian PDF"
+
+[timestampPdf.error]
+failed = "Đã xảy ra lỗi khi đóng dấu thời gian cho PDF."
+generic = "Đóng dấu thời gian không thành công"
+
+[timestampPdf.files]
+placeholder = "Chọn một tệp PDF trong màn hình chính để bắt đầu"
+
+[timestampPdf.options]
+note = "Chỉ có băm SHA-256 của tài liệu của bạn được gửi đến máy chủ TSA; chính tệp PDF sẽ không bao giờ được gửi tới máy chủ TSA."
+title = "Máy chủ dấu thời gian (TSA)"
+
+[timestampPdf.options.tsaUrl]
+desc = "Chọn Cơ quan Dấu thời gian đáng tin cậy"
+label = "Chọn máy chủ TSA"
+
+[timestampPdf.steps]
+settings = "Cài đặt"
+
+[tool]
+endpointUnavailable = "Công cụ này không khả dụng trên máy chủ của bạn."
+endpointUnavailableClickable = "Không khả dụng ở chế độ này. Nhấp để đăng nhập."
+invalidParams = "Điền các cài đặt bắt buộc."
+noFiles = "Thêm tệp để bắt đầu."
 
 [toolPanel]
 alpha = "Alpha"
@@ -6920,12 +7757,6 @@ pageFormatting = "Định dạng trang"
 removal = "Loại bỏ"
 signing = "Ký"
 verification = "Xác minh"
-
-[tool]
-endpointUnavailable = "Công cụ này không khả dụng trên máy chủ của bạn."
-endpointUnavailableClickable = "Không khả dụng ở chế độ này. Nhấp để đăng nhập."
-invalidParams = "Điền các cài đặt bắt buộc."
-noFiles = "Thêm tệp để bắt đầu."
 
 [tools]
 noSearchResults = "Không tìm thấy công cụ nào"
@@ -7145,6 +7976,66 @@ fileManager = "Trình quản lý tệp"
 pageEditor = "Trình chỉnh sửa trang"
 viewer = "Trình xem"
 
+[viewer]
+cannotPreviewFile = "Không thể xem trước tệp"
+disableColorFilter = "Disable Colour Filter"
+dualPageView = "Chế độ xem hai trang"
+enableDarkFilter = "Enable Dark Filter"
+enableSepiaFilter = "Enable Sepia Filter"
+firstPage = "Trang đầu"
+lastPage = "Trang cuối"
+nextPage = "Trang tiếp"
+onlyPdfSupported = "Trình xem chỉ hỗ trợ tệp PDF. Tệp này có vẻ là định dạng khác."
+previousPage = "Trang trước"
+resetZoom = "Reset zoom"
+singlePageView = "Chế độ xem trang đơn"
+unknownFile = "Tệp không xác định"
+zoomIn = "Phóng to"
+zoomOut = "Thu nhỏ"
+
+[viewer.attachments]
+empty = "Không có tệp đính kèm trong tài liệu này"
+loading = "Đang tải tệp đính kèm..."
+noDocument = "Mở một PDF để xem các tệp đính kèm của nó."
+noMatch = "Không có tệp đính kèm nào khớp với tìm kiếm của bạn"
+noSupport = "Trình xem này không hỗ trợ tệp đính kèm."
+searchPlaceholder = "Tìm kiếm tệp đính kèm"
+title = "Tệp đính kèm"
+
+[viewer.comments]
+addComment = "Thêm bình luận"
+addCommentPlaceholder = "Thêm bình luận..."
+addLink = "Thêm liên kết"
+addReplyPlaceholder = "Thêm trả lời..."
+deleteAnnotationAndComment = "Xóa chú thích & bình luận"
+deleteDescription = "Chú thích này có kèm một bình luận. Bạn có thể chỉ gỡ bình luận khỏi thanh bên và giữ lại chú thích, hoặc xóa tất cả."
+deleteTitle = "Gỡ chú thích khỏi phần bình luận?"
+goToLink = "Đi tới liên kết"
+hint = "Đặt bình luận bằng các công cụ Bình luận, Chèn văn bản hoặc Thay thế văn bản. Chúng sẽ xuất hiện tại đây theo từng trang."
+locateAnnotation = "Định vị trong tài liệu"
+moreActions = "Thao tác khác"
+nComments = "{{count}} bình luận"
+oneComment = "1 bình luận"
+pageLabel = "Trang {{page}}"
+placeholder = "Nhập bình luận của bạn..."
+removeCommentOnly = "Chỉ gỡ bình luận"
+saveReply = "Lưu trả lời"
+send = "Gửi"
+title = "Bình luận"
+typeComment = "Bình luận"
+typeInsertText = "Chèn văn bản"
+typeReplaceText = "Thay thế văn bản"
+viewComment = "Xem bình luận"
+
+[viewer.formBar]
+apply = "Áp dụng thay đổi"
+dismiss = "Bỏ qua"
+download = "Tải xuống PDF"
+hasFieldsDesc = "PDF này chứa các trường có thể điền"
+title = "Trường biểu mẫu"
+unsavedBadge = "Chưa lưu"
+unsavedDesc = "Bạn có các thay đổi chưa được lưu"
+
 [viewPdf]
 header = "Xem PDF"
 tags = "xem,đọc,chú thích,văn bản,hình ảnh"
@@ -7323,6 +8214,30 @@ title = "Văn bản hình mờ"
 [watermark.watermarkType]
 image = "Hình ảnh"
 text = "Văn bản"
+
+[wetSignature.tooltip]
+header = "Signature Creation Methods"
+
+[wetSignature.tooltip.draw]
+bullet1 = "Customize pen color and thickness"
+bullet2 = "Clear and redraw until satisfied"
+bullet3 = "Works on touch devices (tablets, phones)"
+description = "Create a handwritten signature using your mouse or touchscreen. Best for personal, authentic signatures."
+title = "Draw Signature"
+
+[wetSignature.tooltip.type]
+bullet1 = "Choose from multiple fonts"
+bullet2 = "Customize text size and color"
+bullet3 = "Perfect for standardized signatures"
+description = "Generate a signature from typed text. Fast and consistent, suitable for business documents."
+title = "Type Signature"
+
+[wetSignature.tooltip.upload]
+bullet1 = "Supports PNG, JPG, and other image formats"
+bullet2 = "Transparent backgrounds recommended for best results"
+bullet3 = "Image will be resized to fit signature area"
+description = "Upload a pre-created signature image. Ideal if you have a scanned signature or company logo."
+title = "Upload Signature Image"
 
 [workspace]
 title = "Không gian làm việc"
@@ -7584,278 +8499,3 @@ cancel = "Hủy"
 confirm = "Giải nén"
 message = "ZIP này chứa {{count}} tệp. Vẫn giải nén?"
 title = "Tệp ZIP lớn"
-
-[cloudBadge]
-tooltip = "Thao tác này sẽ sử dụng tín dụng đám mây của bạn"
-
-[team]
-cancelInviteError = "Không hủy được lời mời"
-confirmCancelInvite = "Bạn có chắc muốn hủy lời mời này?"
-confirmLeave = "Bạn có chắc muốn rời nhóm này?"
-confirmLeaveLeader = "Là trưởng nhóm, rời đi sẽ xóa bạn khỏi nhóm. Bạn có chắc không?"
-confirmRemove = "Bạn có chắc muốn xóa thành viên này?"
-editName = "Chỉnh sửa tên nhóm"
-inviteCancelled = "Đã hủy lời mời"
-inviteError = "Gửi lời mời không thành công"
-inviteSent = "Đã gửi lời mời thành công"
-leader = "Trưởng nhóm"
-leaveButton = "Rời nhóm"
-leaveError = "Rời nhóm không thành công"
-leaveSuccess = "Đã rời nhóm thành công"
-loading = "Đang tải thông tin nhóm..."
-memberCount = "{{count}} thành viên"
-memberRemoved = "Đã xóa thành viên thành công"
-namePlaceholder = "Nhập tên nhóm"
-personal = "Cá nhân"
-removeError = "Xóa thành viên không thành công"
-renameError = "Đổi tên nhóm không thành công"
-renameSuccess = "Đã đổi tên nhóm thành công"
-
-[team.invitationBanner]
-message = "đã mời bạn tham gia"
-acceptButton = "Chấp nhận"
-rejectButton = "Từ chối"
-
-[team.features]
-badge = "Tính năng Team"
-subtitle = "Cộng tác với nhóm của bạn"
-title = "Cộng tác theo nhóm"
-viewPlans = "Xem các gói"
-
-[team.features.billing]
-description = "Quản lý thanh toán và đăng ký"
-title = "Quản lý thanh toán"
-
-[team.features.credits]
-description = "Kho tín dụng dùng chung cho tất cả thành viên"
-title = "Tín dụng dùng chung"
-
-[team.features.dashboard]
-description = "Xem hoạt động và mức sử dụng của nhóm"
-title = "Bảng điều khiển nhóm"
-
-[team.features.invite]
-description = "Thêm thành viên vào nhóm của bạn"
-title = "Mời thành viên"
-
-[team.invite]
-cancelLabel = "Hủy"
-invalidEmail = "Địa chỉ email không hợp lệ"
-placeholder = "Nhập địa chỉ email"
-sendButton = "Gửi lời mời"
-title = "Mời thành viên nhóm"
-
-[team.members]
-emailColumn = "Email"
-empty = "Chưa có thành viên nhóm"
-nameColumn = "Tên"
-pending = "Đang chờ"
-remove = "Xóa"
-roleColumn = "Vai trò"
-title = "Thành viên nhóm"
-
-[team.upgrade]
-button = "Nâng cấp lên Team"
-description = "Mở khóa tính năng cộng tác nhóm"
-title = "Nâng cấp lên gói Team"
-
-[provider.oauth2.google]
-scope = "Xác thực đăng nhập"
-
-[provider.oauth2.google.clientId]
-label = "Client ID"
-description = "OAuth2 Client ID từ Google Cloud Console"
-
-[provider.oauth2.google.clientSecret]
-label = "Client Secret"
-description = "OAuth2 client secret từ Google Cloud Console"
-
-[provider.oauth2.google.scopes]
-label = "Scopes"
-description = "Danh sách scope OAuth2, phân tách bằng dấu phẩy"
-
-[provider.oauth2.google.useAsUsername]
-label = "Dùng làm Tên người dùng"
-description = "Trường dùng làm tên người dùng (email, name, given_name, family_name)"
-
-[provider.oauth2.github]
-scope = "Xác thực đăng nhập"
-
-[provider.oauth2.github.clientId]
-label = "Client ID"
-description = "OAuth2 Client ID từ GitHub Developer Settings"
-
-[provider.oauth2.github.clientSecret]
-label = "Client Secret"
-description = "OAuth2 client secret từ GitHub Developer Settings"
-
-[provider.oauth2.github.scopes]
-label = "Scopes"
-description = "Danh sách scope OAuth2, phân tách bằng dấu phẩy"
-
-[provider.oauth2.github.useAsUsername]
-label = "Dùng làm Tên người dùng"
-description = "Trường dùng làm tên người dùng (email, login, name)"
-
-[provider.oauth2.keycloak]
-scope = "SSO"
-
-[provider.oauth2.keycloak.issuer]
-label = "Issuer URL"
-description = "URL endpoint OpenID Connect Discovery của realm Keycloak"
-
-[provider.oauth2.keycloak.clientId]
-label = "Client ID"
-description = "OAuth2 Client ID từ Keycloak"
-
-[provider.oauth2.keycloak.clientSecret]
-label = "Client Secret"
-description = "OAuth2 client secret từ Keycloak"
-
-[provider.oauth2.keycloak.scopes]
-label = "Scopes"
-description = "Danh sách scope OAuth2, phân tách bằng dấu phẩy"
-
-[provider.oauth2.keycloak.useAsUsername]
-label = "Dùng làm Tên người dùng"
-description = "Trường dùng làm tên người dùng (email, name, given_name, family_name, preferred_username)"
-
-[provider.oauth2.generic]
-name = "OAuth2 Tổng quát"
-scope = "SSO"
-
-[provider.oauth2.generic.enabled]
-label = "Bật OAuth2 Tổng quát"
-description = "Bật xác thực bằng nhà cung cấp OAuth2 tùy chỉnh"
-
-[provider.oauth2.generic.provider]
-label = "Tên nhà cung cấp"
-description = "Tên nhà cung cấp OAuth2 của bạn (ví dụ: Azure AD, Okta)"
-
-[provider.oauth2.generic.issuer]
-label = "Issuer URL"
-description = "Nhà cung cấp hỗ trợ OpenID Connect Discovery (/.well-known/openid-configuration)"
-
-[provider.oauth2.generic.clientId]
-label = "Client ID"
-description = "OAuth2 Client ID từ nhà cung cấp của bạn"
-
-[provider.oauth2.generic.clientSecret]
-label = "Client Secret"
-description = "OAuth2 client secret từ nhà cung cấp của bạn"
-
-[provider.oauth2.generic.scopes]
-label = "Scopes"
-description = "Danh sách scope OAuth2, phân tách bằng dấu phẩy"
-
-[provider.oauth2.generic.useAsUsername]
-label = "Dùng làm Tên người dùng"
-description = "Trường dùng làm tên người dùng"
-
-[provider.oauth2.generic.autoCreateUser]
-label = "Tự động tạo người dùng"
-description = "Tự động tạo tài khoản người dùng khi đăng nhập OAuth2 lần đầu"
-
-[provider.oauth2.generic.blockRegistration]
-label = "Chặn đăng ký"
-description = "Ngăn người dùng mới đăng ký qua OAuth2"
-
-[provider.smtp]
-name = "SMTP Mail"
-scope = "Thông báo email"
-
-[provider.smtp.enabled]
-label = "Bật Email"
-description = "Bật thông báo email và chức năng SMTP"
-
-[provider.smtp.host]
-label = "SMTP Host"
-description = "Tên máy chủ hoặc địa chỉ IP của máy chủ SMTP của bạn"
-
-[provider.smtp.port]
-label = "SMTP Port"
-description = "Cổng kết nối SMTP (thường là 25, 465 hoặc 587)"
-
-[provider.smtp.username]
-label = "SMTP Username"
-description = "Tên người dùng để xác thực SMTP"
-
-[provider.smtp.password]
-label = "SMTP Password"
-description = "Mật khẩu để xác thực SMTP"
-
-[provider.smtp.from]
-label = "Địa chỉ người gửi"
-description = "Địa chỉ email dùng làm người gửi"
-
-[provider.saml2]
-name = "SAML2"
-scope = "SSO (SAML)"
-
-[provider.saml2.enabled]
-label = "Bật SAML2"
-description = "Bật xác thực SAML2 (chỉ dành cho Enterprise)"
-
-[provider.saml2.provider]
-label = "Tên nhà cung cấp"
-description = "Tên nhà cung cấp SAML2 của bạn"
-
-[provider.saml2.registrationId]
-label = "Registration ID"
-description = "Tên ứng dụng Service Provider (SP) của bạn"
-
-[provider.saml2.idpMetadataUri]
-label = "IDP Metadata URI"
-description = "URI metadata của nhà cung cấp của bạn"
-
-[provider.saml2.idpSingleLoginUrl]
-label = "IDP Single Login URL"
-description = "URL để khởi tạo SSO"
-
-[provider.saml2.idpSingleLogoutUrl]
-label = "IDP Single Logout URL"
-description = "URL để khởi tạo SLO"
-
-[provider.saml2.idpIssuer]
-label = "IDP Issuer"
-description = "ID của nhà cung cấp của bạn"
-
-[provider.saml2.idpCert]
-label = "Chứng chỉ IDP"
-description = "Đường dẫn chứng chỉ (ví dụ: classpath:okta.cert)"
-
-[provider.saml2.privateKey]
-label = "Khóa riêng"
-description = "Đường dẫn khóa riêng của bạn"
-
-[provider.saml2.spCert]
-label = "Chứng chỉ SP"
-description = "Đường dẫn chứng chỉ ký của bạn"
-
-[provider.saml2.autoCreateUser]
-label = "Tự động tạo người dùng"
-description = "Tự động tạo tài khoản người dùng khi đăng nhập SAML2 lần đầu"
-
-[provider.saml2.blockRegistration]
-label = "Chặn đăng ký"
-description = "Ngăn người dùng mới đăng ký qua SAML2"
-
-[provider.googledrive]
-name = "Google Drive"
-scope = "Nhập tệp"
-
-[provider.googledrive.enabled]
-label = "Bật bộ chọn tệp Google Drive"
-description = "Cho phép người dùng nhập tệp trực tiếp từ Google Drive"
-
-[provider.googledrive.clientId]
-label = "Client ID"
-description = "Google OAuth 2.0 Client ID từ Google Cloud Console"
-
-[provider.googledrive.apiKey]
-label = "API Key"
-description = "Google API Key cho Google Picker API từ Google Cloud Console"
-
-[provider.googledrive.appId]
-label = "App ID"
-description = "Google Drive App ID từ Google Cloud Console"

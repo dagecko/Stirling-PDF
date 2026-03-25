@@ -1,3 +1,4 @@
+accessInvite = "Invite"
 addToDoc = "اضافه کردن به سند"
 alphabet = "حروف الفبا"
 apply = "اعمال"
@@ -13,16 +14,17 @@ chooseFile = "انتخاب فایل"
 close = "بستن"
 color = "رنگ"
 comingSoon = "به‌زودی"
+confirm = "Confirm"
 confirmClose = "تأیید بستن"
 confirmCloseCancel = "انصراف"
 confirmCloseConfirm = "بستن فایل"
-confirmCloseMessage = "مطمئنید می‌خواهید این فایل را ببندید؟"
 confirmCloseDiscard = "لغو تغییرات و بستن"
+confirmCloseMessage = "مطمئنید می‌خواهید این فایل را ببندید؟"
 confirmCloseSave = "ذخیره و بستن"
+confirmCloseSaveFailed = "با خطا ذخیره شد. {{count}} فایل{{plural}} ذخیره نشد."
+confirmCloseSaveFailedTitle = "ذخیره ناموفق"
 confirmCloseUnsaved = "این فایل دارای تغییرات ذخیره‌نشده است."
 confirmCloseUnsavedList = "شما {{count}} فایل{{plural}} با تغییرات ذخیره‌نشده دارید.\n\n{{fileList}}"
-confirmCloseSaveFailedTitle = "ذخیره ناموفق"
-confirmCloseSaveFailed = "با خطا ذخیره شد. {{count}} فایل{{plural}} ذخیره نشد."
 confirmPasswordErrorMessage = "رمز عبور جدید و تأیید رمز عبور جدید باید یکسان باشند."
 custom = "سفارشی..."
 customPosition = "موقعیت سفارشی"
@@ -42,11 +44,12 @@ downloadComplete = "دانلود کامل شد"
 downloadPdf = "دانلود PDF"
 downloadUnavailable = "دانلود برای این مورد در دسترس نیست"
 edit = "ویرایش"
+editSecret = "ویرایش این مقدار"
 editYourNewFiles = "فایل(های) جدید خود را ویرایش کنید"
 exportAndContinue = "خروجی بگیرید و ادامه دهید"
 false = "غلط"
-fileSavedToDisk = "فایل روی دیسک ذخیره شد"
 fileNotSavedToDisk = "روی دیسک ذخیره نشد"
+fileSavedToDisk = "فایل روی دیسک ذخیره شد"
 fileSelected = "انتخاب‌شده: {{filename}}"
 filesSelected = "فایل‌ها انتخاب شدند"
 font = "فونت"
@@ -60,12 +63,15 @@ help = "راهنما"
 imgPrompt = "انتخاب تصویر(ها)"
 incorrectPasswordMessage = "رمز عبور فعلی نادرست است."
 info = "اطلاعات"
+insufficientCredits = "اعتبار کافی نیست. موردنیاز: {{requiredCredits}}، موجود: {{currentBalance}}، کمبود: {{shortfall}}"
 invalidPasswordMessage = "رمز عبور نباید خالی باشد و نباید در ابتدا یا انتها فاصله داشته باشد."
 invalidUndoData = "امکان واگردانی نیست: داده‌های عملیات نامعتبر است"
 invalidUsernameMessage = "نام کاربری نامعتبر است، نام کاربری فقط می‌تواند شامل حروف، اعداد و کاراکترهای خاص @._+- باشد یا باید یک آدرس ایمیل معتبر باشد."
 joinDiscord = "به سرور دیسکورد ما بپیوندید"
 keepWorking = "ادامه کار"
 loading = "در حال بارگذاری..."
+loadingCredits = "در حال بررسی اعتبار..."
+loadingProStatus = "در حال بررسی وضعیت اشتراک..."
 logOut = "خروج از حساب"
 marginTooltip = "فاصله بین شماره صفحه و لبه صفحه."
 moreOptions = "گزینه‌های بیشتر"
@@ -79,6 +85,7 @@ noFilesToUndo = "امکان واگردانی نیست: هیچ فایلی در آ
 noOperationToUndo = "عملیاتی برای واگردانی وجود ندارد"
 notAuthenticatedMessage = "کاربر تأیید نشده است."
 nothingToUndo = "موردی برای واگرد نیست"
+noticeTopUpOrPlan = "اعتبار کافی نیست، لطفاً اعتبار را شارژ کنید یا طرح خود را ارتقا دهید"
 noValidFiles = "فایل معتبری برای پردازش وجود ندارد"
 oops = "اوپس!"
 openInViewer = "باز کردن در نمایشگر"
@@ -95,9 +102,9 @@ pendingRedactionsTitle = "سانسورهای اعمال‌نشده"
 pin = "سنجاق کردن فایل (پس از اجرای ابزار فعال بماند)"
 poweredBy = "قدرت گرفته از"
 pro = "نسخه حرفه‌ای"
-processTimeWarning = "هشدار: این فرآیند ممکن است بسته به اندازه فایل تا یک دقیقه طول بکشد"
 processingComplete = "فایل شما آماده است."
 processingCompleteMultiple = "{{count}} فایل آماده‌اند."
+processTimeWarning = "هشدار: این فرآیند ممکن است بسته به اندازه فایل تا یک دقیقه طول بکشد"
 property = "ویژگی"
 quickPosition = "موقعیت سریع"
 red = "قرمز"
@@ -107,7 +114,6 @@ save = "ذخیره"
 saveToBrowser = "ذخیره در مرورگر"
 saveUnavailable = "ذخیره برای این مورد در دسترس نیست"
 seeDockerHub = "مشاهده Docker Hub"
-editSecret = "ویرایش این مقدار"
 selectFillter = "-- انتخاب کنید --"
 size = "اندازه"
 sponsor = "حمایت مالی"
@@ -142,10 +148,6 @@ welcome = "خوش آمدید"
 white = "سفید"
 WorkInProgess = "کار در حال پیشرفت است، ممکن است کار نکند یا دارای اشکال باشد، لطفاً هر مشکلی را گزارش دهید!"
 yes = "بله"
-insufficientCredits = "اعتبار کافی نیست. موردنیاز: {{requiredCredits}}، موجود: {{currentBalance}}، کمبود: {{shortfall}}"
-loadingCredits = "در حال بررسی اعتبار..."
-loadingProStatus = "در حال بررسی وضعیت اشتراک..."
-noticeTopUpOrPlan = "اعتبار کافی نیست، لطفاً اعتبار را شارژ کنید یا طرح خود را ارتقا دهید"
 
 [account]
 accountSettings = "تنظیمات حساب"
@@ -849,6 +851,14 @@ title = "نقاط پایانی API"
 userDefaults = "پیش‌فرض‌های ترجیحات کاربر"
 userDefaultsDescription = "مقادیر پیش‌فرض برای ترجیحات کاربر را تنظیم کنید. کاربران می‌توانند آن‌ها را در تنظیمات شخصی خود تغییر دهند."
 
+[admin.settings.endpoints.defaultHideUnavailableConversions]
+description = "گزینه‌های تبدیل غیرفعال را به‌جای نمایش به‌شکل خاکستری، حذف کنید"
+label = "پنهان‌کردن تبدیل‌های غیردردسترس به‌صورت پیش‌فرض"
+
+[admin.settings.endpoints.defaultHideUnavailableTools]
+description = "ابزارهای غیرفعال را به‌جای نمایش به‌شکل خاکستری، حذف کنید"
+label = "پنهان‌کردن ابزارهای غیردردسترس به‌صورت پیش‌فرض"
+
 [admin.settings.endpoints.groupsToRemove]
 description = "گروه‌های نقاط پایانی را برای غیرفعال‌سازی انتخاب کنید"
 label = "گروه‌های نقاط پایانی غیرفعال"
@@ -856,14 +866,6 @@ label = "گروه‌های نقاط پایانی غیرفعال"
 [admin.settings.endpoints.toRemove]
 description = "نقاط پایانی منفرد را برای غیرفعال‌سازی انتخاب کنید"
 label = "نقاط پایانی غیرفعال"
-
-[admin.settings.endpoints.defaultHideUnavailableTools]
-description = "ابزارهای غیرفعال را به‌جای نمایش به‌شکل خاکستری، حذف کنید"
-label = "پنهان‌کردن ابزارهای غیردردسترس به‌صورت پیش‌فرض"
-
-[admin.settings.endpoints.defaultHideUnavailableConversions]
-description = "گزینه‌های تبدیل غیرفعال را به‌جای نمایش به‌شکل خاکستری، حذف کنید"
-label = "پنهان‌کردن تبدیل‌های غیردردسترس به‌صورت پیش‌فرض"
 
 [admin.settings.enterpriseRequired]
 message = "برای دسترسی به {{featureName}} به یک مجوز Enterprise نیاز است. شما در حال مشاهده داده‌های نمایشی برای مرجع هستید."
@@ -972,6 +974,10 @@ label = "زبان پیش‌فرض"
 description = "حداکثر اندازه بارگذاری فایل (مثلاً 100MB, 1GB)"
 label = "محدودیت بارگذاری فایل"
 
+[admin.settings.general.frontendUrl]
+description = "آدرس پایه برای فرانت‌اند (مثلاً https://pdf.example.com). برای لینک‌های دعوت ایمیل و آپلودهای کد QR موبایل استفاده می‌شود. برای استفاده از آدرس بک‌اند خالی بگذارید."
+label = "Frontend URL"
+
 [admin.settings.general.hideDisabledTools]
 description = "ابزارهای غیرفعال را از رابط کاربری پنهان کنید"
 label = "پنهان کردن ابزارهای غیرفعال"
@@ -983,10 +989,6 @@ label = "پنهان کردن Google Drive"
 [admin.settings.general.hideDisabledTools.mobileScanner]
 description = "دکمه اسکنر QR موبایل را هنگام غیرفعال بودن پنهان کنید"
 label = "پنهان کردن اسکنر موبایل"
-
-[admin.settings.general.frontendUrl]
-description = "آدرس پایه برای فرانت‌اند (مثلاً https://pdf.example.com). برای لینک‌های دعوت ایمیل و آپلودهای کد QR موبایل استفاده می‌شود. برای استفاده از آدرس بک‌اند خالی بگذارید."
-label = "Frontend URL"
 
 [admin.settings.general.homeDescription]
 description = "متن توضیحی که در صفحه اصلی نمایش داده می‌شود"
@@ -1167,9 +1169,25 @@ description = "پیکربندی احراز هویت، رفتار ورود و س�
 title = "امنیت"
 
 [admin.settings.security.audit]
+hideDetails = "پنهان کردن جزئیات سطح ممیزی"
 label = "گزارش حسابرسی"
 showDetails = "نمایش جزئیات سطح ممیزی"
-hideDetails = "پنهان کردن جزئیات سطح ممیزی"
+
+[admin.settings.security.audit.advancedOptions]
+description = "گزینه‌های زیر زمان پردازش و مصرف حافظه را افزایش می‌دهند. فقط در صورت نیاز واقعی فعال کنید."
+title = "گزینه‌های پیشرفته"
+
+[admin.settings.security.audit.captureFileHash]
+description = "استخراج هش SHA-256 فایل‌های PDF آپلودشده برای راستی‌آزمایی یکپارچگی. مستقل از سطح ممیزی."
+label = "گرفتن هش فایل (SHA-256)"
+
+[admin.settings.security.audit.captureOperationResults]
+description = "ثبت مقادیر بازگشتی متدها. توصیه نمی‌شود: حجم لاگ و مصرف دیسک را به‌طور قابل‌توجهی افزایش می‌دهد."
+label = "گرفتن نتایج عملیات"
+
+[admin.settings.security.audit.capturePdfAuthor]
+description = "استخراج فیلد نویسنده از اسناد PDF در حین پردازش. نیازمند پردازش PDF است و تأخیر را افزایش می‌دهد. مستقل از سطح ممیزی."
+label = "گرفتن فراداده نویسنده PDF"
 
 [admin.settings.security.audit.enabled]
 description = "رهگیری اقدامات کاربر و رویدادهای سیستم برای انطباق و پایش امنیتی"
@@ -1180,30 +1198,14 @@ description = "0=OFF، 1=BASIC، 2=STANDARD، 3=VERBOSE"
 label = "سطح حسابرسی"
 
 [admin.settings.security.audit.levelDetails]
-off = "بدون ثبت لاگ ممیزی (به‌جز رویدادهای امنیتی بحرانی)"
 basic = "عملیات فایل PDF (فشرده‌سازی، تقسیم، ادغام و غیره) و تغییرات تنظیمات. ثبت می‌شود: وضعیت عملیات (موفق/ناموفق)، پارامترهای متد، زمان‌بندی. حجم لاگ حداقلی."
+off = "بدون ثبت لاگ ممیزی (به‌جز رویدادهای امنیتی بحرانی)"
 standard = "رویدادهای BASIC به‌علاوه: ورود/خروج کاربر، تغییرات حساب، درخواست‌های عمومی GET. برای کاهش نویز لاگ، فراخوانی‌های polling پیوسته (/auth/me، /app-config، /health و غیره) مستثنا می‌شوند. ایده‌آل برای اکثر استقرارها."
 verbose = "رویدادهای STANDARD به‌علاوه: فراخوانی‌های polling پیوسته، همه درخواست‌های GET، زمان‌بندی دقیق. هشدار: حجم لاگ بالا و تأثیر بر عملکرد."
 
 [admin.settings.security.audit.retentionDays]
 description = "تعداد روزهای نگهداری گزارش‌های حسابرسی"
 label = "نگهداری گزارش (روز)"
-
-[admin.settings.security.audit.advancedOptions]
-title = "گزینه‌های پیشرفته"
-description = "گزینه‌های زیر زمان پردازش و مصرف حافظه را افزایش می‌دهند. فقط در صورت نیاز واقعی فعال کنید."
-
-[admin.settings.security.audit.captureFileHash]
-description = "استخراج هش SHA-256 فایل‌های PDF آپلودشده برای راستی‌آزمایی یکپارچگی. مستقل از سطح ممیزی."
-label = "گرفتن هش فایل (SHA-256)"
-
-[admin.settings.security.audit.capturePdfAuthor]
-description = "استخراج فیلد نویسنده از اسناد PDF در حین پردازش. نیازمند پردازش PDF است و تأخیر را افزایش می‌دهد. مستقل از سطح ممیزی."
-label = "گرفتن فراداده نویسنده PDF"
-
-[admin.settings.security.audit.captureOperationResults]
-description = "ثبت مقادیر بازگشتی متدها. توصیه نمی‌شود: حجم لاگ و مصرف دیسک را به‌طور قابل‌توجهی افزایش می‌دهد."
-label = "گرفتن نتایج عملیات"
 
 [admin.settings.security.csrfDisabled]
 description = "غیرفعال کردن محافظت Cross-Site Request Forgery (توصیه نمی‌شود)"
@@ -1272,6 +1274,14 @@ label = "نام کاربری اولیه"
 [admin.settings.security.jwt]
 label = "پیکربندی JWT"
 
+[admin.settings.security.jwt.allowedClockSkewSeconds]
+description = "میزان تحمل انحراف زمانی کلاینت/سرور هنگام اعتبارسنجی توکن (پیش‌فرض: 60 ثانیه)"
+label = "تحمل اختلاف ساعت (ثانیه)"
+
+[admin.settings.security.jwt.desktopTokenExpiryMinutes]
+description = "طول عمر توکن دسترسی به دقیقه برای کلاینت‌های دسکتاپ. برنامه‌های دسکتاپ از طریق User-Agent به‌طور خودکار شناسایی می‌شوند و برای تجربهٔ کاربری بهتر نشست‌های طولانی‌تری دریافت می‌کنند (پیش‌فرض: 43200 = 30 روز)"
+label = "انقضای توکن دسکتاپ (دقیقه)"
+
 [admin.settings.security.jwt.enableKeyCleanup]
 description = "حذف خودکار کلیدهای JWT منقضی‌شده"
 label = "فعال‌سازی پاکسازی کلید"
@@ -1280,29 +1290,21 @@ label = "فعال‌سازی پاکسازی کلید"
 description = "چرخش خودکار کلیدهای امضای JWT به‌صورت دوره‌ای"
 label = "فعال‌سازی چرخش کلید"
 
-[admin.settings.security.jwt.tokenExpiryMinutes]
-description = "طول عمر توکن دسترسی به دقیقه برای کلاینت‌های وب (پیش‌فرض: 1440 = 24 ساعت)"
-label = "انقضای توکن وب (دقیقه)"
-
-[admin.settings.security.jwt.desktopTokenExpiryMinutes]
-description = "طول عمر توکن دسترسی به دقیقه برای کلاینت‌های دسکتاپ. برنامه‌های دسکتاپ از طریق User-Agent به‌طور خودکار شناسایی می‌شوند و برای تجربهٔ کاربری بهتر نشست‌های طولانی‌تری دریافت می‌کنند (پیش‌فرض: 43200 = 30 روز)"
-label = "انقضای توکن دسکتاپ (دقیقه)"
-
-[admin.settings.security.jwt.allowedClockSkewSeconds]
-description = "میزان تحمل انحراف زمانی کلاینت/سرور هنگام اعتبارسنجی توکن (پیش‌فرض: 60 ثانیه)"
-label = "تحمل اختلاف ساعت (ثانیه)"
+[admin.settings.security.jwt.persistence]
+description = "ذخیره پایدار کلیدهای JWT برای مقاومت در برابر راه‌اندازی مجدد سرور"
+label = "فعال‌سازی ماندگاری کلید"
 
 [admin.settings.security.jwt.refreshGraceMinutes]
 description = "اجازهٔ نوسازی توکن تا این تعداد دقیقه پس از انقضا (پیش‌فرض: 15 دقیقه، حداکثر 3 تلاش)"
 label = "دورهٔ مهلت نوسازی (دقیقه)"
 
-[admin.settings.security.jwt.persistence]
-description = "ذخیره پایدار کلیدهای JWT برای مقاومت در برابر راه‌اندازی مجدد سرور"
-label = "فعال‌سازی ماندگاری کلید"
-
 [admin.settings.security.jwt.secureCookie]
 description = "الزام HTTPS برای کوکی‌های JWT (پیشنهاد‌شده برای محیط تولید)"
 label = "کوکی امن"
+
+[admin.settings.security.jwt.tokenExpiryMinutes]
+description = "طول عمر توکن دسترسی به دقیقه برای کلاینت‌های وب (پیش‌فرض: 1440 = 24 ساعت)"
+label = "انقضای توکن وب (دقیقه)"
 
 [admin.settings.security.loginAttemptCount]
 description = "حداکثر تعداد تلاش ناموفق ورود قبل از قفل شدن حساب"
@@ -1330,6 +1332,34 @@ description = "Controls whether the application can be embedded in iframes"
 disabled = "Disabled (No X-Frame-Options header)"
 label = "X-Frame-Options"
 sameorigin = "Same Origin (Allow framing from same domain)"
+
+[admin.settings.storage]
+description = "Control server storage and sharing options."
+title = "File Storage & Sharing"
+
+[admin.settings.storage.enabled]
+description = "Allow users to store files on the server."
+label = "Enable Server File Storage"
+
+[admin.settings.storage.sharing.email]
+description = "Allow sharing with email addresses."
+label = "Enable Email Sharing"
+mailLink = "Configure Mail Settings"
+mailNote = "Requires mail configuration. "
+
+[admin.settings.storage.sharing.enabled]
+description = "Allow users to share stored files."
+label = "Enable Sharing"
+
+[admin.settings.storage.sharing.links]
+description = "Allow sharing via signed-in links."
+frontendUrlLink = "Configure in System Settings"
+frontendUrlNote = "Requires a Frontend URL. "
+label = "Enable Share Links"
+
+[admin.settings.storage.signing.enabled]
+description = "Allow users to create multi-participant document signing sessions. Requires server file storage to be enabled."
+label = "Enable Group Signing (Alpha)"
 
 [admin.settings.telegram]
 description = "پیکربندی اتصال ربات تلگرام، کنترل‌های دسترسی و رفتار بازخورد."
@@ -1491,6 +1521,7 @@ settings = "می‌توانید تنظیمات مربوط به تحلیل‌ها
 title = "آیا می‌خواهید Stirling PDF را بهتر کنید؟"
 
 [annotation]
+annotationStyle = "سبک حاشیه‌نویسی"
 applyChanges = "اعمال تغییرات"
 backgroundColor = "رنگ پس‌زمینه"
 borderOff = "حاشیه: خاموش"
@@ -1500,6 +1531,8 @@ chooseColor = "انتخاب رنگ"
 circle = "دایره"
 clearBackground = "حذف پس‌زمینه"
 color = "رنگ"
+comment = "نظر"
+comments = "نظرات"
 contents = "متن"
 delete = "حذف"
 desc = "از هایلایت، قلم، متن و یادداشت‌ها استفاده کنید. تغییرات زنده می‌مانند—نیازی به فلت‌کردن نیست."
@@ -1517,7 +1550,6 @@ editStampHint = "برای تغییر تصویر، این مهر را حذف کر
 editSwitchToSelect = "برای ویرایش این حاشیه‌نویسی به حالت انتخاب و ویرایش بروید."
 editText = "ویرایش کادر متن"
 editTextMarkup = "ویرایش نشانه‌گذاری متن"
-annotationStyle = "سبک حاشیه‌نویسی"
 ellipse = "بیضی"
 exit = "خروج از حالت حاشیه‌نویسی"
 fillColor = "رنگ پُرکردن"
@@ -1527,14 +1559,11 @@ freehandHighlighter = "هایلایتر آزاد"
 highlight = "هایلایت"
 imagePreview = "پیش‌نمایش"
 inkHighlighter = "هایلایتر آزاد"
+insertText = "درج متن"
 line = "خط"
 lineArrow = "پیکان"
 noBackground = "بدون پس‌زمینه"
 note = "یادداشت"
-comment = "نظر"
-comments = "نظرات"
-insertText = "درج متن"
-replaceText = "جایگزینی متن"
 noteIcon = "آیکون یادداشت"
 notesStamps = "یادداشت‌ها و مهرها"
 opacity = "شفافیت"
@@ -1544,6 +1573,7 @@ polyline = "چندخطی"
 properties = "ویژگی‌ها"
 rectangle = "مستطیل"
 redo = "انجام مجدد"
+replaceText = "جایگزینی متن"
 saveChanges = "ذخیره تغییرات"
 saveFailed = "امکان ذخیره نسخه وجود ندارد"
 saveReady = "دانلود آماده است"
@@ -1597,68 +1627,6 @@ goToSettings = "رفتن به تنظیمات ممیزی"
 notAvailable = "سیستم ممیزی در دسترس نیست"
 notAvailableMessage = "سیستم ممیزی پیکربندی نشده یا در دسترس نیست."
 
-[audit.error]
-title = "خطا در بارگذاری سیستم ممیزی"
-
-[audit.export]
-clearFilters = "پاک‌سازی"
-description = "رویدادهای ممیزی را به قالب CSV یا JSON برون‌بری کنید. برای محدود کردن داده‌های برون‌بری‌شده از فیلترها استفاده کنید."
-endDate = "تاریخ پایان"
-error = "برون‌بری داده‌ها ناموفق بود"
-exportButton = "برون‌بری داده‌ها"
-fieldAuthor = "نویسنده (از PDF)"
-fieldDate = "تاریخ"
-fieldDocumentName = "نام سند"
-fieldFileHash = "هش فایل (SHA-256)"
-fieldIpAddress = "نشانی IP"
-fieldOperationResults = "نتایج عملیات"
-fieldOutcome = "نتیجه (موفق/ناموفق)"
-fieldTool = "ابزار"
-fieldUsername = "نام کاربری"
-filterByType = "فیلتر بر اساس نوع"
-filterByUser = "فیلتر بر اساس کاربر"
-filters = "فیلترها (اختیاری)"
-format = "قالب برون‌بری"
-selectFields = "انتخاب فیلدهای قابل درج"
-startDate = "تاریخ شروع"
-title = "برون‌بری داده‌های ممیزی"
-verboseRequired = "نیازمند سطح ممیزی VERBOSE"
-
-[audit.systemStatus]
-autoRefresh = "نوسازی خودکار"
-autoRefreshLabel = "نوسازی خودکار هر ۳۰ ثانیه"
-captureBySettings = "در تنظیمات فعال کنید"
-capturedFields = "فیلدهای ثبت‌شده"
-date = "تاریخ"
-days = "روز"
-disabled = "غیرفعال"
-documentName = "نام سند"
-enabled = "فعال"
-fileHash = "هش فایل"
-level = "سطح ممیزی"
-pdfAuthor = "نویسنده PDF"
-retention = "دوره نگهداری"
-status = "ثبت ممیزی"
-title = "وضعیت سیستم"
-tool = "ابزار"
-totalEvents = "کل رویدادها"
-username = "نام کاربری"
-verboseOnly = "فقط در حالت VERBOSE"
-
-[audit.stats]
-activeUsers = "کاربران فعال"
-attention = "نیاز به توجه"
-avgLatency = "میانگین تأخیر"
-error = "خطا در بارگذاری آمار"
-errorLoadingStats = "بارگذاری آمار ناموفق بود"
-excellent = "عالی"
-good = "خوب"
-noData = "ناموجود"
-successRate = "نرخ موفقیت"
-title = "خلاصه"
-totalEvents = "کل رویدادها"
-vsLastPeriod = "نسبت به دوره قبل"
-
 [audit.charts]
 byTool = "پراستفاده‌ترین ابزارها"
 byType = "رویدادها بر اساس نوع"
@@ -1671,6 +1639,27 @@ noData = "برای این بازه داده‌ای وجود ندارد"
 overTime = "رویدادها در گذر زمان"
 title = "داشبورد ممیزی"
 week = "هفته"
+
+[audit.clearData]
+cancel = "لغو"
+codeDoesNotMatch = "کد مطابقت ندارد"
+codePlaceholder = "کد را اینجا وارد کنید"
+confirmationCode = "کد تأیید"
+confirmationRequired = "حذف همه داده‌های ممیزی"
+confirmMessage = "این کار همه لاگ‌های ممیزی را برای همیشه حذف می‌کند. برای ادامه، کد تأیید را در زیر وارد کنید."
+confirmTitle = "لطفاً حذف را تأیید کنید"
+deleteButton = "حذف"
+enterCode = "کد تأیید"
+enterCodeBelow = "کد را دقیقاً مطابق نمایش بالا وارد کنید (حساس به حروف بزرگ/کوچک)"
+initiateDelete = "حذف همه داده‌ها"
+irreversible = "غیرقابل‌بازگشت"
+success = "موفق"
+successMessage = "همه داده‌های ممیزی با موفقیت پاک شد"
+warning1 = "این اقدام قابل بازگشت نیست"
+warning2 = "حذف داده‌های ممیزی، همه لاگ‌های ممیزی تاریخی از جمله رویدادهای امنیتی، فعالیت‌های کاربر و عملیات فایل را برای همیشه از پایگاه داده حذف می‌کند."
+
+[audit.error]
+title = "خطا در بارگذاری سیستم ممیزی"
 
 [audit.events]
 actions = "اقدامات"
@@ -1698,40 +1687,81 @@ type = "نوع"
 user = "کاربر"
 viewDetails = "مشاهده جزئیات"
 
+[audit.export]
+clearFilters = "پاک‌سازی"
+description = "رویدادهای ممیزی را به قالب CSV یا JSON برون‌بری کنید. برای محدود کردن داده‌های برون‌بری‌شده از فیلترها استفاده کنید."
+endDate = "تاریخ پایان"
+error = "برون‌بری داده‌ها ناموفق بود"
+exportButton = "برون‌بری داده‌ها"
+fieldAuthor = "نویسنده (از PDF)"
+fieldDate = "تاریخ"
+fieldDocumentName = "نام سند"
+fieldFileHash = "هش فایل (SHA-256)"
+fieldIpAddress = "نشانی IP"
+fieldOperationResults = "نتایج عملیات"
+fieldOutcome = "نتیجه (موفق/ناموفق)"
+fieldTool = "ابزار"
+fieldUsername = "نام کاربری"
+filterByType = "فیلتر بر اساس نوع"
+filterByUser = "فیلتر بر اساس کاربر"
+filters = "فیلترها (اختیاری)"
+format = "قالب برون‌بری"
+selectFields = "انتخاب فیلدهای قابل درج"
+startDate = "تاریخ شروع"
+title = "برون‌بری داده‌های ممیزی"
+verboseRequired = "نیازمند سطح ممیزی VERBOSE"
+
 [audit.filters]
 allOutcomes = "همه"
 failureOnly = "فقط ناموفق‌ها"
-last7Days = "۷ روز گذشته"
 last30Days = "۳۰ روز گذشته"
+last7Days = "۷ روز گذشته"
 outcomeFilter = "نتیجه"
 quickPresets = "فیلترهای سریع"
 successOnly = "فقط موفق‌ها"
 thisMonth = "این ماه"
 today = "امروز"
 
+[audit.stats]
+activeUsers = "کاربران فعال"
+attention = "نیاز به توجه"
+avgLatency = "میانگین تأخیر"
+error = "خطا در بارگذاری آمار"
+errorLoadingStats = "بارگذاری آمار ناموفق بود"
+excellent = "عالی"
+good = "خوب"
+noData = "ناموجود"
+successRate = "نرخ موفقیت"
+title = "خلاصه"
+totalEvents = "کل رویدادها"
+vsLastPeriod = "نسبت به دوره قبل"
+
+[audit.systemStatus]
+autoRefresh = "نوسازی خودکار"
+autoRefreshLabel = "نوسازی خودکار هر ۳۰ ثانیه"
+captureBySettings = "در تنظیمات فعال کنید"
+capturedFields = "فیلدهای ثبت‌شده"
+date = "تاریخ"
+days = "روز"
+disabled = "غیرفعال"
+documentName = "نام سند"
+enabled = "فعال"
+fileHash = "هش فایل"
+level = "سطح ممیزی"
+pdfAuthor = "نویسنده PDF"
+retention = "دوره نگهداری"
+status = "ثبت ممیزی"
+title = "وضعیت سیستم"
+tool = "ابزار"
+totalEvents = "کل رویدادها"
+username = "نام کاربری"
+verboseOnly = "فقط در حالت VERBOSE"
+
 [audit.tabs]
 clearData = "پاک‌سازی داده‌ها"
 dashboard = "داشبورد"
 events = "رویدادهای ممیزی"
 export = "برون‌بری"
-
-[audit.clearData]
-cancel = "لغو"
-codeDoesNotMatch = "کد مطابقت ندارد"
-codePlaceholder = "کد را اینجا وارد کنید"
-confirmationCode = "کد تأیید"
-confirmationRequired = "حذف همه داده‌های ممیزی"
-confirmMessage = "این کار همه لاگ‌های ممیزی را برای همیشه حذف می‌کند. برای ادامه، کد تأیید را در زیر وارد کنید."
-confirmTitle = "لطفاً حذف را تأیید کنید"
-deleteButton = "حذف"
-enterCode = "کد تأیید"
-enterCodeBelow = "کد را دقیقاً مطابق نمایش بالا وارد کنید (حساس به حروف بزرگ/کوچک)"
-initiateDelete = "حذف همه داده‌ها"
-irreversible = "غیرقابل‌بازگشت"
-success = "موفق"
-successMessage = "همه داده‌های ممیزی با موفقیت پاک شد"
-warning1 = "این اقدام قابل بازگشت نیست"
-warning2 = "حذف داده‌های ممیزی، همه لاگ‌های ممیزی تاریخی از جمله رویدادهای امنیتی، فعالیت‌های کاربر و عملیات فایل را برای همیشه از پایگاه داده حذف می‌کند."
 
 [auth]
 accessDenied = "دسترسی رد شد"
@@ -2058,29 +2088,69 @@ keywords = "کلیدواژه‌ها: odd, even"
 numbers = "اعداد/بازه‌ها: 5, 10-20"
 progressions = "پیشروی‌ها: 3n، 4n+1"
 
+[certificateChoice.tooltip]
+header = "Certificate Types"
+
+[certificateChoice.tooltip.organization]
+bullet1 = "Managed by system administrators"
+bullet2 = "Shared across authorized users"
+bullet3 = "Represents company identity, not individual"
+bullet4 = "Best for: Official documents, team signatures"
+description = "A shared certificate provided by your organization. Used for company-wide signing authority."
+title = "Organization Certificate"
+
+[certificateChoice.tooltip.personal]
+bullet1 = "Generated automatically on first use"
+bullet2 = "Tied to your user account"
+bullet3 = "Cannot be shared with other users"
+bullet4 = "Best for: Personal documents, individual accountability"
+description = "An auto-generated certificate unique to your user account. Suitable for individual signatures."
+title = "Personal Certificate"
+
+[certificateChoice.tooltip.upload]
+bullet1 = "Requires P12/PFX file and password"
+bullet2 = "Can be issued by external Certificate Authorities"
+bullet3 = "Higher trust level for legal documents"
+bullet4 = "Best for: Legally binding contracts, external validation"
+description = "Use your own PKCS#12 certificate file. Provides full control over certificate properties."
+title = "Upload Custom P12"
+
 [certSign]
+allSigned = "All participants have signed. Ready to finalize."
+awaitingSignatures = "Awaiting signatures"
 chooseCertificate = "انتخاب فایل گواهی"
 chooseJksFile = "انتخاب فایل JKS"
 chooseP12File = "انتخاب فایل PKCS12"
 choosePfxFile = "انتخاب فایل PFX"
 choosePrivateKey = "انتخاب فایل کلید خصوصی"
+declined = "Declined"
+fetchFailed = "Failed to load signing data"
 filenamePrefix = "امضاشده"
+finalized = "Finalized"
 location = "موقعیت"
 logoTitle = "لوگو"
 name = "نام"
 noLogo = "بدون لوگو"
+notified = "Pending"
 pageNumber = "شماره صفحه"
+partialNote = "You can finalize early with current signatures. Unsigned participants will be excluded."
 password = "رمز عبور Keystore یا کلید خصوصی خود را وارد کنید (در صورت وجود):"
 passwordOptional = "اگر گذرواژه‌ای ندارید خالی بگذارید"
+pending = "Pending"
+readyToFinalize = "Ready to finalize"
 reason = "دلیل"
 serverCertMessage = "در حال استفاده از گواهی سرور - نیازی به فایل یا گذرواژه نیست"
 showLogo = "نمایش لوگو"
+signatureProgress = "{{signedCount}}/{{totalCount}} signatures"
+signed = "Signed"
 tags = "تایید،PEM،P12،رسمی،رمزگذاری"
 title = "امضای گواهی"
+viewed = "Viewed"
 
 [certSign.appearance]
 invisible = "نامرئی"
 stepTitle = "ظاهر امضا"
+visibility = "Visibility"
 visible = "مرئی"
 
 [certSign.appearance.options]
@@ -2129,8 +2199,214 @@ title = "کدام گزینه را باید استفاده کنم؟"
 [certSign.certTypeStep]
 stepTitle = "قالب گواهی"
 
+[certSign.collab.addParticipants]
+add = "Add {{count}} Participant(s)"
+back = "Back"
+configureSignatures = "Configure Signature Settings"
+continue = "Continue to Signature Settings"
+reasonHelp = "Pre-set a signing reason for these participants (optional, they can override when signing)"
+reasonPlaceholder = "e.g. Approval, Review..."
+selectUsers = "Select Users"
+
+[certSign.collab.finalize]
+button = "Finalize and Load Signed PDF"
+early = "Finalize with Current Signatures"
+
+[certSign.collab.sessionCreation]
+includeSummaryPage = "Include Signature Summary Page"
+includeSummaryPageHelp = "A summary page will be added at the end with all signature metadata. The digital certificate signature boxes on individual pages will be suppressed (wet signatures are unaffected)."
+
+[certSign.collab.sessionDetail]
+addButton = "Add Participants"
+addParticipants = "Add Participants"
+addParticipantsError = "Failed to add participants"
+backToList = "Back to Sessions"
+deleteConfirm = "Are you sure? This cannot be undone."
+deleted = "Session deleted"
+deleteError = "Failed to delete session"
+deleteSession = "Delete Session"
+dueDate = "Due Date"
+finalizeError = "Failed to finalize session"
+loadPdfError = "Failed to load signed PDF"
+loadSignedPdf = "Load Signed PDF into Active Files"
+messageLabel = "Message"
+noAdditionalInfo = "No additional information"
+owner = "Owner"
+participantRemoved = "Participant removed"
+participants = "Participants"
+participantsAdded = "Participants added successfully"
+removeParticipant = "Remove"
+removeParticipantError = "Failed to remove participant"
+selectUsers = "Select users..."
+sessionInfo = "Session Info"
+workbenchTitle = "Session Management"
+
+[certSign.collab.sessionList]
+active = "Active"
+finalized = "Finalized"
+
+[certSign.collab.signatureSettings]
+description = "Configure how signatures will appear for all participants"
+title = "Signature Appearance"
+
+[certSign.collab.signRequest]
+addedToFiles = "Document added to active files"
+addSignature = "Add Your Signature"
+addToFiles = "Add to Active Files"
+advancedSettings = "Advanced Settings"
+backToList = "Back to Sign Requests"
+certificateChoice = "Select a certificate to sign with"
+changeSignature = "Change signature"
+clearSignature = "Clear Signature"
+completeAndSign = "Complete & Sign"
+createNewSignature = "Create New Signature"
+decline = "Decline Request"
+declineButton = "Decline"
+deleteSelected = "Delete selected signature"
+drawSignature = "Draw your signature below"
+dueDate = "Due Date"
+fileTooLarge = "File size must be less than 5MB"
+fontFamily = "Font Family"
+fontSize = "Font Size: {{size}}px"
+fontSizePlaceholder = "Size"
+from = "From"
+invalidCertFile = "Please select a P12 or PFX certificate file"
+invalidFileType = "Please select an image file"
+location = "Location (Optional)"
+locationPlaceholder = "Where are you signing from?"
+message = "Message"
+noCertificate = "Please select a certificate file"
+noSignatures = "Please place at least one signature on the PDF"
+p12File = "P12/PFX Certificate File"
+password = "Certificate Password"
+passwordPlaceholder = "Enter password..."
+penColor = "Pen Color"
+penSize = "Pen Size: {{size}}px"
+placementActive = "Click PDF to place"
+placeSignatureButton = "Place Signature on PDF"
+reason = "Reason (Optional)"
+reasonPlaceholder = "Why are you signing?"
+removeCertFile = "Remove File"
+removeImage = "Remove Image"
+savedSignatures = "Saved Signatures"
+selectFile = "Select Image File"
+selectSignatureTitle = "Select or Create Signature"
+signatureInfo = "These settings are configured by the document owner"
+signaturePlaced = "Signature placed on page"
+signatureSettings = "Signature Settings"
+signatureText = "Signature Text"
+signatureTextPlaceholder = "Enter your name..."
+signatureTypeLabel = "Signature Type"
+signButton = "Sign Document"
+signingTitle = "Signing"
+textColor = "Text Color"
+typeSignature = "Type your name to create a signature"
+uploadCert = "Custom Certificate"
+uploadCertDesc = "Use your own P12/PFX certificate"
+uploadSignature = "Upload your signature image"
+usePersonalCert = "Personal Certificate"
+usePersonalCertDesc = "Auto-generated for your account"
+useServerCert = "Organization Certificate"
+useServerCertDesc = "Shared organization certificate"
+workbenchTitle = "Sign Request"
+
+[certSign.collab.signRequest.canvas]
+colorPickerTitle = "Choose stroke colour"
+continue = "Continue"
+
+[certSign.collab.signRequest.certModal]
+description = "You have placed {{count}} signature(s). Choose your certificate to complete signing."
+sign = "Sign Document"
+title = "Configure Certificate"
+
+[certSign.collab.signRequest.image]
+hint = "Upload a PNG or JPG image of your signature"
+
+[certSign.collab.signRequest.mode]
+move = "Move Signature"
+place = "Place Signature"
+title = "Sign or move mode"
+
+[certSign.collab.signRequest.modeTabs]
+draw = "Draw"
+image = "Upload"
+text = "Type"
+
+[certSign.collab.signRequest.placeSignature]
+message = "Click on the PDF to place your signature"
+title = "Place Signature"
+
+[certSign.collab.signRequest.preview]
+imageAlt = "Selected signature"
+missing = "No preview"
+textFallback = "Signature"
+
+[certSign.collab.signRequest.saved]
+defaultCanvasLabel = "Drawing signature"
+defaultImageLabel = "Uploaded signature"
+defaultLabel = "Signature"
+defaultTextLabel = "Typed signature"
+delete = "Delete signature"
+none = "No saved signatures"
+
+[certSign.collab.signRequest.signatureType]
+draw = "Draw"
+type = "Type"
+upload = "Upload"
+
+[certSign.collab.signRequest.steps]
+back = "Back"
+cancelPlacement = "Cancel Placement"
+certificate = "Certificate"
+clickMultipleTimes = "Click on the PDF multiple times to place signatures. Drag any signature to move or resize it."
+clickToPlace = "Click on the PDF where you would like your signature to appear."
+continue = "Continue to Certificate Selection"
+continueToPlacement = "Continue to Placement"
+continueToReview = "Continue to Review"
+createSignature = "Create Signature"
+invisible = "Invisible"
+location = "Location:"
+multipleSignatures = "{{count}} signatures will be applied to the PDF"
+oneSignature = "1 signature will be applied to the PDF"
+placeOnPdf = "Place on PDF"
+reason = "Reason:"
+reviewTitle = "Review Before Signing"
+signaturePlaced = "Signature placed on page {{page}}. You can adjust the position by clicking again or continue to review."
+visibility = "Visibility:"
+visible = "Visible"
+yourSignatures = "Your Signatures ({{count}})"
+
+[certSign.collab.signRequest.text]
+colorLabel = "Color"
+fontLabel = "Font"
+fontSizeLabel = "Size"
+fontSizePlaceholder = "16"
+label = "Signature Text"
+modalHint = "Enter your name, then click Continue to place it on the PDF."
+placeholder = "Enter your name..."
+
+[certSign.collab.userSelector]
+inviteUsers = "Add Users"
+loadError = "Failed to load users"
+noTeam = "No Team"
+noUsers = "No other users found."
+placeholder = "Select users..."
+
 [certSign.error]
 failed = "هنگام پردازش امضاها خطایی رخ داد."
+
+[certSign.mobile]
+panelActions = "Actions"
+panelDocument = "Document"
+panelPeople = "People"
+
+[certSign.sessions]
+deleted = "Session deleted"
+fetchFailed = "Failed to load session details"
+finalized = "Session finalized"
+loaded = "Signed PDF loaded"
+pdfNotReady = "PDF Not Ready"
+pdfNotReadyDesc = "The signed PDF is being generated. Please try again in a moment."
 
 [certSign.sign]
 results = "PDF امضاشده"
@@ -2368,6 +2644,9 @@ title = "تغییر مجوزها"
 
 [changePermissions.tooltip.warning]
 text = "برای غیرقابل‌تغییر کردن این مجوزها، از ابزار افزودن رمز عبور برای تنظیم رمز عبور مالک استفاده کنید."
+
+[cloudBadge]
+tooltip = "این عملیات از اعتبارهای ابری شما استفاده می‌کند"
 
 [colorPicker]
 title = "انتخاب رنگ"
@@ -2709,9 +2988,11 @@ blackwhite = "سیاه و سفید"
 cbrDpi = "DPI برای رندر تصویر"
 cbrOptions = "گزینه‌های CBR"
 cbrOutputOptions = "گزینه‌های PDF به CBR"
+cbrToPdf = "CBR → PDF"
 cbzDpi = "DPI برای رندر تصویر"
 cbzOptions = "گزینه‌های CBZ به PDF"
 cbzOutputOptions = "گزینه‌های PDF به CBZ"
+cbzToPdf = "CBZ → PDF"
 color = "رنگ"
 colorType = "نوع رنگ"
 combineImages = "ترکیب تصاویر"
@@ -2729,13 +3010,16 @@ desc = "تبدیل فایل‌ها بین قالب‌های مختلف"
 downloadConverted = "دانلود فایل تبدیل‌شده"
 downloadHtml = "به‌جای PDF فایل HTML میانی را دانلود کن"
 dpi = "DPI"
+ebookToPdf = "کتاب الکترونیکی → PDF"
 emailOptions = "گزینه‌های Email به PDF"
+emlToPdf = "ایمیل → PDF"
 errorConversion = "هنگام تبدیل فایل خطایی رخ داد."
 errorNoFiles = "لطفاً حداقل یک فایل برای تبدیل انتخاب کنید."
 errorNoFormat = "لطفاً هر دو قالب مبدأ و مقصد را انتخاب کنید."
 errorNotSupported = "تبدیل از {{from}} به {{to}} پشتیبانی نمی‌شود."
 fileFormat = "قالب فایل"
 files = "فایل‌ها"
+fileToPdf = "Office/سند → PDF"
 fillPage = "پر کردن صفحه"
 fitDocumentToPage = "برازش سند به صفحه"
 fitOption = "گزینه برازش"
@@ -2763,6 +3047,9 @@ pdfaFormat = "فرمت PDF/A"
 pdfaNote = "PDF/A-1b سازگارتر است، PDF/A-2b از قابلیت‌های بیشتری پشتیبانی می‌کند."
 pdfaOptions = "گزینه‌های PDF/A"
 pdfOptions = "گزینه‌های PDF"
+pdfToCbr = "PDF → CBR"
+pdfToCbz = "PDF → CBZ"
+pdfToEpub = "PDF → EPUB"
 pdfxDescription = "PDF/X زیرمجموعه استاندارد ISO از PDF برای چاپ قابل‌اعتماد و تبادل گرافیک است."
 pdfxDigitalSignatureWarning = "این PDF شامل امضای دیجیتال است. این مورد در مرحله بعد حذف خواهد شد."
 pptExt = "PowerPoint (.pptx)"
@@ -2777,6 +3064,7 @@ sourceFormatPlaceholder = "قالب مبدأ"
 strictMode = "Strict Mode"
 strictModeDesc = "Error if conversion is not perfect (uses VeraPDF verification)"
 svgPdfOptions = "SVG to PDF Options"
+svgToPdf = "SVG → PDF"
 svgVectorNote = "SVG files are rendered as vector graphics for crisp output at any resolution. Dimensions from the SVG determine the PDF page size."
 targetFormatPlaceholder = "قالب مقصد"
 textRtf = "متن/RTF"
@@ -2786,15 +3074,6 @@ webOptions = "گزینه‌های Web به PDF"
 wordDoc = "سند Word"
 wordDocExt = "سند Word (.docx)"
 zoomLevel = "سطح بزرگ‌نمایی"
-cbrToPdf = "CBR → PDF"
-cbzToPdf = "CBZ → PDF"
-ebookToPdf = "کتاب الکترونیکی → PDF"
-emlToPdf = "ایمیل → PDF"
-fileToPdf = "Office/سند → PDF"
-pdfToCbr = "PDF → CBR"
-pdfToCbz = "PDF → CBZ"
-pdfToEpub = "PDF → EPUB"
-svgToPdf = "SVG → PDF"
 
 [convert.ebookOptions]
 ebookOptions = "گزینه‌های eBook به PDF"
@@ -2858,6 +3137,77 @@ description = "These cookies are essential for the website to function properly.
 [cookieBanner.services]
 posthog = "PostHog Analytics"
 scarf = "Scarf Pixel"
+
+[credits]
+enableOverageBilling = "فعال‌سازی صورت‌حساب اضافه‌مصرف"
+maybeLater = "بعداً"
+upgrade = "ارتقا"
+
+[credits.insufficient]
+brief = "اعتبار کافی نیست. شما به {{required}} اعتبار نیاز دارید اما {{current}} اعتبار دارید."
+freeTier = "برای ۱۰ برابر اعتبار بیشتر و صورت‌حساب اضافه‌مصرف نامحدود، به طرح تیم ارتقا دهید."
+managedMember = "لطفاً برای دریافت کمک با رهبر تیم خود تماس بگیرید."
+message = "اعتبار کافی برای اجرای {{tool}} ندارید. در حال حاضر {{current}} اعتبار دارید."
+messageWithAmount = "برای اجرای {{tool}} به {{required}} اعتبار نیاز دارید، اما فقط {{current}} اعتبار دارید."
+teamMember = "صورت‌حساب اضافه‌مصرف را فعال کنید تا هرگز اعتبارتان تمام نشود."
+title = "اعتبار کافی نیست"
+
+[credits.modal]
+advancedMonitoring = "پایش پیشرفته"
+allInOneWorkspace = "فضای کاری یکپارچه PDF (نمایشگر، ابزارها و عامل)"
+apiSandbox = "محیط آزمایشی API"
+contactSales = "تماس با فروش"
+creditsRemaining = "{{current}} از {{total}} باقیمانده"
+creditsThisMonth = "اعتبارهای ماهانه"
+current = "طرح فعلی"
+customPricing = "سفارشی"
+customSmartFolders = "پوشه‌های هوشمند سفارشی"
+dedicatedSupportSlas = "پشتیبانی اختصاصی و SLAها"
+enterpriseSubscription = "سازمانی"
+everythingInCredits = "همه امکانات طرح Credits، به‌علاوه:"
+everythingInFree = "همه امکانات طرح رایگان، به‌علاوه:"
+fasterThroughput = "توان عبوری ۱۰ برابری"
+forRegularWork = "برای کارهای معمول PDF:"
+freeTier = "طرح رایگان"
+fullyPrivateFiles = "فایل‌ها کاملاً خصوصی"
+largeFileProcessing = "پردازش فایل‌های بزرگ"
+managedMemberMessage = "شما از طریق تیم خود به اعتبارها دسترسی نامحدود دارید. در صورت نیاز به کمک، لطفاً با رهبر تیم خود تماس بگیرید."
+managedMemberTitle = "اعتبار نامحدود"
+meteringBillingNote = "اعتبارهای اضافه‌مصرف به‌صورت ماهانه همراه با اشتراک تیم شما صورتحساب می‌شوند. می‌توانید هر زمان در تنظیمات حساب، مصرف خود را پیگیری کنید."
+meteringExplanation = "طرح تیم شما شامل {{credits}} اعتبار در ماه است. وقتی تمام شوند، صورت‌حساب اضافه‌مصرف به‌طور خودکار اعتبارهای بیشتری فراهم می‌کند تا هرگز کارتان متوقف نشود."
+meteringIncluded = "{{credits}} اعتبار/ماه همراه با طرح تیم"
+meteringNeverRunOut = "هرگز اعتبارتان تمام نمی‌شود"
+meteringNoCommitment = "بدون تعهد، هر زمان بخواهید لغو کنید"
+meteringPayAsYouGo = "فقط به‌اندازه استفاده پرداخت کنید"
+meteringPrice = "اعتبارهای اضافی با نرخ {{price}} به‌ازای هر اعتبار"
+meteringTitle = "صورت‌حساب اضافه‌مصرف بر اساس میزان استفاده"
+monthlyCredits = "اعتبارهای ماهانه"
+orgWideAccess = "کنترل‌های دسترسی در سطح سازمان"
+overage = "اضافه‌مصرف"
+perMonth = "/ماه"
+popular = "محبوب"
+premiumAiModels = "مدل‌های هوش مصنوعی پریمیوم"
+prioritySupport = "پشتیبانی اولویت‌دار"
+privateDocCloud = "ابر اسناد خصوصی"
+ragFineTuning = "RAG + fine-tuning"
+secureApiAccess = "دسترسی امن API"
+selfHostLink = "مرور مستندات و طرح‌ها"
+selfHostPrompt = "می‌خواهید خود میزبانی کنید؟"
+standardThroughput = "توان عبوری استاندارد"
+subtitle = "ارتقا به طرح تیم برای ۱۰ برابر اعتبار و پردازش سریع‌تر."
+subtitlePro = "صورت‌حساب اضافه‌مصرف را فعال کنید تا هرگز اعتبارتان تمام نشود."
+teamLeaderOnly = "فقط رهبر تیم می‌تواند صورت‌حساب اضافه‌مصرف را فعال کند"
+teamSubscription = "تیم"
+titleExhausted = "اعتبار رایگان خود را مصرف کرده‌اید"
+titleExhaustedPro = "اعتبار شما تمام شده است"
+unlimitedApiAccess = "دسترسی نامحدود به API"
+unlimitedMonthlyCredits = "مجوز سراسری"
+unlimitedSeats = "کاربران نامحدود"
+
+[credits.modal.features]
+everythingInCredits = "همه امکانات طرح Credits، به‌علاوه:"
+everythingInFree = "همه امکانات طرح رایگان، به‌علاوه:"
+forRegularWork = "برای کارهای معمول PDF:"
 
 [crop]
 autoCrop = "برش خودکار فضاهای خالی"
@@ -3175,10 +3525,14 @@ addFiles = "افزودن فایل‌ها"
 [fileManager]
 active = "فعال"
 addToUpload = "افزودن به بارگذاری"
+changesNotUploaded = "Changes not uploaded"
 clearAll = "پاک‌کردن همه"
 clearSelection = "پاک‌کردن انتخاب"
 clickToUpload = "برای بارگذاری فایل‌ها کلیک کنید"
 closeFile = "بستن فایل"
+cloudFile = "Cloud file"
+copyCreated = "Copy saved to this device."
+copyFailed = "Could not create a copy."
 delete = "حذف"
 deleteAll = "حذف همه"
 deleteSelected = "حذف انتخاب شده‌ها"
@@ -3197,14 +3551,24 @@ fileSize = "حجم"
 filesSelected = "فایل انتخاب‌شده"
 filesStored = "فایل ذخیره‌شده"
 fileVersion = "نسخه"
+filterAll = "All"
+filterLocal = "Local"
+filterSharedByMe = "Shared by me"
+filterSharedWithMe = "Shared with me"
 googleDrive = "Google Drive"
 googleDriveNotAvailable = "یکپارچگی Google Drive در دسترس نیست"
 googleDriveShort = "Drive"
 hideHistory = "مخفی کردن تاریخچه"
 lastModified = "آخرین تغییر"
+lastSynced = "Last synced"
+leaveShare = "Remove from my list"
+leaveShareFailed = "Could not remove the shared file."
+leaveShareSuccess = "Removed from your shared list."
 loadingFiles = "در حال بارگذاری فایل‌ها..."
 loadingHistory = "در حال بارگذاری تاریخچه..."
 localFiles = "فایل‌های محلی"
+localOnly = "Local only"
+makeCopy = "Make a copy"
 mobileShort = "موبایل"
 mobileUpload = "آپلود از موبایل"
 mobileUploadNotAvailable = "آپلود موبایل فعال نیست"
@@ -3217,14 +3581,35 @@ openFile = "باز کردن فایل"
 openFiles = "باز کردن فایل‌ها"
 openInFileEditor = "باز کردن در ویرایشگر فایل"
 openInPageEditor = "باز کردن در ویرایشگر صفحه"
+owner = "Owner"
+ownerUnknown = "Unknown"
 recent = "اخیر"
 reloadFiles = "بارگذاری مجدد فایل‌ها"
+removeBoth = "Remove from both"
+removeFilePrompt = "This file is saved on this device and on your server. Where would you like to remove it from?"
+removeFileTitle = "Remove file"
+removeLocalOnly = "This device only"
+removeServerFailed = "Could not remove the file from the server."
+removeServerOnly = "Server only"
+removeServerOnlyPrompt = "This file is stored only on your server. Would you like to remove it from the server?"
+removeServerSuccess = "Removed from server."
+removeSharedPrompt = "This file is shared with you. You can remove it from this device or your shared list."
+removeSharedServerOnlyBlockedPrompt = "This file is shared with you and stored only on the server."
+removeSharedServerOnlyPrompt = "This file is shared with you and stored only on the server. Remove it from your list?"
 restore = "بازگردانی"
 saveSelected = "ذخیره موارد انتخاب‌شده"
 searchFiles = "جستجوی فایل‌ها..."
 selectAll = "انتخاب همه"
 selectedCount = "{{count}} مورد انتخاب‌شده"
 selectedFiles = "فایل‌های انتخاب‌شده"
+share = "Share"
+sharedByYou = "Shared by you"
+sharedEditNoticeBody = "You do not have edit rights to the server version of this file. Any edits you make will be saved as a local copy."
+sharedEditNoticeConfirm = "Got it"
+sharedEditNoticeTitle = "Read-only server copy"
+sharedWithYou = "Shared with you"
+shareSelected = "Share Selected"
+sharing = "Sharing"
 showAll = "نمایش همه"
 showHistory = "نمایش تاریخچه"
 sortByDate = "مرتب‌سازی بر اساس تاریخ"
@@ -3234,14 +3619,19 @@ storage = "فضای ذخیره"
 storageCleared = "مرورگر فضای ذخیره را پاک کرده است. فایل‌ها حذف شده‌اند. لطفاً دوباره بارگذاری کنید."
 storageError = "خطای فضای ذخیره رخ داد"
 storageLow = "فضای ذخیره رو به اتمام است. حذف فایل‌های قدیمی را در نظر بگیرید."
+storageState = "Storage"
 subtitle = "فایل‌ها را به فضای ذخیره خود اضافه کنید تا در همه ابزارها به‌سادگی به آن‌ها دسترسی داشته باشید"
 supportMessage = "با پشتیبانی از پایگاه‌داده مرورگر برای ظرفیت نامحدود"
+synced = "Synced"
 title = "بارگذاری فایل‌های PDF"
 toolChain = "ابزارهای اعمال‌شده"
 totalSelected = "مجموع انتخاب‌شده"
 unsupported = "پشتیبانی‌نشده"
 unzip = "استخراج"
+updateOnServer = "Update on Server"
 uploadError = "بارگذاری برخی فایل‌ها ناموفق بود."
+uploadSelected = "Upload Selected"
+uploadToServer = "Upload to Server"
 
 [files]
 addFiles = "افزودن فایل‌ها"
@@ -3473,6 +3863,77 @@ javaScript = "JavaScript"
 layers = "لایه‌ها"
 multimedia = "چندرسانه‌ای"
 
+[groupSigning.steps]
+back = "Back"
+completed = "Completed"
+current = "Current"
+stepLabel = "Step {{number}}"
+
+[groupSigning.steps.configureDefaults]
+continue = "Continue to Review"
+invisible = "Signatures will be invisible (metadata only)"
+locationLabel = "Location:"
+preview = "Preview"
+reasonLabel = "Reason:"
+title = "Configure Signature Settings"
+visible = "Signatures will be visible on page {{page}}"
+
+[groupSigning.steps.review]
+document = "Document"
+dueDate = "Due Date (Optional)"
+dueDatePlaceholder = "Select due date..."
+invisible = "Invisible (metadata only)"
+location = "Location:"
+logo = "Logo:"
+logoHidden = "No logo"
+logoShown = "Stirling PDF logo shown"
+participantCount = "{{count}} participant(s) will sign in order"
+participants = "Participants"
+reason = "Reason:"
+send = "Send Signing Requests"
+signatureSettings = "Signature Settings"
+title = "Review Session Details"
+titleShort = "Review & Send"
+visibility = "Visibility:"
+visible = "Visible on page {{page}}"
+
+[groupSigning.steps.selectDocument]
+continue = "Continue to Participant Selection"
+noFile = "Please select a single PDF file from your active files to create a signing session."
+selectedFile = "Selected document"
+title = "Select Document"
+
+[groupSigning.steps.selectParticipants]
+continue = "Continue to Signature Settings"
+count = "{{count}} participant(s) selected"
+label = "Select participants"
+placeholder = "Choose participants to sign..."
+title = "Choose Participants"
+
+[groupSigning.tooltip]
+header = "About Group Signing"
+
+[groupSigning.tooltip.finalization]
+bullet1 = "All signatures are applied in the participant order you specified"
+bullet2 = "You can finalize with partial signatures if needed"
+bullet3 = "Once finalized, the session cannot be modified"
+description = "Once all participants have signed (or you choose to finalize early), you can generate the final signed PDF."
+title = "Finalization Process"
+
+[groupSigning.tooltip.roles]
+bullet1 = "Owner (you): Creates session, configures signature defaults, finalizes document"
+bullet2 = "Participants: Create their signature, choose certificate, place on PDF"
+bullet3 = "Participants cannot modify signature visibility, reason, or location settings"
+description = "You control the signature appearance settings for all participants."
+title = "Participant Roles"
+
+[groupSigning.tooltip.sequential]
+bullet1 = "First participant must sign before the second can access the document"
+bullet2 = "Ensures proper signing order for legal compliance"
+bullet3 = "You can reorder participants by dragging them in the list"
+description = "Participants sign documents in the order you specify. Each signer receives a notification when it is their turn."
+title = "Sequential Signing"
+
 [guestBanner]
 dismiss = "بستن بنر"
 message = "برای ذخیره کارها، دسترسی به امکانات بیشتر و حمایت از پروژه، یک حساب رایگان بسازید."
@@ -3535,10 +3996,6 @@ title = "حاشیه‌نویسی"
 desc = "ساخت گردش‌کارهای چندمرحله‌ای با زنجیره کردن اقدامات PDF. مناسب برای کارهای تکرارشونده."
 tags = "گردش‌کار,توالی,اتوماسیون"
 title = "اتوماسیون"
-
-[home.formFill]
-desc = "پر کردن فیلدهای فرم PDF به‌صورت تعاملی با ویرایشگر بصری"
-title = "پر کردن فرم"
 
 [home.autoRename]
 desc = "به‌طور خودکار نام فایل PDF را بر اساس سربرگ شناسایی‌شده تغییر می‌دهد"
@@ -3634,6 +4091,10 @@ title = "استخراج صفحات"
 desc = "حذف تمام عناصر تعاملی و فرم‌ها از یک PDF"
 tags = "ساده‌سازی,حذف,تعامل"
 title = "تسطیح"
+
+[home.formFill]
+desc = "پر کردن فیلدهای فرم PDF به‌صورت تعاملی با ویرایشگر بصری"
+title = "پر کردن فرم"
 
 [home.getPdfInfo]
 desc = "گرفتن هر اطلاعات ممکن در مورد PDF"
@@ -3785,11 +4246,6 @@ desc = "افزودن امضا به PDF با کشیدن، متن یا تصویر"
 tags = "امضا,دستخط"
 title = "امضا"
 
-[home.timestampPdf]
-desc = "یک مُهر زمانی RFC 3161 به سند اضافه کنید تا زمان وجود PDF خود را اثبات کنید"
-tags = "مهر زمانی,RFC 3161,TSA,مرجع مهر زمانی,مهر زمانی سند,اثبات وجود,توکن مهر زمانی,مهر زمانی مورد اعتماد,امضای مهر زمانی,ثبت محضری"
-title = "مُهر زمانی PDF"
-
 [home.split]
 desc = "تقسیم فایل‌های PDF به اسناد چندگانه"
 tags = "تقسیم,جداکردن,تفکیک"
@@ -3809,6 +4265,11 @@ title = "تفکیک PDF بر اساس بخش‌ها"
 desc = "مشاهده مستندات API و آزمایش نقاط پایانی"
 tags = "API,مستندات,آزمایش"
 title = "مستندات API"
+
+[home.timestampPdf]
+desc = "یک مُهر زمانی RFC 3161 به سند اضافه کنید تا زمان وجود PDF خود را اثبات کنید"
+tags = "مهر زمانی,RFC 3161,TSA,مرجع مهر زمانی,مهر زمانی سند,اثبات وجود,توکن مهر زمانی,مهر زمانی مورد اعتماد,امضای مهر زمانی,ثبت محضری"
+title = "مُهر زمانی PDF"
 
 [home.unlockPDFForms]
 desc = "حذف ویژگی فقط‌خواندنی از فیلدهای فرم در یک سند PDF."
@@ -3922,6 +4383,18 @@ nav = "مجوزها"
 title = "مجوزهای شخص ثالث"
 version = "نسخه"
 
+[localMode]
+toolUnavailable = "این ابزار به حساب کاربری نیاز دارد. برای استفاده، به Stirling Cloud وارد شوید یا به یک سرور خودمیزبان متصل شوید."
+
+[localMode.banner]
+message = "برای دسترسی به همه ابزارها وارد شوید."
+signIn = "ورود"
+title = "در حال اجرا به‌صورت محلی"
+
+[localMode.toolPicker]
+message = "برای دسترسی به همه ابزارها وارد شوید."
+signIn = "ورود"
+
 [login]
 accountCreatedSuccess = "حساب با موفقیت ایجاد شد! اکنون می‌توانید وارد شوید."
 alreadyLoggedIn = "شما قبلاً وارد شده‌اید در"
@@ -3982,12 +4455,12 @@ sendResetLink = "ارسال پیوند بازنشانی"
 sessionExpired = "نشست شما منقضی شده است. لطفاً دوباره وارد شوید."
 signin = "ورود"
 signInAnonymously = "ثبت‌نام به‌عنوان مهمان"
-subtitle = "دوباره به Stirling PDF وارد شوید"
 signingIn = "در حال ورود..."
 signinTitle = "لطفاً وارد شوید"
 signInWith = "ورود با"
 signOut = "خروج"
 ssoSignIn = "ورود از طریق Single Sign-on"
+subtitle = "دوباره به Stirling PDF وارد شوید"
 title = "ورود"
 toManySessions = "شما تعداد زیادی نشست فعال دارید."
 unexpectedError = "خطای غیرمنتظره: {{message}}"
@@ -4301,15 +4774,6 @@ viewSwitcher = "از این کنترل‌ها برای انتخاب نحوه ن�
 workbench = "این <strong>Workbench</strong> است - ناحیه اصلی که در آن PDFهای خود را مشاهده و ویرایش می‌کنید."
 wrapUp = "همه‌چیز آماده است! شما با نواحی اصلی برنامه و نحوه استفاده از آن‌ها آشنا شدید. هر زمان خواستید برای مشاهده دوباره این تور روی دکمه <strong>راهنما</strong> کلیک کنید."
 
-[onboarding.freeTrial]
-afterTrialWithoutPayment = "پس از پایان دوره آزمایشی، با طرح رایگان ادامه می‌دهید. برای حفظ دسترسی Pro روش پرداخت اضافه کنید."
-afterTrialWithPayment = "اشتراک Pro شما پس از پایان دوره آزمایشی به‌طور خودکار شروع می‌شود."
-body = "در طول دوره آزمایشی به همه قابلیت‌های Stirling PDF Pro دسترسی کامل دارید. از تبدیل نامحدود، اندازه فایل‌های بزرگ‌تر و پردازش اولویتی لذت ببرید."
-daysRemaining = "{{days}} روز باقی‌مانده"
-daysRemainingSingular = "{{days}} روز باقی‌مانده"
-title = "دوره آزمایشی ۳۰روزه Pro شما"
-trialEnds = "پایان دوره آزمایشی: {{date}}"
-
 [onboarding.buttons]
 back = "بازگشت"
 download = "دانلود →"
@@ -4322,6 +4786,15 @@ skipTheTour = "از تور بگذر"
 body = "Stirling به‌صورت برنامه دسکتاپ بهترین عملکرد را دارد. می‌توانید آفلاین از آن استفاده کنید، سریع‌تر به اسناد دسترسی داشته باشید و ویرایش‌ها را به‌صورت محلی روی رایانه انجام دهید."
 title = "دانلود"
 titleWithOs = "دانلود برای {{osLabel}}"
+
+[onboarding.freeTrial]
+afterTrialWithoutPayment = "پس از پایان دوره آزمایشی، با طرح رایگان ادامه می‌دهید. برای حفظ دسترسی Pro روش پرداخت اضافه کنید."
+afterTrialWithPayment = "اشتراک Pro شما پس از پایان دوره آزمایشی به‌طور خودکار شروع می‌شود."
+body = "در طول دوره آزمایشی به همه قابلیت‌های Stirling PDF Pro دسترسی کامل دارید. از تبدیل نامحدود، اندازه فایل‌های بزرگ‌تر و پردازش اولویتی لذت ببرید."
+daysRemaining = "{{days}} روز باقی‌مانده"
+daysRemainingSingular = "{{days}} روز باقی‌مانده"
+title = "دوره آزمایشی ۳۰روزه Pro شما"
+trialEnds = "پایان دوره آزمایشی: {{date}}"
 
 [onboarding.planOverview]
 adminBodyLoginDisabled = "وقتی حالت لاگین را فعال کنید، می‌توانید کاربران را مدیریت کنید، تنظیمات را پیکربندی کنید و سلامت سرور را پایش کنید. نخستین <strong>{{freeTierLimit}}</strong> نفر روی سرور شما به‌صورت رایگان از Stirling استفاده می‌کنند."
@@ -4458,106 +4931,6 @@ title = "ویرایشگر صفحه"
 zoomIn = "بزرگ‌نمایی"
 zoomOut = "کوچک‌نمایی"
 
-[viewer]
-cannotPreviewFile = "امکان پیش‌نمایش فایل نیست"
-dualPageView = "نمای دوصفحه‌ای"
-firstPage = "صفحه نخست"
-lastPage = "صفحه آخر"
-nextPage = "صفحه بعد"
-onlyPdfSupported = "نمایشگر فقط فایل‌های PDF را پشتیبانی می‌کند. به نظر می‌رسد این فایل قالب متفاوتی دارد."
-previousPage = "صفحه قبل"
-singlePageView = "نمای تک‌صفحه‌ای"
-unknownFile = "فایل ناشناخته"
-zoomIn = "بزرگ‌نمایی"
-zoomOut = "کوچک‌نمایی"
-
-[viewer.attachments]
-title = "پیوست‌ها"
-searchPlaceholder = "جستجوی پیوست‌ها"
-noSupport = "پشتیبانی از پیوست در این نمایشگر در دسترس نیست."
-noDocument = "برای مشاهدهٔ پیوست‌های آن، یک PDF باز کنید."
-loading = "در حال بارگذاری پیوست‌ها..."
-empty = "در این سند هیچ پیوستی وجود ندارد"
-noMatch = "هیچ پیوستی با جستجوی شما مطابقت ندارد"
-
-[viewer.comments]
-title = "نظرات"
-hint = "با ابزارهای نظر، درج متن یا جایگزینی متن، نظر بگذارید. نظرات به‌صورت صفحه‌به‌صفحه اینجا نمایش داده می‌شوند."
-placeholder = "نظر خود را بنویسید..."
-pageLabel = "صفحه {{page}}"
-oneComment = "۱ نظر"
-nComments = "{{count}} نظر"
-addCommentPlaceholder = "افزودن نظر..."
-addLink = "افزودن پیوند"
-goToLink = "رفتن به پیوند"
-addComment = "افزودن نظر"
-viewComment = "مشاهده نظر"
-addReplyPlaceholder = "افزودن پاسخ..."
-saveReply = "ذخیره پاسخ"
-send = "ارسال"
-moreActions = "عملیات بیشتر"
-typeComment = "نظر"
-typeInsertText = "درج متن"
-typeReplaceText = "جایگزینی متن"
-locateAnnotation = "یافتن در سند"
-deleteTitle = "حذف حاشیه‌نویسی از نظرات؟"
-deleteDescription = "این حاشیه‌نویسی یک نظر پیوست دارد. می‌توانید فقط نظر را از نوار کناری حذف کنید و حاشیه‌نویسی را نگه دارید، یا همه را حذف کنید."
-removeCommentOnly = "فقط حذف نظر"
-deleteAnnotationAndComment = "حذف حاشیه‌نویسی و نظر"
-
-[viewer.formBar]
-title = "فیلدهای فرم"
-unsavedBadge = "ذخیره‌نشده"
-unsavedDesc = "تغییرات ذخیره‌نشده دارید"
-hasFieldsDesc = "این PDF شامل فیلدهای قابل‌پرکردن است"
-dismiss = "بستن"
-apply = "اعمال تغییرات"
-download = "دانلود PDF"
-
-[rightRail]
-closeSelected = "بستن فایل‌های انتخاب‌شده"
-selectAll = "انتخاب همه"
-deselectAll = "لغو انتخاب همه"
-selectByNumber = "انتخاب بر اساس شماره صفحات"
-deleteSelected = "حذف صفحات انتخاب‌شده"
-closePdf = "بستن PDF"
-exportAll = "برون‌بری PDF"
-downloadSelected = "دانلود فایل‌های انتخاب‌شده"
-annotations = "حاشیه‌نویسی‌ها"
-exportSelected = "برون‌بری صفحات انتخاب‌شده"
-formFill = "پر کردن فرم"
-saveChanges = "ذخیره تغییرات"
-toggleAttachments = "نمایش/پنهان‌کردن پیوست‌ها"
-toggleTheme = "تغییر تم"
-language = "زبان"
-toggleAnnotations = "تغییر وضعیت نمایش حاشیه‌نویسی‌ها"
-search = "جستجوی PDF"
-panMode = "حالت پیمایش"
-applyRedactionsFirst = "ابتدا سانسورها را اعمال کنید"
-rotateLeft = "چرخش به چپ"
-rotateRight = "چرخش به راست"
-toggleSidebar = "تغییر وضعیت نوار کناری"
-toggleBookmarks = "نمایش/پنهان‌کردن نشانک‌ها"
-toggleComments = "نظرات"
-print = "چاپ PDF"
-ruler = "خط‌کش / اندازه‌گیری"
-readAloud = "بلندخوانی"
-readAloudSpeed = "سرعت"
-readAloudLanguage = "زبان"
-selectLanguage = "انتخاب زبان"
-draw = "رسم"
-redact = "سانسور"
-exitRedaction = "خروج از حالت سانسور"
-save = "ذخیره"
-downloadAll = "دانلود همه"
-saveAll = "ذخیره همه"
-saveAs = "ذخیره به‌صورت"
-
-[textAlign]
-left = "چپ"
-center = "وسط"
-right = "راست"
-
 [pageExtracter]
 header = "استخراج صفحات"
 placeholder = "(مثال: 1,2,8 یا 4,7,12-16 یا 2n-1)"
@@ -4580,10 +4953,24 @@ tags = "ادغام،ترکیب،نمای واحد،سازماندهی"
 title = "طرح‌بندی چند صفحه‌ای"
 top = "حاشیه بالا"
 
-[pageLayout.mode]
-default = "پیش‌فرض"
-custom = "سفارشی"
-label = "حالت:"
+[pageLayout.advanced.tooltip.arrangement]
+bullet1 = "بر اساس ردیف‌ها: ابتدا هر ردیف را پر می‌کند."
+bullet2 = "بر اساس ستون‌ها: ابتدا هر ستون را پر می‌کند."
+text = "مشخص می‌کند صفحات ردیف‌به‌ردیف یا ستون‌به‌ستون شبکه را پر کنند."
+title = "چیدمان صفحه"
+
+[pageLayout.advanced.tooltip.header]
+title = "گزینه‌های پیشرفته چیدمان"
+
+[pageLayout.advanced.tooltip.orientation]
+text = "جهت نهایی برگ را انتخاب کنید. حالت عمودی برای محتوای بلند بهتر است و حالت افقی برای چیدمان‌های عریض مناسب‌تر."
+title = "جهت"
+
+[pageLayout.advanced.tooltip.readingDirection]
+bullet1 = "LTR: ترتیب چپ به راست."
+bullet2 = "RTL: ترتیب راست به چپ."
+text = "چینش افقی در شبکه را تنظیم می‌کند و برای قراردادهای اسناد چپ‌به‌راست و راست‌به‌چپ مفید است."
+title = "جهت خواندن"
 
 [pageLayout.arrangement]
 byColumns = "بر اساس ستون‌ها"
@@ -4598,100 +4985,86 @@ label = "چیدمان صفحه:"
 
 [pageLayout.error]
 failed = "هنگام ایجاد چیدمان چندصفحه‌ای خطایی رخ داد."
-outerVerticalMarginsTooLarge = "حاشیه‌های بالا/پایین برای این اندازه صفحه بیش از حد بزرگ هستند."
-outerHorizontalMarginsTooLarge = "حاشیه‌های چپ/راست برای این اندازه صفحه بیش از حد بزرگ هستند."
 innerMarginTooLarge = "حاشیه داخلی برای طرح انتخاب‌شده بیش از حد بزرگ است."
+outerHorizontalMarginsTooLarge = "حاشیه‌های چپ/راست برای این اندازه صفحه بیش از حد بزرگ هستند."
+outerVerticalMarginsTooLarge = "حاشیه‌های بالا/پایین برای این اندازه صفحه بیش از حد بزرگ هستند."
 
-[pageLayout.orientation]
-landscape = "افقی"
-portrait = "عمودی"
-label = "جهت:"
-
-[pageLayout.readingDirection]
-ltr = "چپ به راست"
-rtl = "راست به چپ"
-label = "جهت خواندن:"
-
-[pageLayout.tooltip.header]
-title = "راهنمای چیدمان صفحه"
-
-[pageLayout.tooltip.overview]
-title = "چیدمان صفحه چیست؟"
-text = "چندین صفحه را روی یک برگ قرار دهید تا برای جزوه یا صرفه‌جویی در کاغذ."
-
-[pageLayout.tooltip.mode]
-title = "حالت"
-text = "نحوه پیکربندی شبکه را انتخاب کنید:"
-bullet1 = "پیش‌فرض: یک پیش‌تنظیم انتخاب کنید و شبکه به‌صورت خودکار محاسبه می‌شود."
-bullet2 = "سفارشی: ردیف‌ها و ستون‌ها را به‌صورت دستی تنظیم کنید."
-
-[pageLayout.tooltip.pagesPerSheet]
-title = "صفحات در هر برگ (حالت پیش‌فرض)"
-text = "تعداد صفحات در هر برگ را انتخاب کنید (مثلاً 4 → 2×2، 9 → 3×3)."
-
-[pageLayout.tooltip.rowsCols]
-title = "ردیف‌ها و ستون‌ها (حالت سفارشی)"
-text = "ابعاد دقیق شبکه را تنظیم کنید. تعداد کل صفحات در هر برگ = ردیف‌ها × ستون‌ها."
-
-[pageLayout.tooltip.orientation]
-title = "جهت"
-text = "جهت برگ خروجی را تنظیم می‌کند:"
-bullet1 = "عمودی: بلندتر از عریض."
-bullet2 = "افقی: عریض‌تر از بلند."
-
-[pageLayout.tooltip.arrangement]
-title = "چیدمان صفحه"
-text = "ترتیب پر شدن شبکه توسط صفحات را کنترل می‌کند:"
-bullet1 = "بر اساس ردیف‌ها: ردیف‌به‌ردیف (چپ‌به‌راست یا راست‌به‌چپ)."
-bullet2 = "بر اساس ستون‌ها: از بالا به پایین، ستون‌به‌ستون."
-
-[pageLayout.tooltip.readingDirection]
-title = "جهت خواندن"
-text = "ترتیب افقی صفحات را کنترل می‌کند:"
-bullet1 = "LTR: چپ به راست."
-bullet2 = "RTL: راست به چپ."
-
-[pageLayout.tooltip.addBorder]
+[pageLayout.marginsBorders.tooltip.borders]
+text = "با فعال‌سازی کادر، دور هر صفحه قرارگرفته خط رسم می‌شود. این می‌تواند به جداسازی بصری یا برش کمک کند."
 title = "افزودن کادر"
-text = "دور هر خانه صفحه کادر می‌کشد تا راهنمای برش یا جداسازی بصری باشد."
+
+[pageLayout.marginsBorders.tooltip.borderWidth]
+text = "ضخامت کادر تنها زمانی اعمال می‌شود که کادرها فعال باشند. مقادیر بالاتر خطوط ضخیم‌تری ایجاد می‌کنند."
+title = "ضخامت کادر"
 
 [pageLayout.marginsBorders.tooltip.header]
 title = "حاشیه‌ها و کادرها"
 
-[pageLayout.marginsBorders.tooltip.margins]
-title = "حاشیه‌ها"
-text = "با استفاده از حاشیه‌های بالا، پایین، چپ و راست فاصله اطراف خروجی تمام‌برگ را کنترل کنید."
-
 [pageLayout.marginsBorders.tooltip.innerMargin]
-title = "حاشیه داخلی"
 text = "حاشیه داخلی فاصله بین خانه‌های شبکه صفحه را برای جداسازی و خوانایی بهتر اضافه می‌کند."
+title = "حاشیه داخلی"
 
-[pageLayout.marginsBorders.tooltip.borders]
+[pageLayout.marginsBorders.tooltip.margins]
+text = "با استفاده از حاشیه‌های بالا، پایین، چپ و راست فاصله اطراف خروجی تمام‌برگ را کنترل کنید."
+title = "حاشیه‌ها"
+
+[pageLayout.mode]
+custom = "سفارشی"
+default = "پیش‌فرض"
+label = "حالت:"
+
+[pageLayout.orientation]
+label = "جهت:"
+landscape = "افقی"
+portrait = "عمودی"
+
+[pageLayout.readingDirection]
+label = "جهت خواندن:"
+ltr = "چپ به راست"
+rtl = "راست به چپ"
+
+[pageLayout.tooltip.addBorder]
+text = "دور هر خانه صفحه کادر می‌کشد تا راهنمای برش یا جداسازی بصری باشد."
 title = "افزودن کادر"
-text = "با فعال‌سازی کادر، دور هر صفحه قرارگرفته خط رسم می‌شود. این می‌تواند به جداسازی بصری یا برش کمک کند."
 
-[pageLayout.marginsBorders.tooltip.borderWidth]
-title = "ضخامت کادر"
-text = "ضخامت کادر تنها زمانی اعمال می‌شود که کادرها فعال باشند. مقادیر بالاتر خطوط ضخیم‌تری ایجاد می‌کنند."
-
-[pageLayout.advanced.tooltip.header]
-title = "گزینه‌های پیشرفته چیدمان"
-
-[pageLayout.advanced.tooltip.orientation]
-title = "جهت"
-text = "جهت نهایی برگ را انتخاب کنید. حالت عمودی برای محتوای بلند بهتر است و حالت افقی برای چیدمان‌های عریض مناسب‌تر."
-
-[pageLayout.advanced.tooltip.arrangement]
+[pageLayout.tooltip.arrangement]
+bullet1 = "بر اساس ردیف‌ها: ردیف‌به‌ردیف (چپ‌به‌راست یا راست‌به‌چپ)."
+bullet2 = "بر اساس ستون‌ها: از بالا به پایین، ستون‌به‌ستون."
+text = "ترتیب پر شدن شبکه توسط صفحات را کنترل می‌کند:"
 title = "چیدمان صفحه"
-text = "مشخص می‌کند صفحات ردیف‌به‌ردیف یا ستون‌به‌ستون شبکه را پر کنند."
-bullet1 = "بر اساس ردیف‌ها: ابتدا هر ردیف را پر می‌کند."
-bullet2 = "بر اساس ستون‌ها: ابتدا هر ستون را پر می‌کند."
 
-[pageLayout.advanced.tooltip.readingDirection]
+[pageLayout.tooltip.header]
+title = "راهنمای چیدمان صفحه"
+
+[pageLayout.tooltip.mode]
+bullet1 = "پیش‌فرض: یک پیش‌تنظیم انتخاب کنید و شبکه به‌صورت خودکار محاسبه می‌شود."
+bullet2 = "سفارشی: ردیف‌ها و ستون‌ها را به‌صورت دستی تنظیم کنید."
+text = "نحوه پیکربندی شبکه را انتخاب کنید:"
+title = "حالت"
+
+[pageLayout.tooltip.orientation]
+bullet1 = "عمودی: بلندتر از عریض."
+bullet2 = "افقی: عریض‌تر از بلند."
+text = "جهت برگ خروجی را تنظیم می‌کند:"
+title = "جهت"
+
+[pageLayout.tooltip.overview]
+text = "چندین صفحه را روی یک برگ قرار دهید تا برای جزوه یا صرفه‌جویی در کاغذ."
+title = "چیدمان صفحه چیست؟"
+
+[pageLayout.tooltip.pagesPerSheet]
+text = "تعداد صفحات در هر برگ را انتخاب کنید (مثلاً 4 → 2×2، 9 → 3×3)."
+title = "صفحات در هر برگ (حالت پیش‌فرض)"
+
+[pageLayout.tooltip.readingDirection]
+bullet1 = "LTR: چپ به راست."
+bullet2 = "RTL: راست به چپ."
+text = "ترتیب افقی صفحات را کنترل می‌کند:"
 title = "جهت خواندن"
-text = "چینش افقی در شبکه را تنظیم می‌کند و برای قراردادهای اسناد چپ‌به‌راست و راست‌به‌چپ مفید است."
-bullet1 = "LTR: ترتیب چپ به راست."
-bullet2 = "RTL: ترتیب راست به چپ."
+
+[pageLayout.tooltip.rowsCols]
+text = "ابعاد دقیق شبکه را تنظیم کنید. تعداد کل صفحات در هر برگ = ردیف‌ها × ستون‌ها."
+title = "ردیف‌ها و ستون‌ها (حالت سفارشی)"
 
 [pageRemover]
 header = "حذف صفحات PDF"
@@ -4777,6 +5150,9 @@ title = "نکات"
 autoClose = "این پنجره به‌صورت خودکار بسته خواهد شد..."
 billingPeriod = "دوره صورتحساب"
 canCloseWindow = "اکنون می‌توانید این پنجره را ببندید."
+checkoutInstructions = "خرید خود را در پنجره مرورگری که همین حالا باز شد تکمیل کنید. پس از اتمام پرداخت، به اینجا برگردید و برای به‌روزرسانی اطلاعات صورتحساب روی دکمه زیر کلیک کنید."
+checkoutOpened = "فرآیند پرداخت در مرورگر باز شد"
+closeLater = "بعداً انجام می‌دهم"
 emailInvalid = "لطفاً یک آدرس ایمیل معتبر وارد کنید"
 enterpriseNote = "تعداد صندلی‌ها در مرحله پرداخت قابل تنظیم است (۱–۱۰۰۰)."
 error = "خطای پرداخت"
@@ -4798,6 +5174,7 @@ perMonth = "/ماه"
 perYear = "/سال"
 preparing = "در حال آماده‌سازی پرداخت شما..."
 redirecting = "در حال انتقال به تسویه‌حساب امن..."
+refreshBilling = "پرداخت را انجام دادم - صورتحساب را به‌روزرسانی کن"
 stripeNotConfigured = "Stripe پیکربندی نشده است"
 stripeNotConfiguredMessage = "یکپارچه‌سازی پرداخت Stripe پیکربندی نشده است. لطفاً با مدیر خود تماس بگیرید."
 success = "پرداخت با موفقیت انجام شد!"
@@ -4809,10 +5186,6 @@ upgradeCompleteMessage = "اشتراک شما با موفقیت ارتقا یا�
 upgradeSuccess = "پرداخت موفق بود! اشتراک شما ارتقا یافت. لایسنس روی سرورتان به‌روزرسانی شد. به‌زودی یک ایمیل تأیید دریافت می‌کنید."
 upgradeTitle = "ارتقا به {{planName}}"
 yearly = "سالانه"
-checkoutOpened = "فرآیند پرداخت در مرورگر باز شد"
-checkoutInstructions = "خرید خود را در پنجره مرورگری که همین حالا باز شد تکمیل کنید. پس از اتمام پرداخت، به اینجا برگردید و برای به‌روزرسانی اطلاعات صورتحساب روی دکمه زیر کلیک کنید."
-refreshBilling = "پرداخت را انجام دادم - صورتحساب را به‌روزرسانی کن"
-closeLater = "بعداً انجام می‌دهم"
 
 [payment.emailStage]
 continue = "ادامه"
@@ -5036,13 +5409,6 @@ prompt = "صفحه‌ای که می‌خواهید جدول استخراج شو�
 submit = "استخراج"
 title = "PDF به CSV"
 
-[PDFToXLSX]
-header = "تبدیل PDF به Excel"
-prompt = "صفحات برای استخراج جدول‌ها را انتخاب کنید"
-submit = "تبدیل"
-title = "تبدیل PDF به Excel (XLSX)"
-tags = "صفحه‌گسترده,excel,xlsx,جدول,استخراج,تبدیل"
-
 [PDFToHTML]
 credit = "این سرویس از pdftohtml برای تبدیل فایل استفاده می‌کند."
 header = "PDF به HTML"
@@ -5141,6 +5507,13 @@ title = "PDF به ورد"
 [PDFToWord.selectText]
 1 = "فرمت فایل خروجی"
 
+[PDFToXLSX]
+header = "تبدیل PDF به Excel"
+prompt = "صفحات برای استخراج جدول‌ها را انتخاب کنید"
+submit = "تبدیل"
+tags = "صفحه‌گسترده,excel,xlsx,جدول,استخراج,تبدیل"
+title = "تبدیل PDF به Excel (XLSX)"
+
 [PDFToXML]
 credit = "این سرویس از LibreOffice برای تبدیل فایل استفاده می‌کند."
 header = "PDF به XML"
@@ -5206,10 +5579,10 @@ manage = "مدیریت"
 perMonth = "/ماه"
 perSeat = "/صندلی"
 popular = "محبوب"
-selectPlan = "انتخاب پلن"
-selectCredits = "انتخاب میزان اعتبار"
-showComparison = "مقایسه همه قابلیت‌ها"
 purchase = "خرید"
+selectCredits = "انتخاب میزان اعتبار"
+selectPlan = "انتخاب پلن"
+showComparison = "مقایسه همه قابلیت‌ها"
 totalCost = "هزینه کل"
 upgrade = "ارتقا"
 withServer = "+ پلن سرور"
@@ -5218,19 +5591,29 @@ withServer = "+ پلن سرور"
 subtitle = "جزئیات اشتراک فعلی شما"
 title = "طرح فعال"
 
+[plan.api]
+large = "5,000 اعتبار"
+medium = "1,000 اعتبار"
+small = "500 اعتبار"
+xsmall = "100 اعتبار"
+
+[plan.apiPackages]
+subtitle = "اعتبار API را برای برنامه‌های خود خریداری کنید"
+title = "بسته‌های اعتبار API"
+
 [plan.availablePlans]
-subtitle = "طرحی را انتخاب کنید که با نیازهای شما سازگار است"
 loadError = "امکان بارگذاری قیمت طرح‌ها نیست. از مقادیر پیش‌فرض استفاده می‌شود."
+subtitle = "طرحی را انتخاب کنید که با نیازهای شما سازگار است"
 title = "طرح‌های موجود"
 
 [plan.enterprise]
-siteLicense = "مجوز سراسری"
 highlight1 = "قیمت‌گذاری سفارشی"
 highlight2 = "پشتیبانی اختصاصی"
 highlight3 = "جدیدترین قابلیت‌ها"
 name = "سازمانی"
 requiresServer = "نیازمند سرور"
 requiresServerMessage = "لطفاً پیش از ارتقا به Enterprise، ابتدا به پلن سرور ارتقا دهید."
+siteLicense = "مجوز سراسری"
 
 [plan.feature]
 api = "دسترسی API"
@@ -5302,16 +5685,6 @@ successMessage = "لایسنس شما با موفقیت فعال شد. اکنو�
 name = "تیم"
 siteLicense = "مجوز سراسری"
 
-[plan.api]
-large = "5,000 اعتبار"
-medium = "1,000 اعتبار"
-small = "500 اعتبار"
-xsmall = "100 اعتبار"
-
-[plan.apiPackages]
-subtitle = "اعتبار API را برای برنامه‌های خود خریداری کنید"
-title = "بسته‌های اعتبار API"
-
 [plan.trial]
 badge = "آزمایشی"
 continueWithFree = "ادامه با نسخه رایگان"
@@ -5326,77 +5699,6 @@ subscribeToPro = "اشتراک Pro تهیه کنید"
 subscriptionScheduled = "اشتراک زمان‌بندی شد - از {{date}} آغاز می‌شود"
 title = "آزمایش رایگان فعال است"
 
-[credits]
-enableOverageBilling = "فعال‌سازی صورت‌حساب اضافه‌مصرف"
-maybeLater = "بعداً"
-upgrade = "ارتقا"
-
-[credits.modal]
-advancedMonitoring = "پایش پیشرفته"
-allInOneWorkspace = "فضای کاری یکپارچه PDF (نمایشگر، ابزارها و عامل)"
-apiSandbox = "محیط آزمایشی API"
-contactSales = "تماس با فروش"
-creditsRemaining = "{{current}} از {{total}} باقیمانده"
-creditsThisMonth = "اعتبارهای ماهانه"
-current = "طرح فعلی"
-customPricing = "سفارشی"
-customSmartFolders = "پوشه‌های هوشمند سفارشی"
-dedicatedSupportSlas = "پشتیبانی اختصاصی و SLAها"
-enterpriseSubscription = "سازمانی"
-everythingInCredits = "همه امکانات طرح Credits، به‌علاوه:"
-everythingInFree = "همه امکانات طرح رایگان، به‌علاوه:"
-fasterThroughput = "توان عبوری ۱۰ برابری"
-forRegularWork = "برای کارهای معمول PDF:"
-freeTier = "طرح رایگان"
-fullyPrivateFiles = "فایل‌ها کاملاً خصوصی"
-largeFileProcessing = "پردازش فایل‌های بزرگ"
-managedMemberMessage = "شما از طریق تیم خود به اعتبارها دسترسی نامحدود دارید. در صورت نیاز به کمک، لطفاً با رهبر تیم خود تماس بگیرید."
-managedMemberTitle = "اعتبار نامحدود"
-meteringBillingNote = "اعتبارهای اضافه‌مصرف به‌صورت ماهانه همراه با اشتراک تیم شما صورتحساب می‌شوند. می‌توانید هر زمان در تنظیمات حساب، مصرف خود را پیگیری کنید."
-meteringExplanation = "طرح تیم شما شامل {{credits}} اعتبار در ماه است. وقتی تمام شوند، صورت‌حساب اضافه‌مصرف به‌طور خودکار اعتبارهای بیشتری فراهم می‌کند تا هرگز کارتان متوقف نشود."
-meteringIncluded = "{{credits}} اعتبار/ماه همراه با طرح تیم"
-meteringNoCommitment = "بدون تعهد، هر زمان بخواهید لغو کنید"
-meteringNeverRunOut = "هرگز اعتبارتان تمام نمی‌شود"
-meteringPayAsYouGo = "فقط به‌اندازه استفاده پرداخت کنید"
-meteringPrice = "اعتبارهای اضافی با نرخ {{price}} به‌ازای هر اعتبار"
-meteringTitle = "صورت‌حساب اضافه‌مصرف بر اساس میزان استفاده"
-monthlyCredits = "اعتبارهای ماهانه"
-orgWideAccess = "کنترل‌های دسترسی در سطح سازمان"
-overage = "اضافه‌مصرف"
-perMonth = "/ماه"
-popular = "محبوب"
-premiumAiModels = "مدل‌های هوش مصنوعی پریمیوم"
-prioritySupport = "پشتیبانی اولویت‌دار"
-privateDocCloud = "ابر اسناد خصوصی"
-ragFineTuning = "RAG + fine-tuning"
-secureApiAccess = "دسترسی امن API"
-selfHostLink = "مرور مستندات و طرح‌ها"
-selfHostPrompt = "می‌خواهید خود میزبانی کنید؟"
-standardThroughput = "توان عبوری استاندارد"
-subtitle = "ارتقا به طرح تیم برای ۱۰ برابر اعتبار و پردازش سریع‌تر."
-subtitlePro = "صورت‌حساب اضافه‌مصرف را فعال کنید تا هرگز اعتبارتان تمام نشود."
-teamLeaderOnly = "فقط رهبر تیم می‌تواند صورت‌حساب اضافه‌مصرف را فعال کند"
-teamSubscription = "تیم"
-titleExhausted = "اعتبار رایگان خود را مصرف کرده‌اید"
-titleExhaustedPro = "اعتبار شما تمام شده است"
-unlimitedApiAccess = "دسترسی نامحدود به API"
-unlimitedMonthlyCredits = "مجوز سراسری"
-unlimitedSeats = "کاربران نامحدود"
-
-[credits.modal.features]
-everythingInCredits = "همه امکانات طرح Credits، به‌علاوه:"
-everythingInFree = "همه امکانات طرح رایگان، به‌علاوه:"
-forRegularWork = "برای کارهای معمول PDF:"
-
-[credits.insufficient]
-brief = "اعتبار کافی نیست. شما به {{required}} اعتبار نیاز دارید اما {{current}} اعتبار دارید."
-freeTier = "برای ۱۰ برابر اعتبار بیشتر و صورت‌حساب اضافه‌مصرف نامحدود، به طرح تیم ارتقا دهید."
-managedMember = "لطفاً برای دریافت کمک با رهبر تیم خود تماس بگیرید."
-message = "اعتبار کافی برای اجرای {{tool}} ندارید. در حال حاضر {{current}} اعتبار دارید."
-messageWithAmount = "برای اجرای {{tool}} به {{required}} اعتبار نیاز دارید، اما فقط {{current}} اعتبار دارید."
-teamMember = "صورت‌حساب اضافه‌مصرف را فعال کنید تا هرگز اعتبارتان تمام نشود."
-title = "اعتبار کافی نیست"
-
 [printFile]
 header = "چاپ فایل به چاپگر"
 submit = "چاپ"
@@ -5406,21 +5708,274 @@ title = "چاپ فایل"
 1 = "انتخاب فایل برای چاپ"
 2 = "نام چاپگر را وارد کنید"
 
+[provider.googledrive]
+name = "Google Drive"
+scope = "وارد کردن فایل"
+
+[provider.googledrive.apiKey]
+description = "Google API Key برای Google Picker API از Google Cloud Console"
+label = "API Key"
+
+[provider.googledrive.appId]
+description = "Google Drive App ID از Google Cloud Console"
+label = "App ID"
+
+[provider.googledrive.clientId]
+description = "Google OAuth 2.0 Client ID از Google Cloud Console"
+label = "Client ID"
+
+[provider.googledrive.enabled]
+description = "اجازه دهید کاربران مستقیماً از Google Drive فایل وارد کنند"
+label = "فعال‌سازی انتخاب‌گر فایل Google Drive"
+
+[provider.oauth2.generic]
+name = "OAuth2 عمومی"
+scope = "SSO"
+
+[provider.oauth2.generic.autoCreateUser]
+description = "ایجاد خودکار حساب کاربری در اولین ورود با OAuth2"
+label = "ایجاد خودکار کاربران"
+
+[provider.oauth2.generic.blockRegistration]
+description = "ممانعت از ثبت‌نام کاربر جدید از طریق OAuth2"
+label = "مسدودسازی ثبت‌نام"
+
+[provider.oauth2.generic.clientId]
+description = "Client ID مربوط به OAuth2 از ارائه‌دهنده شما"
+label = "Client ID"
+
+[provider.oauth2.generic.clientSecret]
+description = "Client Secret مربوط به OAuth2 از ارائه‌دهنده شما"
+label = "Client Secret"
+
+[provider.oauth2.generic.enabled]
+description = "فعال‌سازی احراز هویت با ارائه‌دهنده سفارشی OAuth2"
+label = "فعال‌سازی OAuth2 عمومی"
+
+[provider.oauth2.generic.issuer]
+description = "ارائه‌دهنده‌ای که از OpenID Connect Discovery (/.well-known/openid-configuration) پشتیبانی می‌کند"
+label = "نشانی URL صادرکننده"
+
+[provider.oauth2.generic.provider]
+description = "نام ارائه‌دهنده OAuth2 شما (مثلاً Azure AD، Okta)"
+label = "نام ارائه‌دهنده"
+
+[provider.oauth2.generic.scopes]
+description = "Scopeهای OAuth2 جداشده با ویرگول"
+label = "Scopeها"
+
+[provider.oauth2.generic.useAsUsername]
+description = "فیلدی برای استفاده به‌عنوان نام کاربری"
+label = "استفاده به‌عنوان نام کاربری"
+
+[provider.oauth2.github]
+scope = "احراز هویت ورود"
+
+[provider.oauth2.github.clientId]
+description = "Client ID مربوط به OAuth2 از GitHub Developer Settings"
+label = "Client ID"
+
+[provider.oauth2.github.clientSecret]
+description = "Client Secret مربوط به OAuth2 از GitHub Developer Settings"
+label = "Client Secret"
+
+[provider.oauth2.github.scopes]
+description = "Scopeهای OAuth2 جداشده با ویرگول"
+label = "Scopeها"
+
+[provider.oauth2.github.useAsUsername]
+description = "فیلدی که به‌عنوان نام کاربری استفاده شود (email، login، name)"
+label = "استفاده به‌عنوان نام کاربری"
+
+[provider.oauth2.google]
+scope = "احراز هویت ورود"
+
+[provider.oauth2.google.clientId]
+description = "Client ID مربوط به OAuth2 از Google Cloud Console"
+label = "Client ID"
+
+[provider.oauth2.google.clientSecret]
+description = "Client Secret مربوط به OAuth2 از Google Cloud Console"
+label = "Client Secret"
+
+[provider.oauth2.google.scopes]
+description = "Scopeهای OAuth2 جداشده با ویرگول"
+label = "Scopeها"
+
+[provider.oauth2.google.useAsUsername]
+description = "فیلدی که به‌عنوان نام کاربری استفاده شود (email، name، given_name، family_name)"
+label = "استفاده به‌عنوان نام کاربری"
+
+[provider.oauth2.keycloak]
+scope = "SSO"
+
+[provider.oauth2.keycloak.clientId]
+description = "Client ID مربوط به OAuth2 از Keycloak"
+label = "Client ID"
+
+[provider.oauth2.keycloak.clientSecret]
+description = "Client Secret مربوط به OAuth2 از Keycloak"
+label = "Client Secret"
+
+[provider.oauth2.keycloak.issuer]
+description = "نشانی URL نقطه OpenID Connect Discovery قلمرو Keycloak"
+label = "نشانی URL صادرکننده"
+
+[provider.oauth2.keycloak.scopes]
+description = "Scopeهای OAuth2 جداشده با ویرگول"
+label = "Scopeها"
+
+[provider.oauth2.keycloak.useAsUsername]
+description = "فیلدی که به‌عنوان نام کاربری استفاده شود (email، name، given_name، family_name، preferred_username)"
+label = "استفاده به‌عنوان نام کاربری"
+
+[provider.saml2]
+name = "SAML2"
+scope = "SSO (SAML)"
+
+[provider.saml2.autoCreateUser]
+description = "ایجاد خودکار حساب‌های کاربری در اولین ورود با SAML2"
+label = "ایجاد خودکار کاربران"
+
+[provider.saml2.blockRegistration]
+description = "ممانعت از ثبت‌نام کاربر جدید از طریق SAML2"
+label = "مسدودسازی ثبت‌نام"
+
+[provider.saml2.enabled]
+description = "فعال‌سازی احراز هویت SAML2 (فقط سازمانی)"
+label = "فعال‌سازی SAML2"
+
+[provider.saml2.idpCert]
+description = "مسیر گواهی (مثلاً classpath:okta.cert)"
+label = "گواهی IDP"
+
+[provider.saml2.idpIssuer]
+description = "شناسه ارائه‌دهنده شما"
+label = "صادرکننده IDP"
+
+[provider.saml2.idpMetadataUri]
+description = "URI فراداده ارائه‌دهنده شما"
+label = "IDP Metadata URI"
+
+[provider.saml2.idpSingleLoginUrl]
+description = "URL برای آغاز SSO"
+label = "نشانی ورود تکی IDP"
+
+[provider.saml2.idpSingleLogoutUrl]
+description = "URL برای آغاز SLO"
+label = "نشانی خروج تکی IDP"
+
+[provider.saml2.privateKey]
+description = "مسیر کلید خصوصی شما"
+label = "کلید خصوصی"
+
+[provider.saml2.provider]
+description = "نام ارائه‌دهنده SAML2 شما"
+label = "نام ارائه‌دهنده"
+
+[provider.saml2.registrationId]
+description = "نام اپلیکیشن ارائه‌دهنده سرویس (SP) شما"
+label = "شناسه ثبت‌نام"
+
+[provider.saml2.spCert]
+description = "مسیر گواهی امضای شما"
+label = "گواهی SP"
+
+[provider.smtp]
+name = "ایمیل SMTP"
+scope = "اعلان‌های ایمیلی"
+
+[provider.smtp.enabled]
+description = "فعال‌سازی اعلان‌های ایمیلی و قابلیت SMTP"
+label = "فعال‌سازی ایمیل"
+
+[provider.smtp.from]
+description = "نشانی ایمیلی که به‌عنوان فرستنده استفاده می‌شود"
+label = "نشانی فرستنده"
+
+[provider.smtp.host]
+description = "نام میزبان یا نشانی IP سرور SMTP شما"
+label = "میزبان SMTP"
+
+[provider.smtp.password]
+description = "گذرواژه برای احراز هویت SMTP"
+label = "گذرواژه SMTP"
+
+[provider.smtp.port]
+description = "شماره درگاه برای اتصال SMTP (معمولاً 25، 465 یا 587)"
+label = "درگاه SMTP"
+
+[provider.smtp.username]
+description = "نام کاربری برای احراز هویت SMTP"
+label = "نام کاربری SMTP"
+
 [quickAccess]
+access = "Access"
+accessAddPerson = "Add another person"
+accessBack = "Back"
+accessCopyLink = "Copy link"
+accessEmail = "Email Address"
+accessEmailPlaceholder = "name@company.com"
+accessFileLabel = "File"
+accessGeneral = "General Access"
+accessInviteTitle = "Invite People"
+accessOwner = "Owner"
+accessPanel = "Document access"
+accessPeople = "People with access"
+accessRemove = "Remove"
+accessRestricted = "Restricted"
+accessRestrictedHint = "Only people with access can open"
+accessRole = "Role"
+accessRoleCommenter = "Commenter"
+accessRoleEditor = "Editor"
+accessRoleViewer = "Viewer"
+accessSelectedFile = "Selected file"
+accessSendInvite = "Send Invite"
+accessTitle = "Document Access"
+accessYou = "You"
 account = "حساب"
+activeSessions = "Active Sessions"
+activeTab = "Active"
 activity = "فعالیت"
 adminSettings = "تنظیمات مدیر"
+allSessions = "All Sessions"
 allTools = "All Tools"
 automate = "اتوماسیون"
+back = "Back"
+certSign = "Certificate Sign"
+completedSessions = "Completed Sessions"
+completedTab = "Completed"
 config = "پیکربندی"
+createNew = "Create New Request"
+createSession = "Create Signing Request"
+dueDate = "Due date (optional)"
 files = "فایل‌ها"
+filterDeclined = "Declined"
+filterMine = "Mine"
+filterOverdue = "Overdue"
+filterSigned = "Signed"
 help = "راهنما"
+newRequest = "New Request"
+noActiveSessions = "No pending sign requests or active sessions"
+noCompletedSessions = "No completed sessions"
+noFile = "No file selected"
 read = "خواندن"
 reader = "نمایشگر"
+refresh = "Refresh"
+requestSignatures = "Request Signatures"
+searchDocuments = "Search documents…"
+selectedFile = "Selected file"
+selectSingleFileToRequest = "Select a single PDF file to request signatures"
+selectUsers = "Select users to sign"
+selectUsersPlaceholder = "Choose participants..."
+sendingRequest = "Sending..."
 settings = "تنظیمات"
 showMeAround = "راهنمایی‌ام کن"
 sign = "امضا"
+signatureRequests = "Signature Requests"
+signYourself = "Sign Yourself"
 tours = "تورها"
+wetSign = "Add Signature"
 
 [quickAccess.helpMenu]
 adminTour = "تور مدیریت"
@@ -5461,15 +6016,15 @@ title = "کلمات برای پنهان‌سازی"
 failed = "هنگام پنهان‌سازی PDF خطایی رخ داد."
 
 [redact.manual]
+activate = "فعال‌سازی ابزار پوشاندن"
+active = "حالت پوشاندن فعال است"
 apply = "اعمال"
 applyChanges = "اعمال تغییرات"
 applyRedactions = "Apply Redactions"
 applyWarning = "⚠️ اعمال دائمی، قابل بازگشت نیست و داده‌های زیرین حذف خواهند شد"
 boxRedaction = "پنهان‌سازی با ترسیم کادر"
-colourPicker = "انتخابگر رنگ"
 colorLabel = "رنگ پوشاندن"
-active = "حالت پوشاندن فعال است"
-activate = "فعال‌سازی ابزار پوشاندن"
+colourPicker = "انتخابگر رنگ"
 controlsTitle = "کنترل‌های سانسور دستی"
 convertPDFToImageLabel = "تبدیل PDF به PDF-Image (برای حذف متن پشت کادر استفاده می‌شود)"
 export = "صادر کردن"
@@ -5865,6 +6420,45 @@ title = "کنتراست بالا"
 text = "تمام رنگ‌های PDF را کاملاً وارونه می‌کند و اثری شبیه نگاتیو ایجاد می‌کند. برای ساخت نسخه‌های حالت تاریک اسناد یا کاهش فشار چشم در نور کم مفید است."
 title = "وارونه‌سازی همه رنگ‌ها"
 
+[rightRail]
+annotations = "حاشیه‌نویسی‌ها"
+applyRedactionsFirst = "ابتدا سانسورها را اعمال کنید"
+closePdf = "بستن PDF"
+closeSelected = "بستن فایل‌های انتخاب‌شده"
+deleteSelected = "حذف صفحات انتخاب‌شده"
+deselectAll = "لغو انتخاب همه"
+downloadAll = "دانلود همه"
+downloadSelected = "دانلود فایل‌های انتخاب‌شده"
+draw = "رسم"
+exitRedaction = "خروج از حالت سانسور"
+exportAll = "برون‌بری PDF"
+exportSelected = "برون‌بری صفحات انتخاب‌شده"
+formFill = "پر کردن فرم"
+language = "زبان"
+panMode = "حالت پیمایش"
+print = "چاپ PDF"
+readAloud = "بلندخوانی"
+readAloudLanguage = "زبان"
+readAloudSpeed = "سرعت"
+redact = "سانسور"
+rotateLeft = "چرخش به چپ"
+rotateRight = "چرخش به راست"
+ruler = "خط‌کش / اندازه‌گیری"
+save = "ذخیره"
+saveAll = "ذخیره همه"
+saveAs = "ذخیره به‌صورت"
+saveChanges = "ذخیره تغییرات"
+search = "جستجوی PDF"
+selectAll = "انتخاب همه"
+selectByNumber = "انتخاب بر اساس شماره صفحات"
+selectLanguage = "انتخاب زبان"
+toggleAnnotations = "تغییر وضعیت نمایش حاشیه‌نویسی‌ها"
+toggleAttachments = "نمایش/پنهان‌کردن پیوست‌ها"
+toggleBookmarks = "نمایش/پنهان‌کردن نشانک‌ها"
+toggleComments = "نظرات"
+toggleSidebar = "تغییر وضعیت نوار کناری"
+toggleTheme = "تغییر تم"
+
 [rotate]
 rotateLeft = "چرخش پادساعت‌گرد"
 rotateRight = "چرخش ساعت‌گرد"
@@ -5887,32 +6481,6 @@ text = "صفحات PDF خود را در گام‌های ۹۰ درجه‌ای ب�
 
 [rotate.tooltip.header]
 title = "نمای کلی تنظیمات چرخش"
-
-[timestampPdf]
-completed = "PDF با موفقیت مُهر زمانی شد"
-desc = "با استفاده از یک سرور Time Stamp Authority (TSA) مورد اعتماد، مُهر زمانی RFC 3161 را به PDF خود اضافه کنید."
-filenamePrefix = "timestamped"
-results = "نتایج مُهر زمانی"
-submit = "اعمال مُهر زمانی"
-title = "مُهر زمانی PDF"
-
-[timestampPdf.error]
-failed = "هنگام مُهر زمانی PDF خطایی رخ داد."
-generic = "مهر زمانی ناموفق بود"
-
-[timestampPdf.files]
-placeholder = "برای شروع، یک فایل PDF را در نمای اصلی انتخاب کنید"
-
-[timestampPdf.options]
-note = "فقط هش SHA-256 سند شما به سرور TSA ارسال می‌شود؛ خود فایل PDF هرگز به سرور TSA ارسال نمی‌شود."
-title = "سرور مُهر زمانی (TSA)"
-
-[timestampPdf.options.tsaUrl]
-desc = "یک مرجع مُهر زمانی مورد اعتماد انتخاب کنید"
-label = "انتخاب سرور TSA"
-
-[timestampPdf.steps]
-settings = "تنظیمات"
 
 [sanitize]
 completed = "پاک‌سازی با موفقیت انجام شد"
@@ -6050,11 +6618,44 @@ toolNotAvailableLocally = "سرور Stirling-PDF شما آفلاین است و \
 expired = "نشست شما به پایان رسیده است. لطفاً صفحه را تازه‌سازی کرده و دوباره تلاش کنید."
 refreshPage = "تازه‌سازی صفحه"
 
+[sessionManagement.tooltip]
+header = "Managing Signing Sessions"
+
+[sessionManagement.tooltip.addParticipants]
+bullet1 = "New participants added to the end of signing order"
+bullet2 = "Cannot add participants after session is finalized"
+bullet3 = "Each participant receives a notification when it's their turn"
+description = "You can add more participants to an active session at any time before finalization."
+title = "Adding Participants"
+
+[sessionManagement.tooltip.finalization]
+bullet1 = "<b>Full finalization</b>: All participants have signed"
+bullet2 = "<b>Partial finalization</b>: Some participants haven't signed yet"
+bullet3 = "Unsigned participants will be excluded from the final document"
+bullet4 = "Once finalized, you can load the signed PDF into active files"
+description = "Finalization combines all signatures into a single signed PDF. This action cannot be undone."
+title = "Session Finalization"
+
+[sessionManagement.tooltip.participantRemoval]
+bullet1 = "Cannot remove participants who have already signed"
+bullet2 = "Removed participants no longer receive notifications"
+bullet3 = "Signing order adjusts automatically"
+description = "Participants can be removed from sessions before they sign."
+title = "Removing Participants"
+
+[sessionManagement.tooltip.signatureOrder]
+bullet1 = "Each signature is applied sequentially to the PDF"
+bullet2 = "Later signers can see earlier signatures"
+bullet3 = "Critical for approval workflows and legal chains of custody"
+description = "The order you specify when creating the session determines who signs first."
+title = "Signature Order"
+
 [settings.configuration]
 advanced = "پیشرفته"
 database = "پایگاه داده"
 endpoints = "نقاط پایانی"
 features = "قابلیت‌ها"
+storageSharing = "File Storage & Sharing"
 systemSettings = "تنظیمات سیستم"
 title = "پیکربندی"
 
@@ -6070,70 +6671,6 @@ user = "وارد شده با"
 local = "فقط محلی"
 saas = "Stirling Cloud"
 selfhosted = "خودمیزبان"
-
-[settings.planBilling]
-currentPlan = "طرح فعلی"
-loading = "در حال بارگذاری اطلاعات صورتحساب..."
-notAvailable = "بخش طرح و صورتحساب فقط هنگام اتصال به Stirling Cloud (حالت SaaS) در دسترس است."
-title = "طرح و صورتحساب"
-
-[settings.planBilling.billing]
-manageBilling = "مدیریت صورتحساب"
-nextBillingDate = "تاریخ صورتحساب بعدی"
-overageCost = "هزینه اضافه‌مصرف فعلی: {{amount}} ({{credits}} اعتبار)"
-
-[settings.planBilling.credits]
-estimatedCost = "هزینه تخمینی: {{amount}}"
-freeTierInfo = "طرح رایگان شامل {{freeCredits}} اعتبار در ماه است. برای {{teamCredits}} اعتبار/ماه و صورت‌حساب اضافه‌مصرفِ پرداخت به‌اندازه استفاده، به طرح تیم ارتقا دهید."
-included = "{{count}} اعتبار/ماه (شامل)"
-noOverage = "در این ماه هزینه اضافه‌مصرف ندارید. شما در حال استفاده از {{count}} اعتبارِ مشمول خود هستید."
-overage = "+ {{count}} اضافه‌مصرف"
-overageInfo = "اعتبارهای اضافه‌مصرف با نرخ {{price}} به‌ازای هر اعتبار صورتحساب می‌شوند. فقط بابت مصرف فراتر از سهمیه ماهانه خود پرداخت خواهید کرد."
-title = "مصرف اعتبار"
-
-[settings.planBilling.errors]
-fetchFailed = "امکان بازیابی داده‌های صورتحساب نیست"
-retry = "تلاش مجدد"
-
-[settings.planBilling.status]
-active = "فعال"
-canceled = "لغوشده"
-pastDue = "عقب‌افتاده"
-trial = "آزمایشی"
-
-[settings.planBilling.tier]
-enterprise = "سازمانی"
-enterpriseDescription = "ویژگی‌ها و پشتیبانی سازمانی سفارشی"
-free = "رایگان"
-freeDescription = "۵۰ اعتبار در ماه"
-team = "تیم"
-teamBadge = "تیم"
-teamDescription = "۵۰۰ اعتبار/ماه شامل، صورت‌حساب خودکار اضافه‌مصرف برای خدمت بی‌وقفه"
-teamTooltipCredits = "طرح تیم شامل {{credits}} اعتبار/ماه است."
-teamTooltipFineprint = "فقط برای مصرف فراتر از اعتبارهای مشمول پرداخت کنید."
-teamTooltipOverage = "صورت‌حساب خودکار اضافه‌مصرف با نرخ {{price}}/اعتبار، سرویس بی‌وقفه را تضمین می‌کند."
-
-[settings.planBilling.team]
-managedByTeam = "توسط تیم مدیریت می‌شود"
-memberCount = "{{count}} عضو تیم"
-
-[settings.planBilling.trial]
-daysRemaining = "{{days}} روز باقی‌مانده"
-daysRemainingFull = "دوره آزمایشی شما تا {{days}} روز دیگر به پایان می‌رسد"
-endDate = "انقضا: {{date}}"
-endsOn = "پایان دوره آزمایشی"
-title = "آزمایشی رایگان فعال است"
-
-[settings.planBilling.upgrade]
-cta = "ارتقا به طرح تیم"
-featureApi = "دسترسی API برای خودکارسازی"
-featureCredits = "{{teamCredits}} اعتبار در ماه (در مقابل {{freeCredits}} در طرح رایگان)"
-featureMembers = "اعضای تیم نامحدود"
-featureSupport = "پشتیبانی اولویت‌دار"
-featureThroughput = "توان عبوری پردازش سریع‌تر"
-opensInBrowser = "برای تکمیل ارتقا در مرورگر باز می‌شود"
-subtitle = "ارتقا به طرح تیم برای:"
-title = "ارتقا طرح شما"
 
 [settings.developer]
 apiKeys = "کلیدهای API"
@@ -6217,6 +6754,70 @@ plan = "طرح"
 title = "مجوزها و آنالیتیکس"
 usageAnalytics = "آنالیتیکس استفاده"
 
+[settings.planBilling]
+currentPlan = "طرح فعلی"
+loading = "در حال بارگذاری اطلاعات صورتحساب..."
+notAvailable = "بخش طرح و صورتحساب فقط هنگام اتصال به Stirling Cloud (حالت SaaS) در دسترس است."
+title = "طرح و صورتحساب"
+
+[settings.planBilling.billing]
+manageBilling = "مدیریت صورتحساب"
+nextBillingDate = "تاریخ صورتحساب بعدی"
+overageCost = "هزینه اضافه‌مصرف فعلی: {{amount}} ({{credits}} اعتبار)"
+
+[settings.planBilling.credits]
+estimatedCost = "هزینه تخمینی: {{amount}}"
+freeTierInfo = "طرح رایگان شامل {{freeCredits}} اعتبار در ماه است. برای {{teamCredits}} اعتبار/ماه و صورت‌حساب اضافه‌مصرفِ پرداخت به‌اندازه استفاده، به طرح تیم ارتقا دهید."
+included = "{{count}} اعتبار/ماه (شامل)"
+noOverage = "در این ماه هزینه اضافه‌مصرف ندارید. شما در حال استفاده از {{count}} اعتبارِ مشمول خود هستید."
+overage = "+ {{count}} اضافه‌مصرف"
+overageInfo = "اعتبارهای اضافه‌مصرف با نرخ {{price}} به‌ازای هر اعتبار صورتحساب می‌شوند. فقط بابت مصرف فراتر از سهمیه ماهانه خود پرداخت خواهید کرد."
+title = "مصرف اعتبار"
+
+[settings.planBilling.errors]
+fetchFailed = "امکان بازیابی داده‌های صورتحساب نیست"
+retry = "تلاش مجدد"
+
+[settings.planBilling.status]
+active = "فعال"
+canceled = "لغوشده"
+pastDue = "عقب‌افتاده"
+trial = "آزمایشی"
+
+[settings.planBilling.team]
+managedByTeam = "توسط تیم مدیریت می‌شود"
+memberCount = "{{count}} عضو تیم"
+
+[settings.planBilling.tier]
+enterprise = "سازمانی"
+enterpriseDescription = "ویژگی‌ها و پشتیبانی سازمانی سفارشی"
+free = "رایگان"
+freeDescription = "۵۰ اعتبار در ماه"
+team = "تیم"
+teamBadge = "تیم"
+teamDescription = "۵۰۰ اعتبار/ماه شامل، صورت‌حساب خودکار اضافه‌مصرف برای خدمت بی‌وقفه"
+teamTooltipCredits = "طرح تیم شامل {{credits}} اعتبار/ماه است."
+teamTooltipFineprint = "فقط برای مصرف فراتر از اعتبارهای مشمول پرداخت کنید."
+teamTooltipOverage = "صورت‌حساب خودکار اضافه‌مصرف با نرخ {{price}}/اعتبار، سرویس بی‌وقفه را تضمین می‌کند."
+
+[settings.planBilling.trial]
+daysRemaining = "{{days}} روز باقی‌مانده"
+daysRemainingFull = "دوره آزمایشی شما تا {{days}} روز دیگر به پایان می‌رسد"
+endDate = "انقضا: {{date}}"
+endsOn = "پایان دوره آزمایشی"
+title = "آزمایشی رایگان فعال است"
+
+[settings.planBilling.upgrade]
+cta = "ارتقا به طرح تیم"
+featureApi = "دسترسی API برای خودکارسازی"
+featureCredits = "{{teamCredits}} اعتبار در ماه (در مقابل {{freeCredits}} در طرح رایگان)"
+featureMembers = "اعضای تیم نامحدود"
+featureSupport = "پشتیبانی اولویت‌دار"
+featureThroughput = "توان عبوری پردازش سریع‌تر"
+opensInBrowser = "برای تکمیل ارتقا در مرورگر باز می‌شود"
+subtitle = "ارتقا به طرح تیم برای:"
+title = "ارتقا طرح شما"
+
 [settings.policiesPrivacy]
 legal = "حقوقی"
 privacy = "حریم خصوصی"
@@ -6253,6 +6854,9 @@ security = "امنیت"
 telegram = "Telegram"
 title = "امنیت و احراز هویت"
 
+[settings.team]
+title = "تیم"
+
 [settings.tooltips]
 enableLoginFirst = "ابتدا حالت ورود را فعال کنید"
 requiresEnterprise = "به لایسنس Enterprise نیاز دارد"
@@ -6262,21 +6866,6 @@ people = "افراد"
 teams = "تیم‌ها"
 title = "فضای کاری"
 
-[settings.team]
-title = "تیم"
-
-[localMode]
-toolUnavailable = "این ابزار به حساب کاربری نیاز دارد. برای استفاده، به Stirling Cloud وارد شوید یا به یک سرور خودمیزبان متصل شوید."
-
-[localMode.banner]
-message = "برای دسترسی به همه ابزارها وارد شوید."
-signIn = "ورود"
-title = "در حال اجرا به‌صورت محلی"
-
-[localMode.toolPicker]
-message = "برای دسترسی به همه ابزارها وارد شوید."
-signIn = "ورود"
-
 [setup]
 description = "با انتخاب نحوه استفاده از Stirling PDF شروع کنید"
 welcome = "به Stirling PDF خوش آمدید"
@@ -6284,7 +6873,6 @@ welcome = "به Stirling PDF خوش آمدید"
 [setup.login]
 connectingTo = "در حال اتصال به:"
 hideInstructions = "مخفی کردن دستورالعمل‌ها"
-skipSignIn = "ادامه بدون ورود"
 instructions = "برای فعال‌سازی ورود در سرور Stirling PDF خود:"
 instructionsEnvVar = "متغیر محیطی را تنظیم کنید:"
 instructionsOrYml = "یا در settings.yml:"
@@ -6294,6 +6882,7 @@ orContinueWith = "یا با ایمیل ادامه دهید"
 serverRequirement = "توجه: سرور باید ورود را فعال کرده باشد."
 showInstructions = "نحوه فعال‌سازی؟"
 signInWith = "ورود با"
+skipSignIn = "ادامه بدون ورود"
 sso = "ورود یکپارچه"
 submit = "ورود"
 subtitle = "برای ادامه، اطلاعات کاربری خود را وارد کنید"
@@ -6529,6 +7118,46 @@ saved = "ذخیره‌شده"
 text = "متن"
 title = "نوع امضا"
 
+[signatureSettings.tooltip]
+header = "Signature Appearance Settings"
+
+[signatureSettings.tooltip.location]
+bullet1 = "Examples: \"New York, USA\", \"London Office\", \"Remote\""
+bullet2 = "Not the same as page position"
+bullet3 = "May be required for certain legal jurisdictions"
+description = "Optional geographic location where the signature was applied. Stored in certificate metadata."
+title = "Signature Location"
+
+[signatureSettings.tooltip.logo]
+bullet1 = "Displayed alongside signature and text"
+bullet2 = "Supports PNG, JPG formats"
+bullet3 = "Enhances professional appearance"
+description = "Add a company logo to visible signatures for branding and authenticity."
+title = "Company Logo"
+
+[signatureSettings.tooltip.reason]
+bullet1 = "Examples: \"Approval\", \"Contract Agreement\", \"Review Complete\""
+bullet2 = "Visible in PDF signature properties"
+bullet3 = "Useful for audit trails and compliance"
+description = "Optional text explaining why the document is being signed. Stored in certificate metadata."
+title = "Signature Reason"
+
+[signatureSettings.tooltip.visibility]
+bullet1 = "<b>Visible</b>: Signature appears on PDF with custom appearance"
+bullet2 = "<b>Invisible</b>: Certificate embedded without visual mark"
+bullet3 = "Invisible signatures still provide cryptographic validation"
+description = "Controls whether the signature is visible on the document or embedded invisibly."
+title = "Signature Visibility"
+
+[signRequest]
+declined = "Sign request declined"
+fetchFailed = "Failed to load sign request"
+signed = "Document signed successfully"
+
+[signSession]
+created = "Signing request sent"
+createFailed = "Failed to create signing request"
+
 [signup]
 accountCreatedSuccessfully = "حساب با موفقیت ایجاد شد! اکنون می‌توانید وارد شوید."
 alreadyHaveAccount = "از قبل حساب دارید؟ وارد شوید"
@@ -6608,15 +7237,15 @@ desc = "تفکیک خودکار با برگه‌های جداکننده"
 name = "جداکننده صفحه"
 tooltip = "از برگه‌های جداکننده QR بین اسناد هنگام اسکن استفاده کنید"
 
-[split.methods.byPoster]
-name = "قطعات قابل چاپ"
-desc = "تقسیم صفحات بزرگ به اندازه‌های قابل چاپ"
-tooltip = "تقسیم صفحات بزرگ به قطعات کوچک‌تر مناسب چاپ روی کاغذ استاندارد (A4، Letter و غیره)"
-
 [split.methods.byPages]
 desc = "استخراج صفحات خاص (1,3,5-10)"
 name = "شماره صفحات"
 tooltip = "شماره صفحات را با کاما جدا کنید یا بازه‌ها را با خط تیره وارد کنید"
+
+[split.methods.byPoster]
+desc = "تقسیم صفحات بزرگ به اندازه‌های قابل چاپ"
+name = "قطعات قابل چاپ"
+tooltip = "تقسیم صفحات بزرگ به قطعات کوچک‌تر مناسب چاپ روی کاغذ استاندارد (A4، Letter و غیره)"
 
 [split.methods.bySections]
 desc = "تقسیم صفحات به بخش‌های شبکه‌ای"
@@ -6644,27 +7273,27 @@ title = "روش تفکیک خود را انتخاب کنید"
 text = "نحوه تفکیک سند PDF خود را انتخاب کنید. هر روش برای موارد استفاده و انواع سند متفاوتی بهینه شده است."
 title = "انتخاب روش تفکیک"
 
+[split.poster]
+rightToLeft = "تقسیم از راست به چپ"
+
+[split.poster.pageSize]
+description = "اندازه صفحات خروجی برای چاپ"
+label = "اندازه صفحه هدف"
+
+[split.poster.xFactor]
+description = "تعداد ستون‌ها برای تقسیم هر صفحه"
+label = "تقسیمات افقی"
+
+[split.poster.yFactor]
+description = "تعداد ردیف‌ها برای تقسیم هر صفحه"
+label = "تقسیمات عمودی"
+
 [split.settings]
 selectMethodFirst = "لطفاً ابتدا یک روش تفکیک انتخاب کنید"
 
 [split.steps]
 chooseMethod = "انتخاب روش"
 settings = "تنظیمات"
-
-[split.poster]
-rightToLeft = "تقسیم از راست به چپ"
-
-[split.poster.pageSize]
-label = "اندازه صفحه هدف"
-description = "اندازه صفحات خروجی برای چاپ"
-
-[split.poster.xFactor]
-label = "تقسیمات افقی"
-description = "تعداد ستون‌ها برای تقسیم هر صفحه"
-
-[split.poster.yFactor]
-label = "تقسیمات عمودی"
-description = "تعداد ردیف‌ها برای تقسیم هر صفحه"
 
 [split.tooltip.byChapters]
 bullet1 = "سطح نشانک: سطحی که باید در آن تفکیک شود (1=سطح بالا)"
@@ -6703,6 +7332,13 @@ bullet5 = "اگر هر دو طرف برگه‌های جداکننده را اس�
 text = "با استفاده از برگه‌های جداکننده فیزیکی دارای QR، اسناد اسکن‌شده را به‌طور خودکار تفکیک کنید. برای پردازش چند سند اسکن‌شده با هم ایده‌آل است."
 title = "تفکیک بر اساس جداکننده صفحه"
 
+[split.tooltip.byPages]
+bullet1 = "نقاط تفکیک تکی: 3,7 (بعد از صفحات 3 و 7 تفکیک می‌کند)"
+bullet2 = "نقاط تفکیک بازه: 3-8 (قبل از صفحه 3 و بعد از صفحه 8 تفکیک می‌کند)"
+bullet3 = "ترکیبی: 2,5-10,15 (بعد از صفحه 2، قبل از صفحه 5، بعد از صفحه 10 و بعد از صفحه 15 تفکیک می‌کند)"
+text = "PDF خود را در شماره صفحات مشخص تفکیک کنید. استفاده از 'n' بعد از صفحه n تفکیک می‌کند. استفاده از 'n-m' قبل از صفحه n و بعد از صفحه m تفکیک می‌کند."
+title = "تفکیک در شماره صفحات"
+
 [split.tooltip.byPoster]
 bullet1 = "اندازه صفحه هدف: اندازه کاغذ خروجی را انتخاب کنید (A4، Letter و غیره)"
 bullet2 = "تقسیمات افقی/عمودی: اندازه شبکه برای تقسیم"
@@ -6710,13 +7346,6 @@ bullet3 = "راست‌به‌چپ: معکوس کردن ترتیب ستون‌ه�
 bullet4 = "قطعات را چاپ و سرهم کنید تا پوستر خود را بسازید"
 text = "صفحات بزرگ PDF را به قطعات کوچک‌ترِ قابل چاپ تقسیم کنید که مناسب اندازه‌های استاندارد کاغذ هستند. ایده‌آل برای ساخت چاپ پوستر از صفحات بزرگ."
 title = "تقسیم برای چاپ پوستر"
-
-[split.tooltip.byPages]
-bullet1 = "نقاط تفکیک تکی: 3,7 (بعد از صفحات 3 و 7 تفکیک می‌کند)"
-bullet2 = "نقاط تفکیک بازه: 3-8 (قبل از صفحه 3 و بعد از صفحه 8 تفکیک می‌کند)"
-bullet3 = "ترکیبی: 2,5-10,15 (بعد از صفحه 2، قبل از صفحه 5، بعد از صفحه 10 و بعد از صفحه 15 تفکیک می‌کند)"
-text = "PDF خود را در شماره صفحات مشخص تفکیک کنید. استفاده از 'n' بعد از صفحه n تفکیک می‌کند. استفاده از 'n-m' قبل از صفحه n و بعد از صفحه m تفکیک می‌کند."
-title = "تفکیک در شماره صفحات"
 
 [split.tooltip.bySections]
 bullet1 = "افقی: تعداد ردیف‌های قابل ایجاد"
@@ -6816,6 +7445,106 @@ storageQuotaExceeded = "سهمیه فضای ذخیره پر شده است. لط�
 storageUsed = "حافظه موقت استفاده‌شده"
 temporaryNotice = "فایل‌ها به‌صورت موقت در مرورگر شما ذخیره می‌شوند و ممکن است به‌طور خودکار پاک شوند"
 
+[storageShare]
+accessDenied = "You do not have access to this shared file. Ask the owner to share it with you."
+accessDeniedBody = "You do not have access to this file. Ask the owner to share it with you."
+accessDeniedTitle = "No access"
+accessed = "Accessed"
+accessFailed = "Unable to load activity."
+accessLimitedCommenter = "Comment access is coming soon. Ask the owner for editor access if you need to download."
+accessLimitedTitle = "Limited access"
+accessLimitedViewer = "This link is view-only. Ask the owner for editor access if you need to download."
+addUser = "Add"
+bulkDescription = "Create one link to share all selected files with signed-in users."
+bulkTitle = "Share selected files"
+commenterHint = "Commenting is coming soon."
+copied = "Link copied to clipboard"
+copy = "Copy"
+copyFailed = "Copy failed"
+copyLink = "Copy share link"
+createdAt = "Created"
+description = "Create a share link for this file. Signed-in users with the link can access it."
+download = "Download"
+downloaded = "Downloaded"
+downloadFailed = "Unable to download this file."
+downloadsCount = "Downloads: {{count}}"
+emailWarningBody = "This looks like an email address. If this person is not already a Stirling PDF user, they will not be able to access the file."
+emailWarningConfirm = "Share anyway"
+emailWarningTitle = "Email address"
+errorTitle = "Share failed"
+expiredBody = "This share link is invalid or has expired."
+expiredTitle = "Link expired"
+failure = "Unable to generate a share link. Please try again."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+generate = "Generate Link"
+generated = "Share link generated"
+goToLogin = "Go to login"
+hideActivity = "Hide activity"
+invalidUsername = "Enter a valid username or email address."
+lastAccessed = "Last accessed"
+linkAccessTitle = "Share link access"
+linkLabel = "Share link"
+linksDisabled = "Share links are disabled."
+linksDisabledBody = "Share links are disabled by your server settings."
+loadFailed = "Unable to open shared file."
+loading = "Loading share link..."
+loginPrompt = "Sign in to access this shared file."
+loginRequired = "Login required"
+manage = "Manage sharing"
+manageDescription = "Create and manage links to share this file."
+manageLoadFailed = "Unable to load share links."
+manageTitle = "Manage Sharing"
+noActivity = "No activity yet."
+noLinks = "No active share links yet."
+noSharedUsers = "No users have access yet."
+openInApp = "Open in Stirling PDF"
+ownerLabel = "Owner"
+ownerOnly = "Only the owner can manage sharing."
+ownerUnknown = "Unknown"
+removeLink = "Remove link"
+removeUser = "Remove"
+requiresLogin = "This shared file requires login."
+revoked = "Share link removed"
+revokeFailed = "Unable to remove the share link."
+roleCommenter = "Commenter"
+roleEditor = "Editor"
+roleLabel = "Role"
+roleViewer = "Viewer"
+selectSingleFile = "Select a single file to manage sharing."
+sharedUsersTitle = "Shared users"
+shareHeading = "Shared file"
+sharingDisabled = "Sharing is disabled."
+sharingDisabledBody = "Sharing has been disabled by your server settings."
+title = "Share File"
+titleDefault = "Shared file"
+tryAgain = "Please try again later."
+unknownUser = "Unknown user"
+userAdded = "User added to shared list."
+userAddFailed = "Unable to share with that user."
+usernameLabel = "Username or email"
+usernamePlaceholder = "Enter a username or email"
+userRemoved = "User removed from shared list."
+userRemoveFailed = "Unable to remove that user."
+viewActivity = "View activity"
+viewed = "Viewed"
+viewsCount = "Views: {{count}}"
+
+[storageUpload]
+bulkDescription = "This uploads the selected files to your server storage."
+bulkTitle = "Upload selected files"
+description = "This uploads the current file to server storage for your own access."
+errorTitle = "Upload failed"
+failure = "Upload failed. Please check your login and storage settings."
+fileCount = "{{count}} files selected"
+fileLabel = "File"
+hint = "Public links and access modes are controlled by your server settings."
+more = " +{{count}} more"
+success = "Uploaded to server"
+title = "Upload to Server"
+updateButton = "Update on Server"
+uploadButton = "Upload to Server"
+
 [subscription]
 cancelsOn = "لغو در {{date}}"
 renewsOn = "تمدید در {{date}}"
@@ -6859,8 +7588,116 @@ title = "مستندات API"
 [tableExtraxt]
 tags = "CSV، استخراج جدول، استخراج، تبدیل"
 
+[team]
+cancelInviteError = "لغو دعوت‌نامه ناموفق بود"
+confirmCancelInvite = "آیا از لغو این دعوت‌نامه مطمئن هستید؟"
+confirmLeave = "آیا مطمئن هستید می‌خواهید این تیم را ترک کنید؟"
+confirmLeaveLeader = "به‌عنوان رهبر تیم، با ترک کردن از تیم حذف خواهید شد. مطمئن هستید؟"
+confirmRemove = "آیا از حذف این عضو مطمئن هستید؟"
+editName = "ویرایش نام تیم"
+inviteCancelled = "دعوت‌نامه لغو شد"
+inviteError = "ارسال دعوت‌نامه ناموفق بود"
+inviteSent = "دعوت‌نامه با موفقیت ارسال شد"
+leader = "رهبر تیم"
+leaveButton = "ترک تیم"
+leaveError = "ترک تیم ناموفق بود"
+leaveSuccess = "با موفقیت از تیم خارج شدید"
+loading = "در حال بارگذاری اطلاعات تیم..."
+memberCount = "{{count}} عضو"
+memberRemoved = "عضو با موفقیت حذف شد"
+namePlaceholder = "نام تیم را وارد کنید"
+personal = "شخصی"
+removeError = "حذف عضو ناموفق بود"
+renameError = "تغییر نام تیم ناموفق بود"
+renameSuccess = "نام تیم با موفقیت تغییر کرد"
+
+[team.features]
+badge = "امکانات تیم"
+subtitle = "با تیم خود همکاری کنید"
+title = "همکاری تیمی"
+viewPlans = "مشاهده طرح‌ها"
+
+[team.features.billing]
+description = "مدیریت صورتحساب و اشتراک‌ها"
+title = "مدیریت صورتحساب"
+
+[team.features.credits]
+description = "استخر اعتبار مشترک برای همه اعضا"
+title = "اعتبارهای مشترک"
+
+[team.features.dashboard]
+description = "مشاهده فعالیت و مصرف تیم"
+title = "داشبورد تیم"
+
+[team.features.invite]
+description = "افزودن اعضا به تیم شما"
+title = "دعوت از اعضا"
+
+[team.invitationBanner]
+acceptButton = "پذیرفتن"
+message = "شما را برای پیوستن دعوت کرده است"
+rejectButton = "رد"
+
+[team.invite]
+cancelLabel = "لغو"
+invalidEmail = "آدرس ایمیل نامعتبر است"
+placeholder = "آدرس ایمیل را وارد کنید"
+sendButton = "ارسال دعوت‌نامه"
+title = "دعوت عضو تیم"
+
+[team.members]
+emailColumn = "ایمیل"
+empty = "هنوز عضوی در تیم نیست"
+nameColumn = "نام"
+pending = "در انتظار"
+remove = "حذف"
+roleColumn = "نقش"
+title = "اعضای تیم"
+
+[team.upgrade]
+button = "ارتقا به طرح تیم"
+description = "قابلیت‌های همکاری تیمی را آزاد کنید"
+title = "ارتقا به طرح تیم"
+
+[textAlign]
+center = "وسط"
+left = "چپ"
+right = "راست"
+
 [theme]
 toggle = "تغییر تم"
+
+[timestampPdf]
+completed = "PDF با موفقیت مُهر زمانی شد"
+desc = "با استفاده از یک سرور Time Stamp Authority (TSA) مورد اعتماد، مُهر زمانی RFC 3161 را به PDF خود اضافه کنید."
+filenamePrefix = "timestamped"
+results = "نتایج مُهر زمانی"
+submit = "اعمال مُهر زمانی"
+title = "مُهر زمانی PDF"
+
+[timestampPdf.error]
+failed = "هنگام مُهر زمانی PDF خطایی رخ داد."
+generic = "مهر زمانی ناموفق بود"
+
+[timestampPdf.files]
+placeholder = "برای شروع، یک فایل PDF را در نمای اصلی انتخاب کنید"
+
+[timestampPdf.options]
+note = "فقط هش SHA-256 سند شما به سرور TSA ارسال می‌شود؛ خود فایل PDF هرگز به سرور TSA ارسال نمی‌شود."
+title = "سرور مُهر زمانی (TSA)"
+
+[timestampPdf.options.tsaUrl]
+desc = "یک مرجع مُهر زمانی مورد اعتماد انتخاب کنید"
+label = "انتخاب سرور TSA"
+
+[timestampPdf.steps]
+settings = "تنظیمات"
+
+[tool]
+endpointUnavailable = "این ابزار روی سرور شما در دسترس نیست."
+endpointUnavailableClickable = "در این حالت در دسترس نیست. برای ورود کلیک کنید."
+invalidParams = "تنظیمات لازم را تکمیل کنید."
+noFiles = "برای شروع یک فایل اضافه کنید."
 
 [toolPanel]
 alpha = "آلفا"
@@ -6920,12 +7757,6 @@ pageFormatting = "قالب‌بندی صفحه"
 removal = "حذف"
 signing = "امضا"
 verification = "تأیید"
-
-[tool]
-endpointUnavailable = "این ابزار روی سرور شما در دسترس نیست."
-endpointUnavailableClickable = "در این حالت در دسترس نیست. برای ورود کلیک کنید."
-invalidParams = "تنظیمات لازم را تکمیل کنید."
-noFiles = "برای شروع یک فایل اضافه کنید."
 
 [tools]
 noSearchResults = "هیچ ابزاری یافت نشد"
@@ -7145,6 +7976,66 @@ fileManager = "مدیر فایل"
 pageEditor = "ویرایشگر صفحه"
 viewer = "نمایشگر"
 
+[viewer]
+cannotPreviewFile = "امکان پیش‌نمایش فایل نیست"
+disableColorFilter = "Disable Colour Filter"
+dualPageView = "نمای دوصفحه‌ای"
+enableDarkFilter = "Enable Dark Filter"
+enableSepiaFilter = "Enable Sepia Filter"
+firstPage = "صفحه نخست"
+lastPage = "صفحه آخر"
+nextPage = "صفحه بعد"
+onlyPdfSupported = "نمایشگر فقط فایل‌های PDF را پشتیبانی می‌کند. به نظر می‌رسد این فایل قالب متفاوتی دارد."
+previousPage = "صفحه قبل"
+resetZoom = "Reset zoom"
+singlePageView = "نمای تک‌صفحه‌ای"
+unknownFile = "فایل ناشناخته"
+zoomIn = "بزرگ‌نمایی"
+zoomOut = "کوچک‌نمایی"
+
+[viewer.attachments]
+empty = "در این سند هیچ پیوستی وجود ندارد"
+loading = "در حال بارگذاری پیوست‌ها..."
+noDocument = "برای مشاهدهٔ پیوست‌های آن، یک PDF باز کنید."
+noMatch = "هیچ پیوستی با جستجوی شما مطابقت ندارد"
+noSupport = "پشتیبانی از پیوست در این نمایشگر در دسترس نیست."
+searchPlaceholder = "جستجوی پیوست‌ها"
+title = "پیوست‌ها"
+
+[viewer.comments]
+addComment = "افزودن نظر"
+addCommentPlaceholder = "افزودن نظر..."
+addLink = "افزودن پیوند"
+addReplyPlaceholder = "افزودن پاسخ..."
+deleteAnnotationAndComment = "حذف حاشیه‌نویسی و نظر"
+deleteDescription = "این حاشیه‌نویسی یک نظر پیوست دارد. می‌توانید فقط نظر را از نوار کناری حذف کنید و حاشیه‌نویسی را نگه دارید، یا همه را حذف کنید."
+deleteTitle = "حذف حاشیه‌نویسی از نظرات؟"
+goToLink = "رفتن به پیوند"
+hint = "با ابزارهای نظر، درج متن یا جایگزینی متن، نظر بگذارید. نظرات به‌صورت صفحه‌به‌صفحه اینجا نمایش داده می‌شوند."
+locateAnnotation = "یافتن در سند"
+moreActions = "عملیات بیشتر"
+nComments = "{{count}} نظر"
+oneComment = "۱ نظر"
+pageLabel = "صفحه {{page}}"
+placeholder = "نظر خود را بنویسید..."
+removeCommentOnly = "فقط حذف نظر"
+saveReply = "ذخیره پاسخ"
+send = "ارسال"
+title = "نظرات"
+typeComment = "نظر"
+typeInsertText = "درج متن"
+typeReplaceText = "جایگزینی متن"
+viewComment = "مشاهده نظر"
+
+[viewer.formBar]
+apply = "اعمال تغییرات"
+dismiss = "بستن"
+download = "دانلود PDF"
+hasFieldsDesc = "این PDF شامل فیلدهای قابل‌پرکردن است"
+title = "فیلدهای فرم"
+unsavedBadge = "ذخیره‌نشده"
+unsavedDesc = "تغییرات ذخیره‌نشده دارید"
+
 [viewPdf]
 header = "مشاهده PDF"
 tags = "مشاهده،خواندن،حاشیه‌نویسی،متن،تصویر"
@@ -7323,6 +8214,30 @@ title = "متن واترمارک"
 [watermark.watermarkType]
 image = "تصویر"
 text = "متن"
+
+[wetSignature.tooltip]
+header = "Signature Creation Methods"
+
+[wetSignature.tooltip.draw]
+bullet1 = "Customize pen color and thickness"
+bullet2 = "Clear and redraw until satisfied"
+bullet3 = "Works on touch devices (tablets, phones)"
+description = "Create a handwritten signature using your mouse or touchscreen. Best for personal, authentic signatures."
+title = "Draw Signature"
+
+[wetSignature.tooltip.type]
+bullet1 = "Choose from multiple fonts"
+bullet2 = "Customize text size and color"
+bullet3 = "Perfect for standardized signatures"
+description = "Generate a signature from typed text. Fast and consistent, suitable for business documents."
+title = "Type Signature"
+
+[wetSignature.tooltip.upload]
+bullet1 = "Supports PNG, JPG, and other image formats"
+bullet2 = "Transparent backgrounds recommended for best results"
+bullet3 = "Image will be resized to fit signature area"
+description = "Upload a pre-created signature image. Ideal if you have a scanned signature or company logo."
+title = "Upload Signature Image"
 
 [workspace]
 title = "فضای کاری"
@@ -7584,278 +8499,3 @@ cancel = "انصراف"
 confirm = "استخراج"
 message = "این ZIP شامل {{count}} فایل است. با این حال استخراج شود؟"
 title = "فایل ZIP بزرگ"
-
-[cloudBadge]
-tooltip = "این عملیات از اعتبارهای ابری شما استفاده می‌کند"
-
-[team]
-cancelInviteError = "لغو دعوت‌نامه ناموفق بود"
-confirmCancelInvite = "آیا از لغو این دعوت‌نامه مطمئن هستید؟"
-confirmLeave = "آیا مطمئن هستید می‌خواهید این تیم را ترک کنید؟"
-confirmLeaveLeader = "به‌عنوان رهبر تیم، با ترک کردن از تیم حذف خواهید شد. مطمئن هستید؟"
-confirmRemove = "آیا از حذف این عضو مطمئن هستید؟"
-editName = "ویرایش نام تیم"
-inviteCancelled = "دعوت‌نامه لغو شد"
-inviteError = "ارسال دعوت‌نامه ناموفق بود"
-inviteSent = "دعوت‌نامه با موفقیت ارسال شد"
-leader = "رهبر تیم"
-leaveButton = "ترک تیم"
-leaveError = "ترک تیم ناموفق بود"
-leaveSuccess = "با موفقیت از تیم خارج شدید"
-loading = "در حال بارگذاری اطلاعات تیم..."
-memberCount = "{{count}} عضو"
-memberRemoved = "عضو با موفقیت حذف شد"
-namePlaceholder = "نام تیم را وارد کنید"
-personal = "شخصی"
-removeError = "حذف عضو ناموفق بود"
-renameError = "تغییر نام تیم ناموفق بود"
-renameSuccess = "نام تیم با موفقیت تغییر کرد"
-
-[team.invitationBanner]
-message = "شما را برای پیوستن دعوت کرده است"
-acceptButton = "پذیرفتن"
-rejectButton = "رد"
-
-[team.features]
-badge = "امکانات تیم"
-subtitle = "با تیم خود همکاری کنید"
-title = "همکاری تیمی"
-viewPlans = "مشاهده طرح‌ها"
-
-[team.features.billing]
-description = "مدیریت صورتحساب و اشتراک‌ها"
-title = "مدیریت صورتحساب"
-
-[team.features.credits]
-description = "استخر اعتبار مشترک برای همه اعضا"
-title = "اعتبارهای مشترک"
-
-[team.features.dashboard]
-description = "مشاهده فعالیت و مصرف تیم"
-title = "داشبورد تیم"
-
-[team.features.invite]
-description = "افزودن اعضا به تیم شما"
-title = "دعوت از اعضا"
-
-[team.invite]
-cancelLabel = "لغو"
-invalidEmail = "آدرس ایمیل نامعتبر است"
-placeholder = "آدرس ایمیل را وارد کنید"
-sendButton = "ارسال دعوت‌نامه"
-title = "دعوت عضو تیم"
-
-[team.members]
-emailColumn = "ایمیل"
-empty = "هنوز عضوی در تیم نیست"
-nameColumn = "نام"
-pending = "در انتظار"
-remove = "حذف"
-roleColumn = "نقش"
-title = "اعضای تیم"
-
-[team.upgrade]
-button = "ارتقا به طرح تیم"
-description = "قابلیت‌های همکاری تیمی را آزاد کنید"
-title = "ارتقا به طرح تیم"
-
-[provider.oauth2.google]
-scope = "احراز هویت ورود"
-
-[provider.oauth2.google.clientId]
-label = "Client ID"
-description = "Client ID مربوط به OAuth2 از Google Cloud Console"
-
-[provider.oauth2.google.clientSecret]
-label = "Client Secret"
-description = "Client Secret مربوط به OAuth2 از Google Cloud Console"
-
-[provider.oauth2.google.scopes]
-label = "Scopeها"
-description = "Scopeهای OAuth2 جداشده با ویرگول"
-
-[provider.oauth2.google.useAsUsername]
-label = "استفاده به‌عنوان نام کاربری"
-description = "فیلدی که به‌عنوان نام کاربری استفاده شود (email، name، given_name، family_name)"
-
-[provider.oauth2.github]
-scope = "احراز هویت ورود"
-
-[provider.oauth2.github.clientId]
-label = "Client ID"
-description = "Client ID مربوط به OAuth2 از GitHub Developer Settings"
-
-[provider.oauth2.github.clientSecret]
-label = "Client Secret"
-description = "Client Secret مربوط به OAuth2 از GitHub Developer Settings"
-
-[provider.oauth2.github.scopes]
-label = "Scopeها"
-description = "Scopeهای OAuth2 جداشده با ویرگول"
-
-[provider.oauth2.github.useAsUsername]
-label = "استفاده به‌عنوان نام کاربری"
-description = "فیلدی که به‌عنوان نام کاربری استفاده شود (email، login، name)"
-
-[provider.oauth2.keycloak]
-scope = "SSO"
-
-[provider.oauth2.keycloak.issuer]
-label = "نشانی URL صادرکننده"
-description = "نشانی URL نقطه OpenID Connect Discovery قلمرو Keycloak"
-
-[provider.oauth2.keycloak.clientId]
-label = "Client ID"
-description = "Client ID مربوط به OAuth2 از Keycloak"
-
-[provider.oauth2.keycloak.clientSecret]
-label = "Client Secret"
-description = "Client Secret مربوط به OAuth2 از Keycloak"
-
-[provider.oauth2.keycloak.scopes]
-label = "Scopeها"
-description = "Scopeهای OAuth2 جداشده با ویرگول"
-
-[provider.oauth2.keycloak.useAsUsername]
-label = "استفاده به‌عنوان نام کاربری"
-description = "فیلدی که به‌عنوان نام کاربری استفاده شود (email، name، given_name، family_name، preferred_username)"
-
-[provider.oauth2.generic]
-name = "OAuth2 عمومی"
-scope = "SSO"
-
-[provider.oauth2.generic.enabled]
-label = "فعال‌سازی OAuth2 عمومی"
-description = "فعال‌سازی احراز هویت با ارائه‌دهنده سفارشی OAuth2"
-
-[provider.oauth2.generic.provider]
-label = "نام ارائه‌دهنده"
-description = "نام ارائه‌دهنده OAuth2 شما (مثلاً Azure AD، Okta)"
-
-[provider.oauth2.generic.issuer]
-label = "نشانی URL صادرکننده"
-description = "ارائه‌دهنده‌ای که از OpenID Connect Discovery (/.well-known/openid-configuration) پشتیبانی می‌کند"
-
-[provider.oauth2.generic.clientId]
-label = "Client ID"
-description = "Client ID مربوط به OAuth2 از ارائه‌دهنده شما"
-
-[provider.oauth2.generic.clientSecret]
-label = "Client Secret"
-description = "Client Secret مربوط به OAuth2 از ارائه‌دهنده شما"
-
-[provider.oauth2.generic.scopes]
-label = "Scopeها"
-description = "Scopeهای OAuth2 جداشده با ویرگول"
-
-[provider.oauth2.generic.useAsUsername]
-label = "استفاده به‌عنوان نام کاربری"
-description = "فیلدی برای استفاده به‌عنوان نام کاربری"
-
-[provider.oauth2.generic.autoCreateUser]
-label = "ایجاد خودکار کاربران"
-description = "ایجاد خودکار حساب کاربری در اولین ورود با OAuth2"
-
-[provider.oauth2.generic.blockRegistration]
-label = "مسدودسازی ثبت‌نام"
-description = "ممانعت از ثبت‌نام کاربر جدید از طریق OAuth2"
-
-[provider.smtp]
-name = "ایمیل SMTP"
-scope = "اعلان‌های ایمیلی"
-
-[provider.smtp.enabled]
-label = "فعال‌سازی ایمیل"
-description = "فعال‌سازی اعلان‌های ایمیلی و قابلیت SMTP"
-
-[provider.smtp.host]
-label = "میزبان SMTP"
-description = "نام میزبان یا نشانی IP سرور SMTP شما"
-
-[provider.smtp.port]
-label = "درگاه SMTP"
-description = "شماره درگاه برای اتصال SMTP (معمولاً 25، 465 یا 587)"
-
-[provider.smtp.username]
-label = "نام کاربری SMTP"
-description = "نام کاربری برای احراز هویت SMTP"
-
-[provider.smtp.password]
-label = "گذرواژه SMTP"
-description = "گذرواژه برای احراز هویت SMTP"
-
-[provider.smtp.from]
-label = "نشانی فرستنده"
-description = "نشانی ایمیلی که به‌عنوان فرستنده استفاده می‌شود"
-
-[provider.saml2]
-name = "SAML2"
-scope = "SSO (SAML)"
-
-[provider.saml2.enabled]
-label = "فعال‌سازی SAML2"
-description = "فعال‌سازی احراز هویت SAML2 (فقط سازمانی)"
-
-[provider.saml2.provider]
-label = "نام ارائه‌دهنده"
-description = "نام ارائه‌دهنده SAML2 شما"
-
-[provider.saml2.registrationId]
-label = "شناسه ثبت‌نام"
-description = "نام اپلیکیشن ارائه‌دهنده سرویس (SP) شما"
-
-[provider.saml2.idpMetadataUri]
-label = "IDP Metadata URI"
-description = "URI فراداده ارائه‌دهنده شما"
-
-[provider.saml2.idpSingleLoginUrl]
-label = "نشانی ورود تکی IDP"
-description = "URL برای آغاز SSO"
-
-[provider.saml2.idpSingleLogoutUrl]
-label = "نشانی خروج تکی IDP"
-description = "URL برای آغاز SLO"
-
-[provider.saml2.idpIssuer]
-label = "صادرکننده IDP"
-description = "شناسه ارائه‌دهنده شما"
-
-[provider.saml2.idpCert]
-label = "گواهی IDP"
-description = "مسیر گواهی (مثلاً classpath:okta.cert)"
-
-[provider.saml2.privateKey]
-label = "کلید خصوصی"
-description = "مسیر کلید خصوصی شما"
-
-[provider.saml2.spCert]
-label = "گواهی SP"
-description = "مسیر گواهی امضای شما"
-
-[provider.saml2.autoCreateUser]
-label = "ایجاد خودکار کاربران"
-description = "ایجاد خودکار حساب‌های کاربری در اولین ورود با SAML2"
-
-[provider.saml2.blockRegistration]
-label = "مسدودسازی ثبت‌نام"
-description = "ممانعت از ثبت‌نام کاربر جدید از طریق SAML2"
-
-[provider.googledrive]
-name = "Google Drive"
-scope = "وارد کردن فایل"
-
-[provider.googledrive.enabled]
-label = "فعال‌سازی انتخاب‌گر فایل Google Drive"
-description = "اجازه دهید کاربران مستقیماً از Google Drive فایل وارد کنند"
-
-[provider.googledrive.clientId]
-label = "Client ID"
-description = "Google OAuth 2.0 Client ID از Google Cloud Console"
-
-[provider.googledrive.apiKey]
-label = "API Key"
-description = "Google API Key برای Google Picker API از Google Cloud Console"
-
-[provider.googledrive.appId]
-label = "App ID"
-description = "Google Drive App ID از Google Cloud Console"
